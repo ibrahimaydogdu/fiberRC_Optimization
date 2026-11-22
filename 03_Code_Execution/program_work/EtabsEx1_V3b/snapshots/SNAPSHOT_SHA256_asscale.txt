@@ -1,0 +1,2 @@
+6a9aa7f6ac77e1a1ddfe366af69b50821c5e8141ddf665bfd23fb7566b1193d3 *snapshots/Design_asscale.vb.txt
+fdd7a3410bbd09eac5cbc21030be8eac477bfb050df0c3a38e6fe2fd81449f11 *bin/Release_v3b_asscale/EtabsEx1V3b.exe

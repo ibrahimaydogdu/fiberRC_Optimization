@@ -1,0 +1,1166 @@
+EtabsEx1V3 mode=all x=3,3,0,0,3,3,0,0,2,6,0,0,2,2,0,0,2,4,0,0,2,2,0,0,0,5,1,0,0,0,2,0,0,0,0,8,0,0,2,0,2,0,0,0 fibre=True price=90
+FemRcModel.dll F:\My Drive\MyProjects\Makale €alismalari\2027\SedaDoktora3\03_Code_Execution\program_work\EtabsEx1_V3\bin\Release_v3\FemRcModel.dll
+PROGRAM cost=1422066.4286619541 T=0 Fpen=1422066.4286619541 steelKg=10193.39 fibreKg=321.13 concreteM3=63.145 Q=0.04957 driftG=-0.66750
+VIOL A1 col min dim = 0
+VIOL A2 col axial Nd/(0.4 fck Ac) = 0
+VIOL ACI 18.7.2.1(b) col aspect b/h >= 0.4 = 0
+VIOL ACI 18.8.2.3 col dimension >= 20 db of the beam bars = 0
+VIOL A3 col rho >= 1 % = 0
+VIOL A3 col rho <= 4 % = 0
+VIOL P-M biaxial D/C = 0
+VIOL C1c col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = 0
+VIOL ACI 18.7.5.2(e) col hx <= 350 (200) = 0
+VIOL C1a col tie spacing >= 50 = 0
+VIOL B1 beam bw >= 250 = 0
+VIOL B2 beam h >= 300 = 0
+VIOL B2 beam h <= 3.5 bw = 0
+VIOL B1 beam bw <= h + bc = 0
+VIOL B7 beam rho <= 2 % = 0
+VIOL B7 beam eps_t >= 0.004 / section capacity = 0
+VIOL C1e beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = 0
+VIOL C1d beam stirrup spacing >= 50 = 0
+VIOL A5 strong column (ACI 18.7.3.2) = 0
+VIOL C1f joint shear (ACI 18.8.4) = 0
+VIOL C2 drift = 0
+VIOL ACI 6.6.4.3 stability index Q <= 0.05 = 0
+COLGROUP CCorner_S12 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.2832
+COLGROUP CCorner_S34 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3685
+COLGROUP CEdge_S12 B=400 H=600 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.2862
+COLGROUP CEdge_S34 B=400 H=400 fc=30 rho=0.0125 AsTotal=2513 DcrMax=0.3772
+COLGROUP CInter_S12 B=400 H=500 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.4542
+COLGROUP CInter_S34 B=400 H=400 fc=30 rho=0.0125 AsTotal=2513 DcrMax=0.2627
+BEAMGROUP Bx_S12 B=250 H=550 fc=40 AsTop=494 AsBot=461 fibre=0
+BEAMGROUP Bx_S34 B=250 H=400 fc=30 AsTop=666 AsBot=393 fibre=0
+BEAMGROUP By_S12 B=250 H=700 fc=30 AsTop=533 AsBot=533 fibre=25
+BEAMGROUP By_S34 B=250 H=400 fc=30 AsTop=669 AsBot=392 fibre=0
+FemCore analysis of the trial design ... (no rigid zones = False)
+ETABS ERROR ret=1 in SetDiaphragm
+column CCorner_S12: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CCorner_S34: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S12: 400x600 N=8 (width side 2, depth side 4) ETABS NR3=2 NR2=4
+column CEdge_S34: 400x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S12: 400x500 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S34: 400x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+rebar size names accepted: 20/10
+beam group Bx_S12: As top 494 bot 461 mm2 (provided to ETABS)
+beam group By_S12: As top 533 bot 533 mm2 (provided to ETABS)
+beam group Bx_S34: As top 666 bot 393 mm2 (provided to ETABS)
+beam group By_S34: As top 669 bot 392 mm2 (provided to ETABS)
+PREF 1 Number of interaction curves = 24
+PREF 2 Number of interaction points = 11
+PREF 3 Consider minimum eccentricity = 1
+PREF 4 Design for B/C capacity ratio = 2
+PREF 5 Seismic design category = 4
+PREF 6 Design system Omega0 = 2
+PREF 7 Design system Rho = 1
+PREF 8 Design system Sds = 0.5
+PREF 9 Consider ICC_ESR 2017 = 1
+PREF 10 Phi tension controlled = 0.9
+PREF 11 Phi compression controlled tied = 0.65
+PREF 12 Phi compression controlled spiral = 0.75
+PREF 13 Phi shear and/or torsion = 0.75
+PREF 14 Phi shear seismic = 0.6
+PREF 15 Phi joint shear = 0.85
+PREF 16 Pattern live load factor = 0.75
+PREF 17 Utilization factor limit = 1
+PREF 18 Multi-response case design = 5
+combinations in model: U1
+=== design combo U1 (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.187 [U1]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C101          C101   ETABS 0.255 [U1]  program radial 0.252  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C201          C201   ETABS 0.255 [U1]  program radial 0.252  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C301          C301   ETABS 0.187 [U1]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C011          C011   ETABS 0.258 [U1]  program radial 0.256  program+emin 0.267  PRODUCTION(e_min+delta_ns) 0.267
+C111          C111   ETABS 0.458 [U1]  program radial 0.454  program+emin 0.454  PRODUCTION(e_min+delta_ns) 0.454
+C211          C211   ETABS 0.458 [U1]  program radial 0.454  program+emin 0.454  PRODUCTION(e_min+delta_ns) 0.454
+C311          C311   ETABS 0.258 [U1]  program radial 0.256  program+emin 0.267  PRODUCTION(e_min+delta_ns) 0.267
+C021          C021   ETABS 0.187 [U1]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C121          C121   ETABS 0.255 [U1]  program radial 0.252  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C221          C221   ETABS 0.255 [U1]  program radial 0.252  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C321          C321   ETABS 0.187 [U1]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C002          C002   ETABS 0.204 [U1]  program radial 0.240  program+emin 0.240  PRODUCTION(e_min+delta_ns) 0.240
+C102          C102   ETABS 0.235 [U1]  program radial 0.222  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C202          C202   ETABS 0.235 [U1]  program radial 0.222  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C302          C302   ETABS 0.204 [U1]  program radial 0.240  program+emin 0.240  PRODUCTION(e_min+delta_ns) 0.240
+C012          C012   ETABS 0.223 [U1]  program radial 0.206  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C112          C112   ETABS 0.336 [U1]  program radial 0.330  program+emin 0.330  PRODUCTION(e_min+delta_ns) 0.330
+C212          C212   ETABS 0.336 [U1]  program radial 0.330  program+emin 0.330  PRODUCTION(e_min+delta_ns) 0.330
+C312          C312   ETABS 0.223 [U1]  program radial 0.206  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C022          C022   ETABS 0.204 [U1]  program radial 0.240  program+emin 0.240  PRODUCTION(e_min+delta_ns) 0.240
+C122          C122   ETABS 0.235 [U1]  program radial 0.222  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C222          C222   ETABS 0.235 [U1]  program radial 0.222  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C322          C322   ETABS 0.204 [U1]  program radial 0.240  program+emin 0.240  PRODUCTION(e_min+delta_ns) 0.240
+C003          C003   ETABS 0.181 [U1]  program radial 0.193  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C103          C103   ETABS 0.230 [U1]  program radial 0.212  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C203          C203   ETABS 0.230 [U1]  program radial 0.212  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C303          C303   ETABS 0.181 [U1]  program radial 0.193  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C013          C013   ETABS 0.223 [U1]  program radial 0.203  program+emin 0.243  PRODUCTION(e_min+delta_ns) 0.243
+C113          C113   ETABS 0.257 [U1]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C213          C213   ETABS 0.257 [U1]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C313          C313   ETABS 0.223 [U1]  program radial 0.203  program+emin 0.243  PRODUCTION(e_min+delta_ns) 0.243
+C023          C023   ETABS 0.181 [U1]  program radial 0.193  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C123          C123   ETABS 0.230 [U1]  program radial 0.212  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C223          C223   ETABS 0.230 [U1]  program radial 0.212  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C323          C323   ETABS 0.181 [U1]  program radial 0.193  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C004          C004   ETABS 0.248 [U1]  program radial 0.347  program+emin 0.347  PRODUCTION(e_min+delta_ns) 0.347
+C104          C104   ETABS 0.295 [U1]  program radial 0.282  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C204          C204   ETABS 0.295 [U1]  program radial 0.282  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C304          C304   ETABS 0.248 [U1]  program radial 0.347  program+emin 0.347  PRODUCTION(e_min+delta_ns) 0.347
+C014          C014   ETABS 0.293 [U1]  program radial 0.275  program+emin 0.300  PRODUCTION(e_min+delta_ns) 0.300
+C114          C114   ETABS 0.115 [U1]  program radial 0.114  program+emin 0.114  PRODUCTION(e_min+delta_ns) 0.114
+C214          C214   ETABS 0.115 [U1]  program radial 0.114  program+emin 0.114  PRODUCTION(e_min+delta_ns) 0.114
+C314          C314   ETABS 0.293 [U1]  program radial 0.275  program+emin 0.300  PRODUCTION(e_min+delta_ns) 0.300
+C024          C024   ETABS 0.248 [U1]  program radial 0.347  program+emin 0.347  PRODUCTION(e_min+delta_ns) 0.347
+C124          C124   ETABS 0.295 [U1]  program radial 0.282  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C224          C224   ETABS 0.295 [U1]  program radial 0.282  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C324          C324   ETABS 0.248 [U1]  program radial 0.347  program+emin 0.347  PRODUCTION(e_min+delta_ns) 0.347
+SUMMARY U1: columns 48, max D/C ETABS 0.458, program 0.454, program+emin 0.454; program >= ETABS in 16 / 48 (with emin 40)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.032, mean with emin 1.088, min 0.983, max 1.401, within +-10 % (emin): 38 / 48
+PRODUCTION U1: max D/C ETABS 0.458, production 0.454; production >= ETABS in 40 / 48; ratio production/ETABS min 0.983 max 1.402; within +-10 % 38 / 48
+ETABS ERROR ret=1 in SetDiaphragm
+column CCorner_S12: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CCorner_S34: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S12: 400x600 N=8 (width side 2, depth side 4) ETABS NR3=2 NR2=4
+column CEdge_S34: 400x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S12: 400x500 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S34: 400x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+rebar size names accepted: 20/10
+beam group Bx_S12: As top 494 bot 461 mm2 (provided to ETABS)
+beam group By_S12: As top 533 bot 533 mm2 (provided to ETABS)
+beam group Bx_S34: As top 666 bot 393 mm2 (provided to ETABS)
+beam group By_S34: As top 669 bot 392 mm2 (provided to ETABS)
+tables applied: fatal=0 errors=0 warnings=0
+table Mass Source Definition ret=0 records=3 fields=Name|IsDefault|IncLateral|IncVertical|LumpMass|SourceSelf|SourceAdded|SourceLoads|MoveMass|RatioX|RatioY|LoadPattern|Multiplier|GUID
+   MsSrc1|Yes|Yes|No|Yes|No|No|Yes|No|||G|1|dcb78658-ed91-4dce-9693-ef01d3be98dc
+   MsSrc1|||||||||||Q|0.3|
+   MsSrc1|||||||||||S|0.3|
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+PREF 1 Number of interaction curves = 24
+PREF 2 Number of interaction points = 11
+PREF 3 Consider minimum eccentricity = 1
+PREF 4 Design for B/C capacity ratio = 2
+PREF 5 Seismic design category = 4
+PREF 6 Design system Omega0 = 2
+PREF 7 Design system Rho = 1
+PREF 8 Design system Sds = 0.5
+PREF 9 Consider ICC_ESR 2017 = 1
+PREF 10 Phi tension controlled = 0.9
+PREF 11 Phi compression controlled tied = 0.65
+PREF 12 Phi compression controlled spiral = 0.75
+PREF 13 Phi shear and/or torsion = 0.75
+PREF 14 Phi shear seismic = 0.6
+PREF 15 Phi joint shear = 0.85
+PREF 16 Pattern live load factor = 0.75
+PREF 17 Utilization factor limit = 1
+PREF 18 Multi-response case design = 5
+OVERWRITE C001 1 Framing type = 1 (program determined)
+OVERWRITE C001 2 Live load reduction factor = 1 (program determined)
+OVERWRITE C001 3 Unbraced length ratio major = 0.883333333333333 (program determined)
+OVERWRITE C001 4 Unbraced length ratio minor = 0.883333333333333 (program determined)
+OVERWRITE C001 5 K major = 1 (program determined)
+OVERWRITE C001 6 K minor = 1 (program determined)
+OVERWRITE C001 7 Cm major = 1 (program determined)
+OVERWRITE C001 8 Cm minor = 1 (program determined)
+OVERWRITE C001 9 Db major = 1 (program determined)
+OVERWRITE C001 10 Db minor = 1 (program determined)
+OVERWRITE C001 11 Ds major = 1 (program determined)
+OVERWRITE C001 12 Ds minor = 1 (program determined)
+OVERWRITE C001 13 Consider minimum eccentricity = 1 (program determined)
+OVERWRITE Bx001 1 Framing type = 1 (program determined)
+OVERWRITE Bx001 2 Live load reduction factor = 1 (program determined)
+OVERWRITE Bx001 3 Unbraced length ratio major = 0.895 (program determined)
+OVERWRITE Bx001 4 Unbraced length ratio minor = 0.895 (program determined)
+OVERWRITE Bx001 5 K major = 1 (program determined)
+OVERWRITE Bx001 6 K minor = 1 (program determined)
+OVERWRITE Bx001 7 Cm major = 1 (program determined)
+OVERWRITE Bx001 8 Cm minor = 1 (program determined)
+OVERWRITE Bx001 9 Db major = 1 (program determined)
+OVERWRITE Bx001 10 Db minor = 1 (program determined)
+OVERWRITE Bx001 11 Ds major = 1 (program determined)
+OVERWRITE Bx001 12 Ds minor = 1 (program determined)
+OVERWRITE Bx001 13 Consider minimum eccentricity = 1 (program determined)
+combinations in model: E411_X+0.3Y, E412_X+0.3Y, E411_0.3X+Y, E412_0.3X+Y
+=== design combo E411_X+0.3Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.228 [E411_X+0.3Y]  program radial 0.260  program+emin 0.260  PRODUCTION(e_min+delta_ns) 0.260
+C101          C101   ETABS 0.252 [E411_X+0.3Y]  program radial 0.281  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.284
+C201          C201   ETABS 0.252 [E411_X+0.3Y]  program radial 0.281  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.284
+C301          C301   ETABS 0.228 [E411_X+0.3Y]  program radial 0.260  program+emin 0.260  PRODUCTION(e_min+delta_ns) 0.260
+C011          C011   ETABS 0.258 [E411_X+0.3Y]  program radial 0.273  program+emin 0.286  PRODUCTION(e_min+delta_ns) 0.286
+C111          C111   ETABS 0.375 [E411_X+0.3Y]  program radial 0.354  program+emin 0.398  PRODUCTION(e_min+delta_ns) 0.398
+C211          C211   ETABS 0.375 [E411_X+0.3Y]  program radial 0.354  program+emin 0.398  PRODUCTION(e_min+delta_ns) 0.398
+C311          C311   ETABS 0.258 [E411_X+0.3Y]  program radial 0.273  program+emin 0.286  PRODUCTION(e_min+delta_ns) 0.286
+C021          C021   ETABS 0.228 [E411_X+0.3Y]  program radial 0.260  program+emin 0.260  PRODUCTION(e_min+delta_ns) 0.260
+C121          C121   ETABS 0.252 [E411_X+0.3Y]  program radial 0.281  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.284
+C221          C221   ETABS 0.252 [E411_X+0.3Y]  program radial 0.281  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.284
+C321          C321   ETABS 0.228 [E411_X+0.3Y]  program radial 0.260  program+emin 0.260  PRODUCTION(e_min+delta_ns) 0.260
+C002          C002   ETABS 0.230 [E411_X+0.3Y]  program radial 0.259  program+emin 0.259  PRODUCTION(e_min+delta_ns) 0.259
+C102          C102   ETABS 0.214 [E411_X+0.3Y]  program radial 0.248  program+emin 0.248  PRODUCTION(e_min+delta_ns) 0.248
+C202          C202   ETABS 0.214 [E411_X+0.3Y]  program radial 0.248  program+emin 0.248  PRODUCTION(e_min+delta_ns) 0.248
+C302          C302   ETABS 0.230 [E411_X+0.3Y]  program radial 0.259  program+emin 0.259  PRODUCTION(e_min+delta_ns) 0.259
+C012          C012   ETABS 0.202 [E411_X+0.3Y]  program radial 0.221  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C112          C112   ETABS 0.271 [E411_X+0.3Y]  program radial 0.260  program+emin 0.285  PRODUCTION(e_min+delta_ns) 0.285
+C212          C212   ETABS 0.271 [E411_X+0.3Y]  program radial 0.260  program+emin 0.285  PRODUCTION(e_min+delta_ns) 0.285
+C312          C312   ETABS 0.202 [E411_X+0.3Y]  program radial 0.221  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C022          C022   ETABS 0.230 [E411_X+0.3Y]  program radial 0.259  program+emin 0.259  PRODUCTION(e_min+delta_ns) 0.259
+C122          C122   ETABS 0.214 [E411_X+0.3Y]  program radial 0.248  program+emin 0.248  PRODUCTION(e_min+delta_ns) 0.248
+C222          C222   ETABS 0.214 [E411_X+0.3Y]  program radial 0.248  program+emin 0.248  PRODUCTION(e_min+delta_ns) 0.248
+C322          C322   ETABS 0.230 [E411_X+0.3Y]  program radial 0.259  program+emin 0.259  PRODUCTION(e_min+delta_ns) 0.259
+C003          C003   ETABS 0.232 [E411_X+0.3Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C103          C103   ETABS 0.245 [E411_X+0.3Y]  program radial 0.276  program+emin 0.276  PRODUCTION(e_min+delta_ns) 0.276
+C203          C203   ETABS 0.245 [E411_X+0.3Y]  program radial 0.276  program+emin 0.276  PRODUCTION(e_min+delta_ns) 0.276
+C303          C303   ETABS 0.232 [E411_X+0.3Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C013          C013   ETABS 0.232 [E411_X+0.3Y]  program radial 0.251  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C113          C113   ETABS 0.225 [E411_X+0.3Y]  program radial 0.233  program+emin 0.247  PRODUCTION(e_min+delta_ns) 0.247
+C213          C213   ETABS 0.225 [E411_X+0.3Y]  program radial 0.233  program+emin 0.247  PRODUCTION(e_min+delta_ns) 0.247
+C313          C313   ETABS 0.232 [E411_X+0.3Y]  program radial 0.251  program+emin 0.251  PRODUCTION(e_min+delta_ns) 0.251
+C023          C023   ETABS 0.232 [E411_X+0.3Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C123          C123   ETABS 0.245 [E411_X+0.3Y]  program radial 0.276  program+emin 0.276  PRODUCTION(e_min+delta_ns) 0.276
+C223          C223   ETABS 0.245 [E411_X+0.3Y]  program radial 0.276  program+emin 0.276  PRODUCTION(e_min+delta_ns) 0.276
+C323          C323   ETABS 0.232 [E411_X+0.3Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C004          C004   ETABS 0.249 [E411_X+0.3Y]  program radial 0.363  program+emin 0.363  PRODUCTION(e_min+delta_ns) 0.363
+C104          C104   ETABS 0.311 [E411_X+0.3Y]  program radial 0.365  program+emin 0.365  PRODUCTION(e_min+delta_ns) 0.365
+C204          C204   ETABS 0.311 [E411_X+0.3Y]  program radial 0.365  program+emin 0.365  PRODUCTION(e_min+delta_ns) 0.365
+C304          C304   ETABS 0.249 [E411_X+0.3Y]  program radial 0.363  program+emin 0.363  PRODUCTION(e_min+delta_ns) 0.363
+C014          C014   ETABS 0.295 [E411_X+0.3Y]  program radial 0.327  program+emin 0.327  PRODUCTION(e_min+delta_ns) 0.328
+C114          C114   ETABS 0.123 [E411_X+0.3Y]  program radial 0.137  program+emin 0.137  PRODUCTION(e_min+delta_ns) 0.137
+C214          C214   ETABS 0.123 [E411_X+0.3Y]  program radial 0.137  program+emin 0.137  PRODUCTION(e_min+delta_ns) 0.137
+C314          C314   ETABS 0.295 [E411_X+0.3Y]  program radial 0.327  program+emin 0.327  PRODUCTION(e_min+delta_ns) 0.328
+C024          C024   ETABS 0.249 [E411_X+0.3Y]  program radial 0.363  program+emin 0.363  PRODUCTION(e_min+delta_ns) 0.363
+C124          C124   ETABS 0.311 [E411_X+0.3Y]  program radial 0.365  program+emin 0.365  PRODUCTION(e_min+delta_ns) 0.365
+C224          C224   ETABS 0.311 [E411_X+0.3Y]  program radial 0.365  program+emin 0.365  PRODUCTION(e_min+delta_ns) 0.365
+C324          C324   ETABS 0.249 [E411_X+0.3Y]  program radial 0.363  program+emin 0.363  PRODUCTION(e_min+delta_ns) 0.363
+SUMMARY E411_X+0.3Y: columns 48, max D/C ETABS 0.375, program 0.365, program+emin 0.398; program >= ETABS in 44 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.136, mean with emin 1.151, min 1.053, max 1.457, within +-10 % (emin): 6 / 48
+COLSHEAR E411_X+0.3Y: columns 36; Av/s program(d = h - 50)/ETABS mean 0.697 min 0.000 max 1.986; program(d = 0.8 h)/ETABS mean 0.845 min 0.000 max 2.207
+PRODUCTION E411_X+0.3Y: max D/C ETABS 0.375, production 0.398; production >= ETABS in 48 / 48; ratio production/ETABS min 1.053 max 1.457; within +-10 % 6 / 48
+=== design combo E412_X+0.3Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.190 [E412_X+0.3Y]  program radial 0.216  program+emin 0.216  PRODUCTION(e_min+delta_ns) 0.216
+C101          C101   ETABS 0.206 [E412_X+0.3Y]  program radial 0.234  program+emin 0.235  PRODUCTION(e_min+delta_ns) 0.235
+C201          C201   ETABS 0.206 [E412_X+0.3Y]  program radial 0.234  program+emin 0.235  PRODUCTION(e_min+delta_ns) 0.235
+C301          C301   ETABS 0.190 [E412_X+0.3Y]  program radial 0.216  program+emin 0.216  PRODUCTION(e_min+delta_ns) 0.216
+C011          C011   ETABS 0.198 [E412_X+0.3Y]  program radial 0.225  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C111          C111   ETABS 0.231 [E412_X+0.3Y]  program radial 0.241  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C211          C211   ETABS 0.231 [E412_X+0.3Y]  program radial 0.241  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C311          C311   ETABS 0.198 [E412_X+0.3Y]  program radial 0.225  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C021          C021   ETABS 0.190 [E412_X+0.3Y]  program radial 0.216  program+emin 0.216  PRODUCTION(e_min+delta_ns) 0.216
+C121          C121   ETABS 0.206 [E412_X+0.3Y]  program radial 0.234  program+emin 0.235  PRODUCTION(e_min+delta_ns) 0.235
+C221          C221   ETABS 0.206 [E412_X+0.3Y]  program radial 0.234  program+emin 0.235  PRODUCTION(e_min+delta_ns) 0.235
+C321          C321   ETABS 0.190 [E412_X+0.3Y]  program radial 0.216  program+emin 0.216  PRODUCTION(e_min+delta_ns) 0.216
+C002          C002   ETABS 0.160 [E412_X+0.3Y]  program radial 0.174  program+emin 0.174  PRODUCTION(e_min+delta_ns) 0.174
+C102          C102   ETABS 0.153 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.178
+C202          C202   ETABS 0.153 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.178
+C302          C302   ETABS 0.160 [E412_X+0.3Y]  program radial 0.174  program+emin 0.174  PRODUCTION(e_min+delta_ns) 0.174
+C012          C012   ETABS 0.137 [E412_X+0.3Y]  program radial 0.159  program+emin 0.159  PRODUCTION(e_min+delta_ns) 0.159
+C112          C112   ETABS 0.168 [E412_X+0.3Y]  program radial 0.180  program+emin 0.186  PRODUCTION(e_min+delta_ns) 0.186
+C212          C212   ETABS 0.168 [E412_X+0.3Y]  program radial 0.180  program+emin 0.186  PRODUCTION(e_min+delta_ns) 0.186
+C312          C312   ETABS 0.137 [E412_X+0.3Y]  program radial 0.159  program+emin 0.159  PRODUCTION(e_min+delta_ns) 0.159
+C022          C022   ETABS 0.160 [E412_X+0.3Y]  program radial 0.174  program+emin 0.174  PRODUCTION(e_min+delta_ns) 0.174
+C122          C122   ETABS 0.153 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.178
+C222          C222   ETABS 0.153 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.178
+C322          C322   ETABS 0.160 [E412_X+0.3Y]  program radial 0.174  program+emin 0.174  PRODUCTION(e_min+delta_ns) 0.174
+C003          C003   ETABS 0.182 [E412_X+0.3Y]  program radial 0.228  program+emin 0.228  PRODUCTION(e_min+delta_ns) 0.228
+C103          C103   ETABS 0.190 [E412_X+0.3Y]  program radial 0.203  program+emin 0.203  PRODUCTION(e_min+delta_ns) 0.203
+C203          C203   ETABS 0.190 [E412_X+0.3Y]  program radial 0.203  program+emin 0.203  PRODUCTION(e_min+delta_ns) 0.203
+C303          C303   ETABS 0.182 [E412_X+0.3Y]  program radial 0.228  program+emin 0.228  PRODUCTION(e_min+delta_ns) 0.228
+C013          C013   ETABS 0.177 [E412_X+0.3Y]  program radial 0.190  program+emin 0.190  PRODUCTION(e_min+delta_ns) 0.190
+C113          C113   ETABS 0.167 [E412_X+0.3Y]  program radial 0.185  program+emin 0.185  PRODUCTION(e_min+delta_ns) 0.185
+C213          C213   ETABS 0.167 [E412_X+0.3Y]  program radial 0.185  program+emin 0.185  PRODUCTION(e_min+delta_ns) 0.185
+C313          C313   ETABS 0.177 [E412_X+0.3Y]  program radial 0.190  program+emin 0.190  PRODUCTION(e_min+delta_ns) 0.190
+C023          C023   ETABS 0.182 [E412_X+0.3Y]  program radial 0.228  program+emin 0.228  PRODUCTION(e_min+delta_ns) 0.228
+C123          C123   ETABS 0.190 [E412_X+0.3Y]  program radial 0.203  program+emin 0.203  PRODUCTION(e_min+delta_ns) 0.203
+C223          C223   ETABS 0.190 [E412_X+0.3Y]  program radial 0.203  program+emin 0.203  PRODUCTION(e_min+delta_ns) 0.203
+C323          C323   ETABS 0.182 [E412_X+0.3Y]  program radial 0.228  program+emin 0.228  PRODUCTION(e_min+delta_ns) 0.228
+C004          C004   ETABS 0.183 [E412_X+0.3Y]  program radial 0.270  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+C104          C104   ETABS 0.235 [E412_X+0.3Y]  program radial 0.289  program+emin 0.289  PRODUCTION(e_min+delta_ns) 0.289
+C204          C204   ETABS 0.235 [E412_X+0.3Y]  program radial 0.289  program+emin 0.289  PRODUCTION(e_min+delta_ns) 0.289
+C304          C304   ETABS 0.183 [E412_X+0.3Y]  program radial 0.270  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+C014          C014   ETABS 0.216 [E412_X+0.3Y]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C114          C114   ETABS 0.116 [E412_X+0.3Y]  program radial 0.126  program+emin 0.126  PRODUCTION(e_min+delta_ns) 0.126
+C214          C214   ETABS 0.116 [E412_X+0.3Y]  program radial 0.126  program+emin 0.126  PRODUCTION(e_min+delta_ns) 0.126
+C314          C314   ETABS 0.216 [E412_X+0.3Y]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C024          C024   ETABS 0.183 [E412_X+0.3Y]  program radial 0.270  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+C124          C124   ETABS 0.235 [E412_X+0.3Y]  program radial 0.289  program+emin 0.289  PRODUCTION(e_min+delta_ns) 0.289
+C224          C224   ETABS 0.235 [E412_X+0.3Y]  program radial 0.289  program+emin 0.289  PRODUCTION(e_min+delta_ns) 0.289
+C324          C324   ETABS 0.183 [E412_X+0.3Y]  program radial 0.270  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+SUMMARY E412_X+0.3Y: columns 48, max D/C ETABS 0.235, program 0.289, program+emin 0.289; program >= ETABS in 48 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.165, mean with emin 1.171, min 1.067, max 1.476, within +-10 % (emin): 12 / 48
+COLSHEAR E412_X+0.3Y: columns 44; Av/s program(d = h - 50)/ETABS mean 1.238 min 0.000 max 2.288; program(d = 0.8 h)/ETABS mean 1.419 min 0.000 max 2.543
+PRODUCTION E412_X+0.3Y: max D/C ETABS 0.235, production 0.289; production >= ETABS in 48 / 48; ratio production/ETABS min 1.068 max 1.476; within +-10 % 12 / 48
+=== design combo E411_0.3X+Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.252 [E411_0.3X+Y]  program radial 0.283  program+emin 0.283  PRODUCTION(e_min+delta_ns) 0.283
+C101          C101   ETABS 0.256 [E411_0.3X+Y]  program radial 0.276  program+emin 0.282  PRODUCTION(e_min+delta_ns) 0.282
+C201          C201   ETABS 0.256 [E411_0.3X+Y]  program radial 0.276  program+emin 0.282  PRODUCTION(e_min+delta_ns) 0.282
+C301          C301   ETABS 0.252 [E411_0.3X+Y]  program radial 0.283  program+emin 0.283  PRODUCTION(e_min+delta_ns) 0.283
+C011          C011   ETABS 0.252 [E411_0.3X+Y]  program radial 0.275  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C111          C111   ETABS 0.380 [E411_0.3X+Y]  program radial 0.362  program+emin 0.407  PRODUCTION(e_min+delta_ns) 0.407
+C211          C211   ETABS 0.380 [E411_0.3X+Y]  program radial 0.362  program+emin 0.407  PRODUCTION(e_min+delta_ns) 0.407
+C311          C311   ETABS 0.252 [E411_0.3X+Y]  program radial 0.275  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C021          C021   ETABS 0.252 [E411_0.3X+Y]  program radial 0.283  program+emin 0.283  PRODUCTION(e_min+delta_ns) 0.283
+C121          C121   ETABS 0.256 [E411_0.3X+Y]  program radial 0.276  program+emin 0.282  PRODUCTION(e_min+delta_ns) 0.282
+C221          C221   ETABS 0.256 [E411_0.3X+Y]  program radial 0.276  program+emin 0.282  PRODUCTION(e_min+delta_ns) 0.282
+C321          C321   ETABS 0.252 [E411_0.3X+Y]  program radial 0.283  program+emin 0.283  PRODUCTION(e_min+delta_ns) 0.283
+C002          C002   ETABS 0.238 [E411_0.3X+Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C102          C102   ETABS 0.225 [E411_0.3X+Y]  program radial 0.235  program+emin 0.244  PRODUCTION(e_min+delta_ns) 0.244
+C202          C202   ETABS 0.225 [E411_0.3X+Y]  program radial 0.235  program+emin 0.244  PRODUCTION(e_min+delta_ns) 0.244
+C302          C302   ETABS 0.238 [E411_0.3X+Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C012          C012   ETABS 0.227 [E411_0.3X+Y]  program radial 0.266  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C112          C112   ETABS 0.281 [E411_0.3X+Y]  program radial 0.274  program+emin 0.301  PRODUCTION(e_min+delta_ns) 0.301
+C212          C212   ETABS 0.281 [E411_0.3X+Y]  program radial 0.274  program+emin 0.301  PRODUCTION(e_min+delta_ns) 0.301
+C312          C312   ETABS 0.227 [E411_0.3X+Y]  program radial 0.266  program+emin 0.266  PRODUCTION(e_min+delta_ns) 0.266
+C022          C022   ETABS 0.238 [E411_0.3X+Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C122          C122   ETABS 0.225 [E411_0.3X+Y]  program radial 0.235  program+emin 0.244  PRODUCTION(e_min+delta_ns) 0.244
+C222          C222   ETABS 0.225 [E411_0.3X+Y]  program radial 0.235  program+emin 0.244  PRODUCTION(e_min+delta_ns) 0.244
+C322          C322   ETABS 0.238 [E411_0.3X+Y]  program radial 0.264  program+emin 0.264  PRODUCTION(e_min+delta_ns) 0.264
+C003          C003   ETABS 0.241 [E411_0.3X+Y]  program radial 0.281  program+emin 0.281  PRODUCTION(e_min+delta_ns) 0.281
+C103          C103   ETABS 0.255 [E411_0.3X+Y]  program radial 0.268  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C203          C203   ETABS 0.255 [E411_0.3X+Y]  program radial 0.268  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C303          C303   ETABS 0.241 [E411_0.3X+Y]  program radial 0.281  program+emin 0.281  PRODUCTION(e_min+delta_ns) 0.281
+C013          C013   ETABS 0.253 [E411_0.3X+Y]  program radial 0.284  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.283
+C113          C113   ETABS 0.240 [E411_0.3X+Y]  program radial 0.243  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+C213          C213   ETABS 0.240 [E411_0.3X+Y]  program radial 0.243  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+C313          C313   ETABS 0.253 [E411_0.3X+Y]  program radial 0.284  program+emin 0.284  PRODUCTION(e_min+delta_ns) 0.283
+C023          C023   ETABS 0.241 [E411_0.3X+Y]  program radial 0.281  program+emin 0.281  PRODUCTION(e_min+delta_ns) 0.281
+C123          C123   ETABS 0.255 [E411_0.3X+Y]  program radial 0.268  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C223          C223   ETABS 0.255 [E411_0.3X+Y]  program radial 0.268  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C323          C323   ETABS 0.241 [E411_0.3X+Y]  program radial 0.281  program+emin 0.281  PRODUCTION(e_min+delta_ns) 0.281
+C004          C004   ETABS 0.252 [E411_0.3X+Y]  program radial 0.368  program+emin 0.368  PRODUCTION(e_min+delta_ns) 0.369
+C104          C104   ETABS 0.307 [E411_0.3X+Y]  program radial 0.334  program+emin 0.334  PRODUCTION(e_min+delta_ns) 0.334
+C204          C204   ETABS 0.307 [E411_0.3X+Y]  program radial 0.334  program+emin 0.334  PRODUCTION(e_min+delta_ns) 0.334
+C304          C304   ETABS 0.252 [E411_0.3X+Y]  program radial 0.368  program+emin 0.368  PRODUCTION(e_min+delta_ns) 0.369
+C014          C014   ETABS 0.318 [E411_0.3X+Y]  program radial 0.377  program+emin 0.377  PRODUCTION(e_min+delta_ns) 0.377
+C114          C114   ETABS 0.129 [E411_0.3X+Y]  program radial 0.142  program+emin 0.142  PRODUCTION(e_min+delta_ns) 0.142
+C214          C214   ETABS 0.129 [E411_0.3X+Y]  program radial 0.142  program+emin 0.142  PRODUCTION(e_min+delta_ns) 0.142
+C314          C314   ETABS 0.318 [E411_0.3X+Y]  program radial 0.377  program+emin 0.377  PRODUCTION(e_min+delta_ns) 0.377
+C024          C024   ETABS 0.252 [E411_0.3X+Y]  program radial 0.368  program+emin 0.368  PRODUCTION(e_min+delta_ns) 0.369
+C124          C124   ETABS 0.307 [E411_0.3X+Y]  program radial 0.334  program+emin 0.334  PRODUCTION(e_min+delta_ns) 0.334
+C224          C224   ETABS 0.307 [E411_0.3X+Y]  program radial 0.334  program+emin 0.334  PRODUCTION(e_min+delta_ns) 0.334
+C324          C324   ETABS 0.252 [E411_0.3X+Y]  program radial 0.368  program+emin 0.368  PRODUCTION(e_min+delta_ns) 0.369
+SUMMARY E411_0.3X+Y: columns 48, max D/C ETABS 0.380, program 0.377, program+emin 0.407; program >= ETABS in 44 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.119, mean with emin 1.137, min 1.051, max 1.459, within +-10 % (emin): 20 / 48
+COLSHEAR E411_0.3X+Y: columns 36; Av/s program(d = h - 50)/ETABS mean 0.696 min 0.000 max 1.986; program(d = 0.8 h)/ETABS mean 0.844 min 0.000 max 2.207
+PRODUCTION E411_0.3X+Y: max D/C ETABS 0.380, production 0.407; production >= ETABS in 48 / 48; ratio production/ETABS min 1.051 max 1.460; within +-10 % 20 / 48
+=== design combo E412_0.3X+Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.219 [E412_0.3X+Y]  program radial 0.237  program+emin 0.237  PRODUCTION(e_min+delta_ns) 0.237
+C101          C101   ETABS 0.198 [E412_0.3X+Y]  program radial 0.222  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C201          C201   ETABS 0.198 [E412_0.3X+Y]  program radial 0.222  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C301          C301   ETABS 0.219 [E412_0.3X+Y]  program radial 0.237  program+emin 0.237  PRODUCTION(e_min+delta_ns) 0.237
+C011          C011   ETABS 0.205 [E412_0.3X+Y]  program radial 0.227  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C111          C111   ETABS 0.250 [E412_0.3X+Y]  program radial 0.253  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+C211          C211   ETABS 0.250 [E412_0.3X+Y]  program radial 0.253  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+C311          C311   ETABS 0.205 [E412_0.3X+Y]  program radial 0.227  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C021          C021   ETABS 0.219 [E412_0.3X+Y]  program radial 0.237  program+emin 0.237  PRODUCTION(e_min+delta_ns) 0.237
+C121          C121   ETABS 0.198 [E412_0.3X+Y]  program radial 0.222  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C221          C221   ETABS 0.198 [E412_0.3X+Y]  program radial 0.222  program+emin 0.226  PRODUCTION(e_min+delta_ns) 0.226
+C321          C321   ETABS 0.219 [E412_0.3X+Y]  program radial 0.237  program+emin 0.237  PRODUCTION(e_min+delta_ns) 0.237
+C002          C002   ETABS 0.167 [E412_0.3X+Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C102          C102   ETABS 0.154 [E412_0.3X+Y]  program radial 0.166  program+emin 0.166  PRODUCTION(e_min+delta_ns) 0.166
+C202          C202   ETABS 0.154 [E412_0.3X+Y]  program radial 0.166  program+emin 0.166  PRODUCTION(e_min+delta_ns) 0.166
+C302          C302   ETABS 0.167 [E412_0.3X+Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C012          C012   ETABS 0.183 [E412_0.3X+Y]  program radial 0.197  program+emin 0.197  PRODUCTION(e_min+delta_ns) 0.197
+C112          C112   ETABS 0.194 [E412_0.3X+Y]  program radial 0.199  program+emin 0.211  PRODUCTION(e_min+delta_ns) 0.212
+C212          C212   ETABS 0.194 [E412_0.3X+Y]  program radial 0.199  program+emin 0.211  PRODUCTION(e_min+delta_ns) 0.212
+C312          C312   ETABS 0.183 [E412_0.3X+Y]  program radial 0.197  program+emin 0.197  PRODUCTION(e_min+delta_ns) 0.197
+C022          C022   ETABS 0.167 [E412_0.3X+Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C122          C122   ETABS 0.154 [E412_0.3X+Y]  program radial 0.166  program+emin 0.166  PRODUCTION(e_min+delta_ns) 0.166
+C222          C222   ETABS 0.154 [E412_0.3X+Y]  program radial 0.166  program+emin 0.166  PRODUCTION(e_min+delta_ns) 0.166
+C322          C322   ETABS 0.167 [E412_0.3X+Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C003          C003   ETABS 0.196 [E412_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C103          C103   ETABS 0.190 [E412_0.3X+Y]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C203          C203   ETABS 0.190 [E412_0.3X+Y]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C303          C303   ETABS 0.196 [E412_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C013          C013   ETABS 0.207 [E412_0.3X+Y]  program radial 0.215  program+emin 0.215  PRODUCTION(e_min+delta_ns) 0.215
+C113          C113   ETABS 0.184 [E412_0.3X+Y]  program radial 0.198  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C213          C213   ETABS 0.184 [E412_0.3X+Y]  program radial 0.198  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.201
+C313          C313   ETABS 0.207 [E412_0.3X+Y]  program radial 0.215  program+emin 0.215  PRODUCTION(e_min+delta_ns) 0.215
+C023          C023   ETABS 0.196 [E412_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C123          C123   ETABS 0.190 [E412_0.3X+Y]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C223          C223   ETABS 0.190 [E412_0.3X+Y]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C323          C323   ETABS 0.196 [E412_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C004          C004   ETABS 0.188 [E412_0.3X+Y]  program radial 0.275  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+C104          C104   ETABS 0.226 [E412_0.3X+Y]  program radial 0.258  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C204          C204   ETABS 0.226 [E412_0.3X+Y]  program radial 0.258  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C304          C304   ETABS 0.188 [E412_0.3X+Y]  program radial 0.275  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+C014          C014   ETABS 0.244 [E412_0.3X+Y]  program radial 0.303  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C114          C114   ETABS 0.123 [E412_0.3X+Y]  program radial 0.131  program+emin 0.131  PRODUCTION(e_min+delta_ns) 0.131
+C214          C214   ETABS 0.123 [E412_0.3X+Y]  program radial 0.131  program+emin 0.131  PRODUCTION(e_min+delta_ns) 0.131
+C314          C314   ETABS 0.244 [E412_0.3X+Y]  program radial 0.303  program+emin 0.303  PRODUCTION(e_min+delta_ns) 0.303
+C024          C024   ETABS 0.188 [E412_0.3X+Y]  program radial 0.275  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+C124          C124   ETABS 0.226 [E412_0.3X+Y]  program radial 0.258  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C224          C224   ETABS 0.226 [E412_0.3X+Y]  program radial 0.258  program+emin 0.258  PRODUCTION(e_min+delta_ns) 0.258
+C324          C324   ETABS 0.188 [E412_0.3X+Y]  program radial 0.275  program+emin 0.275  PRODUCTION(e_min+delta_ns) 0.275
+SUMMARY E412_0.3X+Y: columns 48, max D/C ETABS 0.250, program 0.303, program+emin 0.303; program >= ETABS in 48 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.131, mean with emin 1.141, min 1.038, max 1.464, within +-10 % (emin): 26 / 48
+COLSHEAR E412_0.3X+Y: columns 44; Av/s program(d = h - 50)/ETABS mean 1.237 min 0.000 max 2.288; program(d = 0.8 h)/ETABS mean 1.419 min 0.000 max 2.543
+PRODUCTION E412_0.3X+Y: max D/C ETABS 0.250, production 0.303; production >= ETABS in 48 / 48; ratio production/ETABS min 1.038 max 1.464; within +-10 % 26 / 48
+GetSummaryResultsJoint (per column) items=48
+DISPLAYTABLE Concrete Column Shear Envelope - ACI 318-14 ret=0 records=96 fields=Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status
+   Story4|C1|C004|CCorner_S34|Top|72.8766|E412_0.3X+Y|0.0006|73.165|E412_0.3X+Y|0.0006|
+   Story4|C1|C004|CCorner_S34|Bottom|72.8766|E412_0.3X+Y|0.0006|73.165|E412_0.3X+Y|0.0006|
+   Story4|C2|C104|CEdge_S34|Top|117.4441|E412_0.3X+Y|0.00111|73.165|E412_0.3X+Y|0.00069|
+   Story4|C2|C104|CEdge_S34|Bottom|117.4441|E412_0.3X+Y|0.00111|73.165|E412_0.3X+Y|0.00069|
+   Story4|C3|C204|CEdge_S34|Top|117.4441|E412_0.3X+Y|0.00111|73.165|E412_0.3X+Y|0.00069|
+   Story4|C3|C204|CEdge_S34|Bottom|117.4441|E412_0.3X+Y|0.00111|73.165|E412_0.3X+Y|0.00069|
+   Story4|C4|C304|CCorner_S34|Top|72.8766|E412_0.3X+Y|0.0006|73.165|E412_0.3X+Y|0.0006|
+   Story4|C4|C304|CCorner_S34|Bottom|72.8766|E412_0.3X+Y|0.0006|73.165|E412_0.3X+Y|0.0006|
+   Story4|C5|C014|CEdge_S34|Top|72.8766|E412_0.3X+Y|0.00069|117.6342|E412_0.3X+Y|0.00112|
+   Story4|C5|C014|CEdge_S34|Bottom|72.8766|E412_0.3X+Y|0.00069|117.6342|E412_0.3X+Y|0.00112|
+   Story4|C6|C114|CInter_S34|Top|117.4441|E412_0.3X+Y|0.00111|117.6342|E412_0.3X+Y|0.00112|
+   Story4|C6|C114|CInter_S34|Bottom|117.4441|E412_0.3X+Y|0.00111|117.6342|E412_0.3X+Y|0.00112|
+   Story4|C7|C214|CInter_S34|Top|117.4441|E412_0.3X+Y|0.00111|117.6342|E412_0.3X+Y|0.00112|
+   Story4|C7|C214|CInter_S34|Bottom|117.4441|E412_0.3X+Y|0.00111|117.6342|E412_0.3X+Y|0.00112|
+DISPLAYTABLE Concrete Joint Design Summary - ACI 318-14 ret=0 records=48 fields=Story|Label|UniqueName|DesignSect|Status|BCMajCombo|BCMajRatio|BCMinCombo|BCMinRatio|JSMajCombo|JSMajRatio|JSMinCombo|JSMinRatio|WarnMsg|ErrMsg
+   Story4|C1|C004|CCorner_S34|No Message|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374|No Message|No Message
+   Story4|C2|C104|CEdge_S34|No Message|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473|No Message|No Message
+   Story4|C3|C204|CEdge_S34|No Message|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473|No Message|No Message
+   Story4|C4|C304|CCorner_S34|No Message|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374|No Message|No Message
+   Story4|C5|C014|CEdge_S34|No Message|E412_X+0.3Y|0.618|E412_X+0.3Y|0.995|E411_X+0.3Y|0.471|E411_X+0.3Y|0.751|No Message|No Message
+   Story4|C6|C114|CInter_S34|No Message|E412_X+0.3Y|0.938|E412_X+0.3Y|0.939|E411_X+0.3Y|0.749|E411_X+0.3Y|0.751|No Message|No Message
+   Story4|C7|C214|CInter_S34|No Message|E412_X+0.3Y|0.938|E412_X+0.3Y|0.939|E411_X+0.3Y|0.749|E411_X+0.3Y|0.751|No Message|No Message
+   Story4|C8|C314|CEdge_S34|No Message|E412_X+0.3Y|0.618|E412_X+0.3Y|0.995|E411_X+0.3Y|0.471|E411_X+0.3Y|0.751|No Message|No Message
+   Story4|C9|C024|CCorner_S34|No Message|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374|No Message|No Message
+   Story4|C10|C124|CEdge_S34|No Message|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473|No Message|No Message
+   Story4|C11|C224|CEdge_S34|No Message|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473|No Message|No Message
+   Story4|C12|C324|CCorner_S34|No Message|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374|No Message|No Message
+   Story3|C1|C003|CCorner_S34|No Message|E412_0.3X+Y|0.265|E412_0.3X+Y|0.266|E411_X+0.3Y|0.334|E411_X+0.3Y|0.335|No Message|No Message
+   Story3|C2|C103|CEdge_S34|No Message|E412_0.3X+Y|0.476|E412_0.3X+Y|0.297|E411_X+0.3Y|0.67|E411_X+0.3Y|0.424|No Message|No Message
+DISPLAYTABLE Concrete Joint Envelope - ACI 318-14 ret=0 records=48 fields=Story|Label|UniqueName|DesignSect|BCMajCombo|BCMajRatio|BCMinCombo|BCMinRatio|JSMajCombo|JSMajRatio|JSMinCombo|JSMinRatio
+   Story4|C1|C004|CCorner_S34|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374
+   Story4|C2|C104|CEdge_S34|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473
+   Story4|C3|C204|CEdge_S34|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473
+   Story4|C4|C304|CCorner_S34|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374
+   Story4|C5|C014|CEdge_S34|E412_X+0.3Y|0.618|E412_X+0.3Y|0.995|E411_X+0.3Y|0.471|E411_X+0.3Y|0.751
+   Story4|C6|C114|CInter_S34|E412_X+0.3Y|0.938|E412_X+0.3Y|0.939|E411_X+0.3Y|0.749|E411_X+0.3Y|0.751
+   Story4|C7|C214|CInter_S34|E412_X+0.3Y|0.938|E412_X+0.3Y|0.939|E411_X+0.3Y|0.749|E411_X+0.3Y|0.751
+   Story4|C8|C314|CEdge_S34|E412_X+0.3Y|0.618|E412_X+0.3Y|0.995|E411_X+0.3Y|0.471|E411_X+0.3Y|0.751
+   Story4|C9|C024|CCorner_S34|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374
+   Story4|C10|C124|CEdge_S34|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473
+   Story4|C11|C224|CEdge_S34|E412_0.3X+Y|0.994|E412_0.3X+Y|0.621|E411_X+0.3Y|0.749|E411_X+0.3Y|0.473
+   Story4|C12|C324|CCorner_S34|E412_0.3X+Y|0.546|E412_0.3X+Y|0.549|E411_X+0.3Y|0.372|E411_X+0.3Y|0.374
+   Story3|C1|C003|CCorner_S34|E412_0.3X+Y|0.265|E412_0.3X+Y|0.266|E411_X+0.3Y|0.334|E411_X+0.3Y|0.335
+   Story3|C2|C103|CEdge_S34|E412_0.3X+Y|0.476|E412_0.3X+Y|0.297|E411_X+0.3Y|0.67|E411_X+0.3Y|0.424
+TABLE Concrete Column Design Summary - ACI 318-14 | Concrete Column Design Summary - ACI 318-14
+TABLE Concrete Column Overwrites - ACI 318-14 | Concrete Column Overwrites - ACI 318-14
+TABLE Concrete Column PMM Envelope - ACI 318-14 | Concrete Column PMM Envelope - ACI 318-14
+TABLE Concrete Column Shear Envelope - ACI 318-14 | Concrete Column Shear Envelope - ACI 318-14
+TABLE Concrete Joint Design Summary - ACI 318-14 | Concrete Joint Design Summary - ACI 318-14
+TABLE Concrete Joint Envelope - ACI 318-14 | Concrete Joint Envelope - ACI 318-14
+TABLE Frame Section Property Definitions - Concrete Column Reinforcing | Frame Section Property Definitions - Concrete Column Reinforcing
+COLVE C001 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C101 design shear ETABS 79.4 kN [] production 229.5 kN ratio 2.889
+COLVE C201 design shear ETABS 79.4 kN [] production 229.5 kN ratio 2.889
+COLVE C301 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C011 design shear ETABS 115.4 kN [] production 229.5 kN ratio 1.989
+COLVE C111 design shear ETABS 115.4 kN [E412_0.3X+Y] production 212.8 kN ratio 1.844
+COLVE C211 design shear ETABS 115.4 kN [E412_0.3X+Y] production 212.8 kN ratio 1.844
+COLVE C311 design shear ETABS 115.4 kN [] production 229.5 kN ratio 1.989
+COLVE C021 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C121 design shear ETABS 79.4 kN [] production 229.5 kN ratio 2.889
+COLVE C221 design shear ETABS 79.4 kN [] production 229.5 kN ratio 2.889
+COLVE C321 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C002 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C102 design shear ETABS 79.4 kN [E412_0.3X+Y] production 229.5 kN ratio 2.889
+COLVE C202 design shear ETABS 79.4 kN [E412_0.3X+Y] production 229.5 kN ratio 2.889
+COLVE C302 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C012 design shear ETABS 115.4 kN [E412_0.3X+Y] production 229.5 kN ratio 1.989
+COLVE C112 design shear ETABS 115.4 kN [E412_0.3X+Y] production 212.8 kN ratio 1.844
+COLVE C212 design shear ETABS 115.4 kN [E412_0.3X+Y] production 212.8 kN ratio 1.844
+COLVE C312 design shear ETABS 115.4 kN [E412_0.3X+Y] production 229.5 kN ratio 1.989
+COLVE C022 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C122 design shear ETABS 79.4 kN [E412_0.3X+Y] production 229.5 kN ratio 2.889
+COLVE C222 design shear ETABS 79.4 kN [E412_0.3X+Y] production 229.5 kN ratio 2.889
+COLVE C322 design shear ETABS 57.7 kN [E412_0.3X+Y] production 155.6 kN ratio 2.698
+COLVE C003 design shear ETABS 36.6 kN [E412_0.3X+Y] production 73.2 kN ratio 2.000
+COLVE C103 design shear ETABS 58.7 kN [E412_0.3X+Y] production 117.6 kN ratio 2.003
+COLVE C203 design shear ETABS 58.7 kN [E412_0.3X+Y] production 117.6 kN ratio 2.003
+COLVE C303 design shear ETABS 36.6 kN [E412_0.3X+Y] production 73.2 kN ratio 2.000
+COLVE C013 design shear ETABS 58.8 kN [E412_0.3X+Y] production 117.6 kN ratio 2.000
+COLVE C113 design shear ETABS 58.8 kN [E412_0.3X+Y] production 117.6 kN ratio 2.000
+COLVE C213 design shear ETABS 58.8 kN [E412_0.3X+Y] production 117.6 kN ratio 2.000
+COLVE C313 design shear ETABS 58.8 kN [E412_0.3X+Y] production 117.6 kN ratio 2.000
+COLVE C023 design shear ETABS 36.6 kN [E412_0.3X+Y] production 73.2 kN ratio 2.000
+COLVE C123 design shear ETABS 58.7 kN [E412_0.3X+Y] production 117.6 kN ratio 2.003
+COLVE C223 design shear ETABS 58.7 kN [E412_0.3X+Y] production 117.6 kN ratio 2.003
+COLVE C323 design shear ETABS 36.6 kN [E412_0.3X+Y] production 73.2 kN ratio 2.000
+COLVE C004 design shear ETABS 73.2 kN [E412_0.3X+Y] production 73.2 kN ratio 1.000
+COLVE C104 design shear ETABS 117.4 kN [E412_0.3X+Y] production 117.6 kN ratio 1.002
+COLVE C204 design shear ETABS 117.4 kN [E412_0.3X+Y] production 117.6 kN ratio 1.002
+COLVE C304 design shear ETABS 73.2 kN [E412_0.3X+Y] production 73.2 kN ratio 1.000
+COLVE C014 design shear ETABS 117.6 kN [E412_0.3X+Y] production 117.6 kN ratio 1.000
+COLVE C114 design shear ETABS 117.6 kN [E412_0.3X+Y] production 117.6 kN ratio 1.000
+COLVE C214 design shear ETABS 117.6 kN [E412_0.3X+Y] production 117.6 kN ratio 1.000
+COLVE C314 design shear ETABS 117.6 kN [E412_0.3X+Y] production 117.6 kN ratio 1.000
+COLVE C024 design shear ETABS 73.2 kN [E412_0.3X+Y] production 73.2 kN ratio 1.000
+COLVE C124 design shear ETABS 117.4 kN [E412_0.3X+Y] production 117.6 kN ratio 1.002
+COLVE C224 design shear ETABS 117.4 kN [E412_0.3X+Y] production 117.6 kN ratio 1.002
+COLVE C324 design shear ETABS 73.2 kN [E412_0.3X+Y] production 73.2 kN ratio 1.000
+COLVESUM columns 48: production Ve / ETABS design shear: mean 2.001 min 1.000 max 2.889
+JOINT C001 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.478 / 3.182 program x 4.566 y 3.211
+JOINT C101 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 3.528 / 3.115 program x 3.594 y 3.137
+JOINT C201 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 3.528 / 3.115 program x 3.594 y 3.137
+JOINT C301 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.478 / 3.182 program x 4.566 y 3.211
+JOINT C011 joint shear ratio ETABS 0.399 program 0.397 | sum Mnc/sum Mnb ETABS 6.880 / 1.569 program x 7.003 y 1.580
+JOINT C111 joint shear ratio ETABS 0.479 program 0.476 | sum Mnc/sum Mnb ETABS 3.250 / 1.723 program x 3.301 y 1.737
+JOINT C211 joint shear ratio ETABS 0.479 program 0.476 | sum Mnc/sum Mnb ETABS 3.250 / 1.723 program x 3.301 y 1.737
+JOINT C311 joint shear ratio ETABS 0.399 program 0.397 | sum Mnc/sum Mnb ETABS 6.880 / 1.569 program x 7.003 y 1.580
+JOINT C021 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.478 / 3.182 program x 4.566 y 3.211
+JOINT C121 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 3.528 / 3.115 program x 3.594 y 3.137
+JOINT C221 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 3.528 / 3.115 program x 3.594 y 3.137
+JOINT C321 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.478 / 3.182 program x 4.566 y 3.211
+JOINT C002 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.282 / 3.043 program x 4.374 y 3.076
+JOINT C102 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 2.676 / 2.845 program x 2.725 y 2.861
+JOINT C202 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 2.676 / 2.845 program x 2.725 y 2.861
+JOINT C302 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.282 / 3.043 program x 4.374 y 3.076
+JOINT C012 joint shear ratio ETABS 0.399 program 0.397 | sum Mnc/sum Mnb ETABS 5.198 / 1.427 program x 5.293 y 1.435
+JOINT C112 joint shear ratio ETABS 0.479 program 0.476 | sum Mnc/sum Mnb ETABS 2.618 / 1.552 program x 2.654 y 1.563
+JOINT C212 joint shear ratio ETABS 0.479 program 0.476 | sum Mnc/sum Mnb ETABS 2.618 / 1.552 program x 2.654 y 1.563
+JOINT C312 joint shear ratio ETABS 0.399 program 0.397 | sum Mnc/sum Mnb ETABS 5.198 / 1.427 program x 5.293 y 1.435
+JOINT C022 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.282 / 3.043 program x 4.374 y 3.076
+JOINT C122 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 2.676 / 2.845 program x 2.725 y 2.861
+JOINT C222 joint shear ratio ETABS 0.379 program 0.378 | sum Mnc/sum Mnb ETABS 2.676 / 2.845 program x 2.725 y 2.861
+JOINT C322 joint shear ratio ETABS 0.237 program 0.235 | sum Mnc/sum Mnb ETABS 4.282 / 3.043 program x 4.374 y 3.076
+JOINT C003 joint shear ratio ETABS 0.335 program 0.334 | sum Mnc/sum Mnb ETABS 4.535 / 4.517 program x 4.639 y 4.620
+JOINT C103 joint shear ratio ETABS 0.670 program 0.668 | sum Mnc/sum Mnb ETABS 2.524 / 4.039 program x 2.559 y 4.097
+JOINT C203 joint shear ratio ETABS 0.670 program 0.668 | sum Mnc/sum Mnb ETABS 2.524 / 4.039 program x 2.559 y 4.097
+JOINT C303 joint shear ratio ETABS 0.335 program 0.334 | sum Mnc/sum Mnb ETABS 4.535 / 4.517 program x 4.639 y 4.620
+JOINT C013 joint shear ratio ETABS 0.671 program 0.669 | sum Mnc/sum Mnb ETABS 4.059 / 2.521 program x 4.117 y 2.557
+JOINT C113 joint shear ratio ETABS 0.671 program 0.669 | sum Mnc/sum Mnb ETABS 2.701 / 2.696 program x 2.743 y 2.738
+JOINT C213 joint shear ratio ETABS 0.671 program 0.669 | sum Mnc/sum Mnb ETABS 2.701 / 2.696 program x 2.743 y 2.738
+JOINT C313 joint shear ratio ETABS 0.671 program 0.669 | sum Mnc/sum Mnb ETABS 4.059 / 2.521 program x 4.117 y 2.557
+JOINT C023 joint shear ratio ETABS 0.335 program 0.334 | sum Mnc/sum Mnb ETABS 4.535 / 4.517 program x 4.639 y 4.620
+JOINT C123 joint shear ratio ETABS 0.670 program 0.668 | sum Mnc/sum Mnb ETABS 2.524 / 4.039 program x 2.559 y 4.097
+JOINT C223 joint shear ratio ETABS 0.670 program 0.668 | sum Mnc/sum Mnb ETABS 2.524 / 4.039 program x 2.559 y 4.097
+JOINT C323 joint shear ratio ETABS 0.335 program 0.334 | sum Mnc/sum Mnb ETABS 4.535 / 4.517 program x 4.639 y 4.620
+JOINT C004 joint shear ratio ETABS 0.374 program 0.373 | sum Mnc/sum Mnb ETABS 2.196 / 2.187 program x 2.248 y 2.239
+JOINT C104 joint shear ratio ETABS 0.749 program 0.747 | sum Mnc/sum Mnb ETABS 1.208 / 1.933 program x 1.227 y 1.964
+JOINT C204 joint shear ratio ETABS 0.749 program 0.747 | sum Mnc/sum Mnb ETABS 1.208 / 1.933 program x 1.227 y 1.964
+JOINT C304 joint shear ratio ETABS 0.374 program 0.373 | sum Mnc/sum Mnb ETABS 2.196 / 2.187 program x 2.248 y 2.239
+JOINT C014 joint shear ratio ETABS 0.751 program 0.748 | sum Mnc/sum Mnb ETABS 1.942 / 1.206 program x 1.974 y 1.226
+JOINT C114 joint shear ratio ETABS 0.751 program 0.748 | sum Mnc/sum Mnb ETABS 1.280 / 1.277 program x 1.296 y 1.293
+JOINT C214 joint shear ratio ETABS 0.751 program 0.748 | sum Mnc/sum Mnb ETABS 1.280 / 1.277 program x 1.296 y 1.293
+JOINT C314 joint shear ratio ETABS 0.751 program 0.748 | sum Mnc/sum Mnb ETABS 1.942 / 1.206 program x 1.974 y 1.226
+JOINT C024 joint shear ratio ETABS 0.374 program 0.373 | sum Mnc/sum Mnb ETABS 2.196 / 2.187 program x 2.248 y 2.239
+JOINT C124 joint shear ratio ETABS 0.749 program 0.747 | sum Mnc/sum Mnb ETABS 1.208 / 1.933 program x 1.227 y 1.964
+JOINT C224 joint shear ratio ETABS 0.749 program 0.747 | sum Mnc/sum Mnb ETABS 1.208 / 1.933 program x 1.227 y 1.964
+JOINT C324 joint shear ratio ETABS 0.374 program 0.373 | sum Mnc/sum Mnb ETABS 2.196 / 2.187 program x 2.248 y 2.239
+JOINTSUM columns 48: max joint shear ratio ETABS 0.751 program 0.748; min sum Mnc/sum Mnb ETABS 1.206 program 1.226
+ETABS ERROR ret=1 in SetDiaphragm
+=== beam design combo U1 (framing ordinary, StartDesign ret=0)
+GetSummaryResultsBeam_2 ret=0 rows=730
+Bx001         Bx001  top req ETABS 324 prog 325 (1.000)  bot req ETABS 183 prog 187 (1.025)  | final top ETABS 433 prog 433 bot ETABS 244 prog 250 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx101         Bx101  top req ETABS 303 prog 303 (1.000)  bot req ETABS 157 prog 164 (1.046)  | final top ETABS 405 prog 405 bot ETABS 209 prog 218 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx201         Bx201  top req ETABS 324 prog 325 (1.000)  bot req ETABS 183 prog 187 (1.025)  | final top ETABS 433 prog 433 bot ETABS 244 prog 250 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx011         Bx011  top req ETABS 443 prog 443 (1.000)  bot req ETABS 248 prog 258 (1.039)  | final top ETABS 460 prog 461 bot ETABS 331 prog 344 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx111         Bx111  top req ETABS 439 prog 439 (1.000)  bot req ETABS 242 prog 253 (1.048)  | final top ETABS 460 prog 461 bot ETABS 322 prog 337 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx211         Bx211  top req ETABS 443 prog 443 (1.000)  bot req ETABS 248 prog 258 (1.039)  | final top ETABS 460 prog 461 bot ETABS 331 prog 344 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx021         Bx021  top req ETABS 324 prog 325 (1.000)  bot req ETABS 183 prog 187 (1.025)  | final top ETABS 433 prog 433 bot ETABS 244 prog 250 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx121         Bx121  top req ETABS 303 prog 303 (1.000)  bot req ETABS 157 prog 164 (1.046)  | final top ETABS 405 prog 405 bot ETABS 209 prog 218 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+Bx221         Bx221  top req ETABS 324 prog 325 (1.000)  bot req ETABS 183 prog 187 (1.025)  | final top ETABS 433 prog 433 bot ETABS 244 prog 250 | Av/s ETABS 0.2380 prog 0.2334 (0.981)
+By001         By001  top req ETABS 273 prog 273 (1.000)  bot req ETABS 162 prog 162 (1.000)  | final top ETABS 364 prog 364 bot ETABS 215 prog 215 | Av/s ETABS 0.2083 prog 0.2083 (1.000)
+By011         By011  top req ETABS 273 prog 273 (1.000)  bot req ETABS 162 prog 162 (1.000)  | final top ETABS 364 prog 364 bot ETABS 215 prog 215 | Av/s ETABS 0.2083 prog 0.2083 (1.000)
+By101         By101  top req ETABS 340 prog 340 (1.000)  bot req ETABS 235 prog 235 (1.000)  | final top ETABS 453 prog 453 bot ETABS 313 prog 313 | Av/s ETABS 0.2083 prog 0.2083 (1.000)
+By111         By111  top req ETABS 340 prog 340 (1.000)  bot req ETABS 235 prog 235 (1.000)  | final top ETABS 453 prog 453 bot ETABS 313 prog 313 | Av/s ETABS 0.2083 prog 0.2083 (1.000)
+By201         By201  top req ETABS 340 prog 340 (1.000)  bot req ETABS 235 prog 235 (1.000)  | final top ETABS 453 prog 453 bot ETABS 313 prog 313 | Av/s ETABS 0.2083 prog 0.2083 (1.000)
+GATE-B,U1,Bx001,Bx_S12,TopReqETABS,324.5,BotReqETABS,182.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6571,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx101,Bx_S12,TopReqETABS,303.5,BotReqETABS,156.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6146,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx201,Bx_S12,TopReqETABS,324.5,BotReqETABS,182.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6571,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx011,Bx_S12,TopReqETABS,443.1,BotReqETABS,248.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8974,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx111,Bx_S12,TopReqETABS,438.8,BotReqETABS,241.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8886,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx211,Bx_S12,TopReqETABS,443.1,BotReqETABS,248.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8974,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx021,Bx_S12,TopReqETABS,324.5,BotReqETABS,182.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6571,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx121,Bx_S12,TopReqETABS,303.5,BotReqETABS,156.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6146,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx221,Bx_S12,TopReqETABS,324.5,BotReqETABS,182.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6571,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By001,By_S12,TopReqETABS,273.3,BotReqETABS,161.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.5125,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By011,By_S12,TopReqETABS,273.3,BotReqETABS,161.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.5125,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By101,By_S12,TopReqETABS,339.6,BotReqETABS,234.7,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6368,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By111,By_S12,TopReqETABS,339.6,BotReqETABS,234.7,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6368,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By201,By_S12,TopReqETABS,339.6,BotReqETABS,234.7,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6368,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By211,By_S12,TopReqETABS,339.6,BotReqETABS,234.7,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6368,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By301,By_S12,TopReqETABS,273.3,BotReqETABS,161.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.5125,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By311,By_S12,TopReqETABS,273.3,BotReqETABS,161.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.5125,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx002,Bx_S12,TopReqETABS,304.0,BotReqETABS,174.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6157,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx102,Bx_S12,TopReqETABS,301.6,BotReqETABS,158.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6107,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx202,Bx_S12,TopReqETABS,304.0,BotReqETABS,174.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6157,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx012,Bx_S12,TopReqETABS,470.0,BotReqETABS,252.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9519,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx112,Bx_S12,TopReqETABS,433.4,BotReqETABS,246.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8776,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx212,Bx_S12,TopReqETABS,470.0,BotReqETABS,252.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9519,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx022,Bx_S12,TopReqETABS,304.0,BotReqETABS,174.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6157,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx122,Bx_S12,TopReqETABS,301.6,BotReqETABS,158.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6107,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx222,Bx_S12,TopReqETABS,304.0,BotReqETABS,174.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6157,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By002,By_S12,TopReqETABS,246.0,BotReqETABS,157.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.4613,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By012,By_S12,TopReqETABS,246.0,BotReqETABS,157.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.4613,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By102,By_S12,TopReqETABS,363.7,BotReqETABS,236.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6820,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By112,By_S12,TopReqETABS,363.7,BotReqETABS,236.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6820,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By202,By_S12,TopReqETABS,363.7,BotReqETABS,236.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6820,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By212,By_S12,TopReqETABS,363.7,BotReqETABS,236.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.6820,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By302,By_S12,TopReqETABS,246.0,BotReqETABS,157.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.4613,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By312,By_S12,TopReqETABS,246.0,BotReqETABS,157.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.20833,VprovAvS,1.30900,VatMin,0,B1b,0.4613,B2b,0.1592,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx003,Bx_S34,TopReqETABS,452.5,BotReqETABS,258.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6793,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx103,Bx_S34,TopReqETABS,463.8,BotReqETABS,254.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6962,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx203,Bx_S34,TopReqETABS,452.5,BotReqETABS,258.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6793,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx013,Bx_S34,TopReqETABS,661.3,BotReqETABS,393.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.28684,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1552,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx113,Bx_S34,TopReqETABS,666.1,BotReqETABS,377.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.28119,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1522,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx213,Bx_S34,TopReqETABS,661.3,BotReqETABS,393.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.28684,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1552,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx023,Bx_S34,TopReqETABS,452.5,BotReqETABS,258.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6793,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx123,Bx_S34,TopReqETABS,463.8,BotReqETABS,254.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6962,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx223,Bx_S34,TopReqETABS,452.5,BotReqETABS,258.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6793,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By003,By_S34,TopReqETABS,454.8,BotReqETABS,258.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6797,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By013,By_S34,TopReqETABS,454.8,BotReqETABS,258.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6797,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By103,By_S34,TopReqETABS,669.0,BotReqETABS,392.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.28996,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1569,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By113,By_S34,TopReqETABS,669.0,BotReqETABS,392.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.28996,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1569,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By203,By_S34,TopReqETABS,669.0,BotReqETABS,392.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.28996,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1569,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By213,By_S34,TopReqETABS,669.0,BotReqETABS,392.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.28996,VprovAvS,1.84800,VatMin,0,B1b,1.0000,B2b,0.1569,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By303,By_S34,TopReqETABS,454.8,BotReqETABS,258.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6797,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By313,By_S34,TopReqETABS,454.8,BotReqETABS,258.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.6797,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx004,Bx_S34,TopReqETABS,270.8,BotReqETABS,167.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4257,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx104,Bx_S34,TopReqETABS,278.4,BotReqETABS,158.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4180,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx204,Bx_S34,TopReqETABS,270.8,BotReqETABS,167.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4257,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx014,Bx_S34,TopReqETABS,516.3,BotReqETABS,327.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8330,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx114,Bx_S34,TopReqETABS,521.5,BotReqETABS,295.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.7829,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx214,Bx_S34,TopReqETABS,516.3,BotReqETABS,327.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8330,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx024,Bx_S34,TopReqETABS,270.8,BotReqETABS,167.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4257,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx124,Bx_S34,TopReqETABS,278.4,BotReqETABS,158.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4180,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,Bx224,Bx_S34,TopReqETABS,270.8,BotReqETABS,167.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4257,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By004,By_S34,TopReqETABS,269.2,BotReqETABS,167.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4279,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By014,By_S34,TopReqETABS,269.2,BotReqETABS,167.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4279,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By104,By_S34,TopReqETABS,518.2,BotReqETABS,328.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8374,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By114,By_S34,TopReqETABS,518.2,BotReqETABS,328.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8374,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By204,By_S34,TopReqETABS,518.2,BotReqETABS,328.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8374,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By214,By_S34,TopReqETABS,518.2,BotReqETABS,328.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.8374,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By304,By_S34,TopReqETABS,269.2,BotReqETABS,167.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4279,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE-B,U1,By314,By_S34,TopReqETABS,269.2,BotReqETABS,167.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.20833,VprovAvS,1.84800,VatMin,0,B1b,0.4279,B2b,0.1127,PtMaxkN,0.00,N,0.00000
+GATE,V3-B1b,U1 ETABS required As / provided As,max 1.0000 (By103),median 0.6571 p95 1.0000,n=68,<=1 required
+GATE,V3-B2b,U1 ETABS Av/s / provided Av/s (confinement-zone spacing),max 0.1818 (Bx001),median 0.1569 p95 0.1818,n=68,atMin=0,<=1 required; ETABS summary = max over stations (x=d / node station not separable)
+GATE,V3-N,U1 max beam axial tension Pt/(0.9 fy As_prov top+bot),max 0.00000 (),median 0.00000 p95 0.00000,n=68,<=0.02 negligible
+SUMMARY U1: beams 68; program/ETABS required top As min 1.000 max 1.000 (program >= ETABS in 68), bottom min 1.000 max 1.048 (>= in 68); Av/s program/ETABS min 0.939 max 1.000
+ETABS ERROR ret=1 in SetDiaphragm
+tables applied: fatal=0 errors=0 warnings=0
+table Mass Source Definition ret=0 records=3 fields=Name|IsDefault|IncLateral|IncVertical|LumpMass|SourceSelf|SourceAdded|SourceLoads|MoveMass|RatioX|RatioY|LoadPattern|Multiplier|GUID
+   MsSrc1|Yes|Yes|No|Yes|No|No|Yes|No|||G|1|c5e1e8e0-5289-49a2-872d-6cf31839e2f5
+   MsSrc1|||||||||||Q|0.3|
+   MsSrc1|||||||||||S|0.3|
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+=== beam design combo E411_X+0.3Y (framing special, StartDesign ret=0)
+GetSummaryResultsBeam_2 ret=0 rows=730
+Bx001         Bx001  top req ETABS 402 prog 403 (1.000)  bot req ETABS 199 prog 201 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 268 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx101         Bx101  top req ETABS 393 prog 393 (1.000)  bot req ETABS 195 prog 197 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 262 | Av/s ETABS 0.7054 prog 0.6820 (0.967)
+Bx201         Bx201  top req ETABS 402 prog 403 (1.000)  bot req ETABS 199 prog 201 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 268 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx011         Bx011  top req ETABS 476 prog 476 (1.000)  bot req ETABS 235 prog 238 (1.013)  | final top ETABS 476 prog 476 bot ETABS 460 prog 318 | Av/s ETABS 0.2380 prog 0.7911 (3.323)
+Bx111         Bx111  top req ETABS 467 prog 467 (1.000)  bot req ETABS 231 prog 233 (1.012)  | final top ETABS 467 prog 467 bot ETABS 460 prog 311 | Av/s ETABS 0.2380 prog 0.7855 (3.300)
+Bx211         Bx211  top req ETABS 476 prog 476 (1.000)  bot req ETABS 235 prog 238 (1.013)  | final top ETABS 476 prog 476 bot ETABS 460 prog 318 | Av/s ETABS 0.2380 prog 0.7911 (3.323)
+Bx021         Bx021  top req ETABS 402 prog 403 (1.000)  bot req ETABS 199 prog 201 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 268 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx121         Bx121  top req ETABS 393 prog 393 (1.000)  bot req ETABS 195 prog 197 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 262 | Av/s ETABS 0.7054 prog 0.6820 (0.967)
+Bx221         Bx221  top req ETABS 402 prog 403 (1.000)  bot req ETABS 199 prog 201 (1.011)  | final top ETABS 460 prog 461 bot ETABS 460 prog 268 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+By001         By001  top req ETABS 273 prog 273 (1.000)  bot req ETABS 136 prog 137 (1.007)  | final top ETABS 525 prog 364 bot ETABS 525 prog 182 | Av/s ETABS 0.6770 prog 0.6509 (0.961)
+By011         By011  top req ETABS 273 prog 273 (1.000)  bot req ETABS 136 prog 137 (1.007)  | final top ETABS 525 prog 364 bot ETABS 525 prog 182 | Av/s ETABS 0.6770 prog 0.6509 (0.961)
+By101         By101  top req ETABS 326 prog 326 (1.000)  bot req ETABS 173 prog 173 (1.000)  | final top ETABS 525 prog 434 bot ETABS 525 prog 230 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+By111         By111  top req ETABS 326 prog 326 (1.000)  bot req ETABS 173 prog 173 (1.000)  | final top ETABS 525 prog 434 bot ETABS 525 prog 230 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+By201         By201  top req ETABS 326 prog 326 (1.000)  bot req ETABS 173 prog 173 (1.000)  | final top ETABS 525 prog 434 bot ETABS 525 prog 230 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+GATE-B,E411_X+0.3Y,Bx001,Bx_S12,TopReqETABS,402.4,BotReqETABS,199.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8150,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx101,Bx_S12,TopReqETABS,393.2,BotReqETABS,194.6,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.7963,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx201,Bx_S12,TopReqETABS,402.4,BotReqETABS,199.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8150,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx011,Bx_S12,TopReqETABS,476.3,BotReqETABS,235.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9646,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx111,Bx_S12,TopReqETABS,466.7,BotReqETABS,230.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9452,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx211,Bx_S12,TopReqETABS,476.3,BotReqETABS,235.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9646,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx021,Bx_S12,TopReqETABS,402.4,BotReqETABS,199.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8150,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx121,Bx_S12,TopReqETABS,393.2,BotReqETABS,194.6,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.7963,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx221,Bx_S12,TopReqETABS,402.4,BotReqETABS,199.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8150,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By001,By_S12,TopReqETABS,273.1,BotReqETABS,135.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.5120,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By011,By_S12,TopReqETABS,273.1,BotReqETABS,135.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.5120,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By101,By_S12,TopReqETABS,325.8,BotReqETABS,172.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.6108,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By111,By_S12,TopReqETABS,325.8,BotReqETABS,172.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.6108,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By201,By_S12,TopReqETABS,325.8,BotReqETABS,172.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.6108,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By211,By_S12,TopReqETABS,325.8,BotReqETABS,172.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.6108,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By301,By_S12,TopReqETABS,273.1,BotReqETABS,135.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.5120,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By311,By_S12,TopReqETABS,273.1,BotReqETABS,135.6,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.5120,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx002,Bx_S12,TopReqETABS,403.9,BotReqETABS,199.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8181,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx102,Bx_S12,TopReqETABS,394.3,BotReqETABS,195.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.7985,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx202,Bx_S12,TopReqETABS,403.9,BotReqETABS,199.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8181,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx012,Bx_S12,TopReqETABS,493.7,BotReqETABS,243.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9999,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx112,Bx_S12,TopReqETABS,474.3,BotReqETABS,234.3,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9607,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx212,Bx_S12,TopReqETABS,493.7,BotReqETABS,243.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.9999,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx022,Bx_S12,TopReqETABS,403.9,BotReqETABS,199.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8181,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx122,Bx_S12,TopReqETABS,394.3,BotReqETABS,195.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.7985,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx222,Bx_S12,TopReqETABS,403.9,BotReqETABS,199.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.8181,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By002,By_S12,TopReqETABS,261.3,BotReqETABS,129.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.4900,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By012,By_S12,TopReqETABS,261.3,BotReqETABS,129.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.4900,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By102,By_S12,TopReqETABS,318.7,BotReqETABS,171.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.5975,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By112,By_S12,TopReqETABS,318.7,BotReqETABS,171.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.5975,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By202,By_S12,TopReqETABS,318.7,BotReqETABS,171.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.5975,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By212,By_S12,TopReqETABS,318.7,BotReqETABS,171.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.5975,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By302,By_S12,TopReqETABS,261.3,BotReqETABS,129.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.4900,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By312,By_S12,TopReqETABS,261.3,BotReqETABS,129.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.4900,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx003,Bx_S34,TopReqETABS,475.1,BotReqETABS,231.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.7132,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx103,Bx_S34,TopReqETABS,475.7,BotReqETABS,232.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30543,VprovAvS,1.84800,VatMin,0,B1b,0.7140,B2b,0.1653,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx203,Bx_S34,TopReqETABS,475.1,BotReqETABS,231.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.7132,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx013,Bx_S34,TopReqETABS,614.7,BotReqETABS,297.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.45743,VprovAvS,1.84800,VatMin,0,B1b,0.9227,B2b,0.2475,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx113,Bx_S34,TopReqETABS,617.7,BotReqETABS,299.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.45592,VprovAvS,1.84800,VatMin,0,B1b,0.9272,B2b,0.2467,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx213,Bx_S34,TopReqETABS,614.7,BotReqETABS,297.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.45743,VprovAvS,1.84800,VatMin,0,B1b,0.9227,B2b,0.2475,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx023,Bx_S34,TopReqETABS,475.1,BotReqETABS,231.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.7132,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx123,Bx_S34,TopReqETABS,475.7,BotReqETABS,232.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30543,VprovAvS,1.84800,VatMin,0,B1b,0.7140,B2b,0.1653,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx223,Bx_S34,TopReqETABS,475.1,BotReqETABS,231.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.7132,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By003,By_S34,TopReqETABS,403.5,BotReqETABS,198.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.6030,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By013,By_S34,TopReqETABS,403.5,BotReqETABS,198.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.6030,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By103,By_S34,TopReqETABS,540.5,BotReqETABS,294.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.8079,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By113,By_S34,TopReqETABS,540.5,BotReqETABS,294.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.8079,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By203,By_S34,TopReqETABS,540.5,BotReqETABS,294.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.8079,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By213,By_S34,TopReqETABS,540.5,BotReqETABS,294.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.8079,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By303,By_S34,TopReqETABS,403.5,BotReqETABS,198.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.6030,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By313,By_S34,TopReqETABS,403.5,BotReqETABS,198.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.6030,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx004,Bx_S34,TopReqETABS,292.6,BotReqETABS,144.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.4393,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx104,Bx_S34,TopReqETABS,286.1,BotReqETABS,141.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.63576,VprovAvS,1.84800,VatMin,0,B1b,0.4295,B2b,0.3440,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx204,Bx_S34,TopReqETABS,292.6,BotReqETABS,144.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.4393,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx014,Bx_S34,TopReqETABS,467.3,BotReqETABS,231.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.30470,VprovAvS,1.84800,VatMin,0,B1b,0.7015,B2b,0.1649,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx114,Bx_S34,TopReqETABS,458.1,BotReqETABS,223.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.29644,VprovAvS,1.84800,VatMin,0,B1b,0.6877,B2b,0.1604,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx214,Bx_S34,TopReqETABS,467.3,BotReqETABS,231.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.30470,VprovAvS,1.84800,VatMin,0,B1b,0.7015,B2b,0.1649,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx024,Bx_S34,TopReqETABS,292.6,BotReqETABS,144.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.4393,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx124,Bx_S34,TopReqETABS,286.1,BotReqETABS,141.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.63576,VprovAvS,1.84800,VatMin,0,B1b,0.4295,B2b,0.3440,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,Bx224,Bx_S34,TopReqETABS,292.6,BotReqETABS,144.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.4393,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By004,By_S34,TopReqETABS,240.1,BotReqETABS,122.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.3589,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By014,By_S34,TopReqETABS,240.1,BotReqETABS,122.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.3589,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By104,By_S34,TopReqETABS,417.0,BotReqETABS,230.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.6233,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By114,By_S34,TopReqETABS,417.0,BotReqETABS,230.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.6233,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By204,By_S34,TopReqETABS,417.0,BotReqETABS,230.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.6233,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By214,By_S34,TopReqETABS,417.0,BotReqETABS,230.1,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.6233,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By304,By_S34,TopReqETABS,240.1,BotReqETABS,122.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.3589,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_X+0.3Y,By314,By_S34,TopReqETABS,240.1,BotReqETABS,122.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.3589,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE,V3-B1b,E411_X+0.3Y ETABS required As / provided As,max 0.9999 (Bx212),median 0.6233 p95 0.9646,n=68,<=1 required
+GATE,V3-B2b,E411_X+0.3Y ETABS Av/s / provided Av/s (confinement-zone spacing),max 0.5756 (By101),median 0.2473 p95 0.5756,n=68,atMin=0,<=1 required; ETABS summary = max over stations (x=d / node station not separable)
+GATE,V3-N,E411_X+0.3Y max beam axial tension Pt/(0.9 fy As_prov top+bot),max 0.00000 (),median 0.00000 p95 0.00000,n=68,<=0.02 negligible
+SUMMARY E411_X+0.3Y: beams 68; program/ETABS required top As min 1.000 max 1.000 (program >= ETABS in 68), bottom min 1.000 max 1.033 (>= in 68); Av/s program/ETABS min 0.734 max 3.349
+=== beam design combo E412_X+0.3Y (framing special, StartDesign ret=0)
+GetSummaryResultsBeam_2 ret=0 rows=730
+Bx001         Bx001  top req ETABS 293 prog 293 (1.001)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 391 bot ETABS 460 prog 196 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx101         Bx101  top req ETABS 291 prog 291 (1.000)  bot req ETABS 144 prog 146 (1.008)  | final top ETABS 460 prog 388 bot ETABS 460 prog 194 | Av/s ETABS 0.5604 prog 0.5392 (0.962)
+Bx201         Bx201  top req ETABS 293 prog 293 (1.001)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 391 bot ETABS 460 prog 196 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx011         Bx011  top req ETABS 321 prog 321 (1.000)  bot req ETABS 159 prog 160 (1.009)  | final top ETABS 460 prog 428 bot ETABS 460 prog 214 | Av/s ETABS 0.6042 prog 0.5796 (0.959)
+Bx111         Bx111  top req ETABS 308 prog 308 (1.000)  bot req ETABS 153 prog 154 (1.008)  | final top ETABS 460 prog 411 bot ETABS 460 prog 205 | Av/s ETABS 0.5982 prog 0.5767 (0.964)
+Bx211         Bx211  top req ETABS 321 prog 321 (1.000)  bot req ETABS 159 prog 160 (1.009)  | final top ETABS 460 prog 428 bot ETABS 460 prog 214 | Av/s ETABS 0.6042 prog 0.5796 (0.959)
+Bx021         Bx021  top req ETABS 293 prog 293 (1.001)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 391 bot ETABS 460 prog 196 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx121         Bx121  top req ETABS 291 prog 291 (1.000)  bot req ETABS 144 prog 146 (1.008)  | final top ETABS 460 prog 388 bot ETABS 460 prog 194 | Av/s ETABS 0.5604 prog 0.5392 (0.962)
+Bx221         Bx221  top req ETABS 293 prog 293 (1.001)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 391 bot ETABS 460 prog 196 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+By001         By001  top req ETABS 183 prog 183 (1.000)  bot req ETABS 91 prog 91 (1.005)  | final top ETABS 525 prog 244 bot ETABS 525 prog 122 | Av/s ETABS 0.5554 prog 0.5354 (0.964)
+By011         By011  top req ETABS 183 prog 183 (1.000)  bot req ETABS 91 prog 91 (1.005)  | final top ETABS 525 prog 244 bot ETABS 525 prog 122 | Av/s ETABS 0.5554 prog 0.5354 (0.964)
+By101         By101  top req ETABS 197 prog 197 (1.000)  bot req ETABS 98 prog 98 (1.005)  | final top ETABS 525 prog 262 bot ETABS 525 prog 131 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+By111         By111  top req ETABS 197 prog 197 (1.000)  bot req ETABS 98 prog 98 (1.005)  | final top ETABS 525 prog 262 bot ETABS 525 prog 131 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+By201         By201  top req ETABS 197 prog 197 (1.000)  bot req ETABS 98 prog 98 (1.005)  | final top ETABS 525 prog 262 bot ETABS 525 prog 131 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+GATE-B,E412_X+0.3Y,Bx001,Bx_S12,TopReqETABS,293.3,BotReqETABS,145.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.5939,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx101,Bx_S12,TopReqETABS,291.0,BotReqETABS,144.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.5893,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx201,Bx_S12,TopReqETABS,293.3,BotReqETABS,145.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.5939,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx011,Bx_S12,TopReqETABS,320.6,BotReqETABS,159.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.60421,VprovAvS,1.30900,VatMin,0,B1b,0.6493,B2b,0.4616,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx111,Bx_S12,TopReqETABS,307.8,BotReqETABS,152.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.59824,VprovAvS,1.30900,VatMin,0,B1b,0.6234,B2b,0.4570,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx211,Bx_S12,TopReqETABS,320.6,BotReqETABS,159.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.60421,VprovAvS,1.30900,VatMin,0,B1b,0.6493,B2b,0.4616,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx021,Bx_S12,TopReqETABS,293.3,BotReqETABS,145.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.5939,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx121,Bx_S12,TopReqETABS,291.0,BotReqETABS,144.4,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.5893,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx221,Bx_S12,TopReqETABS,293.3,BotReqETABS,145.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.5939,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By001,By_S12,TopReqETABS,182.9,BotReqETABS,91.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.3430,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By011,By_S12,TopReqETABS,182.9,BotReqETABS,91.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.3430,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By101,By_S12,TopReqETABS,196.8,BotReqETABS,97.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.3689,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By111,By_S12,TopReqETABS,196.8,BotReqETABS,97.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.3689,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By201,By_S12,TopReqETABS,196.8,BotReqETABS,97.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.3689,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By211,By_S12,TopReqETABS,196.8,BotReqETABS,97.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.3689,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By301,By_S12,TopReqETABS,182.9,BotReqETABS,91.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.3430,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By311,By_S12,TopReqETABS,182.9,BotReqETABS,91.0,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.3430,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx002,Bx_S12,TopReqETABS,298.8,BotReqETABS,148.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.6050,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx102,Bx_S12,TopReqETABS,292.2,BotReqETABS,145.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.5918,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx202,Bx_S12,TopReqETABS,298.8,BotReqETABS,148.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.6050,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx012,Bx_S12,TopReqETABS,333.0,BotReqETABS,165.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.60666,VprovAvS,1.30900,VatMin,0,B1b,0.6745,B2b,0.4635,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx112,Bx_S12,TopReqETABS,315.9,BotReqETABS,156.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.59824,VprovAvS,1.30900,VatMin,0,B1b,0.6397,B2b,0.4570,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx212,Bx_S12,TopReqETABS,333.0,BotReqETABS,165.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.60666,VprovAvS,1.30900,VatMin,0,B1b,0.6745,B2b,0.4635,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx022,Bx_S12,TopReqETABS,298.8,BotReqETABS,148.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.6050,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx122,Bx_S12,TopReqETABS,292.2,BotReqETABS,145.0,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.5918,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx222,Bx_S12,TopReqETABS,298.8,BotReqETABS,148.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.6050,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By002,By_S12,TopReqETABS,176.4,BotReqETABS,87.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.3308,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By012,By_S12,TopReqETABS,176.4,BotReqETABS,87.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.3308,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By102,By_S12,TopReqETABS,194.0,BotReqETABS,96.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.3638,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By112,By_S12,TopReqETABS,194.0,BotReqETABS,96.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.3638,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By202,By_S12,TopReqETABS,194.0,BotReqETABS,96.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.3638,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By212,By_S12,TopReqETABS,194.0,BotReqETABS,96.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.3638,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By302,By_S12,TopReqETABS,176.4,BotReqETABS,87.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.3308,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By312,By_S12,TopReqETABS,176.4,BotReqETABS,87.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.3308,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx003,Bx_S34,TopReqETABS,316.5,BotReqETABS,155.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.4751,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx103,Bx_S34,TopReqETABS,315.7,BotReqETABS,155.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.64958,VprovAvS,1.84800,VatMin,0,B1b,0.4739,B2b,0.3515,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx203,Bx_S34,TopReqETABS,316.5,BotReqETABS,155.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.4751,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx013,Bx_S34,TopReqETABS,371.5,BotReqETABS,182.3,TopProv,666.2,BotProv,393.2,VreqETABS,0.71031,VprovAvS,1.84800,VatMin,0,B1b,0.5577,B2b,0.3844,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx113,Bx_S34,TopReqETABS,371.3,BotReqETABS,182.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.71018,VprovAvS,1.84800,VatMin,0,B1b,0.5573,B2b,0.3843,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx213,Bx_S34,TopReqETABS,371.5,BotReqETABS,182.3,TopProv,666.2,BotProv,393.2,VreqETABS,0.71031,VprovAvS,1.84800,VatMin,0,B1b,0.5577,B2b,0.3844,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx023,Bx_S34,TopReqETABS,316.5,BotReqETABS,155.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.4751,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx123,Bx_S34,TopReqETABS,315.7,BotReqETABS,155.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.64958,VprovAvS,1.84800,VatMin,0,B1b,0.4739,B2b,0.3515,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx223,Bx_S34,TopReqETABS,316.5,BotReqETABS,155.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.4751,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By003,By_S34,TopReqETABS,247.4,BotReqETABS,122.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.3697,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By013,By_S34,TopReqETABS,247.4,BotReqETABS,122.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.3697,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By103,By_S34,TopReqETABS,302.9,BotReqETABS,155.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.4527,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By113,By_S34,TopReqETABS,302.9,BotReqETABS,155.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.4527,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By203,By_S34,TopReqETABS,302.9,BotReqETABS,155.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.4527,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By213,By_S34,TopReqETABS,302.9,BotReqETABS,155.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.4527,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By303,By_S34,TopReqETABS,247.4,BotReqETABS,122.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.3697,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By313,By_S34,TopReqETABS,247.4,BotReqETABS,122.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.3697,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx004,Bx_S34,TopReqETABS,219.3,BotReqETABS,108.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.3291,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx104,Bx_S34,TopReqETABS,211.6,BotReqETABS,104.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.54342,VprovAvS,1.84800,VatMin,0,B1b,0.3176,B2b,0.2941,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx204,Bx_S34,TopReqETABS,219.3,BotReqETABS,108.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.3291,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx014,Bx_S34,TopReqETABS,328.4,BotReqETABS,161.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.68971,VprovAvS,1.84800,VatMin,0,B1b,0.4930,B2b,0.3732,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx114,Bx_S34,TopReqETABS,318.9,BotReqETABS,156.9,TopProv,666.2,BotProv,393.2,VreqETABS,0.68257,VprovAvS,1.84800,VatMin,0,B1b,0.4788,B2b,0.3694,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx214,Bx_S34,TopReqETABS,328.4,BotReqETABS,161.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.68971,VprovAvS,1.84800,VatMin,0,B1b,0.4930,B2b,0.3732,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx024,Bx_S34,TopReqETABS,219.3,BotReqETABS,108.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.3291,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx124,Bx_S34,TopReqETABS,211.6,BotReqETABS,104.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.54342,VprovAvS,1.84800,VatMin,0,B1b,0.3176,B2b,0.2941,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,Bx224,Bx_S34,TopReqETABS,219.3,BotReqETABS,108.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.3291,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By004,By_S34,TopReqETABS,167.7,BotReqETABS,83.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.2507,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By014,By_S34,TopReqETABS,167.7,BotReqETABS,83.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.2507,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By104,By_S34,TopReqETABS,279.4,BotReqETABS,149.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.4176,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By114,By_S34,TopReqETABS,279.4,BotReqETABS,149.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.4176,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By204,By_S34,TopReqETABS,279.4,BotReqETABS,149.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.4176,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By214,By_S34,TopReqETABS,279.4,BotReqETABS,149.0,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.4176,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By304,By_S34,TopReqETABS,167.7,BotReqETABS,83.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.2507,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_X+0.3Y,By314,By_S34,TopReqETABS,167.7,BotReqETABS,83.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.2507,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE,V3-B1b,E412_X+0.3Y ETABS required As / provided As,max 0.6745 (Bx212),median 0.4176 p95 0.6493,n=68,<=1 required
+GATE,V3-B2b,E412_X+0.3Y ETABS Av/s / provided Av/s (confinement-zone spacing),max 0.4635 (Bx212),median 0.3851 p95 0.4616,n=68,atMin=0,<=1 required; ETABS summary = max over stations (x=d / node station not separable)
+GATE,V3-N,E412_X+0.3Y max beam axial tension Pt/(0.9 fy As_prov top+bot),max 0.00000 (),median 0.00000 p95 0.00000,n=68,<=0.02 negligible
+SUMMARY E412_X+0.3Y: beams 68; program/ETABS required top As min 1.000 max 1.001 (program >= ETABS in 68), bottom min 1.000 max 1.019 (>= in 68); Av/s program/ETABS min 0.683 max 0.974
+=== beam design combo E411_0.3X+Y (framing special, StartDesign ret=0)
+GetSummaryResultsBeam_2 ret=0 rows=730
+Bx001         Bx001  top req ETABS 308 prog 308 (1.000)  bot req ETABS 153 prog 154 (1.008)  | final top ETABS 460 prog 411 bot ETABS 460 prog 205 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx101         Bx101  top req ETABS 294 prog 294 (1.000)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 392 bot ETABS 460 prog 196 | Av/s ETABS 0.7054 prog 0.6820 (0.967)
+Bx201         Bx201  top req ETABS 308 prog 308 (1.000)  bot req ETABS 153 prog 154 (1.008)  | final top ETABS 460 prog 411 bot ETABS 460 prog 205 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx011         Bx011  top req ETABS 375 prog 375 (1.000)  bot req ETABS 192 prog 195 (1.020)  | final top ETABS 460 prog 461 bot ETABS 460 prog 261 | Av/s ETABS 0.2380 prog 0.7851 (3.299)
+Bx111         Bx111  top req ETABS 377 prog 377 (1.000)  bot req ETABS 189 prog 194 (1.025)  | final top ETABS 460 prog 461 bot ETABS 460 prog 259 | Av/s ETABS 0.2380 prog 0.7830 (3.289)
+Bx211         Bx211  top req ETABS 375 prog 375 (1.000)  bot req ETABS 192 prog 195 (1.020)  | final top ETABS 460 prog 461 bot ETABS 460 prog 261 | Av/s ETABS 0.2380 prog 0.7851 (3.299)
+Bx021         Bx021  top req ETABS 308 prog 308 (1.000)  bot req ETABS 153 prog 154 (1.008)  | final top ETABS 460 prog 411 bot ETABS 460 prog 205 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+Bx121         Bx121  top req ETABS 294 prog 294 (1.000)  bot req ETABS 146 prog 147 (1.008)  | final top ETABS 460 prog 392 bot ETABS 460 prog 196 | Av/s ETABS 0.7054 prog 0.6820 (0.967)
+Bx221         Bx221  top req ETABS 308 prog 308 (1.000)  bot req ETABS 153 prog 154 (1.008)  | final top ETABS 460 prog 411 bot ETABS 460 prog 205 | Av/s ETABS 0.2380 prog 0.6795 (2.855)
+By001         By001  top req ETABS 379 prog 379 (1.000)  bot req ETABS 188 prog 189 (1.010)  | final top ETABS 525 prog 505 bot ETABS 525 prog 253 | Av/s ETABS 0.6770 prog 0.6509 (0.961)
+By011         By011  top req ETABS 379 prog 379 (1.000)  bot req ETABS 188 prog 189 (1.010)  | final top ETABS 525 prog 505 bot ETABS 525 prog 253 | Av/s ETABS 0.6770 prog 0.6509 (0.961)
+By101         By101  top req ETABS 423 prog 424 (1.000)  bot req ETABS 209 prog 212 (1.012)  | final top ETABS 525 prog 533 bot ETABS 525 prog 282 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+By111         By111  top req ETABS 423 prog 424 (1.000)  bot req ETABS 209 prog 212 (1.012)  | final top ETABS 525 prog 533 bot ETABS 525 prog 282 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+By201         By201  top req ETABS 423 prog 424 (1.000)  bot req ETABS 209 prog 212 (1.012)  | final top ETABS 525 prog 533 bot ETABS 525 prog 282 | Av/s ETABS 0.7535 prog 0.7285 (0.967)
+GATE-B,E411_0.3X+Y,Bx001,Bx_S12,TopReqETABS,308.0,BotReqETABS,152.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6238,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx101,Bx_S12,TopReqETABS,294.0,BotReqETABS,145.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.5954,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx201,Bx_S12,TopReqETABS,308.0,BotReqETABS,152.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6238,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx011,Bx_S12,TopReqETABS,375.0,BotReqETABS,191.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7596,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx111,Bx_S12,TopReqETABS,377.0,BotReqETABS,189.3,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7635,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx211,Bx_S12,TopReqETABS,375.0,BotReqETABS,191.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7596,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx021,Bx_S12,TopReqETABS,308.0,BotReqETABS,152.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6238,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx121,Bx_S12,TopReqETABS,294.0,BotReqETABS,145.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.5954,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx221,Bx_S12,TopReqETABS,308.0,BotReqETABS,152.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6238,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By001,By_S12,TopReqETABS,378.8,BotReqETABS,187.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.7103,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By011,By_S12,TopReqETABS,378.8,BotReqETABS,187.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.7103,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By101,By_S12,TopReqETABS,423.4,BotReqETABS,209.3,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.7939,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By111,By_S12,TopReqETABS,423.4,BotReqETABS,209.3,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.7939,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By201,By_S12,TopReqETABS,423.4,BotReqETABS,209.3,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.7939,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By211,By_S12,TopReqETABS,423.4,BotReqETABS,209.3,TopProv,533.3,BotProv,533.3,VreqETABS,0.75351,VprovAvS,1.30900,VatMin,0,B1b,0.7939,B2b,0.5756,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By301,By_S12,TopReqETABS,378.8,BotReqETABS,187.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.7103,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By311,By_S12,TopReqETABS,378.8,BotReqETABS,187.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.67703,VprovAvS,1.30900,VatMin,0,B1b,0.7103,B2b,0.5172,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx002,Bx_S12,TopReqETABS,302.6,BotReqETABS,150.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6128,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx102,Bx_S12,TopReqETABS,293.6,BotReqETABS,145.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.5945,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx202,Bx_S12,TopReqETABS,302.6,BotReqETABS,150.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6128,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx012,Bx_S12,TopReqETABS,386.5,BotReqETABS,191.3,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7828,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx112,Bx_S12,TopReqETABS,378.6,BotReqETABS,190.6,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7667,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx212,Bx_S12,TopReqETABS,386.5,BotReqETABS,191.3,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.7828,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx022,Bx_S12,TopReqETABS,302.6,BotReqETABS,150.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6128,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx122,Bx_S12,TopReqETABS,293.6,BotReqETABS,145.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.70542,VprovAvS,1.30900,VatMin,0,B1b,0.5945,B2b,0.5389,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx222,Bx_S12,TopReqETABS,302.6,BotReqETABS,150.1,TopProv,493.8,BotProv,461.2,VreqETABS,0.23802,VprovAvS,1.30900,VatMin,0,B1b,0.6128,B2b,0.1818,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By002,By_S12,TopReqETABS,368.0,BotReqETABS,182.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.6901,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By012,By_S12,TopReqETABS,368.0,BotReqETABS,182.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.6901,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By102,By_S12,TopReqETABS,424.5,BotReqETABS,209.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.7960,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By112,By_S12,TopReqETABS,424.5,BotReqETABS,209.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.7960,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By202,By_S12,TopReqETABS,424.5,BotReqETABS,209.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.7960,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By212,By_S12,TopReqETABS,424.5,BotReqETABS,209.9,TopProv,533.3,BotProv,533.3,VreqETABS,0.74710,VprovAvS,1.30900,VatMin,0,B1b,0.7960,B2b,0.5707,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By302,By_S12,TopReqETABS,368.0,BotReqETABS,182.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.6901,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By312,By_S12,TopReqETABS,368.0,BotReqETABS,182.2,TopProv,533.3,BotProv,533.3,VreqETABS,0.66967,VprovAvS,1.30900,VatMin,0,B1b,0.6901,B2b,0.5116,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx003,Bx_S34,TopReqETABS,400.2,BotReqETABS,199.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.6008,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx103,Bx_S34,TopReqETABS,402.5,BotReqETABS,197.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.30543,VprovAvS,1.84800,VatMin,0,B1b,0.6042,B2b,0.1653,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx203,Bx_S34,TopReqETABS,400.2,BotReqETABS,199.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.6008,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx013,Bx_S34,TopReqETABS,536.3,BotReqETABS,294.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.45743,VprovAvS,1.84800,VatMin,0,B1b,0.8050,B2b,0.2475,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx113,Bx_S34,TopReqETABS,539.9,BotReqETABS,288.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.45592,VprovAvS,1.84800,VatMin,0,B1b,0.8105,B2b,0.2467,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx213,Bx_S34,TopReqETABS,536.3,BotReqETABS,294.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.45743,VprovAvS,1.84800,VatMin,0,B1b,0.8050,B2b,0.2475,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx023,Bx_S34,TopReqETABS,400.2,BotReqETABS,199.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.6008,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx123,Bx_S34,TopReqETABS,402.5,BotReqETABS,197.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.30543,VprovAvS,1.84800,VatMin,0,B1b,0.6042,B2b,0.1653,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx223,Bx_S34,TopReqETABS,400.2,BotReqETABS,199.1,TopProv,666.2,BotProv,393.2,VreqETABS,0.30627,VprovAvS,1.84800,VatMin,0,B1b,0.6008,B2b,0.1657,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By003,By_S34,TopReqETABS,487.3,BotReqETABS,237.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.7284,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By013,By_S34,TopReqETABS,487.3,BotReqETABS,237.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.7284,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By103,By_S34,TopReqETABS,623.8,BotReqETABS,301.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.9323,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By113,By_S34,TopReqETABS,623.8,BotReqETABS,301.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.9323,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By203,By_S34,TopReqETABS,623.8,BotReqETABS,301.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.9323,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By213,By_S34,TopReqETABS,623.8,BotReqETABS,301.9,TopProv,669.0,BotProv,392.3,VreqETABS,0.45703,VprovAvS,1.84800,VatMin,0,B1b,0.9323,B2b,0.2473,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By303,By_S34,TopReqETABS,487.3,BotReqETABS,237.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.7284,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By313,By_S34,TopReqETABS,487.3,BotReqETABS,237.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.30684,VprovAvS,1.84800,VatMin,0,B1b,0.7284,B2b,0.1660,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx004,Bx_S34,TopReqETABS,237.5,BotReqETABS,121.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.3566,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx104,Bx_S34,TopReqETABS,236.0,BotReqETABS,117.3,TopProv,666.2,BotProv,393.2,VreqETABS,0.63576,VprovAvS,1.84800,VatMin,0,B1b,0.3542,B2b,0.3440,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx204,Bx_S34,TopReqETABS,237.5,BotReqETABS,121.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.3566,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx014,Bx_S34,TopReqETABS,410.6,BotReqETABS,229.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.30470,VprovAvS,1.84800,VatMin,0,B1b,0.6163,B2b,0.1649,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx114,Bx_S34,TopReqETABS,404.5,BotReqETABS,216.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.29644,VprovAvS,1.84800,VatMin,0,B1b,0.6072,B2b,0.1604,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx214,Bx_S34,TopReqETABS,410.6,BotReqETABS,229.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.30470,VprovAvS,1.84800,VatMin,0,B1b,0.6163,B2b,0.1649,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx024,Bx_S34,TopReqETABS,237.5,BotReqETABS,121.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.3566,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx124,Bx_S34,TopReqETABS,236.0,BotReqETABS,117.3,TopProv,666.2,BotProv,393.2,VreqETABS,0.63576,VprovAvS,1.84800,VatMin,0,B1b,0.3542,B2b,0.3440,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,Bx224,Bx_S34,TopReqETABS,237.5,BotReqETABS,121.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.63852,VprovAvS,1.84800,VatMin,0,B1b,0.3566,B2b,0.3455,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By004,By_S34,TopReqETABS,302.1,BotReqETABS,148.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.4515,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By014,By_S34,TopReqETABS,302.1,BotReqETABS,148.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.4515,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By104,By_S34,TopReqETABS,478.1,BotReqETABS,233.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.7147,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By114,By_S34,TopReqETABS,478.1,BotReqETABS,233.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.7147,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By204,By_S34,TopReqETABS,478.1,BotReqETABS,233.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.7147,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By214,By_S34,TopReqETABS,478.1,BotReqETABS,233.3,TopProv,669.0,BotProv,392.3,VreqETABS,0.30631,VprovAvS,1.84800,VatMin,0,B1b,0.7147,B2b,0.1658,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By304,By_S34,TopReqETABS,302.1,BotReqETABS,148.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.4515,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE-B,E411_0.3X+Y,By314,By_S34,TopReqETABS,302.1,BotReqETABS,148.8,TopProv,669.0,BotProv,392.3,VreqETABS,0.63912,VprovAvS,1.84800,VatMin,0,B1b,0.4515,B2b,0.3458,PtMaxkN,0.00,N,0.00000
+GATE,V3-B1b,E411_0.3X+Y ETABS required As / provided As,max 0.9323 (By113),median 0.6901 p95 0.9323,n=68,<=1 required
+GATE,V3-B2b,E411_0.3X+Y ETABS Av/s / provided Av/s (confinement-zone spacing),max 0.5756 (By101),median 0.2473 p95 0.5756,n=68,atMin=0,<=1 required; ETABS summary = max over stations (x=d / node station not separable)
+GATE,V3-N,E411_0.3X+Y max beam axial tension Pt/(0.9 fy As_prov top+bot),max 0.00000 (),median 0.00000 p95 0.00000,n=68,<=0.02 negligible
+SUMMARY E411_0.3X+Y: beams 68; program/ETABS required top As min 1.000 max 1.000 (program >= ETABS in 68), bottom min 1.000 max 1.033 (>= in 68); Av/s program/ETABS min 0.734 max 3.299
+=== beam design combo E412_0.3X+Y (framing special, StartDesign ret=0)
+GetSummaryResultsBeam_2 ret=0 rows=730
+Bx001         Bx001  top req ETABS 200 prog 200 (1.000)  bot req ETABS 99 prog 100 (1.005)  | final top ETABS 460 prog 267 bot ETABS 460 prog 133 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx101         Bx101  top req ETABS 193 prog 193 (1.000)  bot req ETABS 96 prog 96 (1.005)  | final top ETABS 460 prog 257 bot ETABS 460 prog 129 | Av/s ETABS 0.5604 prog 0.5392 (0.962)
+Bx201         Bx201  top req ETABS 200 prog 200 (1.000)  bot req ETABS 99 prog 100 (1.005)  | final top ETABS 460 prog 267 bot ETABS 460 prog 133 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx011         Bx011  top req ETABS 221 prog 221 (1.000)  bot req ETABS 110 prog 111 (1.006)  | final top ETABS 460 prog 295 bot ETABS 460 prog 147 | Av/s ETABS 0.6042 prog 0.5796 (0.959)
+Bx111         Bx111  top req ETABS 220 prog 220 (1.000)  bot req ETABS 109 prog 110 (1.006)  | final top ETABS 460 prog 293 bot ETABS 460 prog 146 | Av/s ETABS 0.5982 prog 0.5767 (0.964)
+Bx211         Bx211  top req ETABS 221 prog 221 (1.000)  bot req ETABS 110 prog 111 (1.006)  | final top ETABS 460 prog 295 bot ETABS 460 prog 147 | Av/s ETABS 0.6042 prog 0.5796 (0.959)
+Bx021         Bx021  top req ETABS 200 prog 200 (1.000)  bot req ETABS 99 prog 100 (1.005)  | final top ETABS 460 prog 267 bot ETABS 460 prog 133 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+Bx121         Bx121  top req ETABS 193 prog 193 (1.000)  bot req ETABS 96 prog 96 (1.005)  | final top ETABS 460 prog 257 bot ETABS 460 prog 129 | Av/s ETABS 0.5604 prog 0.5392 (0.962)
+Bx221         Bx221  top req ETABS 200 prog 200 (1.000)  bot req ETABS 99 prog 100 (1.005)  | final top ETABS 460 prog 267 bot ETABS 460 prog 133 | Av/s ETABS 0.5631 prog 0.5355 (0.951)
+By001         By001  top req ETABS 288 prog 288 (1.001)  bot req ETABS 143 prog 144 (1.008)  | final top ETABS 525 prog 384 bot ETABS 525 prog 192 | Av/s ETABS 0.5554 prog 0.5354 (0.964)
+By011         By011  top req ETABS 288 prog 288 (1.001)  bot req ETABS 143 prog 144 (1.008)  | final top ETABS 525 prog 384 bot ETABS 525 prog 192 | Av/s ETABS 0.5554 prog 0.5354 (0.964)
+By101         By101  top req ETABS 293 prog 293 (1.000)  bot req ETABS 145 prog 147 (1.008)  | final top ETABS 525 prog 391 bot ETABS 525 prog 195 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+By111         By111  top req ETABS 293 prog 293 (1.000)  bot req ETABS 145 prog 147 (1.008)  | final top ETABS 525 prog 391 bot ETABS 525 prog 195 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+By201         By201  top req ETABS 293 prog 293 (1.000)  bot req ETABS 145 prog 147 (1.008)  | final top ETABS 525 prog 391 bot ETABS 525 prog 195 | Av/s ETABS 0.5841 prog 0.5656 (0.968)
+GATE-B,E412_0.3X+Y,Bx001,Bx_S12,TopReqETABS,199.9,BotReqETABS,99.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.4049,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx101,Bx_S12,TopReqETABS,192.8,BotReqETABS,95.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.3905,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx201,Bx_S12,TopReqETABS,199.9,BotReqETABS,99.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.4049,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx011,Bx_S12,TopReqETABS,221.0,BotReqETABS,109.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.60421,VprovAvS,1.30900,VatMin,0,B1b,0.4475,B2b,0.4616,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx111,Bx_S12,TopReqETABS,219.6,BotReqETABS,109.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.59824,VprovAvS,1.30900,VatMin,0,B1b,0.4447,B2b,0.4570,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx211,Bx_S12,TopReqETABS,221.0,BotReqETABS,109.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.60421,VprovAvS,1.30900,VatMin,0,B1b,0.4475,B2b,0.4616,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx021,Bx_S12,TopReqETABS,199.9,BotReqETABS,99.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.4049,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx121,Bx_S12,TopReqETABS,192.8,BotReqETABS,95.9,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.3905,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx221,Bx_S12,TopReqETABS,199.9,BotReqETABS,99.5,TopProv,493.8,BotProv,461.2,VreqETABS,0.56311,VprovAvS,1.30900,VatMin,0,B1b,0.4049,B2b,0.4302,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By001,By_S12,TopReqETABS,287.7,BotReqETABS,142.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.5394,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By011,By_S12,TopReqETABS,287.7,BotReqETABS,142.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.5394,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By101,By_S12,TopReqETABS,293.1,BotReqETABS,145.4,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.5495,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By111,By_S12,TopReqETABS,293.1,BotReqETABS,145.4,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.5495,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By201,By_S12,TopReqETABS,293.1,BotReqETABS,145.4,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.5495,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By211,By_S12,TopReqETABS,293.1,BotReqETABS,145.4,TopProv,533.3,BotProv,533.3,VreqETABS,0.58415,VprovAvS,1.30900,VatMin,0,B1b,0.5495,B2b,0.4463,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By301,By_S12,TopReqETABS,287.7,BotReqETABS,142.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.5394,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By311,By_S12,TopReqETABS,287.7,BotReqETABS,142.8,TopProv,533.3,BotProv,533.3,VreqETABS,0.55538,VprovAvS,1.30900,VatMin,0,B1b,0.5394,B2b,0.4243,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx002,Bx_S12,TopReqETABS,198.5,BotReqETABS,98.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.4020,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx102,Bx_S12,TopReqETABS,192.6,BotReqETABS,95.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.3900,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx202,Bx_S12,TopReqETABS,198.5,BotReqETABS,98.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.4020,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx012,Bx_S12,TopReqETABS,227.6,BotReqETABS,113.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.60666,VprovAvS,1.30900,VatMin,0,B1b,0.4610,B2b,0.4635,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx112,Bx_S12,TopReqETABS,221.7,BotReqETABS,110.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.59824,VprovAvS,1.30900,VatMin,0,B1b,0.4489,B2b,0.4570,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx212,Bx_S12,TopReqETABS,227.6,BotReqETABS,113.2,TopProv,493.8,BotProv,461.2,VreqETABS,0.60666,VprovAvS,1.30900,VatMin,0,B1b,0.4610,B2b,0.4635,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx022,Bx_S12,TopReqETABS,198.5,BotReqETABS,98.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.4020,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx122,Bx_S12,TopReqETABS,192.6,BotReqETABS,95.8,TopProv,493.8,BotProv,461.2,VreqETABS,0.56037,VprovAvS,1.30900,VatMin,0,B1b,0.3900,B2b,0.4281,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx222,Bx_S12,TopReqETABS,198.5,BotReqETABS,98.7,TopProv,493.8,BotProv,461.2,VreqETABS,0.55986,VprovAvS,1.30900,VatMin,0,B1b,0.4020,B2b,0.4277,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By002,By_S12,TopReqETABS,287.1,BotReqETABS,142.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.5384,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By012,By_S12,TopReqETABS,287.1,BotReqETABS,142.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.5384,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By102,By_S12,TopReqETABS,298.5,BotReqETABS,148.1,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.5597,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By112,By_S12,TopReqETABS,298.5,BotReqETABS,148.1,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.5597,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By202,By_S12,TopReqETABS,298.5,BotReqETABS,148.1,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.5597,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By212,By_S12,TopReqETABS,298.5,BotReqETABS,148.1,TopProv,533.3,BotProv,533.3,VreqETABS,0.58047,VprovAvS,1.30900,VatMin,0,B1b,0.5597,B2b,0.4434,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By302,By_S12,TopReqETABS,287.1,BotReqETABS,142.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.5384,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By312,By_S12,TopReqETABS,287.1,BotReqETABS,142.5,TopProv,533.3,BotProv,533.3,VreqETABS,0.55144,VprovAvS,1.30900,VatMin,0,B1b,0.5384,B2b,0.4213,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx003,Bx_S34,TopReqETABS,244.0,BotReqETABS,120.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.3662,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx103,Bx_S34,TopReqETABS,244.9,BotReqETABS,121.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.64958,VprovAvS,1.84800,VatMin,0,B1b,0.3676,B2b,0.3515,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx203,Bx_S34,TopReqETABS,244.0,BotReqETABS,120.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.3662,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx013,Bx_S34,TopReqETABS,295.8,BotReqETABS,155.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.71031,VprovAvS,1.84800,VatMin,0,B1b,0.4440,B2b,0.3844,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx113,Bx_S34,TopReqETABS,297.5,BotReqETABS,152.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.71018,VprovAvS,1.84800,VatMin,0,B1b,0.4465,B2b,0.3843,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx213,Bx_S34,TopReqETABS,295.8,BotReqETABS,155.6,TopProv,666.2,BotProv,393.2,VreqETABS,0.71031,VprovAvS,1.84800,VatMin,0,B1b,0.4440,B2b,0.3844,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx023,Bx_S34,TopReqETABS,244.0,BotReqETABS,120.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.3662,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx123,Bx_S34,TopReqETABS,244.9,BotReqETABS,121.0,TopProv,666.2,BotProv,393.2,VreqETABS,0.64958,VprovAvS,1.84800,VatMin,0,B1b,0.3676,B2b,0.3515,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx223,Bx_S34,TopReqETABS,244.0,BotReqETABS,120.5,TopProv,666.2,BotProv,393.2,VreqETABS,0.65074,VprovAvS,1.84800,VatMin,0,B1b,0.3662,B2b,0.3521,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By003,By_S34,TopReqETABS,328.6,BotReqETABS,161.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.4912,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By013,By_S34,TopReqETABS,328.6,BotReqETABS,161.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.4912,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By103,By_S34,TopReqETABS,382.7,BotReqETABS,187.7,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.5721,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By113,By_S34,TopReqETABS,382.7,BotReqETABS,187.7,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.5721,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By203,By_S34,TopReqETABS,382.7,BotReqETABS,187.7,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.5721,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By213,By_S34,TopReqETABS,382.7,BotReqETABS,187.7,TopProv,669.0,BotProv,392.3,VreqETABS,0.71161,VprovAvS,1.84800,VatMin,0,B1b,0.5721,B2b,0.3851,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By303,By_S34,TopReqETABS,328.6,BotReqETABS,161.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.4912,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By313,By_S34,TopReqETABS,328.6,BotReqETABS,161.6,TopProv,669.0,BotProv,392.3,VreqETABS,0.65160,VprovAvS,1.84800,VatMin,0,B1b,0.4912,B2b,0.3526,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx004,Bx_S34,TopReqETABS,165.0,BotReqETABS,81.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.2477,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx104,Bx_S34,TopReqETABS,162.2,BotReqETABS,80.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54342,VprovAvS,1.84800,VatMin,0,B1b,0.2434,B2b,0.2941,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx204,Bx_S34,TopReqETABS,165.0,BotReqETABS,81.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.2477,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx014,Bx_S34,TopReqETABS,273.3,BotReqETABS,148.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.68971,VprovAvS,1.84800,VatMin,0,B1b,0.4103,B2b,0.3732,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx114,Bx_S34,TopReqETABS,266.8,BotReqETABS,139.2,TopProv,666.2,BotProv,393.2,VreqETABS,0.68257,VprovAvS,1.84800,VatMin,0,B1b,0.4006,B2b,0.3694,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx214,Bx_S34,TopReqETABS,273.3,BotReqETABS,148.7,TopProv,666.2,BotProv,393.2,VreqETABS,0.68971,VprovAvS,1.84800,VatMin,0,B1b,0.4103,B2b,0.3732,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx024,Bx_S34,TopReqETABS,165.0,BotReqETABS,81.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.2477,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx124,Bx_S34,TopReqETABS,162.2,BotReqETABS,80.4,TopProv,666.2,BotProv,393.2,VreqETABS,0.54342,VprovAvS,1.84800,VatMin,0,B1b,0.2434,B2b,0.2941,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,Bx224,Bx_S34,TopReqETABS,165.0,BotReqETABS,81.8,TopProv,666.2,BotProv,393.2,VreqETABS,0.54657,VprovAvS,1.84800,VatMin,0,B1b,0.2477,B2b,0.2958,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By004,By_S34,TopReqETABS,229.1,BotReqETABS,113.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.3424,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By014,By_S34,TopReqETABS,229.1,BotReqETABS,113.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.3424,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By104,By_S34,TopReqETABS,338.7,BotReqETABS,166.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.5063,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By114,By_S34,TopReqETABS,338.7,BotReqETABS,166.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.5063,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By204,By_S34,TopReqETABS,338.7,BotReqETABS,166.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.5063,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By214,By_S34,TopReqETABS,338.7,BotReqETABS,166.5,TopProv,669.0,BotProv,392.3,VreqETABS,0.69117,VprovAvS,1.84800,VatMin,0,B1b,0.5063,B2b,0.3740,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By304,By_S34,TopReqETABS,229.1,BotReqETABS,113.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.3424,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE-B,E412_0.3X+Y,By314,By_S34,TopReqETABS,229.1,BotReqETABS,113.2,TopProv,669.0,BotProv,392.3,VreqETABS,0.54723,VprovAvS,1.84800,VatMin,0,B1b,0.3424,B2b,0.2961,PtMaxkN,0.00,N,0.00000
+GATE,V3-B1b,E412_0.3X+Y ETABS required As / provided As,max 0.5721 (By203),median 0.4447 p95 0.5721,n=68,<=1 required
+GATE,V3-B2b,E412_0.3X+Y ETABS Av/s / provided Av/s (confinement-zone spacing),max 0.4635 (Bx212),median 0.3851 p95 0.4616,n=68,atMin=0,<=1 required; ETABS summary = max over stations (x=d / node station not separable)
+GATE,V3-N,E412_0.3X+Y max beam axial tension Pt/(0.9 fy As_prov top+bot),max 0.00000 (),median 0.00000 p95 0.00000,n=68,<=0.02 negligible
+SUMMARY E412_0.3X+Y: beams 68; program/ETABS required top As min 1.000 max 1.001 (program >= ETABS in 68), bottom min 1.000 max 1.020 (>= in 68); Av/s program/ETABS min 0.683 max 0.974
+ETABS version 22.6.0, session GROSS (static)
+ETABS ERROR ret=1 in SetDiaphragm
+--- gross model, static cases (ETABS vs FemCore face forces) ---
+FrameForce(C001) ret=0 n=9 case0=G step0='Single Value'
+FrameForce(C101) ret=0 n=9 case0=G step0='Single Value'
+FrameForce(C201) ret=0 n=9 case0=G step0='Single Value'
+   worst gross Bx211 M3 I: ETABS -40.16 FemCore -40.16 | J: ETABS -44.42 FemCore -44.43 | P I: 0.0 vs 0.0
+   worst gross Bx011 M3 I: ETABS -44.42 FemCore -44.43 | J: ETABS -40.16 FemCore -40.16 | P I: 0.0 vs 0.0
+   worst gross Bx212 M3 I: ETABS -37.39 FemCore -37.38 | J: ETABS -46.89 FemCore -46.90 | P I: 0.0 vs 0.0
+   worst gross Bx012 M3 I: ETABS -46.89 FemCore -46.90 | J: ETABS -37.39 FemCore -37.38 | P I: 0.0 vs 0.0
+   worst gross Bx021 M3 I: ETABS -28.77 FemCore -28.76 | J: ETABS -35.76 FemCore -35.77 | P I: 0.0 vs 0.0
+   worst gross Bx001 M3 I: ETABS -28.77 FemCore -28.76 | J: ETABS -35.76 FemCore -35.77 | P I: 0.0 vs 0.0
+gross G: max|P| 838.1 diff 0.006 kN | max|V2| 54.8 diff 0.004 kN | max|M3| 47.7 diff 0.008 kNm (0.016 %, worst Bx211 end1)
+gross Q: max|P| 147.4 diff 0.002 kN | max|V2| 13.0 diff 0.001 kN | max|M3| 12.1 diff 0.002 kNm (0.018 %, worst Bx211 end1)
+gross S: max|P| 19.8 diff 0.000 kN | max|V2| 5.0 diff 0.000 kN | max|M3| 4.8 diff 0.000 kNm (0.004 %, worst C314 end1)
+G joint displacements: max|U3| 1.2637 mm diff 0.0005 mm (0.04 %, node N122 ETABS -0.4663 FemCore -0.4668) | max|R1| 0.0003535 diff 8.47E-09 (0.00 %) | max|R2| 0.0003444 diff 1.8E-08 (0.01 %)
+base reaction G: ETABS Fz=6566.81 kN, FemCore 6566.81 kN
+GATE,V3-G,SumFz G,ETABS 6566.813,program 6566.813,0.00000 %,base reaction
+base reaction Q: ETABS Fz=900.00 kN, FemCore 900.00 kN
+GATE,V3-G,SumFz Q,ETABS 900.000,program 900.000,0.00000 %,base reaction
+base reaction S: ETABS Fz=112.50 kN, FemCore 112.50 kN
+GATE,V3-G,SumFz S,ETABS 112.500,program 112.500,0.00000 %,base reaction
+ETABS version 22.6.0, session CRACKED (modal + RS)
+ETABS ERROR ret=1 in SetDiaphragm
+tables applied: fatal=0 errors=0 warnings=0
+table Mass Source Definition ret=0 records=3 fields=Name|IsDefault|IncLateral|IncVertical|LumpMass|SourceSelf|SourceAdded|SourceLoads|MoveMass|RatioX|RatioY|LoadPattern|Multiplier|GUID
+   MsSrc1|Yes|Yes|No|Yes|No|No|Yes|No|||G|1|e423d6ff-3a05-419f-9fd5-16bf3fc205f6
+   MsSrc1|||||||||||Q|0.3|
+   MsSrc1|||||||||||S|0.3|
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+--- cracked model, static cases (ETABS vs FemCore face forces) ---
+   worst cracked Bx011 M3 I: ETABS -43.34 FemCore -43.34 | J: ETABS -42.39 FemCore -42.39 | P I: 0.0 vs 0.0
+   worst cracked Bx211 M3 I: ETABS -42.39 FemCore -42.39 | J: ETABS -43.34 FemCore -43.34 | P I: 0.0 vs 0.0
+   worst cracked Bx012 M3 I: ETABS -44.35 FemCore -44.35 | J: ETABS -41.21 FemCore -41.21 | P I: 0.0 vs 0.0
+   worst cracked Bx212 M3 I: ETABS -41.21 FemCore -41.21 | J: ETABS -44.35 FemCore -44.35 | P I: 0.0 vs 0.0
+   worst cracked Bx201 M3 I: ETABS -35.53 FemCore -35.53 | J: ETABS -30.80 FemCore -30.80 | P I: 0.0 vs 0.0
+   worst cracked Bx221 M3 I: ETABS -35.53 FemCore -35.53 | J: ETABS -30.80 FemCore -30.80 | P I: 0.0 vs 0.0
+cracked G: max|P| 845.6 diff 0.002 kN | max|V2| 53.9 diff 0.002 kN | max|M3| 48.0 diff 0.003 kNm (0.006 %, worst Bx011 end0)
+cracked Q: max|P| 149.5 diff 0.001 kN | max|V2| 12.8 diff 0.000 kN | max|M3| 11.8 diff 0.001 kNm (0.007 %, worst Bx011 end0)
+cracked S: max|P| 19.4 diff 0.000 kN | max|V2| 4.9 diff 0.000 kN | max|M3| 4.7 diff 0.000 kNm (0.007 %, worst C314 end1)
+ModalPeriod ret=0 n=12
+mode  T(ETABS)  T(FemCore)  diff%
+   1  0.67988  0.67973  0.022
+   2  0.67078  0.67065  0.020
+   3  0.57479  0.57485  -0.012
+   4  0.25567  0.25591  -0.094
+   5  0.24081  0.24101  -0.083
+   6  0.21521  0.21546  -0.114
+   7  0.11849  0.11857  -0.065
+   8  0.11218  0.11223  -0.043
+   9  0.10179  0.10187  -0.082
+  10  0.07254  0.07265  -0.157
+  11  0.06352  0.06364  -0.193
+  12  0.06184  0.06195  -0.174
+EX base shear Fx: ETABS 253.51 kN, FemCore 254.03 kN, diff -0.204 %
+EY base shear Fy: ETABS 256.43 kN, FemCore 256.94 kN, diff -0.196 %
+EX storey 1 corner joint U: ETABS 1.2051 mm, FemCore 1.2066 mm, diff -0.125 %
+EX storey 2 corner joint U: ETABS 2.9073 mm, FemCore 2.9097 mm, diff -0.080 %
+EX storey 3 corner joint U: ETABS 5.0778 mm, FemCore 5.0800 mm, diff -0.043 %
+EX storey 4 corner joint U: ETABS 7.2651 mm, FemCore 7.2685 mm, diff -0.046 %
+EY storey 1 corner joint U: ETABS 1.4274 mm, FemCore 1.4295 mm, diff -0.146 %
+EY storey 2 corner joint U: ETABS 3.1083 mm, FemCore 3.1112 mm, diff -0.092 %
+EY storey 3 corner joint U: ETABS 5.2729 mm, FemCore 5.2756 mm, diff -0.050 %
+EY storey 4 corner joint U: ETABS 7.7488 mm, FemCore 7.7528 mm, diff -0.052 %
+EX C001 M3 (I,J) ETABS 30.99 / 9.34  FemCore(RS incl. accidental torsion) 31.03 / 9.37 kNm;  V2 ETABS 15.04  FemCore 15.06
+EX By314 M3 (I,J) ETABS 0.74 / 0.81  FemCore(RS incl. accidental torsion) 0.74 / 0.81 kNm;  V2 ETABS 0.34  FemCore 0.34
+EX ALL 116 members (RS incl. accidental torsion): max |dM3| 0.102 kNm = 0.163 % of the largest M3 (62.36 kNm); max |dV2| 0.063 kN = 0.216 % of the largest V2 (29.31 kN)
+EY C001 M3 (I,J) ETABS 2.54 / 0.92  FemCore(RS incl. accidental torsion) 2.54 / 0.92 kNm;  V2 ETABS 1.30  FemCore 1.31
+EY By314 M3 (I,J) ETABS 11.52 / 12.61  FemCore(RS incl. accidental torsion) 11.53 / 12.62 kNm;  V2 ETABS 5.27  FemCore 5.28
+EY ALL 116 members (RS incl. accidental torsion): max |dM3| 0.045 kNm = 0.107 % of the largest M3 (41.59 kNm); max |dV2| 0.018 kN = 0.106 % of the largest V2 (17.23 kN)
+GATE-TABLE Mass Summary by Story records=5 fields=Story|UX|UY|UZ
+   Story4|126.9164|126.9164|0
+   Story3|178.6798|178.6798|0
+   Story2|191.3657|191.3657|0
+   Story1|193.5071|193.5071|0
+   Base|10.1334|10.1334|0
+GATE,V3-G,seismic weight kN,ETABS 6870.563,program 6782.781,1.2942 %,INFO only: FemCore TotalMass excludes the mass of restrained base joints; gate uses SumFz of the mass-source patterns
+GATE,V3-DR,drift ratio EX storey 1,ETABS 0.001294,program 0.001296,-0.1253 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EX storey 2,ETABS 0.001828,program 0.001829,-0.0477 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EX storey 3,ETABS 0.002331,program 0.002330,0.0069 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EX storey 4,ETABS 0.002349,program 0.002350,-0.0532 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EY storey 1,ETABS 0.001533,program 0.001535,-0.1456 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EY storey 2,ETABS 0.001805,program 0.001806,-0.0457 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EY storey 3,ETABS 0.002324,program 0.002324,0.0095 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,drift ratio EY storey 4,ETABS 0.002658,program 0.002660,-0.0557 %,lambda 0.4027 R/I 8.000
+GATE,V3-DR,max drift ratio,ETABS 0.002658,program 0.002660,-0.0557 %,worst EY k4 limit 0.008
+GATE-TABLE Story Forces records=136 fields=Story|OutputCase|CaseType|StepType|StepNumber|Location|P|VX|VY|T|MX|MY
+   Story4|Modal|LinModEigen|Mode|1|Top|0|0.688|0|-3.4402|0|0
+   Story4|Modal|LinModEigen|Mode|1|Bottom|0|0.688|0|-3.4402|0|2.0641
+   Story4|Modal|LinModEigen|Mode|2|Top|0|0|-0.7126|-5.3441|0|0
+   Story4|Modal|LinModEigen|Mode|2|Bottom|0|0|-0.7126|-5.3441|2.1377|0
+   Story4|Modal|LinModEigen|Mode|3|Top|0|0|0|-5.6844|0|0
+   Story4|Modal|LinModEigen|Mode|3|Bottom|0|0|0|-5.6844|0|0
+   Story4|Modal|LinModEigen|Mode|4|Top|0|0|-3.9399|-29.5491|0|0
+   Story4|Modal|LinModEigen|Mode|4|Bottom|0|0|-3.9399|-29.5491|11.8196|0
+   Story4|Modal|LinModEigen|Mode|5|Top|0|4.5481|0|-22.7403|0|0
+   Story4|Modal|LinModEigen|Mode|5|Bottom|0|4.5481|0|-22.7403|0|13.6442
+   Story4|Modal|LinModEigen|Mode|6|Top|0|0|0|-35.1939|0|0
+   Story4|Modal|LinModEigen|Mode|6|Bottom|0|0|0|-35.1939|0|0
+GATE,V3-Q,Q EX storey 1,ETABS 0.04008,program 0.04005,0.078 %,sumPu ETABS 8432.3 program 8432.3 Vus ETABS 253.51 program 254.03
+GATE,V3-Q,Q EX storey 2,ETABS 0.04946,program 0.04945,0.023 %,sumPu ETABS 6038.6 program 6038.6 Vus ETABS 207.84 program 207.98
+GATE,V3-Q,Q EX storey 3,ETABS 0.04959,program 0.04957,0.031 %,sumPu ETABS 3676.9 program 3676.9 Vus ETABS 160.94 program 160.98
+GATE,V3-Q,Q EX storey 4,ETABS 0.02905,program 0.02902,0.073 %,sumPu ETABS 1484.9 program 1484.9 Vus ETABS 111.82 program 111.97
+GATE,V3-Q,Q EY storey 1,ETABS 0.04694,program 0.04691,0.051 %,sumPu ETABS 8432.3 program 8432.3 Vus ETABS 256.43 program 256.94
+GATE,V3-Q,Q EY storey 2,ETABS 0.04868,program 0.04867,0.015 %,sumPu ETABS 6038.6 program 6038.6 Vus ETABS 208.52 program 208.64
+GATE,V3-Q,Q EY storey 3,ETABS 0.04935,program 0.04934,0.023 %,sumPu ETABS 3676.9 program 3676.9 Vus ETABS 161.27 program 161.29
+GATE,V3-Q,Q EY storey 4,ETABS 0.03315,program 0.03313,0.053 %,sumPu ETABS 1484.9 program 1484.9 Vus ETABS 110.91 program 111.03
+GATE,V3-Q,max Q,ETABS 0.04959,program 0.04957,0.031 %,worst EX k3 limit 0.05

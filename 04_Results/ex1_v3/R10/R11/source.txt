@@ -1,0 +1,2 @@
+04_Results/phase3/30k/fibre_ABC/YAKO_fibre_fr1.00_run02.csv fibre=1 dll=c1a95951 stratum=YAKO/fibreflag1 pool=113 fibreKg=0.00
+320730bb7ba97805f5e10bc01a414b047798578deee0ab11f1bae6b4a1c6f6ba

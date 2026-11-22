@@ -1,0 +1,3 @@
+371b541c3dd94a0e3a9605b6464c82de16addec042e99f79989f3778213fcd37 *all_T0_margins.csv
+f430f374b67900a38dae1090e73bc189eccf4658e6809f622f07c764b0a6d110 *../../../03_Code_Execution/program_work/Ex1Margins/bin/Release/Ex1Margins.exe
+2efbb36badee38bde6f33d3d491a68676093e437c965976dafe35b283e29f267 *../../../03_Code_Execution/program_work/Ex1Margins/Program.vb

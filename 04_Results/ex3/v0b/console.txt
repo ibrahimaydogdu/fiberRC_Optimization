@@ -1,0 +1,115 @@
+EtabsEx2V3 start 2026-11-21T13:38:52
+Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb
+FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8
+RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef
+FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9
+================ thesis EDB (copy) ================
+source C:/etabs_v3_work/o3_rc.EDB (340005 bytes) copied to C:/etabs_v3_work/o3_v0b\thesis_copy\ornek2_thesis.EDB
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = C:/etabs_v3_work/o3_v0b\thesis_copy\ornek2_thesis.Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = C:/etabs_v3_work/o3_v0b\thesis_copy\ornek2_thesis.Y_
+OpenFile ret=0
+thesis points 27; X = 0.000 6.000 12.000; Y = 0.000 5.000 10.000; Z = 0.000 3.500 7.000
+thesis frames 42; sections: BEAM35X20-C30 x12; BEAM30X20-C30 x12; COLUMN25X25-C30 x2; COLUMN25X30-C30 x16
+   section BEAM35X20-C30: C30 T3 350 T2 200 mm
+   section BEAM30X20-C30: C30 T3 300 T2 200 mm
+   section COLUMN25X25-C30: C30 T3 250 T2 250 mm
+   section COLUMN25X30-C30: C30 T3 250 T2 300 mm
+   pattern Dead self weight multiplier 1.00
+   pattern Live self weight multiplier 0.00
+   pattern Wx self weight multiplier 0.00
+   pattern wy self weight multiplier 0.00
+   distributed loads Live dir6: 24 items, values 0.00 kN/m
+   distributed loads Live dir10: 36 items, values 10.00 2.00 kN/m
+   distributed loads Dead dir6: 24 items, values 0.00 kN/m
+   distributed loads Dead dir10: 36 items, values 12.00 13.58 kN/m
+   distributed loads Wx dir4: 6 items, values 2.30 4.60 kN/m
+   distributed loads wy dir5: 6 items, values 2.76 5.52 kN/m
+   combo 1,2D+1,6L: 1.20 Dead + 1.60 Live
+   combo 1,2D+0,8Wx: 1.20 Dead + 0.80 Wx
+   combo 1,2D+0,8Wy: 1.20 Dead + 0.80 Wy
+   combo 1,2D+1,4Wx+0,5L: 1.20 Dead + 1.40 Wx + 0.50 Live
+   combo 1,2D+1,4Wy+0,5L: 1.20 Dead + 1.40 Wy + 0.50 Live
+   combo 0,9D+1,4Wx: 0.90 Dead + 1.40 Wx
+   combo 0,9D+1,4Wy: 0.90 Dead + 1.40 Wy
+thesis area objects: 0
+   joint load Wx F1=2.53 F2=0.00 F3=0.00 x2
+   joint load wy F1=0.00 F2=3.03 F3=0.00 x2
+   joint load wy F1=0.00 F2=6.03 F3=0.00 x1
+   joint load Wx F1=5.05 F2=0.00 F3=0.00 x1
+   pattern type Dead = Dead
+   pattern type Live = Live
+   pattern type Wx = Wind
+   pattern type wy = Wind
+   pt 1 (0.00,0.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 2 (6.00,0.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 3 (12.00,0.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 4 (0.00,5.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 5 (6.00,5.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 6 (12.00,5.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 7 (0.00,10.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 8 (6.00,10.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 9 (12.00,10.00,3.50) restraint 000000 diaph FromShellObject 
+   pt 10 (0.00,0.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 11 (6.00,0.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 12 (12.00,0.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 13 (0.00,5.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 14 (6.00,5.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 15 (12.00,5.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 16 (0.00,10.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 17 (6.00,10.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 18 (12.00,10.00,7.00) restraint 000000 diaph FromShellObject 
+   pt 19 (6.00,5.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 20 (0.00,0.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 21 (6.00,0.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 22 (12.00,0.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 23 (0.00,5.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 24 (12.00,5.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 25 (0.00,10.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 26 (12.00,10.00,0.00) restraint 111111 diaph FromShellObject 
+   pt 27 (6.00,10.00,0.00) restraint 111111 diaph FromShellObject 
+   frame 1 1-2 BEAM35X20-C30 localAngle 0.0
+   frame 2 2-3 BEAM35X20-C30 localAngle 0.0
+   frame 3 4-5 BEAM35X20-C30 localAngle 0.0
+   frame 4 5-6 BEAM35X20-C30 localAngle 0.0
+   frame 5 7-8 BEAM35X20-C30 localAngle 0.0
+   frame 6 8-9 BEAM35X20-C30 localAngle 0.0
+   frame 7 10-11 BEAM35X20-C30 localAngle 0.0
+   frame 8 11-12 BEAM35X20-C30 localAngle 0.0
+   frame 9 13-14 BEAM35X20-C30 localAngle 0.0
+   frame 10 14-15 BEAM35X20-C30 localAngle 0.0
+   frame 11 16-17 BEAM35X20-C30 localAngle 0.0
+   frame 12 17-18 BEAM35X20-C30 localAngle 0.0
+   frame 13 1-4 BEAM30X20-C30 localAngle 0.0
+   frame 14 2-5 BEAM30X20-C30 localAngle 0.0
+   frame 15 3-6 BEAM30X20-C30 localAngle 0.0
+   frame 16 4-7 BEAM30X20-C30 localAngle 0.0
+   frame 17 5-8 BEAM30X20-C30 localAngle 0.0
+   frame 18 6-9 BEAM30X20-C30 localAngle 0.0
+   frame 19 10-13 BEAM30X20-C30 localAngle 0.0
+   frame 20 11-14 BEAM30X20-C30 localAngle 0.0
+   frame 21 12-15 BEAM30X20-C30 localAngle 0.0
+   frame 22 13-16 BEAM30X20-C30 localAngle 0.0
+   frame 23 14-17 BEAM30X20-C30 localAngle 0.0
+   frame 24 15-18 BEAM30X20-C30 localAngle 0.0
+   frame 25 5-14 COLUMN25X25-C30 localAngle 0.0
+   frame 26 19-5 COLUMN25X25-C30 localAngle 0.0
+   frame 27 20-1 COLUMN25X30-C30 localAngle 0.0
+   frame 28 21-2 COLUMN25X30-C30 localAngle 0.0
+   frame 29 22-3 COLUMN25X30-C30 localAngle 0.0
+   frame 30 23-4 COLUMN25X30-C30 localAngle 0.0
+   frame 31 24-6 COLUMN25X30-C30 localAngle 0.0
+   frame 32 25-7 COLUMN25X30-C30 localAngle 0.0
+   frame 33 26-9 COLUMN25X30-C30 localAngle 0.0
+   frame 34 1-10 COLUMN25X30-C30 localAngle 0.0
+   frame 35 2-11 COLUMN25X30-C30 localAngle 0.0
+   frame 36 3-12 COLUMN25X30-C30 localAngle 0.0
+   frame 37 4-13 COLUMN25X30-C30 localAngle 0.0
+   frame 38 6-15 COLUMN25X30-C30 localAngle 0.0
+   frame 39 7-16 COLUMN25X30-C30 localAngle 0.0
+   frame 40 8-17 COLUMN25X30-C30 localAngle 0.0
+   frame 41 9-18 COLUMN25X30-C30 localAngle 0.0
+   frame 42 27-8 COLUMN25X30-C30 localAngle 0.0

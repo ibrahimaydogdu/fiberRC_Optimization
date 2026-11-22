@@ -1,0 +1,46 @@
+EtabsEx2V3 start 2026-11-21T13:25:23
+Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb
+FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8
+RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef
+FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9
+================ thesis EDB (copy) ================
+source C:/etabs_v3_work/o3_rc.EDB (340005 bytes) copied to C:/etabs_v3_work/o3_v0a\thesis_copy\ornek2_thesis.EDB
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = C:/etabs_v3_work/o3_v0a\thesis_copy\ornek2_thesis.Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = C:/etabs_v3_work/o3_v0a\thesis_copy\ornek2_thesis.Y_
+OpenFile ret=0
+thesis points 27; X = 0.000 6.000 12.000; Y = 0.000 5.000 10.000; Z = 0.000 3.500 7.000
+thesis frames 42; sections: BEAM35X20-C30 x12; BEAM30X20-C30 x12; COLUMN25X25-C30 x2; COLUMN25X30-C30 x16
+   section BEAM35X20-C30: C30 T3 350 T2 200 mm
+   section BEAM30X20-C30: C30 T3 300 T2 200 mm
+   section COLUMN25X25-C30: C30 T3 250 T2 250 mm
+   section COLUMN25X30-C30: C30 T3 250 T2 300 mm
+   pattern Dead self weight multiplier 1.00
+   pattern Live self weight multiplier 0.00
+   pattern Wx self weight multiplier 0.00
+   pattern wy self weight multiplier 0.00
+   distributed loads Live dir6: 24 items, values 0.00 kN/m
+   distributed loads Live dir10: 36 items, values 10.00 2.00 kN/m
+   distributed loads Dead dir6: 24 items, values 0.00 kN/m
+   distributed loads Dead dir10: 36 items, values 12.00 13.58 kN/m
+   distributed loads Wx dir4: 6 items, values 2.30 4.60 kN/m
+   distributed loads wy dir5: 6 items, values 2.76 5.52 kN/m
+   combo 1,2D+1,6L: 1.20 Dead + 1.60 Live
+   combo 1,2D+0,8Wx: 1.20 Dead + 0.80 Wx
+   combo 1,2D+0,8Wy: 1.20 Dead + 0.80 Wy
+   combo 1,2D+1,4Wx+0,5L: 1.20 Dead + 1.40 Wx + 0.50 Live
+   combo 1,2D+1,4Wy+0,5L: 1.20 Dead + 1.40 Wy + 0.50 Live
+   combo 0,9D+1,4Wx: 0.90 Dead + 1.40 Wx
+   combo 0,9D+1,4Wy: 0.90 Dead + 1.40 Wy
+thesis area objects: 0
+   joint load Wx F1=2.53 F2=0.00 F3=0.00 x2
+   joint load wy F1=0.00 F2=3.03 F3=0.00 x2
+   joint load wy F1=0.00 F2=6.03 F3=0.00 x1
+   joint load Wx F1=5.05 F2=0.00 F3=0.00 x1
+   pattern type Dead = Dead
+   pattern type Live = Live
+   pattern type Wx = Wind
+   pattern type wy = Wind

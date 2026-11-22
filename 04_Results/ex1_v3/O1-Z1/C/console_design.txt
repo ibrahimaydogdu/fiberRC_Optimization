@@ -1,0 +1,549 @@
+EtabsEx1V3 mode=design x=4,4,0,0,4,2,0,0,3,3,0,0,3,3,0,0,5,4,0,0,4,3,0,0,0,6,1,0,0,0,1,1,0,0,0,7,1,0,0,0,1,1,0,0 fibre=False price=90
+FemRcModel.dll F:\My Drive\MyProjects\Makale Çalışmaları\2027\SedaDoktora3\03_Code_Execution\program_work\EtabsEx1_V3\bin\Release_v3\FemRcModel.dll
+PROGRAM cost=1432683.0195813044 T=0 Fpen=1432683.0195813044 steelKg=10619.55 fibreKg=0.00 concreteM3=64.065 Q=0.04789 driftG=-0.64609
+VIOL A1 col min dim = 0
+VIOL A2 col axial Nd/(0.4 fck Ac) = 0
+VIOL ACI 18.7.2.1(b) col aspect b/h >= 0.4 = 0
+VIOL ACI 18.8.2.3 col dimension >= 20 db of the beam bars = 0
+VIOL A3 col rho >= 1 % = 0
+VIOL A3 col rho <= 4 % = 0
+VIOL P-M biaxial D/C = 0
+VIOL C1c col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = 0
+VIOL ACI 18.7.5.2(e) col hx <= 350 (200) = 0
+VIOL C1a col tie spacing >= 50 = 0
+VIOL B1 beam bw >= 250 = 0
+VIOL B2 beam h >= 300 = 0
+VIOL B2 beam h <= 3.5 bw = 0
+VIOL B1 beam bw <= h + bc = 0
+VIOL B7 beam rho <= 2 % = 0
+VIOL B7 beam eps_t >= 0.004 / section capacity = 0
+VIOL C1e beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = 0
+VIOL C1d beam stirrup spacing >= 50 = 0
+VIOL A5 strong column (ACI 18.7.3.2) = 0
+VIOL C1f joint shear (ACI 18.8.4) = 0
+VIOL C2 drift = 0
+VIOL ACI 6.6.4.3 stability index Q <= 0.05 = 0
+COLGROUP CCorner_S12 B=500 H=500 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.2562
+COLGROUP CCorner_S34 B=500 H=400 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3594
+COLGROUP CEdge_S12 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3055
+COLGROUP CEdge_S34 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3191
+COLGROUP CInter_S12 B=550 H=500 fc=30 rho=0.01 AsTotal=3142 DcrMax=0.3513
+COLGROUP CInter_S34 B=500 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.2039
+BEAMGROUP Bx_S12 B=250 H=600 fc=40 AsTop=508 AsBot=508 fibre=0
+BEAMGROUP Bx_S34 B=250 H=350 fc=40 AsTop=762 AsBot=438 fibre=0
+BEAMGROUP By_S12 B=250 H=650 fc=40 AsTop=555 AsBot=555 fibre=0
+BEAMGROUP By_S34 B=250 H=350 fc=40 AsTop=754 AsBot=434 fibre=0
+FemCore analysis of the trial design ... (no rigid zones = False)
+ETABS ERROR ret=1 in SetDiaphragm
+column CCorner_S12: 500x500 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CCorner_S34: 500x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S12: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S34: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S12: 550x500 N=10 (width side 4, depth side 3) ETABS NR3=4 NR2=3
+column CInter_S34: 500x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+rebar size names accepted: 20/10
+beam group Bx_S12: As top 508 bot 508 mm2 (provided to ETABS)
+beam group By_S12: As top 555 bot 555 mm2 (provided to ETABS)
+beam group Bx_S34: As top 762 bot 438 mm2 (provided to ETABS)
+beam group By_S34: As top 754 bot 434 mm2 (provided to ETABS)
+PREF 1 Number of interaction curves = 24
+PREF 2 Number of interaction points = 11
+PREF 3 Consider minimum eccentricity = 1
+PREF 4 Design for B/C capacity ratio = 2
+PREF 5 Seismic design category = 4
+PREF 6 Design system Omega0 = 2
+PREF 7 Design system Rho = 1
+PREF 8 Design system Sds = 0.5
+PREF 9 Consider ICC_ESR 2017 = 1
+PREF 10 Phi tension controlled = 0.9
+PREF 11 Phi compression controlled tied = 0.65
+PREF 12 Phi compression controlled spiral = 0.75
+PREF 13 Phi shear and/or torsion = 0.75
+PREF 14 Phi shear seismic = 0.6
+PREF 15 Phi joint shear = 0.85
+PREF 16 Pattern live load factor = 0.75
+PREF 17 Utilization factor limit = 1
+PREF 18 Multi-response case design = 5
+combinations in model: U1
+=== design combo U1 (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.159 [U1]  program radial 0.171  program+emin 0.171  PRODUCTION(e_min+delta_ns) 0.172
+C101          C101   ETABS 0.286 [U1]  program radial 0.283  program+emin 0.298  PRODUCTION(e_min+delta_ns) 0.298
+C201          C201   ETABS 0.286 [U1]  program radial 0.283  program+emin 0.298  PRODUCTION(e_min+delta_ns) 0.298
+C301          C301   ETABS 0.159 [U1]  program radial 0.171  program+emin 0.171  PRODUCTION(e_min+delta_ns) 0.172
+C011          C011   ETABS 0.286 [U1]  program radial 0.282  program+emin 0.300  PRODUCTION(e_min+delta_ns) 0.300
+C111          C111   ETABS 0.352 [U1]  program radial 0.351  program+emin 0.351  PRODUCTION(e_min+delta_ns) 0.351
+C211          C211   ETABS 0.352 [U1]  program radial 0.351  program+emin 0.351  PRODUCTION(e_min+delta_ns) 0.351
+C311          C311   ETABS 0.286 [U1]  program radial 0.282  program+emin 0.300  PRODUCTION(e_min+delta_ns) 0.300
+C021          C021   ETABS 0.159 [U1]  program radial 0.171  program+emin 0.171  PRODUCTION(e_min+delta_ns) 0.172
+C121          C121   ETABS 0.286 [U1]  program radial 0.283  program+emin 0.298  PRODUCTION(e_min+delta_ns) 0.298
+C221          C221   ETABS 0.286 [U1]  program radial 0.283  program+emin 0.298  PRODUCTION(e_min+delta_ns) 0.298
+C321          C321   ETABS 0.159 [U1]  program radial 0.171  program+emin 0.171  PRODUCTION(e_min+delta_ns) 0.172
+C002          C002   ETABS 0.183 [U1]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C102          C102   ETABS 0.240 [U1]  program radial 0.230  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C202          C202   ETABS 0.240 [U1]  program radial 0.230  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C302          C302   ETABS 0.183 [U1]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C012          C012   ETABS 0.243 [U1]  program radial 0.228  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+C112          C112   ETABS 0.254 [U1]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C212          C212   ETABS 0.254 [U1]  program radial 0.253  program+emin 0.253  PRODUCTION(e_min+delta_ns) 0.253
+C312          C312   ETABS 0.243 [U1]  program radial 0.228  program+emin 0.270  PRODUCTION(e_min+delta_ns) 0.270
+C022          C022   ETABS 0.183 [U1]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C122          C122   ETABS 0.240 [U1]  program radial 0.230  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C222          C222   ETABS 0.240 [U1]  program radial 0.230  program+emin 0.268  PRODUCTION(e_min+delta_ns) 0.268
+C322          C322   ETABS 0.183 [U1]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C003          C003   ETABS 0.185 [U1]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C103          C103   ETABS 0.169 [U1]  program radial 0.163  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C203          C203   ETABS 0.169 [U1]  program radial 0.163  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C303          C303   ETABS 0.185 [U1]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C013          C013   ETABS 0.170 [U1]  program radial 0.159  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C113          C113   ETABS 0.194 [U1]  program radial 0.194  program+emin 0.194  PRODUCTION(e_min+delta_ns) 0.194
+C213          C213   ETABS 0.194 [U1]  program radial 0.194  program+emin 0.194  PRODUCTION(e_min+delta_ns) 0.194
+C313          C313   ETABS 0.170 [U1]  program radial 0.159  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C023          C023   ETABS 0.185 [U1]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C123          C123   ETABS 0.169 [U1]  program radial 0.163  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C223          C223   ETABS 0.169 [U1]  program radial 0.163  program+emin 0.188  PRODUCTION(e_min+delta_ns) 0.188
+C323          C323   ETABS 0.185 [U1]  program radial 0.198  program+emin 0.198  PRODUCTION(e_min+delta_ns) 0.198
+C004          C004   ETABS 0.253 [U1]  program radial 0.354  program+emin 0.355  PRODUCTION(e_min+delta_ns) 0.355
+C104          C104   ETABS 0.240 [U1]  program radial 0.229  program+emin 0.250  PRODUCTION(e_min+delta_ns) 0.250
+C204          C204   ETABS 0.240 [U1]  program radial 0.229  program+emin 0.250  PRODUCTION(e_min+delta_ns) 0.250
+C304          C304   ETABS 0.253 [U1]  program radial 0.354  program+emin 0.355  PRODUCTION(e_min+delta_ns) 0.355
+C014          C014   ETABS 0.244 [U1]  program radial 0.232  program+emin 0.254  PRODUCTION(e_min+delta_ns) 0.254
+C114          C114   ETABS 0.087 [U1]  program radial 0.087  program+emin 0.087  PRODUCTION(e_min+delta_ns) 0.087
+C214          C214   ETABS 0.087 [U1]  program radial 0.087  program+emin 0.087  PRODUCTION(e_min+delta_ns) 0.087
+C314          C314   ETABS 0.244 [U1]  program radial 0.232  program+emin 0.254  PRODUCTION(e_min+delta_ns) 0.254
+C024          C024   ETABS 0.253 [U1]  program radial 0.354  program+emin 0.355  PRODUCTION(e_min+delta_ns) 0.355
+C124          C124   ETABS 0.240 [U1]  program radial 0.229  program+emin 0.250  PRODUCTION(e_min+delta_ns) 0.250
+C224          C224   ETABS 0.240 [U1]  program radial 0.229  program+emin 0.250  PRODUCTION(e_min+delta_ns) 0.250
+C324          C324   ETABS 0.253 [U1]  program radial 0.354  program+emin 0.355  PRODUCTION(e_min+delta_ns) 0.355
+SUMMARY U1: columns 48, max D/C ETABS 0.352, program 0.354, program+emin 0.355; program >= ETABS in 16 / 48 (with emin 40)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.042, mean with emin 1.100, min 0.998, max 1.402, within +-10 % (emin): 28 / 48
+PRODUCTION U1: max D/C ETABS 0.352, production 0.355; production >= ETABS in 40 / 48; ratio production/ETABS min 0.998 max 1.402; within +-10 % 28 / 48
+ETABS ERROR ret=1 in SetDiaphragm
+column CCorner_S12: 500x500 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CCorner_S34: 500x400 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S12: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CEdge_S34: 450x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+column CInter_S12: 550x500 N=10 (width side 4, depth side 3) ETABS NR3=4 NR2=3
+column CInter_S34: 500x450 N=8 (width side 3, depth side 3) ETABS NR3=3 NR2=3
+rebar size names accepted: 20/10
+beam group Bx_S12: As top 508 bot 508 mm2 (provided to ETABS)
+beam group By_S12: As top 555 bot 555 mm2 (provided to ETABS)
+beam group Bx_S34: As top 762 bot 438 mm2 (provided to ETABS)
+beam group By_S34: As top 754 bot 434 mm2 (provided to ETABS)
+tables applied: fatal=0 errors=0 warnings=0
+table Mass Source Definition ret=0 records=3 fields=Name|IsDefault|IncLateral|IncVertical|LumpMass|SourceSelf|SourceAdded|SourceLoads|MoveMass|RatioX|RatioY|LoadPattern|Multiplier|GUID
+   MsSrc1|Yes|Yes|No|Yes|No|No|Yes|No|||G|1|13702fdd-1892-414c-8a39-7b688bc6a382
+   MsSrc1|||||||||||Q|0.3|
+   MsSrc1|||||||||||S|0.3|
+PREF 1 Number of interaction curves = 24
+PREF 2 Number of interaction points = 11
+PREF 3 Consider minimum eccentricity = 1
+PREF 4 Design for B/C capacity ratio = 2
+PREF 5 Seismic design category = 4
+PREF 6 Design system Omega0 = 2
+PREF 7 Design system Rho = 1
+PREF 8 Design system Sds = 0.5
+PREF 9 Consider ICC_ESR 2017 = 1
+PREF 10 Phi tension controlled = 0.9
+PREF 11 Phi compression controlled tied = 0.65
+PREF 12 Phi compression controlled spiral = 0.75
+PREF 13 Phi shear and/or torsion = 0.75
+PREF 14 Phi shear seismic = 0.6
+PREF 15 Phi joint shear = 0.85
+PREF 16 Pattern live load factor = 0.75
+PREF 17 Utilization factor limit = 1
+PREF 18 Multi-response case design = 5
+OVERWRITE C001 1 Framing type = 1 (program determined)
+OVERWRITE C001 2 Live load reduction factor = 1 (program determined)
+OVERWRITE C001 3 Unbraced length ratio major = 0.891666666666667 (program determined)
+OVERWRITE C001 4 Unbraced length ratio minor = 0.891666666666667 (program determined)
+OVERWRITE C001 5 K major = 1 (program determined)
+OVERWRITE C001 6 K minor = 1 (program determined)
+OVERWRITE C001 7 Cm major = 1 (program determined)
+OVERWRITE C001 8 Cm minor = 1 (program determined)
+OVERWRITE C001 9 Db major = 1 (program determined)
+OVERWRITE C001 10 Db minor = 1 (program determined)
+OVERWRITE C001 11 Ds major = 1 (program determined)
+OVERWRITE C001 12 Ds minor = 1 (program determined)
+OVERWRITE C001 13 Consider minimum eccentricity = 1 (program determined)
+OVERWRITE Bx001 1 Framing type = 1 (program determined)
+OVERWRITE Bx001 2 Live load reduction factor = 1 (program determined)
+OVERWRITE Bx001 3 Unbraced length ratio major = 0.905 (program determined)
+OVERWRITE Bx001 4 Unbraced length ratio minor = 0.905 (program determined)
+OVERWRITE Bx001 5 K major = 1 (program determined)
+OVERWRITE Bx001 6 K minor = 1 (program determined)
+OVERWRITE Bx001 7 Cm major = 1 (program determined)
+OVERWRITE Bx001 8 Cm minor = 1 (program determined)
+OVERWRITE Bx001 9 Db major = 1 (program determined)
+OVERWRITE Bx001 10 Db minor = 1 (program determined)
+OVERWRITE Bx001 11 Ds major = 1 (program determined)
+OVERWRITE Bx001 12 Ds minor = 1 (program determined)
+OVERWRITE Bx001 13 Consider minimum eccentricity = 1 (program determined)
+combinations in model: E411_X+0.3Y, E412_X+0.3Y, E411_0.3X+Y, E412_0.3X+Y
+=== design combo E411_X+0.3Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.215 [E411_X+0.3Y]  program radial 0.252  program+emin 0.252  PRODUCTION(e_min+delta_ns) 0.252
+C101          C101   ETABS 0.257 [E411_X+0.3Y]  program radial 0.288  program+emin 0.288  PRODUCTION(e_min+delta_ns) 0.288
+C201          C201   ETABS 0.257 [E411_X+0.3Y]  program radial 0.288  program+emin 0.288  PRODUCTION(e_min+delta_ns) 0.288
+C301          C301   ETABS 0.215 [E411_X+0.3Y]  program radial 0.252  program+emin 0.252  PRODUCTION(e_min+delta_ns) 0.252
+C011          C011   ETABS 0.270 [E411_X+0.3Y]  program radial 0.286  program+emin 0.301  PRODUCTION(e_min+delta_ns) 0.301
+C111          C111   ETABS 0.288 [E411_X+0.3Y]  program radial 0.292  program+emin 0.311  PRODUCTION(e_min+delta_ns) 0.311
+C211          C211   ETABS 0.288 [E411_X+0.3Y]  program radial 0.292  program+emin 0.311  PRODUCTION(e_min+delta_ns) 0.311
+C311          C311   ETABS 0.270 [E411_X+0.3Y]  program radial 0.286  program+emin 0.301  PRODUCTION(e_min+delta_ns) 0.301
+C021          C021   ETABS 0.215 [E411_X+0.3Y]  program radial 0.252  program+emin 0.252  PRODUCTION(e_min+delta_ns) 0.252
+C121          C121   ETABS 0.257 [E411_X+0.3Y]  program radial 0.288  program+emin 0.288  PRODUCTION(e_min+delta_ns) 0.288
+C221          C221   ETABS 0.257 [E411_X+0.3Y]  program radial 0.288  program+emin 0.288  PRODUCTION(e_min+delta_ns) 0.288
+C321          C321   ETABS 0.215 [E411_X+0.3Y]  program radial 0.252  program+emin 0.252  PRODUCTION(e_min+delta_ns) 0.252
+C002          C002   ETABS 0.200 [E411_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C102          C102   ETABS 0.233 [E411_X+0.3Y]  program radial 0.273  program+emin 0.273  PRODUCTION(e_min+delta_ns) 0.273
+C202          C202   ETABS 0.233 [E411_X+0.3Y]  program radial 0.273  program+emin 0.273  PRODUCTION(e_min+delta_ns) 0.273
+C302          C302   ETABS 0.200 [E411_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C012          C012   ETABS 0.235 [E411_X+0.3Y]  program radial 0.254  program+emin 0.261  PRODUCTION(e_min+delta_ns) 0.261
+C112          C112   ETABS 0.203 [E411_X+0.3Y]  program radial 0.198  program+emin 0.214  PRODUCTION(e_min+delta_ns) 0.214
+C212          C212   ETABS 0.203 [E411_X+0.3Y]  program radial 0.198  program+emin 0.214  PRODUCTION(e_min+delta_ns) 0.214
+C312          C312   ETABS 0.235 [E411_X+0.3Y]  program radial 0.254  program+emin 0.261  PRODUCTION(e_min+delta_ns) 0.261
+C022          C022   ETABS 0.200 [E411_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C122          C122   ETABS 0.233 [E411_X+0.3Y]  program radial 0.273  program+emin 0.273  PRODUCTION(e_min+delta_ns) 0.273
+C222          C222   ETABS 0.233 [E411_X+0.3Y]  program radial 0.273  program+emin 0.273  PRODUCTION(e_min+delta_ns) 0.273
+C322          C322   ETABS 0.200 [E411_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C003          C003   ETABS 0.226 [E411_X+0.3Y]  program radial 0.255  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C103          C103   ETABS 0.215 [E411_X+0.3Y]  program radial 0.239  program+emin 0.239  PRODUCTION(e_min+delta_ns) 0.239
+C203          C203   ETABS 0.215 [E411_X+0.3Y]  program radial 0.239  program+emin 0.239  PRODUCTION(e_min+delta_ns) 0.239
+C303          C303   ETABS 0.226 [E411_X+0.3Y]  program radial 0.255  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C013          C013   ETABS 0.212 [E411_X+0.3Y]  program radial 0.230  program+emin 0.230  PRODUCTION(e_min+delta_ns) 0.230
+C113          C113   ETABS 0.174 [E411_X+0.3Y]  program radial 0.188  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C213          C213   ETABS 0.174 [E411_X+0.3Y]  program radial 0.188  program+emin 0.193  PRODUCTION(e_min+delta_ns) 0.193
+C313          C313   ETABS 0.212 [E411_X+0.3Y]  program radial 0.230  program+emin 0.230  PRODUCTION(e_min+delta_ns) 0.230
+C023          C023   ETABS 0.226 [E411_X+0.3Y]  program radial 0.255  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C123          C123   ETABS 0.215 [E411_X+0.3Y]  program radial 0.239  program+emin 0.239  PRODUCTION(e_min+delta_ns) 0.239
+C223          C223   ETABS 0.215 [E411_X+0.3Y]  program radial 0.239  program+emin 0.239  PRODUCTION(e_min+delta_ns) 0.239
+C323          C323   ETABS 0.226 [E411_X+0.3Y]  program radial 0.255  program+emin 0.255  PRODUCTION(e_min+delta_ns) 0.255
+C004          C004   ETABS 0.249 [E411_X+0.3Y]  program radial 0.358  program+emin 0.359  PRODUCTION(e_min+delta_ns) 0.359
+C104          C104   ETABS 0.234 [E411_X+0.3Y]  program radial 0.307  program+emin 0.307  PRODUCTION(e_min+delta_ns) 0.307
+C204          C204   ETABS 0.234 [E411_X+0.3Y]  program radial 0.307  program+emin 0.307  PRODUCTION(e_min+delta_ns) 0.307
+C304          C304   ETABS 0.249 [E411_X+0.3Y]  program radial 0.358  program+emin 0.359  PRODUCTION(e_min+delta_ns) 0.359
+C014          C014   ETABS 0.252 [E411_X+0.3Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C114          C114   ETABS 0.086 [E411_X+0.3Y]  program radial 0.096  program+emin 0.096  PRODUCTION(e_min+delta_ns) 0.096
+C214          C214   ETABS 0.086 [E411_X+0.3Y]  program radial 0.096  program+emin 0.096  PRODUCTION(e_min+delta_ns) 0.096
+C314          C314   ETABS 0.252 [E411_X+0.3Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C024          C024   ETABS 0.249 [E411_X+0.3Y]  program radial 0.358  program+emin 0.359  PRODUCTION(e_min+delta_ns) 0.359
+C124          C124   ETABS 0.234 [E411_X+0.3Y]  program radial 0.307  program+emin 0.307  PRODUCTION(e_min+delta_ns) 0.307
+C224          C224   ETABS 0.234 [E411_X+0.3Y]  program radial 0.307  program+emin 0.307  PRODUCTION(e_min+delta_ns) 0.307
+C324          C324   ETABS 0.249 [E411_X+0.3Y]  program radial 0.358  program+emin 0.359  PRODUCTION(e_min+delta_ns) 0.359
+SUMMARY E411_X+0.3Y: columns 48, max D/C ETABS 0.288, program 0.358, program+emin 0.359; program >= ETABS in 46 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.151, mean with emin 1.162, min 1.057, max 1.445, within +-10 % (emin): 6 / 48
+COLSHEAR E411_X+0.3Y: columns 42; Av/s program(d = h - 50)/ETABS mean 0.954 min 0.107 max 2.351; program(d = 0.8 h)/ETABS mean 1.205 min 0.466 max 2.645
+PRODUCTION E411_X+0.3Y: max D/C ETABS 0.288, production 0.359; production >= ETABS in 48 / 48; ratio production/ETABS min 1.058 max 1.446; within +-10 % 6 / 48
+=== design combo E412_X+0.3Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.191 [E412_X+0.3Y]  program radial 0.204  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C101          C101   ETABS 0.196 [E412_X+0.3Y]  program radial 0.224  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C201          C201   ETABS 0.196 [E412_X+0.3Y]  program radial 0.224  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C301          C301   ETABS 0.191 [E412_X+0.3Y]  program radial 0.204  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C011          C011   ETABS 0.196 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C111          C111   ETABS 0.194 [E412_X+0.3Y]  program radial 0.214  program+emin 0.214  PRODUCTION(e_min+delta_ns) 0.214
+C211          C211   ETABS 0.194 [E412_X+0.3Y]  program radial 0.214  program+emin 0.214  PRODUCTION(e_min+delta_ns) 0.214
+C311          C311   ETABS 0.196 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C021          C021   ETABS 0.191 [E412_X+0.3Y]  program radial 0.204  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C121          C121   ETABS 0.196 [E412_X+0.3Y]  program radial 0.224  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C221          C221   ETABS 0.196 [E412_X+0.3Y]  program radial 0.224  program+emin 0.224  PRODUCTION(e_min+delta_ns) 0.224
+C321          C321   ETABS 0.191 [E412_X+0.3Y]  program radial 0.204  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C002          C002   ETABS 0.140 [E412_X+0.3Y]  program radial 0.151  program+emin 0.151  PRODUCTION(e_min+delta_ns) 0.151
+C102          C102   ETABS 0.172 [E412_X+0.3Y]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.202
+C202          C202   ETABS 0.172 [E412_X+0.3Y]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.202
+C302          C302   ETABS 0.140 [E412_X+0.3Y]  program radial 0.151  program+emin 0.151  PRODUCTION(e_min+delta_ns) 0.151
+C012          C012   ETABS 0.157 [E412_X+0.3Y]  program radial 0.180  program+emin 0.180  PRODUCTION(e_min+delta_ns) 0.180
+C112          C112   ETABS 0.128 [E412_X+0.3Y]  program radial 0.138  program+emin 0.142  PRODUCTION(e_min+delta_ns) 0.142
+C212          C212   ETABS 0.128 [E412_X+0.3Y]  program radial 0.138  program+emin 0.142  PRODUCTION(e_min+delta_ns) 0.142
+C312          C312   ETABS 0.157 [E412_X+0.3Y]  program radial 0.180  program+emin 0.180  PRODUCTION(e_min+delta_ns) 0.180
+C022          C022   ETABS 0.140 [E412_X+0.3Y]  program radial 0.151  program+emin 0.151  PRODUCTION(e_min+delta_ns) 0.151
+C122          C122   ETABS 0.172 [E412_X+0.3Y]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.202
+C222          C222   ETABS 0.172 [E412_X+0.3Y]  program radial 0.201  program+emin 0.201  PRODUCTION(e_min+delta_ns) 0.202
+C322          C322   ETABS 0.140 [E412_X+0.3Y]  program radial 0.151  program+emin 0.151  PRODUCTION(e_min+delta_ns) 0.151
+C003          C003   ETABS 0.179 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C103          C103   ETABS 0.173 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C203          C203   ETABS 0.173 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C303          C303   ETABS 0.179 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C013          C013   ETABS 0.162 [E412_X+0.3Y]  program radial 0.168  program+emin 0.168  PRODUCTION(e_min+delta_ns) 0.168
+C113          C113   ETABS 0.139 [E412_X+0.3Y]  program radial 0.158  program+emin 0.158  PRODUCTION(e_min+delta_ns) 0.158
+C213          C213   ETABS 0.139 [E412_X+0.3Y]  program radial 0.158  program+emin 0.158  PRODUCTION(e_min+delta_ns) 0.158
+C313          C313   ETABS 0.162 [E412_X+0.3Y]  program radial 0.168  program+emin 0.168  PRODUCTION(e_min+delta_ns) 0.168
+C023          C023   ETABS 0.179 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C123          C123   ETABS 0.173 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C223          C223   ETABS 0.173 [E412_X+0.3Y]  program radial 0.179  program+emin 0.179  PRODUCTION(e_min+delta_ns) 0.179
+C323          C323   ETABS 0.179 [E412_X+0.3Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.220
+C004          C004   ETABS 0.185 [E412_X+0.3Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C104          C104   ETABS 0.180 [E412_X+0.3Y]  program radial 0.245  program+emin 0.245  PRODUCTION(e_min+delta_ns) 0.245
+C204          C204   ETABS 0.180 [E412_X+0.3Y]  program radial 0.245  program+emin 0.245  PRODUCTION(e_min+delta_ns) 0.245
+C304          C304   ETABS 0.185 [E412_X+0.3Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C014          C014   ETABS 0.186 [E412_X+0.3Y]  program radial 0.218  program+emin 0.218  PRODUCTION(e_min+delta_ns) 0.218
+C114          C114   ETABS 0.080 [E412_X+0.3Y]  program radial 0.088  program+emin 0.088  PRODUCTION(e_min+delta_ns) 0.088
+C214          C214   ETABS 0.080 [E412_X+0.3Y]  program radial 0.088  program+emin 0.088  PRODUCTION(e_min+delta_ns) 0.088
+C314          C314   ETABS 0.186 [E412_X+0.3Y]  program radial 0.218  program+emin 0.218  PRODUCTION(e_min+delta_ns) 0.218
+C024          C024   ETABS 0.185 [E412_X+0.3Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C124          C124   ETABS 0.180 [E412_X+0.3Y]  program radial 0.245  program+emin 0.245  PRODUCTION(e_min+delta_ns) 0.245
+C224          C224   ETABS 0.180 [E412_X+0.3Y]  program radial 0.245  program+emin 0.245  PRODUCTION(e_min+delta_ns) 0.245
+C324          C324   ETABS 0.185 [E412_X+0.3Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+SUMMARY E412_X+0.3Y: columns 48, max D/C ETABS 0.196, program 0.265, program+emin 0.265; program >= ETABS in 48 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.164, mean with emin 1.166, min 1.035, max 1.437, within +-10 % (emin): 16 / 48
+COLSHEAR E412_X+0.3Y: columns 48; Av/s program(d = h - 50)/ETABS mean 1.354 min 0.460 max 2.677; program(d = 0.8 h)/ETABS mean 1.583 min 0.890 max 3.011
+PRODUCTION E412_X+0.3Y: max D/C ETABS 0.196, production 0.265; production >= ETABS in 48 / 48; ratio production/ETABS min 1.035 max 1.437; within +-10 % 16 / 48
+=== design combo E411_0.3X+Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.221 [E411_0.3X+Y]  program radial 0.256  program+emin 0.256  PRODUCTION(e_min+delta_ns) 0.256
+C101          C101   ETABS 0.273 [E411_0.3X+Y]  program radial 0.288  program+emin 0.305  PRODUCTION(e_min+delta_ns) 0.306
+C201          C201   ETABS 0.273 [E411_0.3X+Y]  program radial 0.288  program+emin 0.305  PRODUCTION(e_min+delta_ns) 0.306
+C301          C301   ETABS 0.221 [E411_0.3X+Y]  program radial 0.256  program+emin 0.256  PRODUCTION(e_min+delta_ns) 0.256
+C011          C011   ETABS 0.260 [E411_0.3X+Y]  program radial 0.292  program+emin 0.292  PRODUCTION(e_min+delta_ns) 0.292
+C111          C111   ETABS 0.293 [E411_0.3X+Y]  program radial 0.296  program+emin 0.320  PRODUCTION(e_min+delta_ns) 0.321
+C211          C211   ETABS 0.293 [E411_0.3X+Y]  program radial 0.296  program+emin 0.320  PRODUCTION(e_min+delta_ns) 0.321
+C311          C311   ETABS 0.260 [E411_0.3X+Y]  program radial 0.292  program+emin 0.292  PRODUCTION(e_min+delta_ns) 0.292
+C021          C021   ETABS 0.221 [E411_0.3X+Y]  program radial 0.256  program+emin 0.256  PRODUCTION(e_min+delta_ns) 0.256
+C121          C121   ETABS 0.273 [E411_0.3X+Y]  program radial 0.288  program+emin 0.305  PRODUCTION(e_min+delta_ns) 0.306
+C221          C221   ETABS 0.273 [E411_0.3X+Y]  program radial 0.288  program+emin 0.305  PRODUCTION(e_min+delta_ns) 0.306
+C321          C321   ETABS 0.221 [E411_0.3X+Y]  program radial 0.256  program+emin 0.256  PRODUCTION(e_min+delta_ns) 0.256
+C002          C002   ETABS 0.203 [E411_0.3X+Y]  program radial 0.222  program+emin 0.222  PRODUCTION(e_min+delta_ns) 0.222
+C102          C102   ETABS 0.243 [E411_0.3X+Y]  program radial 0.256  program+emin 0.269  PRODUCTION(e_min+delta_ns) 0.269
+C202          C202   ETABS 0.243 [E411_0.3X+Y]  program radial 0.256  program+emin 0.269  PRODUCTION(e_min+delta_ns) 0.269
+C302          C302   ETABS 0.203 [E411_0.3X+Y]  program radial 0.222  program+emin 0.222  PRODUCTION(e_min+delta_ns) 0.222
+C012          C012   ETABS 0.244 [E411_0.3X+Y]  program radial 0.291  program+emin 0.291  PRODUCTION(e_min+delta_ns) 0.291
+C112          C112   ETABS 0.204 [E411_0.3X+Y]  program radial 0.201  program+emin 0.218  PRODUCTION(e_min+delta_ns) 0.218
+C212          C212   ETABS 0.204 [E411_0.3X+Y]  program radial 0.201  program+emin 0.218  PRODUCTION(e_min+delta_ns) 0.218
+C312          C312   ETABS 0.244 [E411_0.3X+Y]  program radial 0.291  program+emin 0.291  PRODUCTION(e_min+delta_ns) 0.291
+C022          C022   ETABS 0.203 [E411_0.3X+Y]  program radial 0.222  program+emin 0.222  PRODUCTION(e_min+delta_ns) 0.222
+C122          C122   ETABS 0.243 [E411_0.3X+Y]  program radial 0.256  program+emin 0.269  PRODUCTION(e_min+delta_ns) 0.269
+C222          C222   ETABS 0.243 [E411_0.3X+Y]  program radial 0.256  program+emin 0.269  PRODUCTION(e_min+delta_ns) 0.269
+C322          C322   ETABS 0.203 [E411_0.3X+Y]  program radial 0.222  program+emin 0.222  PRODUCTION(e_min+delta_ns) 0.222
+C003          C003   ETABS 0.231 [E411_0.3X+Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C103          C103   ETABS 0.216 [E411_0.3X+Y]  program radial 0.232  program+emin 0.232  PRODUCTION(e_min+delta_ns) 0.233
+C203          C203   ETABS 0.216 [E411_0.3X+Y]  program radial 0.232  program+emin 0.232  PRODUCTION(e_min+delta_ns) 0.233
+C303          C303   ETABS 0.231 [E411_0.3X+Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C013          C013   ETABS 0.226 [E411_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C113          C113   ETABS 0.183 [E411_0.3X+Y]  program radial 0.192  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C213          C213   ETABS 0.183 [E411_0.3X+Y]  program radial 0.192  program+emin 0.204  PRODUCTION(e_min+delta_ns) 0.204
+C313          C313   ETABS 0.226 [E411_0.3X+Y]  program radial 0.246  program+emin 0.246  PRODUCTION(e_min+delta_ns) 0.246
+C023          C023   ETABS 0.231 [E411_0.3X+Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C123          C123   ETABS 0.216 [E411_0.3X+Y]  program radial 0.232  program+emin 0.232  PRODUCTION(e_min+delta_ns) 0.233
+C223          C223   ETABS 0.216 [E411_0.3X+Y]  program radial 0.232  program+emin 0.232  PRODUCTION(e_min+delta_ns) 0.233
+C323          C323   ETABS 0.231 [E411_0.3X+Y]  program radial 0.265  program+emin 0.265  PRODUCTION(e_min+delta_ns) 0.265
+C004          C004   ETABS 0.245 [E411_0.3X+Y]  program radial 0.356  program+emin 0.357  PRODUCTION(e_min+delta_ns) 0.357
+C104          C104   ETABS 0.254 [E411_0.3X+Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C204          C204   ETABS 0.254 [E411_0.3X+Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C304          C304   ETABS 0.245 [E411_0.3X+Y]  program radial 0.356  program+emin 0.357  PRODUCTION(e_min+delta_ns) 0.357
+C014          C014   ETABS 0.242 [E411_0.3X+Y]  program radial 0.319  program+emin 0.319  PRODUCTION(e_min+delta_ns) 0.319
+C114          C114   ETABS 0.085 [E411_0.3X+Y]  program radial 0.096  program+emin 0.096  PRODUCTION(e_min+delta_ns) 0.096
+C214          C214   ETABS 0.085 [E411_0.3X+Y]  program radial 0.096  program+emin 0.096  PRODUCTION(e_min+delta_ns) 0.096
+C314          C314   ETABS 0.242 [E411_0.3X+Y]  program radial 0.319  program+emin 0.319  PRODUCTION(e_min+delta_ns) 0.319
+C024          C024   ETABS 0.245 [E411_0.3X+Y]  program radial 0.356  program+emin 0.357  PRODUCTION(e_min+delta_ns) 0.357
+C124          C124   ETABS 0.254 [E411_0.3X+Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C224          C224   ETABS 0.254 [E411_0.3X+Y]  program radial 0.280  program+emin 0.280  PRODUCTION(e_min+delta_ns) 0.280
+C324          C324   ETABS 0.245 [E411_0.3X+Y]  program radial 0.356  program+emin 0.357  PRODUCTION(e_min+delta_ns) 0.357
+SUMMARY E411_0.3X+Y: columns 48, max D/C ETABS 0.293, program 0.356, program+emin 0.357; program >= ETABS in 46 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.133, mean with emin 1.152, min 1.066, max 1.453, within +-10 % (emin): 14 / 48
+COLSHEAR E411_0.3X+Y: columns 42; Av/s program(d = h - 50)/ETABS mean 0.956 min 0.106 max 2.351; program(d = 0.8 h)/ETABS mean 1.207 min 0.464 max 2.645
+PRODUCTION E411_0.3X+Y: max D/C ETABS 0.293, production 0.357; production >= ETABS in 48 / 48; ratio production/ETABS min 1.067 max 1.453; within +-10 % 14 / 48
+=== design combo E412_0.3X+Y (StartDesign ret=0)
+GetSummaryResultsColumn ret=0 items=144
+C001          C001   ETABS 0.196 [E412_0.3X+Y]  program radial 0.207  program+emin 0.207  PRODUCTION(e_min+delta_ns) 0.208
+C101          C101   ETABS 0.198 [E412_0.3X+Y]  program radial 0.221  program+emin 0.221  PRODUCTION(e_min+delta_ns) 0.221
+C201          C201   ETABS 0.198 [E412_0.3X+Y]  program radial 0.221  program+emin 0.221  PRODUCTION(e_min+delta_ns) 0.221
+C301          C301   ETABS 0.196 [E412_0.3X+Y]  program radial 0.207  program+emin 0.207  PRODUCTION(e_min+delta_ns) 0.208
+C011          C011   ETABS 0.201 [E412_0.3X+Y]  program radial 0.229  program+emin 0.229  PRODUCTION(e_min+delta_ns) 0.229
+C111          C111   ETABS 0.205 [E412_0.3X+Y]  program radial 0.221  program+emin 0.227  PRODUCTION(e_min+delta_ns) 0.227
+C211          C211   ETABS 0.205 [E412_0.3X+Y]  program radial 0.221  program+emin 0.227  PRODUCTION(e_min+delta_ns) 0.227
+C311          C311   ETABS 0.201 [E412_0.3X+Y]  program radial 0.229  program+emin 0.229  PRODUCTION(e_min+delta_ns) 0.229
+C021          C021   ETABS 0.196 [E412_0.3X+Y]  program radial 0.207  program+emin 0.207  PRODUCTION(e_min+delta_ns) 0.208
+C121          C121   ETABS 0.198 [E412_0.3X+Y]  program radial 0.221  program+emin 0.221  PRODUCTION(e_min+delta_ns) 0.221
+C221          C221   ETABS 0.198 [E412_0.3X+Y]  program radial 0.221  program+emin 0.221  PRODUCTION(e_min+delta_ns) 0.221
+C321          C321   ETABS 0.196 [E412_0.3X+Y]  program radial 0.207  program+emin 0.207  PRODUCTION(e_min+delta_ns) 0.208
+C002          C002   ETABS 0.143 [E412_0.3X+Y]  program radial 0.157  program+emin 0.157  PRODUCTION(e_min+delta_ns) 0.157
+C102          C102   ETABS 0.163 [E412_0.3X+Y]  program radial 0.183  program+emin 0.183  PRODUCTION(e_min+delta_ns) 0.183
+C202          C202   ETABS 0.163 [E412_0.3X+Y]  program radial 0.183  program+emin 0.183  PRODUCTION(e_min+delta_ns) 0.183
+C302          C302   ETABS 0.143 [E412_0.3X+Y]  program radial 0.157  program+emin 0.157  PRODUCTION(e_min+delta_ns) 0.157
+C012          C012   ETABS 0.191 [E412_0.3X+Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.219
+C112          C112   ETABS 0.133 [E412_0.3X+Y]  program radial 0.141  program+emin 0.148  PRODUCTION(e_min+delta_ns) 0.148
+C212          C212   ETABS 0.133 [E412_0.3X+Y]  program radial 0.141  program+emin 0.148  PRODUCTION(e_min+delta_ns) 0.148
+C312          C312   ETABS 0.191 [E412_0.3X+Y]  program radial 0.220  program+emin 0.220  PRODUCTION(e_min+delta_ns) 0.219
+C022          C022   ETABS 0.143 [E412_0.3X+Y]  program radial 0.157  program+emin 0.157  PRODUCTION(e_min+delta_ns) 0.157
+C122          C122   ETABS 0.163 [E412_0.3X+Y]  program radial 0.183  program+emin 0.183  PRODUCTION(e_min+delta_ns) 0.183
+C222          C222   ETABS 0.163 [E412_0.3X+Y]  program radial 0.183  program+emin 0.183  PRODUCTION(e_min+delta_ns) 0.183
+C322          C322   ETABS 0.143 [E412_0.3X+Y]  program radial 0.157  program+emin 0.157  PRODUCTION(e_min+delta_ns) 0.157
+C003          C003   ETABS 0.184 [E412_0.3X+Y]  program radial 0.231  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C103          C103   ETABS 0.165 [E412_0.3X+Y]  program radial 0.170  program+emin 0.170  PRODUCTION(e_min+delta_ns) 0.170
+C203          C203   ETABS 0.165 [E412_0.3X+Y]  program radial 0.170  program+emin 0.170  PRODUCTION(e_min+delta_ns) 0.170
+C303          C303   ETABS 0.184 [E412_0.3X+Y]  program radial 0.231  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C013          C013   ETABS 0.184 [E412_0.3X+Y]  program radial 0.190  program+emin 0.190  PRODUCTION(e_min+delta_ns) 0.190
+C113          C113   ETABS 0.147 [E412_0.3X+Y]  program radial 0.164  program+emin 0.164  PRODUCTION(e_min+delta_ns) 0.164
+C213          C213   ETABS 0.147 [E412_0.3X+Y]  program radial 0.164  program+emin 0.164  PRODUCTION(e_min+delta_ns) 0.164
+C313          C313   ETABS 0.184 [E412_0.3X+Y]  program radial 0.190  program+emin 0.190  PRODUCTION(e_min+delta_ns) 0.190
+C023          C023   ETABS 0.184 [E412_0.3X+Y]  program radial 0.231  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C123          C123   ETABS 0.165 [E412_0.3X+Y]  program radial 0.170  program+emin 0.170  PRODUCTION(e_min+delta_ns) 0.170
+C223          C223   ETABS 0.165 [E412_0.3X+Y]  program radial 0.170  program+emin 0.170  PRODUCTION(e_min+delta_ns) 0.170
+C323          C323   ETABS 0.184 [E412_0.3X+Y]  program radial 0.231  program+emin 0.231  PRODUCTION(e_min+delta_ns) 0.231
+C004          C004   ETABS 0.178 [E412_0.3X+Y]  program radial 0.262  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+C104          C104   ETABS 0.190 [E412_0.3X+Y]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C204          C204   ETABS 0.190 [E412_0.3X+Y]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C304          C304   ETABS 0.178 [E412_0.3X+Y]  program radial 0.262  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+C014          C014   ETABS 0.187 [E412_0.3X+Y]  program radial 0.257  program+emin 0.257  PRODUCTION(e_min+delta_ns) 0.257
+C114          C114   ETABS 0.078 [E412_0.3X+Y]  program radial 0.087  program+emin 0.087  PRODUCTION(e_min+delta_ns) 0.087
+C214          C214   ETABS 0.078 [E412_0.3X+Y]  program radial 0.087  program+emin 0.087  PRODUCTION(e_min+delta_ns) 0.087
+C314          C314   ETABS 0.187 [E412_0.3X+Y]  program radial 0.257  program+emin 0.257  PRODUCTION(e_min+delta_ns) 0.257
+C024          C024   ETABS 0.178 [E412_0.3X+Y]  program radial 0.262  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+C124          C124   ETABS 0.190 [E412_0.3X+Y]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C224          C224   ETABS 0.190 [E412_0.3X+Y]  program radial 0.219  program+emin 0.219  PRODUCTION(e_min+delta_ns) 0.219
+C324          C324   ETABS 0.178 [E412_0.3X+Y]  program radial 0.262  program+emin 0.263  PRODUCTION(e_min+delta_ns) 0.263
+SUMMARY E412_0.3X+Y: columns 48, max D/C ETABS 0.205, program 0.262, program+emin 0.263; program >= ETABS in 48 / 48 (with emin 48)
+RATIO program/ETABS (columns with ETABS D/C>0.02): mean no-emin 1.153, mean with emin 1.156, min 1.027, max 1.472, within +-10 % (emin): 10 / 48
+COLSHEAR E412_0.3X+Y: columns 48; Av/s program(d = h - 50)/ETABS mean 1.355 min 0.460 max 2.677; program(d = 0.8 h)/ETABS mean 1.584 min 0.890 max 3.011
+PRODUCTION E412_0.3X+Y: max D/C ETABS 0.205, production 0.263; production >= ETABS in 48 / 48; ratio production/ETABS min 1.028 max 1.472; within +-10 % 10 / 48
+GetSummaryResultsJoint (per column) items=48
+DISPLAYTABLE Concrete Column Shear Envelope - ACI 318-14 ret=0 records=96 fields=Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status
+   Story4|C1|C004|CCorner_S34|Top|71.0376|E412_0.3X+Y|0.00067|70.383|E412_0.3X+Y|0.00052|
+   Story4|C1|C004|CCorner_S34|Bottom|71.0376|E412_0.3X+Y|0.00067|70.383|E412_0.3X+Y|0.00052|
+   Story4|C2|C104|CEdge_S34|Top|113.4666|E412_0.3X+Y|0.00094|70.383|E412_0.3X+Y|0.00058|
+   Story4|C2|C104|CEdge_S34|Bottom|113.4666|E412_0.3X+Y|0.00094|70.383|E412_0.3X+Y|0.00058|
+   Story4|C3|C204|CEdge_S34|Top|113.4666|E412_0.3X+Y|0.00094|70.383|E412_0.3X+Y|0.00058|
+   Story4|C3|C204|CEdge_S34|Bottom|113.4666|E412_0.3X+Y|0.00094|70.383|E412_0.3X+Y|0.00058|
+   Story4|C4|C304|CCorner_S34|Top|71.0376|E412_0.3X+Y|0.00067|70.383|E412_0.3X+Y|0.00052|
+   Story4|C4|C304|CCorner_S34|Bottom|71.0376|E412_0.3X+Y|0.00067|70.383|E412_0.3X+Y|0.00052|
+   Story4|C5|C014|CEdge_S34|Top|71.0376|E412_0.3X+Y|0.00059|112.437|E412_0.3X+Y|0.00093|
+   Story4|C5|C014|CEdge_S34|Bottom|71.0376|E412_0.3X+Y|0.00059|112.437|E412_0.3X+Y|0.00093|
+   Story4|C6|C114|CInter_S34|Top|113.4666|E412_0.3X+Y|0.00094|112.437|E412_0.3X+Y|0.00082|
+   Story4|C6|C114|CInter_S34|Bottom|113.4666|E412_0.3X+Y|0.00094|112.437|E412_0.3X+Y|0.00082|
+   Story4|C7|C214|CInter_S34|Top|113.4666|E412_0.3X+Y|0.00094|112.437|E412_0.3X+Y|0.00082|
+   Story4|C7|C214|CInter_S34|Bottom|113.4666|E412_0.3X+Y|0.00094|112.437|E412_0.3X+Y|0.00082|
+DISPLAYTABLE Concrete Joint Design Summary - ACI 318-14 ret=0 records=48 fields=Story|Label|UniqueName|DesignSect|Status|BCMajCombo|BCMajRatio|BCMinCombo|BCMinRatio|JSMajCombo|JSMajRatio|JSMinCombo|JSMinRatio|WarnMsg|ErrMsg
+   Story4|C1|C004|CCorner_S34|No Message|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427|No Message|No Message
+   Story4|C2|C104|CEdge_S34|No Message|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421|No Message|No Message
+   Story4|C3|C204|CEdge_S34|No Message|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421|No Message|No Message
+   Story4|C4|C304|CCorner_S34|No Message|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427|No Message|No Message
+   Story4|C5|C014|CEdge_S34|No Message|E412_X+0.3Y|0.518|E412_X+0.3Y|0.817|E411_X+0.3Y|0.426|E411_X+0.3Y|0.664|No Message|No Message
+   Story4|C6|C114|CInter_S34|No Message|E412_X+0.3Y|0.772|E412_X+0.3Y|0.681|E411_X+0.3Y|0.604|E411_X+0.3Y|0.598|No Message|No Message
+   Story4|C7|C214|CInter_S34|No Message|E412_X+0.3Y|0.772|E412_X+0.3Y|0.681|E411_X+0.3Y|0.604|E411_X+0.3Y|0.598|No Message|No Message
+   Story4|C8|C314|CEdge_S34|No Message|E412_X+0.3Y|0.518|E412_X+0.3Y|0.817|E411_X+0.3Y|0.426|E411_X+0.3Y|0.664|No Message|No Message
+   Story4|C9|C024|CCorner_S34|No Message|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427|No Message|No Message
+   Story4|C10|C124|CEdge_S34|No Message|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421|No Message|No Message
+   Story4|C11|C224|CEdge_S34|No Message|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421|No Message|No Message
+   Story4|C12|C324|CCorner_S34|No Message|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427|No Message|No Message
+   Story3|C1|C003|CCorner_S34|No Message|E412_0.3X+Y|0.295|E412_0.3X+Y|0.227|E411_X+0.3Y|0.393|E411_X+0.3Y|0.389|No Message|No Message
+   Story3|C2|C103|CEdge_S34|No Message|E412_0.3X+Y|0.394|E412_0.3X+Y|0.245|E411_X+0.3Y|0.61|E411_X+0.3Y|0.384|No Message|No Message
+DISPLAYTABLE Concrete Joint Envelope - ACI 318-14 ret=0 records=48 fields=Story|Label|UniqueName|DesignSect|BCMajCombo|BCMajRatio|BCMinCombo|BCMinRatio|JSMajCombo|JSMajRatio|JSMinCombo|JSMinRatio
+   Story4|C1|C004|CCorner_S34|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427
+   Story4|C2|C104|CEdge_S34|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421
+   Story4|C3|C204|CEdge_S34|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421
+   Story4|C4|C304|CCorner_S34|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427
+   Story4|C5|C014|CEdge_S34|E412_X+0.3Y|0.518|E412_X+0.3Y|0.817|E411_X+0.3Y|0.426|E411_X+0.3Y|0.664
+   Story4|C6|C114|CInter_S34|E412_X+0.3Y|0.772|E412_X+0.3Y|0.681|E411_X+0.3Y|0.604|E411_X+0.3Y|0.598
+   Story4|C7|C214|CInter_S34|E412_X+0.3Y|0.772|E412_X+0.3Y|0.681|E411_X+0.3Y|0.604|E411_X+0.3Y|0.598
+   Story4|C8|C314|CEdge_S34|E412_X+0.3Y|0.518|E412_X+0.3Y|0.817|E411_X+0.3Y|0.426|E411_X+0.3Y|0.664
+   Story4|C9|C024|CCorner_S34|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427
+   Story4|C10|C124|CEdge_S34|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421
+   Story4|C11|C224|CEdge_S34|E412_0.3X+Y|0.825|E412_0.3X+Y|0.513|E411_X+0.3Y|0.671|E411_X+0.3Y|0.421
+   Story4|C12|C324|CCorner_S34|E412_0.3X+Y|0.608|E412_0.3X+Y|0.47|E411_X+0.3Y|0.431|E411_X+0.3Y|0.427
+   Story3|C1|C003|CCorner_S34|E412_0.3X+Y|0.295|E412_0.3X+Y|0.227|E411_X+0.3Y|0.393|E411_X+0.3Y|0.389
+   Story3|C2|C103|CEdge_S34|E412_0.3X+Y|0.394|E412_0.3X+Y|0.245|E411_X+0.3Y|0.61|E411_X+0.3Y|0.384
+TABLE Concrete Column Design Summary - ACI 318-14 | Concrete Column Design Summary - ACI 318-14
+TABLE Concrete Column Overwrites - ACI 318-14 | Concrete Column Overwrites - ACI 318-14
+TABLE Concrete Column PMM Envelope - ACI 318-14 | Concrete Column PMM Envelope - ACI 318-14
+TABLE Concrete Column Shear Envelope - ACI 318-14 | Concrete Column Shear Envelope - ACI 318-14
+TABLE Concrete Joint Design Summary - ACI 318-14 | Concrete Joint Design Summary - ACI 318-14
+TABLE Concrete Joint Envelope - ACI 318-14 | Concrete Joint Envelope - ACI 318-14
+TABLE Frame Section Property Definitions - Concrete Column Reinforcing | Frame Section Property Definitions - Concrete Column Reinforcing
+COLVE C001 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C101 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C201 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C301 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C011 design shear ETABS 111.3 kN [] production 194.6 kN ratio 1.748
+COLVE C111 design shear ETABS 111.3 kN [] production 285.6 kN ratio 2.566
+COLVE C211 design shear ETABS 111.3 kN [] production 285.6 kN ratio 2.566
+COLVE C311 design shear ETABS 111.3 kN [] production 194.6 kN ratio 1.748
+COLVE C021 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C121 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C221 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C321 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C002 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C102 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C202 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C302 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C012 design shear ETABS 111.3 kN [E412_0.3X+Y] production 194.6 kN ratio 1.748
+COLVE C112 design shear ETABS 111.3 kN [E412_0.3X+Y] production 285.6 kN ratio 2.566
+COLVE C212 design shear ETABS 111.3 kN [E412_0.3X+Y] production 285.6 kN ratio 2.566
+COLVE C312 design shear ETABS 111.3 kN [E412_0.3X+Y] production 194.6 kN ratio 1.748
+COLVE C022 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C122 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C222 design shear ETABS 93.3 kN [E412_0.3X+Y] production 194.6 kN ratio 2.087
+COLVE C322 design shear ETABS 55.7 kN [E412_0.3X+Y] production 173.5 kN ratio 3.117
+COLVE C003 design shear ETABS 35.5 kN [E412_0.3X+Y] production 71.0 kN ratio 2.000
+COLVE C103 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C203 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C303 design shear ETABS 35.5 kN [E412_0.3X+Y] production 71.0 kN ratio 2.000
+COLVE C013 design shear ETABS 56.2 kN [E412_0.3X+Y] production 113.5 kN ratio 2.018
+COLVE C113 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C213 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C313 design shear ETABS 56.2 kN [E412_0.3X+Y] production 113.5 kN ratio 2.018
+COLVE C023 design shear ETABS 35.5 kN [E412_0.3X+Y] production 71.0 kN ratio 2.000
+COLVE C123 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C223 design shear ETABS 56.7 kN [E412_0.3X+Y] production 113.5 kN ratio 2.000
+COLVE C323 design shear ETABS 35.5 kN [E412_0.3X+Y] production 71.0 kN ratio 2.000
+COLVE C004 design shear ETABS 71.0 kN [E412_0.3X+Y] production 71.0 kN ratio 1.000
+COLVE C104 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C204 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C304 design shear ETABS 71.0 kN [E412_0.3X+Y] production 71.0 kN ratio 1.000
+COLVE C014 design shear ETABS 112.4 kN [E412_0.3X+Y] production 113.5 kN ratio 1.009
+COLVE C114 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C214 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C314 design shear ETABS 112.4 kN [E412_0.3X+Y] production 113.5 kN ratio 1.009
+COLVE C024 design shear ETABS 71.0 kN [E412_0.3X+Y] production 71.0 kN ratio 1.000
+COLVE C124 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C224 design shear ETABS 113.5 kN [E412_0.3X+Y] production 113.5 kN ratio 1.000
+COLVE C324 design shear ETABS 71.0 kN [E412_0.3X+Y] production 71.0 kN ratio 1.000
+COLVESUM columns 48: production Ve / ETABS design shear: mean 1.978 min 1.000 max 3.117
+JOINT C001 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 4.525 / 3.791 program x 4.631 y 3.880
+JOINT C101 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.167 / 3.630 program x 2.197 y 3.680
+JOINT C201 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.167 / 3.630 program x 2.197 y 3.680
+JOINT C301 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 4.525 / 3.791 program x 4.631 y 3.880
+JOINT C011 joint shear ratio ETABS 0.502 program 0.500 | sum Mnc/sum Mnb ETABS 4.352 / 1.823 program x 4.411 y 1.848
+JOINT C111 joint shear ratio ETABS 0.370 program 0.368 | sum Mnc/sum Mnb ETABS 3.329 / 3.071 program x 3.378 y 3.112
+JOINT C211 joint shear ratio ETABS 0.370 program 0.368 | sum Mnc/sum Mnb ETABS 3.329 / 3.071 program x 3.378 y 3.112
+JOINT C311 joint shear ratio ETABS 0.502 program 0.500 | sum Mnc/sum Mnb ETABS 4.352 / 1.823 program x 4.411 y 1.848
+JOINT C021 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 4.525 / 3.791 program x 4.631 y 3.880
+JOINT C121 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.167 / 3.630 program x 2.197 y 3.680
+JOINT C221 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.167 / 3.630 program x 2.197 y 3.680
+JOINT C321 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 4.525 / 3.791 program x 4.631 y 3.880
+JOINT C002 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 3.818 / 3.582 program x 3.901 y 3.666
+JOINT C102 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.019 / 3.383 program x 2.056 y 3.445
+JOINT C202 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.019 / 3.383 program x 2.056 y 3.445
+JOINT C302 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 3.818 / 3.582 program x 3.901 y 3.666
+JOINT C012 joint shear ratio ETABS 0.502 program 0.500 | sum Mnc/sum Mnb ETABS 4.045 / 1.694 program x 4.118 y 1.725
+JOINT C112 joint shear ratio ETABS 0.370 program 0.368 | sum Mnc/sum Mnb ETABS 2.663 / 2.486 program x 2.712 y 2.528
+JOINT C212 joint shear ratio ETABS 0.370 program 0.368 | sum Mnc/sum Mnb ETABS 2.663 / 2.486 program x 2.712 y 2.528
+JOINT C312 joint shear ratio ETABS 0.502 program 0.500 | sum Mnc/sum Mnb ETABS 4.045 / 1.694 program x 4.118 y 1.725
+JOINT C022 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 3.818 / 3.582 program x 3.901 y 3.666
+JOINT C122 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.019 / 3.383 program x 2.056 y 3.445
+JOINT C222 joint shear ratio ETABS 0.469 program 0.467 | sum Mnc/sum Mnb ETABS 2.019 / 3.383 program x 2.056 y 3.445
+JOINT C322 joint shear ratio ETABS 0.203 program 0.203 | sum Mnc/sum Mnb ETABS 3.818 / 3.582 program x 3.901 y 3.666
+JOINT C003 joint shear ratio ETABS 0.393 program 0.391 | sum Mnc/sum Mnb ETABS 4.073 / 5.275 program x 4.155 y 5.401
+JOINT C103 joint shear ratio ETABS 0.610 program 0.608 | sum Mnc/sum Mnb ETABS 3.047 / 4.898 program x 3.112 y 5.004
+JOINT C203 joint shear ratio ETABS 0.610 program 0.608 | sum Mnc/sum Mnb ETABS 3.047 / 4.898 program x 3.112 y 5.004
+JOINT C303 joint shear ratio ETABS 0.393 program 0.391 | sum Mnc/sum Mnb ETABS 4.073 / 5.275 program x 4.155 y 5.401
+JOINT C013 joint shear ratio ETABS 0.604 program 0.602 | sum Mnc/sum Mnb ETABS 4.853 / 3.076 program x 4.958 y 3.142
+JOINT C113 joint shear ratio ETABS 0.549 program 0.547 | sum Mnc/sum Mnb ETABS 3.312 / 3.757 program x 3.379 y 3.840
+JOINT C213 joint shear ratio ETABS 0.549 program 0.547 | sum Mnc/sum Mnb ETABS 3.312 / 3.757 program x 3.379 y 3.840
+JOINT C313 joint shear ratio ETABS 0.604 program 0.602 | sum Mnc/sum Mnb ETABS 4.853 / 3.076 program x 4.958 y 3.142
+JOINT C023 joint shear ratio ETABS 0.393 program 0.391 | sum Mnc/sum Mnb ETABS 4.073 / 5.275 program x 4.155 y 5.401
+JOINT C123 joint shear ratio ETABS 0.610 program 0.608 | sum Mnc/sum Mnb ETABS 3.047 / 4.898 program x 3.112 y 5.004
+JOINT C223 joint shear ratio ETABS 0.610 program 0.608 | sum Mnc/sum Mnb ETABS 3.047 / 4.898 program x 3.112 y 5.004
+JOINT C323 joint shear ratio ETABS 0.393 program 0.391 | sum Mnc/sum Mnb ETABS 4.073 / 5.275 program x 4.155 y 5.401
+JOINT C004 joint shear ratio ETABS 0.431 program 0.429 | sum Mnc/sum Mnb ETABS 1.973 / 2.555 program x 2.015 y 2.617
+JOINT C104 joint shear ratio ETABS 0.671 program 0.668 | sum Mnc/sum Mnb ETABS 1.455 / 2.339 program x 1.488 y 2.393
+JOINT C204 joint shear ratio ETABS 0.671 program 0.668 | sum Mnc/sum Mnb ETABS 1.455 / 2.339 program x 1.488 y 2.393
+JOINT C304 joint shear ratio ETABS 0.431 program 0.429 | sum Mnc/sum Mnb ETABS 1.973 / 2.555 program x 2.015 y 2.617
+JOINT C014 joint shear ratio ETABS 0.664 program 0.662 | sum Mnc/sum Mnb ETABS 2.318 / 1.469 program x 2.371 y 1.503
+JOINT C114 joint shear ratio ETABS 0.604 program 0.601 | sum Mnc/sum Mnb ETABS 1.554 / 1.763 program x 1.589 y 1.805
+JOINT C214 joint shear ratio ETABS 0.604 program 0.601 | sum Mnc/sum Mnb ETABS 1.554 / 1.763 program x 1.589 y 1.805
+JOINT C314 joint shear ratio ETABS 0.664 program 0.662 | sum Mnc/sum Mnb ETABS 2.318 / 1.469 program x 2.371 y 1.503
+JOINT C024 joint shear ratio ETABS 0.431 program 0.429 | sum Mnc/sum Mnb ETABS 1.973 / 2.555 program x 2.015 y 2.617
+JOINT C124 joint shear ratio ETABS 0.671 program 0.668 | sum Mnc/sum Mnb ETABS 1.455 / 2.339 program x 1.488 y 2.393
+JOINT C224 joint shear ratio ETABS 0.671 program 0.668 | sum Mnc/sum Mnb ETABS 1.455 / 2.339 program x 1.488 y 2.393
+JOINT C324 joint shear ratio ETABS 0.431 program 0.429 | sum Mnc/sum Mnb ETABS 1.973 / 2.555 program x 2.015 y 2.617
+JOINTSUM columns 48: max joint shear ratio ETABS 0.671 program 0.668; min sum Mnc/sum Mnb ETABS 1.455 program 1.488

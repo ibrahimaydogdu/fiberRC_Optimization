@@ -1,0 +1,90 @@
+EtabsEx2V3 start 2026-11-20T19:19:28
+Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb
+FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8
+RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef
+FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9
+P: x = 0,0,0,0,1,0,1,2,1,0,0,0,0,5,0,6,0,6; program cost 236456.22 TL, T = 0; storey Q = 0.0636 / 0.0817 / 0.0422
+   col C_Edge_S1 250x300 bars 4 D/C 0.7597 lu 3025-3025 6.2.6 1.3194 (in 1.2064, out 1.3194) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7886 lu 3025-3025 6.2.6 1.3800 (in 1.1833, out 1.3800) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7248 lu 2725-2725 6.2.6 1.1519 (in 1.1008, out 1.1519) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.6793 lu 2725-2725 6.2.6 1.2475 (in 1.2475, out 1.2475) sway True gov ok
+   col C_Edge_S3 300x300 bars 4 D/C 0.6507 lu 2700-2700 6.2.6 1.0385 (in 1.0000, out 1.0385) sway False gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.5199 lu 2700-2700 6.2.6 1.2053 (in 1.0000, out 1.2053) sway False gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1325.3 AsBot 751.1 | shear Vu(d) 186.94 Av/s 0.6706 s 234.2 strength
+   beam B_S2 250x600 AsTop 1156.6 AsBot 736.3 | shear Vu(d) 184.94 Av/s 0.5446 s 270.0 smax(Av/s by strength)
+   beam B_S3 250x600 AsTop 1135.1 AsBot 752.8 | shear Vu(d) 185.59 Av/s 0.5368 s 270.0 smax(Av/s by strength)
+F0: x = 0,0,0,0,0,0,1,2,1,0,0,0,0,5,0,5,0,4,0,5,0,5,0,5; program cost 234190.76 TL, T = 0; storey Q = 0.0636 / 0.0883 / 0.0522
+   col C_Edge_S1 250x300 bars 4 D/C 0.7480 lu 3025-3025 6.2.6 1.3172 (in 1.2052, out 1.3172) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7818 lu 3025-3025 6.2.6 1.3755 (in 1.1814, out 1.3755) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7700 lu 2775-2775 6.2.6 1.1566 (in 1.1038, out 1.1566) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.7368 lu 2775-2775 6.2.6 1.2550 (in 1.2550, out 1.2550) sway True gov ok
+   col C_Edge_S3 250x300 bars 4 D/C 0.7763 lu 2775-2775 6.2.6 1.0711 (in 1.0483, out 1.0711) sway True gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.6217 lu 2775-2775 6.2.6 1.2177 (in 1.1418, out 1.2177) sway True gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1276.6 AsBot 742.8 | shear Vu(d) 186.96 Av/s 0.2083 s 245.0 smax(Av/s by Avmin)
+   beam B_S2 250x500 AsTop 1370.9 AsBot 847.0 | shear Vu(d) 189.48 Av/s 0.2083 s 220.0 smax(Av/s by Avmin)
+   beam B_S3 250x550 AsTop 1232.1 AsBot 798.8 | shear Vu(d) 188.34 Av/s 0.2083 s 245.0 smax(Av/s by Avmin)
+F0Z: x = 0,0,0,0,0,0,1,2,1,0,0,0,0,5,0,0,0,4,0,0,0,5,0,0; program cost 237504.92 TL, T = 0; storey Q = 0.0636 / 0.0883 / 0.0522
+   col C_Edge_S1 250x300 bars 4 D/C 0.7480 lu 3025-3025 6.2.6 1.3172 (in 1.2052, out 1.3172) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7818 lu 3025-3025 6.2.6 1.3755 (in 1.1814, out 1.3755) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7700 lu 2775-2775 6.2.6 1.1566 (in 1.1038, out 1.1566) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.7368 lu 2775-2775 6.2.6 1.2550 (in 1.2550, out 1.2550) sway True gov ok
+   col C_Edge_S3 250x300 bars 4 D/C 0.7763 lu 2775-2775 6.2.6 1.0711 (in 1.0483, out 1.0711) sway True gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.6217 lu 2775-2775 6.2.6 1.2177 (in 1.1418, out 1.2177) sway True gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1329.0 AsBot 755.2 | shear Vu(d) 186.96 Av/s 0.6740 s 233.1 strength
+   beam B_S2 250x500 AsTop 1471.2 AsBot 872.8 | shear Vu(d) 189.48 Av/s 0.8263 s 190.1 strength
+   beam B_S3 250x550 AsTop 1283.9 AsBot 815.7 | shear Vu(d) 188.34 Av/s 0.6660 s 235.9 strength
+ETABS version 22.6.0 (0)
+================ deflection leg P ================
+   group B_S1: Ie/Ig D = 0.569435, envelope = 0.388027 (250x550, d 490.0, AsTop 1325.3, AsBot 751.1)
+   group B_S2: Ie/Ig D = 0.642423, envelope = 0.370948 (250x600, d 540.0, AsTop 1156.6, AsBot 736.3)
+   group B_S3: Ie/Ig D = 0.637334, envelope = 0.367061 (250x600, d 540.0, AsTop 1135.1, AsBot 752.8)
+program side: worst l/480 ratio 0.6962 (replica) vs DLL PatternedEnvelope worst 0.6962; max element difference replica-DLL 1.11E-016
+negative control (analysis D, definition A): max |dD(I22-only) - dD(unmodified)| = 4.441E-016 mm; relative change of dD with I33 = rD vs unmodified: min 36.01 %, max 67.93 %
+RESULT P: worst l/480 ratio program 0.6962 | ETABS-B (program definition on ETABS rotations) 0.6962 | ETABS-A (mid joint, includes in-span shear) 0.7216
+RESULT P: B vs program: max |d dAfter| 4.039E-009 mm, max relative 0.0000 % (E12 PAT19); A vs program max relative 7.906 %; (A - B) vs analytic in-span shear term: max error 4.453E-008 mm, largest shear term in dAfter 0.3181 mm
+   E5 B_S1 L 5.00 ratio: program 0.5196, B 0.5196, A 0.5408
+   E6 B_S1 L 6.00 ratio: program 0.6962, B 0.6962, A 0.7216
+   E7 B_S1 L 5.00 ratio: program 0.5196, B 0.5196, A 0.5408
+   E12 B_S2 L 5.00 ratio: program 0.4062, B 0.4062, A 0.4257
+   E13 B_S2 L 6.00 ratio: program 0.6022, B 0.6022, A 0.6257
+   E14 B_S2 L 5.00 ratio: program 0.4062, B 0.4062, A 0.4257
+   E19 B_S3 L 5.00 ratio: program 0.4958, B 0.4958, A 0.5154
+   E20 B_S3 L 6.00 ratio: program 0.6415, B 0.6415, A 0.6650
+   E21 B_S3 L 5.00 ratio: program 0.4958, B 0.4958, A 0.5154
+================ deflection leg F0 ================
+   group B_S1: Ie/Ig D = 0.563575, envelope = 0.381200 (250x550, d 490.0, AsTop 1276.6, AsBot 742.8)
+   group B_S2: Ie/Ig D = 0.495195, envelope = 0.403153 (250x500, d 440.0, AsTop 1370.9, AsBot 847.0)
+   group B_S3: Ie/Ig D = 0.543915, envelope = 0.376808 (250x550, d 490.0, AsTop 1232.1, AsBot 798.8)
+program side: worst l/480 ratio 0.9847 (replica) vs DLL PatternedEnvelope worst 0.9847; max element difference replica-DLL 2.22E-016
+negative control (analysis D, definition A): max |dD(I22-only) - dD(unmodified)| = 2.220E-016 mm; relative change of dD with I33 = rD vs unmodified: min 55.36 %, max 90.01 %
+RESULT F0: worst l/480 ratio program 0.9847 | ETABS-B (program definition on ETABS rotations) 0.9847 | ETABS-A (mid joint, includes in-span shear) 1.0125
+RESULT F0: B vs program: max |d dAfter| 5.011E-009 mm, max relative 0.0000 % (E12 PAT19); A vs program max relative 5.388 %; (A - B) vs analytic in-span shear term: max error 4.863E-008 mm, largest shear term in dAfter 0.3474 mm
+   E5 B_S1 L 5.00 ratio: program 0.5238, B 0.5238, A 0.5450
+   E6 B_S1 L 6.00 ratio: program 0.7054, B 0.7054, A 0.7309
+   E7 B_S1 L 5.00 ratio: program 0.5238, B 0.5238, A 0.5450
+   E12 B_S2 L 5.00 ratio: program 0.6371, B 0.6371, A 0.6602
+   E13 B_S2 L 6.00 ratio: program 0.9847, B 0.9847, A 1.0125
+   E14 B_S2 L 5.00 ratio: program 0.6371, B 0.6371, A 0.6602
+   E19 B_S3 L 5.00 ratio: program 0.6364, B 0.6364, A 0.6576
+   E20 B_S3 L 6.00 ratio: program 0.8190, B 0.8190, A 0.8444
+   E21 B_S3 L 5.00 ratio: program 0.6364, B 0.6364, A 0.6576
+================ deflection leg F0Z ================
+   group B_S1: Ie/Ig D = 0.570171, envelope = 0.388983 (250x550, d 490.0, AsTop 1329.0, AsBot 755.2)
+   group B_S2: Ie/Ig D = 0.509157, envelope = 0.418430 (250x500, d 440.0, AsTop 1471.2, AsBot 872.8)
+   group B_S3: Ie/Ig D = 0.550889, envelope = 0.385155 (250x550, d 490.0, AsTop 1283.9, AsBot 815.7)
+program side: worst l/480 ratio 0.9548 (replica) vs DLL PatternedEnvelope worst 0.9548; max element difference replica-DLL 0.00E+000
+negative control (analysis D, definition A): max |dD(I22-only) - dD(unmodified)| = 4.441E-016 mm; relative change of dD with I33 = rD vs unmodified: min 53.97 %, max 85.19 %
+RESULT F0Z: worst l/480 ratio program 0.9548 | ETABS-B (program definition on ETABS rotations) 0.9548 | ETABS-A (mid joint, includes in-span shear) 0.9826
+RESULT F0Z: B vs program: max |d dAfter| 4.939E-009 mm, max relative 0.0000 % (E12 PAT19); A vs program max relative 5.469 %; (A - B) vs analytic in-span shear term: max error 4.863E-008 mm, largest shear term in dAfter 0.3474 mm
+   E5 B_S1 L 5.00 ratio: program 0.5166, B 0.5166, A 0.5378
+   E6 B_S1 L 6.00 ratio: program 0.6941, B 0.6941, A 0.7195
+   E7 B_S1 L 5.00 ratio: program 0.5166, B 0.5166, A 0.5378
+   E12 B_S2 L 5.00 ratio: program 0.6200, B 0.6200, A 0.6432
+   E13 B_S2 L 6.00 ratio: program 0.9548, B 0.9548, A 0.9826
+   E14 B_S2 L 5.00 ratio: program 0.6200, B 0.6200, A 0.6432
+   E19 B_S3 L 5.00 ratio: program 0.6269, B 0.6269, A 0.6481
+   E20 B_S3 L 6.00 ratio: program 0.8045, B 0.8045, A 0.8300
+   E21 B_S3 L 5.00 ratio: program 0.6269, B 0.6269, A 0.6481

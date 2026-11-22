@@ -1,0 +1,14 @@
+P_evalonly: --fibre 0 --evalonly 04_Results/ex2/v3_etabs/x/P.txt
+Y90n_evalonly: --fibre 1 --fibreprice 90 --evalonly 04_Results/ex2/v3_etabs/x/Y90n.txt
+Y90_evalonly: --fibre 1 --fibreprice 90 --evalonly 04_Results/ex2/v3_etabs/x/Y90.txt
+F0_evalonly: --fibre 1 --fibreprice 0 --evalonly 04_Results/ex2/v3_etabs/x/F0.txt
+F0Z_evalonly: --fibre 1 --fibreprice 0 --evalonly 04_Results/ex2/v3_etabs/x/F0Z.txt
+F0Y_evalonly: --fibre 1 --fibreprice 0 --evalonly 04_Results/ex2/v3_etabs/x/F0Y.txt
+F0_evalonly_delta_fr0.8: --fibre 1 --fibreprice 0 --shearformat delta --fr 0.8 --evalonly 04_Results/ex2/v3_etabs/x/F0.txt
+F0_evalonly_delta_fr0.8_evalonly_mc2010_fr1.0: --fibre 1 --fibreprice 0 --shearformat mc2010 --fr 1.0 --evalonly 04_Results/ex2/v3_etabs/x/F0_evalonly_delta_fr0.8.txt
+F0Y_evalonly_delta_fr0.8: --fibre 1 --fibreprice 0 --shearformat delta --fr 0.8 --evalonly 04_Results/ex2/v3_etabs/x/F0Y.txt
+F0Y_evalonly_delta_fr0.8_evalonly_mc2010_fr1.0: --fibre 1 --fibreprice 0 --shearformat mc2010 --fr 1.0 --evalonly 04_Results/ex2/v3_etabs/x/F0Y_evalonly_delta_fr0.8.txt
+Y90_evalonly_delta_fr0.8: --fibre 1 --fibreprice 90 --shearformat delta --fr 0.8 --evalonly 04_Results/ex2/v3_etabs/x/Y90.txt
+Y90_evalonly_mc2010_fr1.0: --fibre 1 --fibreprice 90 --shearformat mc2010 --fr 1.0 --evalonly 04_Results/ex2/v3_etabs/x/Y90.txt
+F0_evalonly_mc2010_fr1.0: --fibre 1 --fibreprice 0 --shearformat mc2010 --fr 1.0 --evalonly
+F0Y_evalonly_mc2010_fr1.0: --fibre 1 --fibreprice 0 --shearformat mc2010 --fr 1.0 --evalonly

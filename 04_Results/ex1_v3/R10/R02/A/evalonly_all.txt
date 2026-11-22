@@ -1,0 +1,35 @@
+EtabsEx1V3 mode=all x=2,7,0,0,3,3,0,0,3,3,0,0,2,2,0,0,4,2,0,0,2,2,0,0,0,6,0,0,0,0,2,0,0,0,0,8,0,0,0,0,2,0,0,0 fibre=False price=90
+FemRcModel.dll F:\My Drive\MyProjects\Makale Çalışmaları\2027\SedaDoktora3\03_Code_Execution\program_work\EtabsEx1_V3c\bin\Release_v3c\FemRcModel.dll
+PROGRAM cost=1410923.9252604672 T=0 Fpen=1410923.9252604672 steelKg=10337.05 fibreKg=0.00 concreteM3=64.214 Q=0.05000 driftG=-0.66268
+VIOL A1 col min dim = 0
+VIOL A2 col axial Nd/(0.4 fck Ac) = 0
+VIOL ACI 18.7.2.1(b) col aspect b/h >= 0.4 = 0
+VIOL ACI 18.8.2.3 col dimension >= 20 db of the beam bars = 0
+VIOL A3 col rho >= 1 % = 0
+VIOL A3 col rho <= 4 % = 0
+VIOL P-M biaxial D/C = 0
+VIOL C1c col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = 0
+VIOL ACI 18.7.5.2(e) col hx <= 350 (200) = 0
+VIOL C1a col tie spacing >= 50 = 0
+VIOL B1 beam bw >= 250 = 0
+VIOL B2 beam h >= 300 = 0
+VIOL B2 beam h <= 3.5 bw = 0
+VIOL B1 beam bw <= h + bc = 0
+VIOL B7 beam rho <= 2 % = 0
+VIOL B7 beam eps_t >= 0.004 / section capacity = 0
+VIOL C1e beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = 0
+VIOL C1d beam stirrup spacing >= 50 = 0
+VIOL A5 strong column (ACI 18.7.3.2) = 0
+VIOL C1f joint shear (ACI 18.8.4) = 0
+VIOL C2 drift = 0
+VIOL ACI 6.6.4.3 stability index Q <= 0.05 = 0
+COLGROUP CCorner_S12 B=400 H=650 fc=30 rho=0.01 AsTotal=3142 DcrMax=0.2593
+COLGROUP CCorner_S34 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3755
+COLGROUP CEdge_S12 B=450 H=450 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.3146
+COLGROUP CEdge_S34 B=400 H=400 fc=30 rho=0.0125 AsTotal=2513 DcrMax=0.3782
+COLGROUP CInter_S12 B=500 H=400 fc=30 rho=0.01 AsTotal=2513 DcrMax=0.4605
+COLGROUP CInter_S34 B=400 H=400 fc=30 rho=0.0125 AsTotal=2513 DcrMax=0.2609
+BEAMGROUP Bx_S12 B=250 H=600 fc=30 AsTop=453 AsBot=450 fibre=0
+BEAMGROUP Bx_S34 B=250 H=400 fc=30 AsTop=666 AsBot=392 fibre=0
+BEAMGROUP By_S12 B=250 H=700 fc=30 AsTop=533 AsBot=533 fibre=0
+BEAMGROUP By_S34 B=250 H=400 fc=30 AsTop=660 AsBot=392 fibre=0

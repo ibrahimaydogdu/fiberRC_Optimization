@@ -1,0 +1,778 @@
+EtabsEx2V3 start 2026-11-20T09:50:16
+Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb
+FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8
+RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef
+FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9
+P: x = 0,0,0,0,1,0,1,2,1,0,0,0,0,5,0,6,0,6; program cost 236456.22 TL, T = 0; storey Q = 0.0636 / 0.0817 / 0.0422
+   col C_Edge_S1 250x300 bars 4 D/C 0.7597 lu 3025-3025 6.2.6 1.3194 (in 1.2064, out 1.3194) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7886 lu 3025-3025 6.2.6 1.3800 (in 1.1833, out 1.3800) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7248 lu 2725-2725 6.2.6 1.1519 (in 1.1008, out 1.1519) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.6793 lu 2725-2725 6.2.6 1.2475 (in 1.2475, out 1.2475) sway True gov ok
+   col C_Edge_S3 300x300 bars 4 D/C 0.6507 lu 2700-2700 6.2.6 1.0385 (in 1.0000, out 1.0385) sway False gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.5199 lu 2700-2700 6.2.6 1.2053 (in 1.0000, out 1.2053) sway False gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1325.3 AsBot 751.1 | shear Vu(d) 186.94 Av/s 0.6706 s 234.2 strength
+   beam B_S2 250x600 AsTop 1156.6 AsBot 736.3 | shear Vu(d) 184.94 Av/s 0.5446 s 270.0 smax(Av/s by strength)
+   beam B_S3 250x600 AsTop 1135.1 AsBot 752.8 | shear Vu(d) 185.59 Av/s 0.5368 s 270.0 smax(Av/s by strength)
+F0: x = 0,0,0,0,0,0,1,2,1,0,0,0,0,5,0,5,0,4,0,5,0,5,0,5; program cost 234190.76 TL, T = 0; storey Q = 0.0636 / 0.0883 / 0.0522
+   col C_Edge_S1 250x300 bars 4 D/C 0.7480 lu 3025-3025 6.2.6 1.3172 (in 1.2052, out 1.3172) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7818 lu 3025-3025 6.2.6 1.3755 (in 1.1814, out 1.3755) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7700 lu 2775-2775 6.2.6 1.1566 (in 1.1038, out 1.1566) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.7368 lu 2775-2775 6.2.6 1.2550 (in 1.2550, out 1.2550) sway True gov ok
+   col C_Edge_S3 250x300 bars 4 D/C 0.7763 lu 2775-2775 6.2.6 1.0711 (in 1.0483, out 1.0711) sway True gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.6217 lu 2775-2775 6.2.6 1.2177 (in 1.1418, out 1.2177) sway True gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1276.6 AsBot 742.8 | shear Vu(d) 186.96 Av/s 0.2083 s 245.0 smax(Av/s by Avmin)
+   beam B_S2 250x500 AsTop 1370.9 AsBot 847.0 | shear Vu(d) 189.48 Av/s 0.2083 s 220.0 smax(Av/s by Avmin)
+   beam B_S3 250x550 AsTop 1232.1 AsBot 798.8 | shear Vu(d) 188.34 Av/s 0.2083 s 245.0 smax(Av/s by Avmin)
+F0Z: x = 0,0,0,0,0,0,1,2,1,0,0,0,0,5,0,0,0,4,0,0,0,5,0,0; program cost 237504.92 TL, T = 0; storey Q = 0.0636 / 0.0883 / 0.0522
+   col C_Edge_S1 250x300 bars 4 D/C 0.7480 lu 3025-3025 6.2.6 1.3172 (in 1.2052, out 1.3172) sway True gov ok
+   col C_Inter_S1 300x400 bars 4 D/C 0.7818 lu 3025-3025 6.2.6 1.3755 (in 1.1814, out 1.3755) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7700 lu 2775-2775 6.2.6 1.1566 (in 1.1038, out 1.1566) sway True gov ok
+   col C_Inter_S2 300x300 bars 4 D/C 0.7368 lu 2775-2775 6.2.6 1.2550 (in 1.2550, out 1.2550) sway True gov ok
+   col C_Edge_S3 250x300 bars 4 D/C 0.7763 lu 2775-2775 6.2.6 1.0711 (in 1.0483, out 1.0711) sway True gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.6217 lu 2775-2775 6.2.6 1.2177 (in 1.1418, out 1.2177) sway True gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x550 AsTop 1329.0 AsBot 755.2 | shear Vu(d) 186.96 Av/s 0.6740 s 233.1 strength
+   beam B_S2 250x500 AsTop 1471.2 AsBot 872.8 | shear Vu(d) 189.48 Av/s 0.8263 s 190.1 strength
+   beam B_S3 250x550 AsTop 1283.9 AsBot 815.7 | shear Vu(d) 188.34 Av/s 0.6660 s 235.9 strength
+Y90: x = 0,1,0,0,0,0,3,0,0,2,0,0,0,6,0,0,0,4,0,1,0,5,0,0; program cost 242093.21 TL, T = 0; storey Q = 0.0687 / 0.0667 / 0.0508
+   col C_Edge_S1 250x350 bars 4 D/C 0.6330 lu 3000-3000 6.2.6 1.2566 (in 1.1163, out 1.2566) sway True gov ok
+   col C_Inter_S1 400x300 bars 4 D/C 0.7366 lu 3000-3000 6.2.6 1.3679 (in 1.3679, out 1.1782) sway True gov ok
+   col C_Edge_S2 250x300 bars 4 D/C 0.7575 lu 2750-2750 6.2.6 1.1531 (in 1.1043, out 1.1531) sway True gov ok
+   col C_Inter_S2 250x400 bars 4 D/C 0.7285 lu 2750-2750 6.2.6 1.3490 (in 1.1124, out 1.3490) sway True gov ok
+   col C_Edge_S3 250x300 bars 4 D/C 0.7788 lu 2775-2775 6.2.6 1.0712 (in 1.0484, out 1.0712) sway True gov ok
+   col C_Inter_S3 250x300 bars 4 D/C 0.6012 lu 2775-2775 6.2.6 1.2177 (in 1.1418, out 1.2177) sway True gov ok
+   violations: g1 col P-M D/C (ACI 22.4, 6.6.4.5)=0; g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=0; g7 storey Q <= 1/3 (delta_s <= 1.5; ACI 6.6.4.6.2(a))=0; g2 col rho >= 1 % (ACI 10.6.1.1)=0; g2 col rho <= 4 % (grid bound)=0; col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=0; col tie spacing >= 50=0; g3 beam section capacity (As finite)=0; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=0; g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. ACI 6.4.2 patterns)=0; g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=0; g4 beam stirrup spacing >= 50=0; g5 beam deflection after attachment <= l/480 (ACI 24.2, Table 24.2.2; live-load patterns, Ie envelope)=0
+   beam B_S1 250x600 AsTop 1194.1 AsBot 711.1 | shear Vu(d) 184.52 Av/s 0.5536 s 270.0 smax(Av/s by strength)
+   beam B_S2 250x500 AsTop 1427.8 AsBot 833.1 | shear Vu(d) 189.01 Av/s 0.3674 s 220.0 smax(Av/s by strength)
+   beam B_S3 250x550 AsTop 1283.9 AsBot 815.9 | shear Vu(d) 188.36 Av/s 0.6661 s 235.8 strength
+ETABS version 22.6.0 (0)
+================ case P ================
+column section C_Edge_S1: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S2: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S3: b x h = 300 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S1: b x h = 300 x 400 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S2: b x h = 300 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+V1(a) P: ETABS points 16, frames 21 (FEM nodes 16, elements 21); max coordinate difference 1.33E-15 m
+V1(b) P reaction SW: ETABS Fz 261.625 kN, FEM 261.625 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) P reaction G: ETABS Fz 1440.000 kN, FEM 1440.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) P reaction Q: ETABS Fz 960.000 kN, FEM 960.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) P reaction U1: ETABS Fz 2382.275 kN, FEM 2382.275 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) P reaction U2: ETABS Fz 3577.950 kN, FEM 3577.950 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V2-a forces P SW: P max 87.96 maxdiff 0.0000 (0.0000 % of max; E3 x=1.65) | V2 max 11.25 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00) | M3 max 10.75 maxdiff 0.0000 (0.0000 % of max; E21 x=0.00)
+V2-a forces P G: P max 529.46 maxdiff 0.0000 (0.0000 % of max; E3 x=0.00) | V2 max 90.00 maxdiff 0.0000 (0.0000 % of max; E5 x=4.00) | M3 max 88.00 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces P Q: P max 352.97 maxdiff 0.0000 (0.0000 % of max; E3 x=0.00) | V2 max 60.00 maxdiff 0.0000 (0.0000 % of max; E5 x=3.50) | M3 max 58.67 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00)
+V2-a forces P U1: P max 864.39 maxdiff 0.0000 (0.0000 % of max; E3 x=1.65) | V2 max 141.75 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00) | M3 max 137.34 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces P U2: P max 1305.66 maxdiff 0.0000 (0.0000 % of max; E3 x=1.65) | V2 max 217.50 maxdiff 0.0000 (0.0000 % of max; E5 x=3.50) | M3 max 211.60 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00)
+design combinations in model: U1, U2
+PREF P_default 1 Number of interaction curves = 24
+PREF P_default 2 Number of interaction points = 11
+PREF P_default 3 Consider minimum eccentricity = 1
+PREF P_default 4 Design for B/C capacity ratio = 2
+PREF P_default 5 Seismic design category = 4
+PREF P_default 6 Design system Omega0 = 2
+PREF P_default 7 Design system Rho = 1
+PREF P_default 8 Design system Sds = 0.5
+PREF P_default 9 Consider ICC_ESR 2017 = 1
+PREF P_default 10 Phi tension controlled = 0.9
+PREF P_default 11 Phi compression controlled tied = 0.65
+PREF P_default 12 Phi compression controlled spiral = 0.75
+PREF P_default 13 Phi shear and/or torsion = 0.75
+PREF P_default 14 Phi shear seismic = 0.6
+PREF P_default 15 Phi joint shear = 0.85
+PREF P_default 16 Pattern live load factor = 0.75
+PREF P_default 17 Utilization factor limit = 1
+PREF P_default 18 Multi-response case design = 5
+OVERWRITES P_default E1: 
+OVERWRITES P_default E9: 
+OVERWRITES P_default E15: 
+OVERWRITES P_default E5: 
+OVERWRITES P_default E6: 
+PREF P_runA 1 Number of interaction curves = 24
+PREF P_runA 2 Number of interaction points = 11
+PREF P_runA 3 Consider minimum eccentricity = 1
+PREF P_runA 4 Design for B/C capacity ratio = 2
+PREF P_runA 5 Seismic design category = 4
+PREF P_runA 6 Design system Omega0 = 2
+PREF P_runA 7 Design system Rho = 1
+PREF P_runA 8 Design system Sds = 0.5
+PREF P_runA 9 Consider ICC_ESR 2017 = 1
+PREF P_runA 10 Phi tension controlled = 0.9
+PREF P_runA 11 Phi compression controlled tied = 0.65
+PREF P_runA 12 Phi compression controlled spiral = 0.75
+PREF P_runA 13 Phi shear and/or torsion = 0.75
+PREF P_runA 14 Phi shear seismic = 0.6
+PREF P_runA 15 Phi joint shear = 0.85
+PREF P_runA 16 Pattern live load factor = 0
+PREF P_runA 17 Utilization factor limit = 1
+PREF P_runA 18 Multi-response case design = 5
+OVERWRITES P_runA E1: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runA E9: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.825757575757576; Unbraced length ratio minor=0.825757575757576; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runA E15: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.818181818181818; Unbraced length ratio minor=0.818181818181818; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runA E5: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runA E6: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+StartDesign A ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS P run A_nonsway_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0530 (max 1.3120); noex mode min 1.0521 max 1.3962; CD3 max D/C (non-O/S) ETABS 0.7489 program 0.7886 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS P run A_nonsway_vs_noex (program mode noex): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0521 (max 1.3962); noex mode min 1.0521 max 1.3962; CD3 max D/C (non-O/S) ETABS 0.7489 program 0.7880 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsBeam_2 ret=0 rows=105
+BEAMS P B_S1: B1 top 1.0414 bot 1.1310 (axial-adj top 1.0011 bot 0.9985, N_t max 9.20 kN) | B2 Av/s program 0.6706 / ETABS node 0.8736 = 0.7676, / ETABS at d 0.6411 = 1.0460; ETABS-const program 0.6800 -> 1.0606 | stirrups strength s=234.2
+BEAMS P B_S2: B1 top 1.0470 bot 1.1714 (axial-adj top 1.0003 bot 0.9991, N_t max 5.45 kN) | B2 Av/s program 0.5446 / ETABS node 0.7485 = 0.7276, / ETABS at d 0.5148 = 1.0578; ETABS-const program 0.5542 -> 1.0764 | stirrups smax(Av/s by strength) s=270.0
+BEAMS P B_S3: B1 top 1.0498 bot 1.2317 (axial-adj top 1.0000 bot 1.0000, N_t max 0.00 kN) | B2 Av/s program 0.5368 / ETABS node 0.7485 = 0.7172, / ETABS at d 0.5148 = 1.0427; ETABS-const program 0.5580 -> 1.0839 | stirrups smax(Av/s by strength) s=270.0
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign B ret=0
+PREF P_runB 1 Number of interaction curves = 24
+PREF P_runB 2 Number of interaction points = 11
+PREF P_runB 3 Consider minimum eccentricity = 1
+PREF P_runB 4 Design for B/C capacity ratio = 2
+PREF P_runB 5 Seismic design category = 4
+PREF P_runB 6 Design system Omega0 = 2
+PREF P_runB 7 Design system Rho = 1
+PREF P_runB 8 Design system Sds = 0.5
+PREF P_runB 9 Consider ICC_ESR 2017 = 1
+PREF P_runB 10 Phi tension controlled = 0.9
+PREF P_runB 11 Phi compression controlled tied = 0.65
+PREF P_runB 12 Phi compression controlled spiral = 0.75
+PREF P_runB 13 Phi shear and/or torsion = 0.75
+PREF P_runB 14 Phi shear seismic = 0.6
+PREF P_runB 15 Phi joint shear = 0.85
+PREF P_runB 16 Pattern live load factor = 0
+PREF P_runB 17 Utilization factor limit = 1
+PREF P_runB 18 Multi-response case design = 5
+OVERWRITES P_runB E1: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runB E9: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.825757575757576; Unbraced length ratio minor=0.825757575757576; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runB E15: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.818181818181818; Unbraced length ratio minor=0.818181818181818; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runB E5: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES P_runB E6: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS P run B_swayQ_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0530 (max 1.3120); noex mode min 1.0521 max 1.3962; CD3 max D/C (non-O/S) ETABS 0.7489 program 0.7886 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign C ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS P run C_nomag (program mode nomag): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0011 (max 1.3277); noex mode min 1.0894 max 1.4718; CD3 max D/C (non-O/S) ETABS 0.7233 program 0.7241 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign A (final, saved) ret=0
+================ case F0 ================
+column section C_Edge_S1: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S2: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S1: b x h = 300 x 400 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S2: b x h = 300 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+V1(a) F0: ETABS points 16, frames 21 (FEM nodes 16, elements 21); max coordinate difference 1.33E-15 m
+V1(b) F0 reaction SW: ETABS Fz 244.150 kN, FEM 244.150 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0 reaction G: ETABS Fz 1440.000 kN, FEM 1440.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0 reaction Q: ETABS Fz 960.000 kN, FEM 960.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0 reaction U1: ETABS Fz 2357.810 kN, FEM 2357.810 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0 reaction U2: ETABS Fz 3556.980 kN, FEM 3556.980 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V2-a forces F0 SW: P max 82.30 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 10.31 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00) | M3 max 10.10 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00)
+V2-a forces F0 G: P max 528.31 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 90.00 maxdiff 0.0000 (0.0000 % of max; E7 x=1.50) | M3 max 88.00 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0 Q: P max 352.20 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 60.00 maxdiff 0.0000 (0.0000 % of max; E5 x=3.50) | M3 max 58.67 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0 U1: P max 854.85 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 140.44 maxdiff 0.0000 (0.0000 % of max; E7 x=1.50) | M3 max 137.35 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0 U2: P max 1296.25 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 216.38 maxdiff 0.0000 (0.0000 % of max; E5 x=4.50) | M3 max 211.60 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+design combinations in model: U1, U2
+PREF F0_default 1 Number of interaction curves = 24
+PREF F0_default 2 Number of interaction points = 11
+PREF F0_default 3 Consider minimum eccentricity = 1
+PREF F0_default 4 Design for B/C capacity ratio = 2
+PREF F0_default 5 Seismic design category = 4
+PREF F0_default 6 Design system Omega0 = 2
+PREF F0_default 7 Design system Rho = 1
+PREF F0_default 8 Design system Sds = 0.5
+PREF F0_default 9 Consider ICC_ESR 2017 = 1
+PREF F0_default 10 Phi tension controlled = 0.9
+PREF F0_default 11 Phi compression controlled tied = 0.65
+PREF F0_default 12 Phi compression controlled spiral = 0.75
+PREF F0_default 13 Phi shear and/or torsion = 0.75
+PREF F0_default 14 Phi shear seismic = 0.6
+PREF F0_default 15 Phi joint shear = 0.85
+PREF F0_default 16 Pattern live load factor = 0.75
+PREF F0_default 17 Utilization factor limit = 1
+PREF F0_default 18 Multi-response case design = 5
+OVERWRITES F0_default E1: 
+OVERWRITES F0_default E9: 
+OVERWRITES F0_default E15: 
+OVERWRITES F0_default E5: 
+OVERWRITES F0_default E6: 
+PREF F0_runA 1 Number of interaction curves = 24
+PREF F0_runA 2 Number of interaction points = 11
+PREF F0_runA 3 Consider minimum eccentricity = 1
+PREF F0_runA 4 Design for B/C capacity ratio = 2
+PREF F0_runA 5 Seismic design category = 4
+PREF F0_runA 6 Design system Omega0 = 2
+PREF F0_runA 7 Design system Rho = 1
+PREF F0_runA 8 Design system Sds = 0.5
+PREF F0_runA 9 Consider ICC_ESR 2017 = 1
+PREF F0_runA 10 Phi tension controlled = 0.9
+PREF F0_runA 11 Phi compression controlled tied = 0.65
+PREF F0_runA 12 Phi compression controlled spiral = 0.75
+PREF F0_runA 13 Phi shear and/or torsion = 0.75
+PREF F0_runA 14 Phi shear seismic = 0.6
+PREF F0_runA 15 Phi joint shear = 0.85
+PREF F0_runA 16 Pattern live load factor = 0
+PREF F0_runA 17 Utilization factor limit = 1
+PREF F0_runA 18 Multi-response case design = 5
+OVERWRITES F0_runA E1: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runA E9: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runA E15: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runA E5: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runA E6: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+StartDesign A ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0 run A_nonsway_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0520 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7818 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0 run A_nonsway_vs_noex (program mode noex): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0512 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7812 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsBeam_2 ret=0 rows=105
+BEAMS F0 B_S1: B1 top 1.0377 bot 1.1225 (axial-adj top 1.0015 bot 0.9979, N_t max 12.95 kN) | B2 Av/s program 0.2083 / ETABS node 0.8736 = 0.2385, / ETABS at d 0.6411 = 0.3250; ETABS-const program 0.6801 -> 1.0608 | stirrups smax(Av/s by Avmin) s=245.0
+BEAMS F0 B_S2: B1 top 1.0472 bot 1.1552 (axial-adj top 1.0007 bot 0.9996, N_t max 3.80 kN) | B2 Av/s program 0.2083 / ETABS node 1.0270 = 0.2028, / ETABS at d 0.7958 = 0.2618; ETABS-const program 0.8382 -> 1.0534 | stirrups smax(Av/s by Avmin) s=220.0
+BEAMS F0 B_S3: B1 top 1.0522 bot 1.2329 (axial-adj top 1.0000 bot 1.0000, N_t max 0.00 kN) | B2 Av/s program 0.2083 / ETABS node 0.8736 = 0.2385, / ETABS at d 0.6411 = 0.3250; ETABS-const program 0.6891 -> 1.0750 | stirrups smax(Av/s by Avmin) s=245.0
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign B ret=0
+PREF F0_runB 1 Number of interaction curves = 24
+PREF F0_runB 2 Number of interaction points = 11
+PREF F0_runB 3 Consider minimum eccentricity = 1
+PREF F0_runB 4 Design for B/C capacity ratio = 2
+PREF F0_runB 5 Seismic design category = 4
+PREF F0_runB 6 Design system Omega0 = 2
+PREF F0_runB 7 Design system Rho = 1
+PREF F0_runB 8 Design system Sds = 0.5
+PREF F0_runB 9 Consider ICC_ESR 2017 = 1
+PREF F0_runB 10 Phi tension controlled = 0.9
+PREF F0_runB 11 Phi compression controlled tied = 0.65
+PREF F0_runB 12 Phi compression controlled spiral = 0.75
+PREF F0_runB 13 Phi shear and/or torsion = 0.75
+PREF F0_runB 14 Phi shear seismic = 0.6
+PREF F0_runB 15 Phi joint shear = 0.85
+PREF F0_runB 16 Pattern live load factor = 0
+PREF F0_runB 17 Utilization factor limit = 1
+PREF F0_runB 18 Multi-response case design = 5
+OVERWRITES F0_runB E1: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runB E9: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runB E15: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runB E5: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0_runB E6: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0 run B_swayQ_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0520 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7818 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign C ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0 run C_nomag (program mode nomag): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0006 (max 1.4554); noex mode min 1.0877 max 1.6284; CD3 max D/C (non-O/S) ETABS 0.7182 program 0.7289 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign A (final, saved) ret=0
+================ case F0Z ================
+column section C_Edge_S1: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S2: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S1: b x h = 300 x 400 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S2: b x h = 300 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+V1(a) F0Z: ETABS points 16, frames 21 (FEM nodes 16, elements 21); max coordinate difference 1.33E-15 m
+V1(b) F0Z reaction SW: ETABS Fz 244.150 kN, FEM 244.150 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0Z reaction G: ETABS Fz 1440.000 kN, FEM 1440.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0Z reaction Q: ETABS Fz 960.000 kN, FEM 960.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0Z reaction U1: ETABS Fz 2357.810 kN, FEM 2357.810 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) F0Z reaction U2: ETABS Fz 3556.980 kN, FEM 3556.980 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V2-a forces F0Z SW: P max 82.30 maxdiff 0.0000 (0.0000 % of max; E1 x=1.65) | V2 max 10.31 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00) | M3 max 10.10 maxdiff 0.0000 (0.0000 % of max; E5 x=5.00)
+V2-a forces F0Z G: P max 528.31 maxdiff 0.0000 (0.0000 % of max; E1 x=0.00) | V2 max 90.00 maxdiff 0.0000 (0.0000 % of max; E7 x=1.50) | M3 max 88.00 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0Z Q: P max 352.20 maxdiff 0.0000 (0.0000 % of max; E2 x=0.00) | V2 max 60.00 maxdiff 0.0000 (0.0000 % of max; E5 x=3.50) | M3 max 58.67 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0Z U1: P max 854.85 maxdiff 0.0000 (0.0000 % of max; E1 x=1.65) | V2 max 140.44 maxdiff 0.0000 (0.0000 % of max; E5 x=4.00) | M3 max 137.35 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces F0Z U2: P max 1296.25 maxdiff 0.0000 (0.0000 % of max; E1 x=0.00) | V2 max 216.38 maxdiff 0.0000 (0.0000 % of max; E5 x=4.50) | M3 max 211.60 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+design combinations in model: U1, U2
+PREF F0Z_default 1 Number of interaction curves = 24
+PREF F0Z_default 2 Number of interaction points = 11
+PREF F0Z_default 3 Consider minimum eccentricity = 1
+PREF F0Z_default 4 Design for B/C capacity ratio = 2
+PREF F0Z_default 5 Seismic design category = 4
+PREF F0Z_default 6 Design system Omega0 = 2
+PREF F0Z_default 7 Design system Rho = 1
+PREF F0Z_default 8 Design system Sds = 0.5
+PREF F0Z_default 9 Consider ICC_ESR 2017 = 1
+PREF F0Z_default 10 Phi tension controlled = 0.9
+PREF F0Z_default 11 Phi compression controlled tied = 0.65
+PREF F0Z_default 12 Phi compression controlled spiral = 0.75
+PREF F0Z_default 13 Phi shear and/or torsion = 0.75
+PREF F0Z_default 14 Phi shear seismic = 0.6
+PREF F0Z_default 15 Phi joint shear = 0.85
+PREF F0Z_default 16 Pattern live load factor = 0.75
+PREF F0Z_default 17 Utilization factor limit = 1
+PREF F0Z_default 18 Multi-response case design = 5
+OVERWRITES F0Z_default E1: 
+OVERWRITES F0Z_default E9: 
+OVERWRITES F0Z_default E15: 
+OVERWRITES F0Z_default E5: 
+OVERWRITES F0Z_default E6: 
+PREF F0Z_runA 1 Number of interaction curves = 24
+PREF F0Z_runA 2 Number of interaction points = 11
+PREF F0Z_runA 3 Consider minimum eccentricity = 1
+PREF F0Z_runA 4 Design for B/C capacity ratio = 2
+PREF F0Z_runA 5 Seismic design category = 4
+PREF F0Z_runA 6 Design system Omega0 = 2
+PREF F0Z_runA 7 Design system Rho = 1
+PREF F0Z_runA 8 Design system Sds = 0.5
+PREF F0Z_runA 9 Consider ICC_ESR 2017 = 1
+PREF F0Z_runA 10 Phi tension controlled = 0.9
+PREF F0Z_runA 11 Phi compression controlled tied = 0.65
+PREF F0Z_runA 12 Phi compression controlled spiral = 0.75
+PREF F0Z_runA 13 Phi shear and/or torsion = 0.75
+PREF F0Z_runA 14 Phi shear seismic = 0.6
+PREF F0Z_runA 15 Phi joint shear = 0.85
+PREF F0Z_runA 16 Pattern live load factor = 0
+PREF F0Z_runA 17 Utilization factor limit = 1
+PREF F0Z_runA 18 Multi-response case design = 5
+OVERWRITES F0Z_runA E1: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runA E9: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runA E15: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runA E5: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runA E6: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+StartDesign A ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0Z run A_nonsway_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0520 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7818 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0Z run A_nonsway_vs_noex (program mode noex): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0512 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7812 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsBeam_2 ret=0 rows=105
+BEAMS F0Z B_S1: B1 top 1.0377 bot 1.1225 (axial-adj top 1.0015 bot 0.9979, N_t max 12.95 kN) | B2 Av/s program 0.6740 / ETABS node 0.8736 = 0.7715, / ETABS at d 0.6411 = 1.0513; ETABS-const program 0.6801 -> 1.0608 | stirrups strength s=233.1
+BEAMS F0Z B_S2: B1 top 1.0472 bot 1.1552 (axial-adj top 1.0007 bot 0.9996, N_t max 3.80 kN) | B2 Av/s program 0.8263 / ETABS node 1.0270 = 0.8045, / ETABS at d 0.7958 = 1.0383; ETABS-const program 0.8382 -> 1.0534 | stirrups strength s=190.1
+BEAMS F0Z B_S3: B1 top 1.0522 bot 1.2329 (axial-adj top 1.0000 bot 1.0000, N_t max 0.00 kN) | B2 Av/s program 0.6660 / ETABS node 0.8736 = 0.7624, / ETABS at d 0.6411 = 1.0388; ETABS-const program 0.6891 -> 1.0750 | stirrups strength s=235.9
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign B ret=0
+PREF F0Z_runB 1 Number of interaction curves = 24
+PREF F0Z_runB 2 Number of interaction points = 11
+PREF F0Z_runB 3 Consider minimum eccentricity = 1
+PREF F0Z_runB 4 Design for B/C capacity ratio = 2
+PREF F0Z_runB 5 Seismic design category = 4
+PREF F0Z_runB 6 Design system Omega0 = 2
+PREF F0Z_runB 7 Design system Rho = 1
+PREF F0Z_runB 8 Design system Sds = 0.5
+PREF F0Z_runB 9 Consider ICC_ESR 2017 = 1
+PREF F0Z_runB 10 Phi tension controlled = 0.9
+PREF F0Z_runB 11 Phi compression controlled tied = 0.65
+PREF F0Z_runB 12 Phi compression controlled spiral = 0.75
+PREF F0Z_runB 13 Phi shear and/or torsion = 0.75
+PREF F0Z_runB 14 Phi shear seismic = 0.6
+PREF F0Z_runB 15 Phi joint shear = 0.85
+PREF F0Z_runB 16 Pattern live load factor = 0
+PREF F0Z_runB 17 Utilization factor limit = 1
+PREF F0Z_runB 18 Multi-response case design = 5
+OVERWRITES F0Z_runB E1: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.916666666666667; Unbraced length ratio minor=0.916666666666667; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runB E9: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runB E15: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runB E5: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES F0Z_runB E6: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0Z run B_swayQ_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0520 (max 1.5426); noex mode min 1.0512 max 1.5426; CD3 max D/C (non-O/S) ETABS 0.7432 program 0.7818 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign C ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS F0Z run C_nomag (program mode nomag): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0006 (max 1.4554); noex mode min 1.0877 max 1.6284; CD3 max D/C (non-O/S) ETABS 0.7182 program 0.7289 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign A (final, saved) ret=0
+================ case Y90 ================
+column section C_Edge_S1: b x h = 250 x 350 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S2: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Edge_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S1: b x h = 400 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S2: b x h = 250 x 400 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+column section C_Inter_S3: b x h = 250 x 300 mm, bars 4 (NR3 = 2 on the faces along b, NR2 = 2 along h), size 20/10
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+ETABS ERROR ret=1 in SetLoadDistributed
+V1(a) Y90: ETABS points 16, frames 21 (FEM nodes 16, elements 21); max coordinate difference 1.33E-15 m
+V1(b) Y90 reaction SW: ETABS Fz 252.863 kN, FEM 252.863 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) Y90 reaction G: ETABS Fz 1440.000 kN, FEM 1440.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) Y90 reaction Q: ETABS Fz 960.000 kN, FEM 960.000 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) Y90 reaction U1: ETABS Fz 2370.008 kN, FEM 2370.008 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V1(b) Y90 reaction U2: ETABS Fz 3567.435 kN, FEM 3567.435 kN, diff 0.0000 %  (Fx 0.000, Fy 0.000)
+V2-a forces Y90 SW: P max 84.89 maxdiff 0.0000 (0.0000 % of max; E3 x=0.00) | V2 max 11.25 maxdiff 0.0000 (0.0000 % of max; E7 x=1.50) | M3 max 10.96 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces Y90 G: P max 527.80 maxdiff 0.0000 (0.0000 % of max; E1 x=0.00) | V2 max 90.00 maxdiff 0.0000 (0.0000 % of max; E18 x=0.00) | M3 max 87.52 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces Y90 Q: P max 351.87 maxdiff 0.0000 (0.0000 % of max; E3 x=0.00) | V2 max 60.00 maxdiff 0.0000 (0.0000 % of max; E18 x=0.00) | M3 max 58.34 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces Y90 U1: P max 857.76 maxdiff 0.0000 (0.0000 % of max; E1 x=1.65) | V2 max 141.75 maxdiff 0.0000 (0.0000 % of max; E18 x=0.00) | M3 max 137.86 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+V2-a forces Y90 U2: P max 1298.21 maxdiff 0.0000 (0.0000 % of max; E3 x=0.00) | V2 max 217.50 maxdiff 0.0000 (0.0000 % of max; E18 x=0.00) | M3 max 211.52 maxdiff 0.0000 (0.0000 % of max; E7 x=0.00)
+design combinations in model: U1, U2
+PREF Y90_default 1 Number of interaction curves = 24
+PREF Y90_default 2 Number of interaction points = 11
+PREF Y90_default 3 Consider minimum eccentricity = 1
+PREF Y90_default 4 Design for B/C capacity ratio = 2
+PREF Y90_default 5 Seismic design category = 4
+PREF Y90_default 6 Design system Omega0 = 2
+PREF Y90_default 7 Design system Rho = 1
+PREF Y90_default 8 Design system Sds = 0.5
+PREF Y90_default 9 Consider ICC_ESR 2017 = 1
+PREF Y90_default 10 Phi tension controlled = 0.9
+PREF Y90_default 11 Phi compression controlled tied = 0.65
+PREF Y90_default 12 Phi compression controlled spiral = 0.75
+PREF Y90_default 13 Phi shear and/or torsion = 0.75
+PREF Y90_default 14 Phi shear seismic = 0.6
+PREF Y90_default 15 Phi joint shear = 0.85
+PREF Y90_default 16 Pattern live load factor = 0.75
+PREF Y90_default 17 Utilization factor limit = 1
+PREF Y90_default 18 Multi-response case design = 5
+OVERWRITES Y90_default E1: 
+OVERWRITES Y90_default E9: 
+OVERWRITES Y90_default E15: 
+OVERWRITES Y90_default E5: 
+OVERWRITES Y90_default E6: 
+PREF Y90_runA 1 Number of interaction curves = 24
+PREF Y90_runA 2 Number of interaction points = 11
+PREF Y90_runA 3 Consider minimum eccentricity = 1
+PREF Y90_runA 4 Design for B/C capacity ratio = 2
+PREF Y90_runA 5 Seismic design category = 4
+PREF Y90_runA 6 Design system Omega0 = 2
+PREF Y90_runA 7 Design system Rho = 1
+PREF Y90_runA 8 Design system Sds = 0.5
+PREF Y90_runA 9 Consider ICC_ESR 2017 = 1
+PREF Y90_runA 10 Phi tension controlled = 0.9
+PREF Y90_runA 11 Phi compression controlled tied = 0.65
+PREF Y90_runA 12 Phi compression controlled spiral = 0.75
+PREF Y90_runA 13 Phi shear and/or torsion = 0.75
+PREF Y90_runA 14 Phi shear seismic = 0.6
+PREF Y90_runA 15 Phi joint shear = 0.85
+PREF Y90_runA 16 Pattern live load factor = 0
+PREF Y90_runA 17 Utilization factor limit = 1
+PREF Y90_runA 18 Multi-response case design = 5
+OVERWRITES Y90_runA E1: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.909090909090909; Unbraced length ratio minor=0.909090909090909; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runA E9: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.833333333333333; Unbraced length ratio minor=0.833333333333333; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runA E15: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=0(prog); Db minor=0(prog); Ds major=0(prog); Ds minor=0(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runA E5: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runA E6: Framing type=4; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+StartDesign A ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS Y90 run A_nonsway_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 0.9915 (max 1.5120); noex mode min 0.9915 max 1.5120; CD3 max D/C (non-O/S) ETABS 0.7430 program 0.7788 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS Y90 run A_nonsway_vs_noex (program mode noex): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 0.9915 (max 1.5120); noex mode min 0.9915 max 1.5120; CD3 max D/C (non-O/S) ETABS 0.7430 program 0.7788 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+GetSummaryResultsBeam_2 ret=0 rows=105
+BEAMS Y90 B_S1: B1 top 1.0333 bot 1.1334 (axial-adj top 1.0009 bot 0.9975, N_t max 13.19 kN) | B2 Av/s program 0.5536 / ETABS node 0.7485 = 0.7397, / ETABS at d 0.5148 = 1.0754; ETABS-const program 0.5516 -> 1.0715 | stirrups smax(Av/s by strength) s=270.0
+BEAMS Y90 B_S2: B1 top 1.0467 bot 1.1377 (axial-adj top 1.0004 bot 0.9998, N_t max 5.64 kN) | B2 Av/s program 0.3674 / ETABS node 1.0270 = 0.3578, / ETABS at d 0.7958 = 0.4617; ETABS-const program 0.8349 -> 1.0491 | stirrups smax(Av/s by strength) s=220.0
+BEAMS Y90 B_S3: B1 top 1.0533 bot 1.2311 (axial-adj top 1.0000 bot 1.0000, N_t max 0.00 kN) | B2 Av/s program 0.6661 / ETABS node 0.8736 = 0.7625, / ETABS at d 0.6411 = 1.0390; ETABS-const program 0.6893 -> 1.0752 | stirrups strength s=235.8
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign B ret=0
+PREF Y90_runB 1 Number of interaction curves = 24
+PREF Y90_runB 2 Number of interaction points = 11
+PREF Y90_runB 3 Consider minimum eccentricity = 1
+PREF Y90_runB 4 Design for B/C capacity ratio = 2
+PREF Y90_runB 5 Seismic design category = 4
+PREF Y90_runB 6 Design system Omega0 = 2
+PREF Y90_runB 7 Design system Rho = 1
+PREF Y90_runB 8 Design system Sds = 0.5
+PREF Y90_runB 9 Consider ICC_ESR 2017 = 1
+PREF Y90_runB 10 Phi tension controlled = 0.9
+PREF Y90_runB 11 Phi compression controlled tied = 0.65
+PREF Y90_runB 12 Phi compression controlled spiral = 0.75
+PREF Y90_runB 13 Phi shear and/or torsion = 0.75
+PREF Y90_runB 14 Phi shear seismic = 0.6
+PREF Y90_runB 15 Phi joint shear = 0.85
+PREF Y90_runB 16 Pattern live load factor = 0
+PREF Y90_runB 17 Utilization factor limit = 1
+PREF Y90_runB 18 Multi-response case design = 5
+OVERWRITES Y90_runB E1: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.909090909090909; Unbraced length ratio minor=0.909090909090909; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runB E9: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.833333333333333; Unbraced length ratio minor=0.833333333333333; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runB E15: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=0.840909090909091; Unbraced length ratio minor=0.840909090909091; K major=1; K minor=1; Cm major=1; Cm minor=1; Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runB E5: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+OVERWRITES Y90_runB E6: Framing type=3; Live load reduction factor=1(prog); Unbraced length ratio major=1(prog); Unbraced length ratio minor=1(prog); K major=1(prog); K minor=1(prog); Cm major=1(prog); Cm minor=1(prog); Db major=1(prog); Db minor=1(prog); Ds major=1(prog); Ds minor=1(prog); Consider minimum eccentricity=1(prog)
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS Y90 run B_swayQ_vs_code (program mode code): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 0.9915 (max 1.5120); noex mode min 0.9915 max 1.5120; CD3 max D/C (non-O/S) ETABS 0.7430 program 0.7788 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign C ret=0
+GetSummaryResultsColumn ret=0 items=36 option(0)=1
+COLUMNS Y90 run C_nomag (program mode nomag): compared 12, ETABS O/S 0; CD1 (ETABS>1 or O/S while program OK incl. 6.2.6) = 0 [formula-only (D/C<=1) 0]; CD2 min ratio program/ETABS = 1.0024 (max 1.4293); noex mode min 1.0376 max 1.5982; CD3 max D/C (non-O/S) ETABS 0.7099 program 0.7313 -> unsafe-side difference 0.00 %; 6.2.6 agreement (ETABS O/S == program ratio > 1.4) 12/12
+   table dumped: Composite Beam Design Preferences - AISC 360-16 (1 records)
+   table dumped: Composite Column Design Preferences - AISC 360-16 (1 records)
+   table dumped: Concrete Beam Design Summary - ACI 318-14 (105 records)
+   table dumped: Concrete Beam Flexure Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Beam Overwrites - ACI 318-14 (9 records)
+   table dumped: Concrete Beam Shear Envelope - ACI 318-14 (27 records)
+   table dumped: Concrete Column Design Summary - ACI 318-14 (36 records)
+   table dumped: Concrete Column Overwrites - ACI 318-14 (12 records)
+   table dumped: Concrete Column PMM Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Column Shear Envelope - ACI 318-14 (24 records)
+   table dumped: Concrete Frame Design Load Combination Data (2 records)
+   table dumped: Concrete Frame Design Preferences - ACI 318-14 (1 records)
+   table dumped: Concrete Joint Design Summary - ACI 318-14 (12 records)
+   table dumped: Concrete Joint Envelope - ACI 318-14 (12 records)
+   table dumped: Concrete Slab Design Overwrites - Punching Shear - General (16 records)
+   table dumped: Concrete Slab Design Preferences - ACI 318-19 (1 records)
+   table dumped: Preferences - Graphics (1 records)
+   table dumped: Preferences - Tolerance (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 318-19 (1 records)
+   table dumped: Shear Wall Design Preferences - ACI 530-11 Masonry (1 records)
+   table dumped: Shear Wall Design Preferences - AISC 360-22 Composite (1 records)
+   table dumped: Steel Frame Design Preferences - AISC 360-16 (1 records)
+   table dumped: Steel Joist Design Preferences - SJI-2010 (1 records)
+StartDesign A (final, saved) ret=0

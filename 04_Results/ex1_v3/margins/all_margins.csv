@@ -1,0 +1,115 @@
+O1-P;constraint;margin=-g;item
+O1-P;A1 col min dim;0.2500;CEdge_S34
+O1-P;A2 col axial;0.3997;CInter_S12
+O1-P;18.7.2.1(b) col aspect;0.6000;CCorner_S12
+O1-P;18.8.2.3 col dim >= 20 db;0.0000;CEdge_S34
+O1-P;A3 col rho >= 1 %;0.1943;CCorner_S12
+O1-P;A3 col rho <= 4 %;0.6073;CEdge_S34
+O1-P;P-M biaxial D/C - 1;0.5442;CInter_S12
+O1-P;C1c col shear crush;0.6003;CEdge_S12
+O1-P;18.7.5.2(e) col hx;0.5286;CCorner_S12
+O1-P;C1a col tie spacing >= 50;0.2071;CEdge_S34
+O1-P;B1 beam bw >= 250;0.0000;Bx_S12
+O1-P;B2 beam h >= 300;0.2500;Bx_S34
+O1-P;B2 beam h <= 3.5 bw;0.2571;By_S12
+O1-P;B1 beam bw <= h + bc;0.6875;Bx_S34
+O1-P;B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);0.6154;Bx_S34
+O1-P;B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);1.0000;Bx_S12
+O1-P;C1e beam shear crush;0.6858;By_S12
+O1-P;C1d beam stirrup spacing >= 50 (binary);1.0000;Bx_S12
+O1-P;A5 strong column (ACI 18.7.3.2);0.0212;J204x
+O1-P;C1f joint shear (ACI 18.8.4);0.2640;J104x
+O1-P;C2 drift;0.6922;drift
+O1-P;ACI 6.6.4.3 Q <= 0.05;0.0109;Q
+O1-F1;constraint;margin=-g;item
+O1-F1;A1 col min dim;0.2500;CCorner_S34
+O1-F1;A2 col axial;0.5433;CInter_S12
+O1-F1;18.7.2.1(b) col aspect;0.5000;CCorner_S34
+O1-F1;18.8.2.3 col dim >= 20 db;0.0000;CCorner_S34
+O1-F1;A3 col rho >= 1 %;0.0053;CCorner_S12
+O1-F1;A3 col rho <= 4 %;0.6858;CCorner_S34
+O1-F1;P-M biaxial D/C - 1;0.6406;CCorner_S34
+O1-F1;C1c col shear crush;0.6012;CEdge_S12
+O1-F1;18.7.5.2(e) col hx;0.4571;CCorner_S12
+O1-F1;C1a col tie spacing >= 50;0.0900;CCorner_S34
+O1-F1;B1 beam bw >= 250;0.0000;Bx_S12
+O1-F1;B2 beam h >= 300;0.1429;Bx_S34
+O1-F1;B2 beam h <= 3.5 bw;0.2571;By_S12
+O1-F1;B1 beam bw <= h + bc;0.6667;Bx_S34
+O1-F1;B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);0.4747;Bx_S34
+O1-F1;B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);1.0000;Bx_S12
+O1-F1;C1e beam shear crush;0.6846;By_S12
+O1-F1;C1d beam stirrup spacing >= 50 (binary);1.0000;Bx_S12
+O1-F1;A5 strong column (ACI 18.7.3.2);0.1459;J014y
+O1-F1;C1f joint shear (ACI 18.8.4);0.3317;J104x
+O1-F1;C2 drift;0.6461;drift
+O1-F1;ACI 6.6.4.3 Q <= 0.05;0.0421;Q
+O1-P2;constraint;margin=-g;item
+O1-P2;A1 col min dim;0.2500;CCorner_S12
+O1-P2;A2 col axial;0.4835;CInter_S12
+O1-P2;18.7.2.1(b) col aspect;0.4000;CInter_S12
+O1-P2;18.8.2.3 col dim >= 20 db;0.0000;CCorner_S12
+O1-P2;A3 col rho >= 1 %;0.0451;CInter_S12
+O1-P2;A3 col rho <= 4 %;0.6509;CEdge_S34
+O1-P2;P-M biaxial D/C - 1;0.5977;CInter_S12
+O1-P2;C1c col shear crush;0.5807;CEdge_S12
+O1-P2;18.7.5.2(e) col hx;0.2000;CInter_S12
+O1-P2;C1a col tie spacing >= 50;0.0647;CInter_S12
+O1-P2;B1 beam bw >= 250;0.0000;Bx_S12
+O1-P2;B2 beam h >= 300;0.1429;Bx_S34
+O1-P2;B2 beam h <= 3.5 bw;0.2571;Bx_S12
+O1-P2;B1 beam bw <= h + bc;0.6667;Bx_S34
+O1-P2;B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);0.4512;Bx_S34
+O1-P2;B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);1.0000;Bx_S12
+O1-P2;C1e beam shear crush;0.7269;Bx_S34
+O1-P2;C1d beam stirrup spacing >= 50 (binary);1.0000;Bx_S12
+O1-P2;A5 strong column (ACI 18.7.3.2);0.0518;J014y
+O1-P2;C1f joint shear (ACI 18.8.4);0.2210;J104x
+O1-P2;C2 drift;0.6551;drift
+O1-P2;ACI 6.6.4.3 Q <= 0.05;0.0039;Q
+O1-Z1;constraint;margin=-g;item
+O1-Z1;A1 col min dim;0.2500;CCorner_S34
+O1-Z1;A2 col axial;0.5433;CInter_S12
+O1-Z1;18.7.2.1(b) col aspect;0.5000;CCorner_S34
+O1-Z1;18.8.2.3 col dim >= 20 db;0.0000;CCorner_S34
+O1-Z1;A3 col rho >= 1 %;0.0053;CCorner_S12
+O1-Z1;A3 col rho <= 4 %;0.6858;CCorner_S34
+O1-Z1;P-M biaxial D/C - 1;0.6406;CCorner_S34
+O1-Z1;C1c col shear crush;0.6012;CEdge_S12
+O1-Z1;18.7.5.2(e) col hx;0.4571;CCorner_S12
+O1-Z1;C1a col tie spacing >= 50;0.0900;CCorner_S34
+O1-Z1;B1 beam bw >= 250;0.0000;Bx_S12
+O1-Z1;B2 beam h >= 300;0.1429;Bx_S34
+O1-Z1;B2 beam h <= 3.5 bw;0.2571;By_S12
+O1-Z1;B1 beam bw <= h + bc;0.6667;Bx_S34
+O1-Z1;B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);0.4747;Bx_S34
+O1-Z1;B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);1.0000;Bx_S12
+O1-Z1;C1e beam shear crush;0.6846;By_S12
+O1-Z1;C1d beam stirrup spacing >= 50 (binary);1.0000;Bx_S12
+O1-Z1;A5 strong column (ACI 18.7.3.2);0.1937;J104x
+O1-Z1;C1f joint shear (ACI 18.8.4);0.3317;J104x
+O1-Z1;C2 drift;0.6461;drift
+O1-Z1;ACI 6.6.4.3 Q <= 0.05;0.0421;Q
+O1-L0;constraint;margin=-g;item
+O1-L0;A1 col min dim;0.2500;CEdge_S12
+O1-L0;A2 col axial;0.4005;CInter_S12
+O1-L0;18.7.2.1(b) col aspect;0.4000;CEdge_S12
+O1-L0;18.8.2.3 col dim >= 20 db;0.0000;CEdge_S12
+O1-L0;A3 col rho >= 1 %;0.0451;CEdge_S12
+O1-L0;A3 col rho <= 4 %;0.6073;CEdge_S34
+O1-L0;P-M biaxial D/C - 1;0.5458;CInter_S12
+O1-L0;C1c col shear crush;0.6153;CEdge_S12
+O1-L0;18.7.5.2(e) col hx;0.2000;CEdge_S12
+O1-L0;C1a col tie spacing >= 50;0.0647;CEdge_S12
+O1-L0;B1 beam bw >= 250;0.0000;Bx_S12
+O1-L0;B2 beam h >= 300;0.2500;Bx_S34
+O1-L0;B2 beam h <= 3.5 bw;0.2000;By_S12
+O1-L0;B1 beam bw <= h + bc;0.6875;Bx_S34
+O1-L0;B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);0.6064;By_S34
+O1-L0;B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);1.0000;Bx_S12
+O1-L0;C1e beam shear crush;0.6589;By_S12
+O1-L0;C1d beam stirrup spacing >= 50 (binary);1.0000;Bx_S12
+O1-L0;A5 strong column (ACI 18.7.3.2);0.0212;J014y
+O1-L0;C1f joint shear (ACI 18.8.4);0.2520;J014y
+O1-L0;C2 drift;0.6675;drift
+O1-L0;ACI 6.6.4.3 Q <= 0.05;0.0086;Q

@@ -1,0 +1,13 @@
+code,stratum,file,dll8,fibreflag,fibreKg,source_cost,source_T,eval_cost,eval_T,costMatch
+R01,ATO/fibreflag0,04_Results/phase2/plain_C/ATO_plain_fr1.00_run13.csv,a2b418c2,0,0.00,1498976.8180903452,0,1498976.8180903452,0,EXACT
+R02,ATO/fibreflag0,04_Results/phase2/plain_A/ATO_plain_fr1.00_run02.csv,a2b418c2,0,0.00,1410923.9252604672,0,1410923.9252604672,0,EXACT
+R03,ATO/fibreflag1,04_Results/phase3/ato_alldim/fibre_A/ATO_fibre_fr1.00_run28.csv,c1a95951,1,0.00,1426764.8930343769,0,1426764.8930343769,0,EXACT
+R04,ATO/fibreflag1,04_Results/phase3/ato_alldim/fibre_A/ATO_fibre_fr1.00_run24.csv,c1a95951,1,0.00,1445366.7755332305,0,1445366.7755332305,0,EXACT
+R05,BTO/fibreflag0,04_Results/phase2/plain_C/BTO_plain_fr1.00_run07.csv,a2b418c2,0,0.00,1501423.4320125727,0,1501423.4320125727,0,EXACT
+R06,BTO/fibreflag0,04_Results/phase2/plain_A/BTO_plain_fr1.00_run20.csv,a2b418c2,0,0.00,1505147.4205617085,0,1505147.4205617085,0,EXACT
+R07,BTO/fibreflag1,04_Results/phase3/bto_alldim/fibre_ABC/BTO_fibre_fr1.00_run28.csv,c1a95951,1,0.00,1434218.1440914674,0,1434218.1440914674,0,EXACT
+R08,BTO/fibreflag1,04_Results/phase3/bto_alldim/fibre_A/BTO_fibre_fr1.00_run10.csv,c1a95951,1,0.00,1406205.0186780812,0,1406205.0186780812,0,EXACT
+R09,YAKO/fibreflag0,04_Results/phase2/plain_A/YAKO_plain_fr1.00_run25.csv,a2b418c2,0,0.00,1477549.0777046378,0,1477549.0777046378,0,EXACT
+R10,YAKO/fibreflag0,04_Results/phase2/plain_ABC/YAKO_plain_fr1.00_run28.csv,a2b418c2,0,0.00,1466938.0517408825,0,1466938.0517408825,0,EXACT
+R11,YAKO/fibreflag1,04_Results/phase3/30k/fibre_ABC/YAKO_fibre_fr1.00_run02.csv,c1a95951,1,0.00,1466242.6492016548,0,1466242.6492016548,0,EXACT
+R12,YAKO/fibreflag1,04_Results/phase2/fibre_A/YAKO_fibre_fr1.00_run06.csv,a2b418c2,1,144.55,1535411.0488281182,0,1535411.0488281182,0,EXACT

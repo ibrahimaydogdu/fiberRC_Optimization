@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ex2 V3 (2026-11-20): ETABS re-analysis of campaign-4 best designs; file references to the FROZEN ex2_campaign4_bin (Ex2Model f7207d66...). Copy of ../EtabsEx2_rerun (unchanged). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>EtabsEx2V3</RootNamespace>
+    <AssemblyName>EtabsEx2V3</AssemblyName>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ETABSv1"><HintPath>C:\Program Files\Computers and Structures\ETABS 22\ETABSv1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>..\..\ex2_campaign4_bin\Ex2Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemCore"><HintPath>..\..\ex2_campaign4_bin\FemCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="RcCore"><HintPath>..\..\ex2_campaign4_bin\RcCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>..\..\ex2_campaign4_bin\FemRcModel.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>..\..\ex2_campaign4_bin\MathNet.Numerics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>..\..\ex2_campaign4_bin\System.ValueTuple.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

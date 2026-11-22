@@ -1,0 +1,2 @@
+04_Results/phase2/plain_C/ATO_plain_fr1.00_run13.csv fibre=0 dll=a2b418c2 stratum=ATO/fibreflag0 pool=142 fibreKg=0.00
+0c0b47654820798edf642565150056260e5f85411520aa7aec6083a3bf1adbc5

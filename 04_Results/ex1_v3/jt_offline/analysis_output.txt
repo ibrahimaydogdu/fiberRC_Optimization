@@ -1,0 +1,44 @@
+matched 863 miss 0
+JS margin vs 1-ratioP max diff 4.998644351905668e-05
+argmin margin among {PM,SCWB,JS,DR,Q,BSH,CSH} (program JS): Counter({'Q': 784, 'SCWB': 79})
+with ABC JS: Counter({'Q': 784, 'SCWB': 79})
+PM min margin 0.4530 med 0.6157
+SCWB min margin 0.0003 med 0.0497
+JS min margin 0.0357 med 0.2728
+DR min margin 0.5453 med 0.6902
+Q min margin 0.0000 med 0.0081
+BSH min margin 0.6289 med 0.7260
+CSH min margin 0.4134 med 0.6136
+JS ABC margin min 0.0324 med 0.2703
+th 0.01 JS_P margin<th: 0 JS_ABC margin<th: 0 SCWB<th 44
+th 0.02 JS_P margin<th: 0 JS_ABC margin<th: 0 SCWB<th 112
+th 0.05 JS_P margin<th: 1 JS_ABC margin<th: 2 SCWB<th 447
+th 0.1 JS_P margin<th: 3 JS_ABC margin<th: 4 SCWB<th 752
+fibre 0 408 maxP 0.9498 maxABC 0.9531 minmargin_ABC 0.0469 cheapest 1386277.3
+  cheapest 04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run29.csv 0.7359777748040821 0.73848863616705 J104x
+  cheapest feasible ABC 1386277.2947439728 408 408
+fibre 1 455 maxP 0.9643 maxABC 0.9676 minmargin_ABC 0.0324 cheapest 1392753.2
+  cheapest 04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run10.csv 0.724911156853686 0.7273842633490729 J104x
+  cheapest feasible ABC 1392753.2155298733 455 455
+per arm (dir) : n, maxP, maxABC, cost-min, nviolABC
+phase2/fibre_A 84 0.9643 0.9676 1400212 0
+phase2/fibre_ABC 84 0.7827 0.7854 1427998 0
+phase2/fibre_C 76 0.8863 0.8893 1415180 0
+phase2/plain_A 76 0.9498 0.9531 1410924 0
+phase2/plain_ABC 83 0.7591 0.7617 1437148 0
+phase2/plain_C 86 0.8967 0.8998 1402677 0
+phase3/20k 47 0.9063 0.9094 1393165 0
+phase3/30k 26 0.8865 0.8895 1417641 0
+phase3/ato_alldim 139 0.8761 0.8791 1404368 0
+phase3/bto_alldim 152 0.8756 0.8786 1386277 0
+phase3/fibre_price0 10 0.7249 0.7274 1392753 0
+TOP 04_Results/phase2/fibre_A/ATO_fibre_fr1.00_run25.csv 1 1439302.7384549573 0.9643316584674786 0.9676215718116381 J114x J114x 0
+TOP 04_Results/phase2/plain_A/YAKO_plain_fr1.00_run25.csv 0 1477549.0777046378 0.9498326576792728 0.9530731062404905 J104x J104x 0
+TOP 04_Results/phase2/fibre_A/YAKO_fibre_fr1.00_run12.csv 1 1547077.4411354025 0.7752087092759288 0.933424093047476 J114y J114y 0
+TOP 04_Results/phase3/20k/plain_A/ATO_plain_fr1.00_run03.csv 0 1456817.0997011573 0.9063452176786266 0.9094373045139741 J114y J114y 0
+TOP 04_Results/phase2/plain_C/BTO_plain_fr1.00_run04.csv 0 1479324.601773195 0.8967208572027178 0.8997801095752735 J114y J114y 0
+designs with cap active (any joint) 11 sum 24
+ABC increase vs P >1%: 37  >5% 27 <0.99: 25
+A != P : 37 ; AC/A max 1.0034115994380897 0.9633137994701773
+ABC != AC : 1
+headroom factor min (1/maxABC) 1.0334618709747667

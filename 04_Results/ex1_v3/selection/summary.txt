@@ -1,0 +1,29 @@
+toplam CSV satiri: 1050
+T=0 olanlar: 964
+T!=0 olanlar: 86
+DLL dagilimi:
+  a2b418c2 540
+  c1a95951 510
+--- en ucuz T=0, lifsiz (fibre=0), fibreprice=90 veya lifsiz: ilk 5 ---
+04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run29.csv,c1a95951,BTO,29,1386277.2947439728,0.00
+04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run21.csv,c1a95951,BTO,21,1391278.8346237477,0.00
+04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run12.csv,c1a95951,BTO,12,1392240.3533089445,0.00
+04_Results/phase3/bto_alldim/plain_C/BTO_plain_fr1.00_run24.csv,c1a95951,BTO,24,1392297.9117545877,0.00
+04_Results/phase3/bto_alldim/plain_C/BTO_plain_fr1.00_run19.csv,c1a95951,BTO,19,1392411.9907696231,0.00
+--- en ucuz T=0, fibre=1, fibreprice=90, fibreKg>0: ilk 8 ---
+04_Results/phase2/fibre_A/ATO_fibre_fr1.00_run05.csv,a2b418c2,ATO,5,1422066.4286619541,321.13
+04_Results/phase2/fibre_A/ATO_fibre_fr1.00_run25.csv,a2b418c2,ATO,25,1439302.7384549573,153.56
+04_Results/phase2/fibre_C/ATO_fibre_fr1.00_run30.csv,a2b418c2,ATO,30,1444051.7018308635,206.44
+04_Results/phase3/ato_alldim/fibre_A/ATO_fibre_fr1.00_run17.csv,c1a95951,ATO,17,1444923.7820063266,158.38
+04_Results/phase2/fibre_A/ATO_fibre_fr1.00_run22.csv,a2b418c2,ATO,22,1447868.5698323289,160.13
+04_Results/phase2/fibre_A/YAKO_fibre_fr1.00_run02.csv,a2b418c2,YAKO,2,1454525.9053851818,178.50
+04_Results/phase3/20k/fibre_A/YAKO_fibre_fr1.00_run02.csv,c1a95951,YAKO,2,1454525.9053851818,178.50
+04_Results/phase3/ato_alldim/fibre_A/ATO_fibre_fr1.00_run27.csv,c1a95951,ATO,27,1455187.9173317202,254.10
+--- en ucuz T=0, fibre=1, fibreprice=90, fibreKg=0: ilk 3 ---
+04_Results/phase3/20k/fibre_A/ATO_fibre_fr1.00_run05.csv,c1a95951,ATO,5,1393165.1786619541,0.00
+04_Results/phase3/30k/fibre_A/ATO_fibre_fr1.00_run05.csv,c1a95951,ATO,5,1393165.1786619541,0.00
+04_Results/phase3/bto_alldim/fibre_C/BTO_fibre_fr1.00_run19.csv,c1a95951,BTO,19,1394954.2930802028,0.00
+--- fibreprice=0 en ucuz 3 ---
+04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run10.csv,c1a95951,BTO,10,1392753.2155298733,1022.13
+04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run03.csv,c1a95951,BTO,3,1396482.0271093938,801.64
+04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run06.csv,c1a95951,BTO,6,1401846.9508060128,1223.62

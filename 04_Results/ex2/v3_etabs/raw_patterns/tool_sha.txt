@@ -1,0 +1,2 @@
+1eac3fc95a5f61bee572b14e01a7358f9a7245246a8bdcb16bbe3b068941b492 *../../../03_Code_Execution/ex2_work/EtabsEx2_V3/bin/Release_p/EtabsEx2V3.exe
+e88ac5648e7bd249602d743c05f2e3febce8970139b7a5a398d84feacbda6966 *../../../03_Code_Execution/ex2_work/EtabsEx2_V3/Program.vb

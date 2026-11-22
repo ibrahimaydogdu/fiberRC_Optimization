@@ -1,0 +1,5 @@
+7fc643d09a4a9019e1c5c2b9f005d51decf3f49ed83e920709dd0f7bc2413ec6 *./F0Z_deflection.csv
+848a3ad7670e3d585a903d56da7ac48dbafeda953f1cd5355c9e17b8e5490f59 *./F0_deflection.csv
+c97e1d327a5e8d4810c549906a238f3c8956658fdbc735d7ac8a1a461ff1cc6a *./P_deflection.csv
+794cf5e1d5ec50483713f9fc201a7ad86cbf97d9920bf9cd030dbbc753b87d0c *./console.txt
+794cf5e1d5ec50483713f9fc201a7ad86cbf97d9920bf9cd030dbbc753b87d0c *./etabs_ex2_log.txt

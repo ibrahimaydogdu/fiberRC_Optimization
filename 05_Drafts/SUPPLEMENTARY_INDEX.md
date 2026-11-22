@@ -20,7 +20,7 @@ Tüm yollar proje köküne göredir. Her koşu dosyası program sürümünü (DL
 | Pilot koşular | `04_Results/ex2/v2a_pilot/`, `v2a_pilot2/` |
 | Ö1 doğrulama raporu | `04_Results/VALIDATION_REPORT.md` |
 
-V3 (Ö2 en iyi tasarımların ETABS yeniden analizi) için **plan taslağı:** `03_Code_Execution/EX2_V3_PLAN.md` (2026-11-20; IA onayı bekler, koşulmadı).
+V3 (Ö2 en iyi tasarımların ETABS yeniden analizi): plan `03_Code_Execution/EX2_V3_PLAN.md` (+ hakem düzeltmeleri §10; raporlar `06_Review_Audit/REVIEW_LOG/Review_Round_Ex2_v3_plan_ic.md`, `_dis.md`); **dayanım bacağı koşuldu 2026-11-20** (6 tasarım, iki geçiş: tek desen / 24 desenli): `04_Results/ex2/v3_etabs/` (+ SHA256SUMS_v3_etabs.txt), rapor `EX2_VALIDATION_REPORT.md` §8; araç `03_Code_Execution/ex2_work/EtabsEx2_V3/`. **3. geçiş + bağımsız lifli Excel 2026-11-20:** `04_Results/ex2/v3_etabs/raw_patterns_p3/` (ETABS ↔ FEM 24 desen kuvvetleri, fark 0,0000), `V3_fibre_independent.xlsx` (K1–K5 geçti; fR × 0,8 ve MC2010-yerel bayraklı), rapor `EX2_VALIDATION_REPORT.md` §9, araç `tools/ex2_v3_fibre_excel.py`, SHA `SHA256SUMS_v3_pass3_excel.txt`. R8 gravite ölçek testi: `04_Results/ex2/v3_etabs/r8_gscale/` (rapor §10; ETABS O/S eşiği programın kritik çarpanlarıyla aynı aralıkta). Sehim bacağı koşuldu: `04_Results/ex2/v3_etabs/deflection/` (rapor §11; ETABS-B program tanımında 0,6962/0,9847/0,9548 ile birebir; ETABS-A orta düğüm kesme dahil F0 1,0125).
 
 ## C. Ö2 optimizasyon kampanyaları (270 koşu / kampanya; 30 tohum; 10 000 FE)
 | Kampanya | Kural seti | Yol | İstatistik |
@@ -41,6 +41,10 @@ Hakem turu k4 sonrası duyarlılıklar (2026-11-19; `04_Results/ex2/analysis4/se
 
 ## E. Ö1 (3B, 116 eleman) kampanyaları
 `04_Results/campaign_stats.md` (Faz 0), `ablation_stats.md` (Faz 1, 720 koşu), `phase2_stats.md` (Faz 2, 540), `phase3_stats.md` (Faz 3/3b/3c; BTO/ATO tek-boyut ↔ tüm-boyut), `04_Results/phase3/fibre_price0/` (fiyat=0), `S2_SFRC_comparison_raw.txt` (SFRC deney kıyası; sonuçsuz).
+
+**Ö1 V3 (ETABS yeniden analizi; ham, yorumsuz; 2026-11-22; ana metne giriş yok, IA onayı bekler):** plan ve ham özet `03_Code_Execution/EX1_V3_PLAN.md` §12–§12.4; araç `03_Code_Execution/program_work/EtabsEx1_V3/` (donmuş DLL'ler; SHA `snapshots/SNAPSHOT_SHA256*.txt`); pilot `04_Results/ex1_v3/pilot_X0/`; Kademe 1 `04_Results/ex1_v3/{O1-P,O1-F1,O1-P2,O1-Z1,O1-L0}/`, Kademe 2 `{O1-F2,O1-ABC,O1-BTO1D}/` (A/ ve C/ `console_all.txt`, `gate_table.md`, `SHA256SUMS.txt`); aktif-kısıt marj tablosu `04_Results/ex1_v3/active_constraints.md` (+ `margins/`, `all_T0_margins.csv`, araç `program_work/Ex1Margins/`); ETABS'siz takip `04_Results/ex1_v3/k1_followup.md`; hakem raporları `06_Review_Audit/REVIEW_LOG/Review_Round_Ex1_v3_k1_ic.md` (KOŞULLU ONAY), `…_k1_dis.md` (BÜYÜK REVİZYON, doğrulama sunumu için).
+
+**Ö1 JT çevrimdışı yeniden değerlendirme (2026-11-22; ek materyal adayı, ana metne giriş yok; IA onayı bekler):** `04_Results/ex1_v3/jt_offline/` (`JT_offline_report.md`, `jt_offline_863.csv`, `analysis_output.txt`, SHA256SUMS.txt); 863 T = 0 tasarım için program ve ETABS-uyumlu (PCR-29 a+b+c) JT oranı: T > 0 olan 0, maks oran 0,9643 / 0,9676, JT bağlayıcı değil (PROGRAM/ELLE; ETABS ölçümü değil). Talep: `03_Code_Execution/PROGRAM_CHANGE_REQUESTS.md` PCR-29.
 
 ## F. Hakem ve denetim kayıtları
 `06_Review_Audit/REVIEW_LOG/` (Review_Round_Ex2_spec/oneriler/acik/sonuc/k2 × ic/dis; Faz 3 turları). Kod şartname kanıtları: `01_Literature/CODE_PROVISIONS_EVIDENCE.md` (A1–A61).

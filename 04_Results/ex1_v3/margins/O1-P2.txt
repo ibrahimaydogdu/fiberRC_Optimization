@@ -1,0 +1,43 @@
+cost 1410278.2310778257 T 0
+constraint;n_items;max_g(closest to violation);item;margin=-g;n_items_g>-0.02;n_items_g>-0.001
+A1 col min dim;6;-0.2500;CCorner_S12;0.2500;0;0
+A2 col axial;6;-0.4835;CInter_S12;0.4835;0;0
+18.7.2.1(b) col aspect;6;-0.4000;CInter_S12;0.4000;0;0
+18.8.2.3 col dim >= 20 db;6;0.0000;CCorner_S12;0.0000;6;6
+A3 col rho >= 1 %;6;-0.0451;CInter_S12;0.0451;0;0
+A3 col rho <= 4 %;6;-0.6509;CEdge_S34;0.6509;0;0
+P-M biaxial D/C - 1;6;-0.5977;CInter_S12;0.5977;0;0
+C1c col shear crush;6;-0.5807;CEdge_S12;0.5807;0;0
+18.7.5.2(e) col hx;6;-0.2000;CInter_S12;0.2000;0;0
+C1a col tie spacing >= 50;6;-0.0647;CInter_S12;0.0647;0;0
+B1 beam bw >= 250;4;0.0000;Bx_S12;0.0000;4;4
+B2 beam h >= 300;4;-0.1429;Bx_S34;0.1429;0;0
+B2 beam h <= 3.5 bw;4;-0.2571;Bx_S12;0.2571;0;0
+B1 beam bw <= h + bc;4;-0.6667;Bx_S34;0.6667;0;0
+B7 beam rho <= 2 % (max(AsTop,AsBot)/AsMaxRho - 1);4;-0.4512;Bx_S34;0.4512;0;0
+B7 beam eps_t >= 0.004 (binary: -1 ok / +1 fail);4;-1.0000;Bx_S12;1.0000;0;0
+C1e beam shear crush;4;-0.7269;Bx_S34;0.7269;0;0
+C1d beam stirrup spacing >= 50 (binary);4;-1.0000;Bx_S12;1.0000;0;0
+A5 strong column (ACI 18.7.3.2);96;-0.0518;J014y;0.0518;0;0
+C1f joint shear (ACI 18.8.4);96;-0.2210;J104x;0.2210;0;0
+C2 drift;1;-0.6551;drift;0.6551;0;0
+ACI 6.6.4.3 Q <= 0.05;1;-0.0039;Q;0.0039;1;0
+SCWB detail (non-exempt): name;SumMrCol_kNm;SumMrBeam_kNm;G
+J014y;177.9;140.6;-0.0518
+J314y;177.9;140.6;-0.0518
+J114x;187.6;139.9;-0.1052
+J214x;187.6;139.9;-0.1052
+J104x;203.4;139.9;-0.1744
+J204x;203.4;139.9;-0.1744
+J124x;203.4;139.9;-0.1744
+J224x;203.4;139.9;-0.1744
+beam shear per group: group;Ve_kN;Vdy_kN;Vseis_kN;ZeroVc;AvConf/s;AvMid/s;SConf;SMid;Ln_mm
+Bx_S12;136.1;71.8;64.3;False;0.2083;0.2083;120;295;4575
+By_S12;137.3;71.2;66.1;False;0.2083;0.2083;120;295;4450
+Bx_S34;104.3;66.9;37.4;False;0.5877;0.5877;73;145;4575
+By_S34;105.6;67.7;37.9;False;0.4313;0.4313;85;170;4575
+beam flexure per group: group;B;H;Fc;D;AsTop;AsBot;AsMin;AsMaxRho;MuTop_kNm;MuBot_kNm;Governing
+Bx_S12;250;650;30;590;491.7;491.7;491.7;2950.0;97.8;55.9;ok
+By_S12;250;650;30;590;491.7;491.7;491.7;2950.0;100.2;50.7;ok
+Bx_S34;250;350;30;290;795.7;447.7;241.7;1450.0;79.3;46.6;ok
+By_S34;250;400;30;340;653.2;386.9;283.3;1700.0;78.6;47.9;ok

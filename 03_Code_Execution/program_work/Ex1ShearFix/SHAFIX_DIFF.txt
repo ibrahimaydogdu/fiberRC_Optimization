@@ -1,0 +1,36 @@
+99a100
+>     Public NZero, NMembers As Integer         'SHEARFIX: members with Vc = 0 (member rule) and members of the group
+106a108
+>     Public LegacyGroupZeroVc As Boolean = False    'SHEARFIX: True = frozen group-envelope ZeroVc rule (regression), False = member rule
+135a138,142
+>         'SHEARFIX (PCR-28 draft, analysis copy): ZeroVc decided per member (ACI 318M-14 18.6.5.2: earthquake shear (Mpr) >= half of the member's own Ve). The group requirement is the largest member requirement.
+>         'The beam axial condition of 18.6.5.2 (Pu < Ag f'c / 20) is not evaluated: the program has no beam axial force in the design (BeamDesign.Demands); ETABS V3-N rows show 0.00 kN. LegacyGroupZeroVc = True reproduces the frozen group-envelope rule.
+>         Dim fytL As Double = 420.0
+>         Dim worstReq As Double = -1.0, worstCrush As Double = Double.NegativeInfinity, nZero As Integer = 0, nMem As Integer = 0
+>         Dim vcFull As Double = VcOf(r, fib, fctk, fFtuk)
+142c149,158
+<             If vdy + vs > worst Then worst = vdy + vs : o.Ve = vdy + vs : o.Vdy = vdy : o.Vseis = vs : o.Ln = ln
+---
+>             Dim ve As Double = vdy + vs
+>             nMem += 1
+>             Dim zeroI As Boolean = vs >= 0.5 * ve
+>             If zeroI Then nZero += 1
+>             Dim vcI As Double = If(zeroI, 0.0, vcFull)
+>             Dim reqI As Double = Math.Max(ve / Phi - vcI, 0.0) / (fytL * r.D)
+>             Dim crushI As Double = (ve / Phi - vcI) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
+>             If reqI > worstReq Then worstReq = reqI
+>             If crushI > worstCrush Then worstCrush = crushI
+>             If ve > worst Then worst = ve : o.Ve = ve : o.Vdy = vdy : o.Vseis = vs : o.Ln = ln
+143a160
+>         o.NZero = nZero : o.NMembers = nMem
+149,150c166,172
+<         o.G_Crush = (o.Ve / Phi - vcConf) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
+<         o.AvConfPerS = Math.Max(o.Ve / Phi - vcConf, 0.0) / (fyt * r.D)
+---
+>         If LegacyGroupZeroVc Then
+>             o.G_Crush = (o.Ve / Phi - vcConf) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
+>             o.AvConfPerS = Math.Max(o.Ve / Phi - vcConf, 0.0) / (fyt * r.D)
+>         Else
+>             o.G_Crush = worstCrush
+>             o.AvConfPerS = worstReq
+>         End If

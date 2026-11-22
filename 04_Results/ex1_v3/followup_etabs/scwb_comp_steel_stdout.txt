@@ -1,0 +1,23 @@
+kiriş grupları: {'Bx_S12': {'b': 250.0, 'h': 600.0, 'fc': 40.0, 'top': 508.0, 'bot': 508.0}, 'Bx_S34': {'b': 250.0, 'h': 400.0, 'fc': 40.0, 'top': 654.0, 'bot': 390.0}, 'By_S12': {'b': 250.0, 'h': 650.0, 'fc': 40.0, 'top': 555.0, 'bot': 555.0}, 'By_S34': {'b': 250.0, 'h': 400.0, 'fc': 40.0, 'top': 644.0, 'bot': 391.0}}
+eşleşmeyen satır (ELLE_Mb ile |fark| > %0,2): 0 / 96
+comp_over_single_B1 min/medyan/maks/n = 1.0135 / 1.0167 / 1.0389 / 96
+comp_over_single_B2 min/medyan/maks/n = 1.0152 / 1.0181 / 1.0414 / 96
+needed_ETABSMb_over_ELLE min/medyan/maks/n = 1.0041 / 1.0155 / 1.0383 / 96
+Bx_S12 B1 1.0234–1.0234  B2 1.0250–1.0250  gerekli 1.0134–1.0215  (n=24)
+Bx_S34 B1 1.0135–1.0383  B2 1.0152–1.0408  gerekli 1.0041–1.0163  (n=24)
+By_S12 B1 1.0167–1.0167  B2 1.0181–1.0181  gerekli 1.0134–1.0215  (n=24)
+By_S34 B1 1.0145–1.0389  B2 1.0163–1.0414  gerekli 1.0142–1.0383  (n=24)
+çatı/sapan satır sayısı (gerekli ölçek ELLE ölçeğinden > 0,02 farklı): 10
+  J014 y By_S34  ölçek: tek 1.1900  B1 1.1729  B2 1.1725  gerekli (ΣMnc sabit) 1.1527
+  J104 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1498
+  J114 y By_S34  ölçek: tek 1.1900  B1 1.1729  B2 1.1725  gerekli (ΣMnc sabit) 1.1326
+  J114 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1327
+  J124 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1498
+  J204 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1498
+  J214 y By_S34  ölçek: tek 1.1900  B1 1.1729  B2 1.1725  gerekli (ΣMnc sabit) 1.1326
+  J214 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1327
+  J224 x Bx_S34  ölçek: tek 1.1899  B1 1.1730  B2 1.1726  gerekli (ΣMnc sabit) 1.1498
+  J314 y By_S34  ölçek: tek 1.1900  B1 1.1729  B2 1.1725  gerekli (ΣMnc sabit) 1.1527
+ima edilen ETABS ΣMnc / PROGRAM ΣMnc, ETABS ΣMnb = tek donatılı ELLE (taban): min/medyan/maks = 0.9631 / 0.9847 / 0.9959
+ima edilen ETABS ΣMnc / PROGRAM ΣMnc, ETABS ΣMnb = B1: min/medyan/maks = 0.9771 / 1.0035 / 1.0341 ; satır sayısı <0,99: 8, >1,01: 20, |1-x|<=0,01: 68 / 96
+ima edilen ETABS ΣMnc / PROGRAM ΣMnc, ETABS ΣMnb = B2: min/medyan/maks = 0.9788 / 1.0050 / 1.0366 ; satır sayısı <0,99: 8, >1,01: 26, |1-x|<=0,01: 62 / 96
