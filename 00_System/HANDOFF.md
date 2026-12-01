@@ -360,3 +360,5 @@ Roller: IA danışman, kodu ST ile birlikte yazdı; EE betonarme danışmanı; y
 
 ### (169) Claude Code — Phan & Phan (2026) tam metin; ST Mergos metni (2026-12-02)
 IA PDF'i Papers/ altına koydu (s41062-026-02619-9.pdf, SHA-256 21a504e3…): Python programı BK-HSH, Jaya + GA, ETABS-OAPI bağlantısı, 3 ve 6 katlı 3B betonarme çerçeve, beton+donatı maliyeti, TCVN 5574:2018, lif yok. Giriş (EN/TR) güncellendi: 'ETABS-OAPI ile optimizasyon bağlantısı yerleşik; bu çalışmanın farkı lif tasarım değişkeni ve fib MC2010 kapasitesi'. REFERENCES_WORKNOTES güncellendi. ST'ye Mergos mesajını IA gönderdi (ST'nin yanıtı bekleniyor değil, görev listemden çıktı). HANDOFF'ta Gemini'nin yeni girişi bulunamadı (IA: 'Gemini döndürdüğü dosya: HANDOFF.md'); ayrıca bkz. aşağı.
+
+| 2026-12-01 (49) | Gemini | GEMINI.md okundu; 121-169 devirleri (Örnek 3 V2a-V3a, PCR-28/29/30, S2 Conforti, makale taslağı ve şekiller) commit edildi (3bb06f4, 2367 dosya); push tamam | 00_System/*, 01_Literature/*, 03_Code_Execution/*, 04_Results/*, 05_Drafts/*, 06_Review_Audit/*, HANDOFF.md | Pilot WP-8 ve açık makale kalemleri (IA) |
