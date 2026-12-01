@@ -1,0 +1,20 @@
+EtabsEx3Dg simplebeam 2026-11-23T11:26:04Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 8ddbb86216b210d6129d5bef18ce81b9fa97f0b6febc70656de1df42dc52dfd9
+EtabsEx3Dg.exe SHA-256 c5e651cc2533d29c93b37412fe206911dc5b989529e425f0b61fb64f81791757
+TASARIM x SHA-256 40964937154fb22999e23898a93590f12e442cb5e5b184a6b0091d60ae4e7637 (2,2,2,2,1,1,1,1,1,1,0,1)
+GATES dosyasi YOK/belirtilmedi
+ETABS-DOSYA SHA-256 e672b6a1d375c5053dc840f73cd0894bcd1ead48e8bbe541225353aef51ebe3a ETABS.exe 22.6.0.4035
+ETABS-DOSYA SHA-256 1c7ade5ffef67267265c4f582e4698137761fb9c3094cec2d3c60b97302d1e63 ETABSv1.dll 2.8.0.0
+PatLLF argumani: 0.75
+ETABS version 22.6.0 (0)
+PREF 16 (PatLLF) okunan = 0.75
+StartDesign ret 0
+kombinasyon sayisi once 1 sonra 1: U1
+BTAB-ALANLAR Story|Label|UniqueName|DesignSect|Location|AsTopCombo|MomentTop|AsTop|AsBotCombo|MomentBot|AsBot|Status
+BTAB Story1|B1|S1|B1|End-I|U1|-53.7822|0.000377|U1|102.2783|0.00074|
+BTAB Story1|B1|S1|B1|Middle|U1|-53.7822|0.000377|U1|138.9315|0.001032|
+BTAB Story1|B1|S1|B1|End-J|U1|-215.1287|0.001705|U1|107.5644|0.000781|
+BTAB Story1|B2|S2|B1|End-I|U1|-215.1287|0.001705|U1|107.5644|0.000781|
+BTAB Story1|B2|S2|B1|Middle|U1|-53.7822|0.000377|U1|138.9315|0.001032|
+BTAB Story1|B2|S2|B1|End-J|U1|-53.7822|0.000377|U1|102.2783|0.00074|
+ELLE (kN.m) 2 aciklik: Mu(+) canli yuk yalniz 1. acikliga (desen, elle 3-moment) = 142.594; U1 tum-yuklu (PL=0 beklenen) = 121.500

@@ -1,0 +1,17 @@
+EtabsEx3Dc fe4diag 2026-11-22T20:48:00Z; tasarim min x=0,2,0,2,0,0,0,0,0,0,0,0
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 c3b2badc7e7133876839f356587104afcbd436668b5395b817500fdf95a701a3
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+FE4DIAG yazildi: G min satir 27542
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+FE4DIAG yazildi: W min satir 27542

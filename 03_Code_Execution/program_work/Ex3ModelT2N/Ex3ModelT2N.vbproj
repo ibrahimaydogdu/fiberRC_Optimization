@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ö3 Ex3Model ISKELETI (EX3_SPEC v0.4, WP-3; 2026-11-22). Yalnız derlenir; sonuç üretmez.
+       Yalıtım (Ex2 ile aynı ilke, EX3_SPEC §9): mevcut program_work KAYNAK DOSYALARINA proje referansı YOK ve onlara yazılmaz.
+       Donmuş DLL'ler salt-okunur DOSYA referansıdır (SHA-256: Ex3_DESIGN_NOTE.md §4; üç çekirdek DLL = phase3_bin = ex2_work/ref).
+       Ex2Model.dll (ex2_campaign4_bin) yalnız skaler yardımcılar için (Ex3_DESIGN_NOTE.md §3 kararı), iskelet henüz kullanmaz. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>Ex3Model</RootNamespace>
+    <AssemblyName>Ex3Model</AssemblyName>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <Deterministic>true</Deterministic>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FemCore"><HintPath>..\..\phase3_bin\FemCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="RcCore"><HintPath>..\..\phase3_bin\RcCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>..\..\phase3_bin\FemRcModel.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>..\..\ex2_campaign4_bin\Ex2Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>..\..\phase3_bin\MathNet.Numerics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>..\..\phase3_bin\System.ValueTuple.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

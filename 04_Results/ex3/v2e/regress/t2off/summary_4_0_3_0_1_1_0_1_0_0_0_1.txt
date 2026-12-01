@@ -1,0 +1,23 @@
+cost;483039.11881031061;T;0;Fpen;483039.11881031061
+maxG;g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5);-0.068157658816080935
+maxG;g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6);-0.025276987749229929
+maxG;g7 storey Q <= 1/3 (x and y);-0.81238204520825219
+maxG;g2 col rho >= 1 % (ACI 10.6.1.1);-0.283802756086471
+maxG;g2 col rho <= 4 % (grid bound);-0.49734517542563317
+maxG;col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2);-1
+maxG;col tie spacing >= 50;-0.47368421052631582
+maxG;g10 col bar net spacing (ACI 25.2.3);-0.63636363636363635
+maxG;g3 beam section capacity (As finite);-1
+maxG;g3 beam eps_t >= 0.004 (ACI 9.3.3.1);-1
+maxG;g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns);-9.9999999991773336E-07
+maxG;g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2);-0.53173728504166107
+maxG;g4 beam stirrup spacing >= 50;-0.68503937007874016
+maxG;g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid);-0.34229385700247517
+maxG;g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope);-0.013541372944027019
+beam;BG1;1291.4029919136888;733.3089905590532;416.5;440;1;-0.34229385700247517
+shear;BG1;0.55079823294138908;208.25;0.754283950441727;0.83009986887791454;-0.68003146701335049
+beam;BG2;1090.4642711815754;689.72780238826351;317.5;340;0.99999999999999967;-0.44463110712432397
+shear;BG2;0.63913277912055888;158.75;0.98947800113064355;0.713896260582358;-0.53173728504166107
+col;C1;0.721568632508497;0.01;4
+col;C2;0.90694423347259423;0.01;4
+col;C3;0.93184234118391907;0.01;4

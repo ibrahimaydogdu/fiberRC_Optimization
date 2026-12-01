@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ö3 WP-6 (EX3_SPEC §18): ETABS 22 OAPI kurucu ve V1 / V2-a (statik tutarlılık) aracı. Ö1 EtabsEx1_V3fix şablonundan; Ex3Model.dll (SHA 0379101b...) salt-okunur dosya referansı (dll/ kopyası).
+       Program/donmuş DLL değişmez; ETABS ve ikili SHA'ları koşu günlüğüne yazılır. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>EtabsEx3</RootNamespace>
+    <AssemblyName>EtabsEx3</AssemblyName>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ETABSv1">
+      <HintPath>C:\Program Files\Computers and Structures\ETABS 22\ETABSv1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ex3Model"><HintPath>dll\Ex3Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>dll\Ex2Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemCore"><HintPath>dll\FemCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="RcCore"><HintPath>dll\RcCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>dll\FemRcModel.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>dll\MathNet.Numerics.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>dll\System.ValueTuple.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+4c7d0df57bb762867c765e315df9de5ed601d8d25f37569a0fb30ef80636f62a *bounds_groups.csv
+852894e331773ace2c6ed756ac12db73a0ea7825e852293cae6764bf13e85760 *bounds_per_design.csv
+bf9f8a64f9ba572ebb3a2065cc383c3475ee0f1619b439c5670855e5ea1fbea8 *jt_upper_bound_per_design.csv
+54e64c1d0691b2d699a99ec14a16c981a0e872d8d0f31197cfde972d3eb2670a *analysis_output.txt
+f4a86962bdecd9be68128c162ad0217e847dc75a83a565efafd2d96829b66d6a *analyze_bounds.py
+cbe447d1f33d1b4d2f0701ed00267b7b72e2eb1edada4a131493f9922cc9262f *BOUNDS_report.md
+5d1130c8efcc996ad896b8ebb9bb0c8361935b2b369f8fe80efea65ecfd733ac *../PCR28_29a_report.md
+54f5a58372b4efa50946d511ebae4bf7afda47d89b78110c3b91018466fc575f *../../../../03_Code_Execution/program_work/Ex1ShearBounds/Program.vb
+ebb718590be9e08ddf4f8eedf014ce3a6dcb9d363aacd3643c51ab254b4df10d *../../../../03_Code_Execution/program_work/Ex1ShearBounds/Ex1ShearBounds.vbproj
+419cc40f7edc739cd8b6231b231e51a6fcb36d07480d9bf77bbe73276c91e96c *../../../../03_Code_Execution/program_work/Ex1ShearBounds/bin/Ex1ShearBounds.exe

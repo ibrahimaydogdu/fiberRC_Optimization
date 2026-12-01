@@ -1,0 +1,77 @@
+﻿tasarım;kapı;oturum;durum;ölçülen
+mid;V2b-PREF-J;G;GEÇTİ;"132 overwrite, fark 0; SDC 1"
+mid;V2b-COMBO-DEF-J;G;GEÇTİ;ETABS kombinasyon 23, FEM oturum 23, terim 197
+mid;V2b-COMBO-FZ-J;G;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (G23 ETABS 2245.020 FEM 2245.020); ΣFh %0.00000 "
+mid;V2b-COMBO-FE4-J;G;GEÇTİ;maks bağıl fark %0.00016 (G05)
+mid;V2b-PREF-J;W;GEÇTİ;"132 overwrite, fark 0; SDC 1"
+mid;V2b-COMBO-DEF-J;W;GEÇTİ;ETABS kombinasyon 6, FEM oturum 6, terim 40
+mid;V2b-COMBO-FZ-J;W;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (W01 ETABS 2091.420 FEM 2091.420); ΣFh %0.00000 W06"
+mid;V2b-COMBO-FE4-J;W;GEÇTİ;maks bağıl fark %0.00022 (W06)
+mid;V2b-CD1;G;GEÇTİ;0
+mid;V2b-CD2;G;KALDI;0.939
+mid;V2b-CD3;G;GEÇTİ;0.68
+mid;V2b-CD1;W;GEÇTİ;0
+mid;V2b-CD2;W;KALDI;0.939
+mid;V2b-CD3;W;GEÇTİ;-4.59
+mid;V2b-B1;G;KALDI;0.502-1.000
+mid;V2b-B2;G;KALDI;0.941-1.000
+mid;V2b-B1;W;KALDI;0.437-1.026
+mid;V2b-B1b;G+W;KALDI;1.3045
+mid;V2b-B2b;G+W;GEÇTİ;0.6099
+big;V2b-PREF-J;G;GEÇTİ;"114 overwrite, fark 0; SDC 1"
+big;V2b-COMBO-DEF-J;G;GEÇTİ;ETABS kombinasyon 23, FEM oturum 23, terim 197
+big;V2b-COMBO-FZ-J;G;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (G23 ETABS 2807.520 FEM 2807.520); ΣFh %0.00000 "
+big;V2b-COMBO-FE4-J;G;GEÇTİ;maks bağıl fark %0.00019 (G06)
+big;V2b-PREF-J;W;GEÇTİ;"114 overwrite, fark 0; SDC 1"
+big;V2b-COMBO-DEF-J;W;GEÇTİ;ETABS kombinasyon 6, FEM oturum 6, terim 40
+big;V2b-COMBO-FZ-J;W;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (W01 ETABS 2653.920 FEM 2653.920); ΣFh %0.00000 W01"
+big;V2b-COMBO-FE4-J;W;GEÇTİ;maks bağıl fark %0.00022 (W06)
+big;V2b-CD1;G;GEÇTİ;0
+big;V2b-CD2;G;GEÇTİ;0.988
+big;V2b-CD3;G;GEÇTİ;-10.99
+big;V2b-CD1;W;GEÇTİ;0
+big;V2b-CD2;W;GEÇTİ;0.968
+big;V2b-CD3;W;GEÇTİ;-44.61
+big;V2b-B1;G;KALDI;0.802-1.000
+big;V2b-B2;G;GEÇTİ;1.000-1.000
+big;V2b-B1;W;GEÇTİ;1.000-1.020
+big;V2b-B1b;G+W;KALDI;1.0000
+big;V2b-B2b;G+W;GEÇTİ;0.5730
+min;V2b-PREF-J;G;GEÇTİ;"150 overwrite, fark 0; SDC 1"
+min;V2b-COMBO-DEF-J;G;GEÇTİ;ETABS kombinasyon 23, FEM oturum 23, terim 197
+min;V2b-COMBO-FZ-J;G;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (G23 ETABS 2074.245 FEM 2074.245); ΣFh %0.00000 "
+min;V2b-COMBO-FE4-J;G;GEÇTİ;maks bağıl fark %0.00023 (G07)
+min;V2b-PREF-J;W;GEÇTİ;"150 overwrite, fark 0; SDC 1"
+min;V2b-COMBO-DEF-J;W;GEÇTİ;ETABS kombinasyon 6, FEM oturum 6, terim 40
+min;V2b-COMBO-FZ-J;W;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (W03 ETABS 1440.484 FEM 1440.484); ΣFh %0.00000 W05"
+min;V2b-COMBO-FE4-J;W;GEÇTİ;maks bağıl fark %0.00029 (W06)
+min;V2b-CD1;G;GEÇTİ;0
+min;V2b-CD2;G;GEÇTİ;0.993
+min;V2b-CD3;G;GEÇTİ;-12.67
+min;V2b-CD1;W;GEÇTİ;0
+min;V2b-CD2;W;GEÇTİ;1.006
+min;V2b-CD3;W;GEÇTİ;-10.28
+min;V2b-B1;G;KALDI;0.275-683960.017
+min;V2b-B2;G;KALDI;0.943-4.730
+min;V2b-B1;W;KALDI;0.643-2.000
+min;V2b-B1b;G+W;KALDI;3.6386
+min;V2b-B2b;G+W;GEÇTİ;0.7892
+ort;V2b-PREF-J;G;GEÇTİ;"114 overwrite, fark 0; SDC 1"
+ort;V2b-COMBO-DEF-J;G;GEÇTİ;ETABS kombinasyon 23, FEM oturum 23, terim 197
+ort;V2b-COMBO-FZ-J;G;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (G23 ETABS 2282.895 FEM 2282.895); ΣFh %0.00000 "
+ort;V2b-COMBO-FE4-J;G;GEÇTİ;maks bağıl fark %0.00031 (G05)
+ort;V2b-PREF-J;W;GEÇTİ;"114 overwrite, fark 0; SDC 1"
+ort;V2b-COMBO-DEF-J;W;GEÇTİ;ETABS kombinasyon 6, FEM oturum 6, terim 40
+ort;V2b-COMBO-FZ-J;W;GEÇTİ;"ΣFz maks bağıl fark %0.00000 (W03 ETABS 1596.971 FEM 1596.971); ΣFh %0.00000 W06"
+ort;V2b-COMBO-FE4-J;W;GEÇTİ;maks bağıl fark %0.00038 (W04)
+ort;V2b-CD1;G;GEÇTİ;0
+ort;V2b-CD2;G;KALDI;0.944
+ort;V2b-CD3;G;GEÇTİ;-0.18
+ort;V2b-CD1;W;GEÇTİ;0
+ort;V2b-CD2;W;GEÇTİ;0.955
+ort;V2b-CD3;W;GEÇTİ;-11.44
+ort;V2b-B1;G;KALDI;0.749-1.000
+ort;V2b-B2;G;KALDI;0.949-0.981
+ort;V2b-B1;W;GEÇTİ;1.000-1.022
+ort;V2b-B1b;G+W;KALDI;1.3352
+ort;V2b-B2b;G+W;GEÇTİ;0.5178

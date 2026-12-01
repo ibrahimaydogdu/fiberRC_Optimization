@@ -131,6 +131,8 @@ Public Class JointShearResult
 End Class
 
 Public Module JointShear
+    'PCR-29a (analysis copy, IA approval 2026-11-22): True = frozen rule (two-opposite-faces test in either direction, direction-independent class); False = class by the beams in the shear direction (ETABS reading; 4 faces -> 1.7; 3 faces or two inline faces -> 1.2; else 1.0). PCR-29b/29c are NOT coded.
+    Public LegacyConfinementClass As Boolean = False
     'Column shear Vcol = (Mpr,L + Mpr,R) / H (ETABS CFD ACI 318-14 3.6.1, inflection points at mid-height of the columns above and below); at the roof the column above is missing -> Vcol = 0 (ETABS: shear from the top column taken as zero).
     Public Function Check(fa As FrameAnalysis, spec As FrameSpec, cols As Dictionary(Of String, ColumnGroupResult), colShear As Dictionary(Of String, ColumnShearResult), beams As Dictionary(Of String, BeamGroupResult), fibs As Dictionary(Of String, BeamFibre)) As List(Of JointShearResult)
         Dim res As New List(Of JointShearResult)
@@ -197,7 +199,10 @@ Public Module JointShear
                         Next
                         Dim nConf As Integer = faceCountX + faceCountY
                         r.Confined = nConf = 4
-                        Dim coef As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse faceCountX = 2 OrElse faceCountY = 2, 1.2, 1.0))
+                        Dim inlineFaces As Integer = If(dir = 0, faceCountX, faceCountY)   'PCR-29a: faces in the shear direction
+                        Dim coefLegacy As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse faceCountX = 2 OrElse faceCountY = 2, 1.2, 1.0))
+                        Dim coefDir As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse inlineFaces = 2, 1.2, 1.0))
+                        Dim coef As Double = If(LegacyConfinementClass, coefLegacy, coefDir)
                         r.Limit = 0.85 * coef * Math.Sqrt(cg.Fc) * bj * hC
                         r.G = If(r.Limit > 0.0, r.Ve / r.Limit - 1.0, 1.0E6)
                         res.Add(r)

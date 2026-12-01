@@ -1,0 +1,118 @@
+EtabsEx3Dc dc 2026-11-22T20:54:48Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 39514c9b2115864a64a003928a4fd92a40e37db36c9fc2331f36bcddeeba1526
+PROGRAM: maliyet 521017 TL, T = 0.163103, kombinasyon 29 (gravite 23, rÅzgÉr 6), QMax 0.0509, sway (kat,yîn) 1
+PROGRAM-Q kat 1: QX 0.04752 QY 0.05092 non-sway X True Y False dsX 1.00000 dsY 1.05365
+PROGRAM-Q kat 2: QX 0.03577 QY 0.04069 non-sway X True Y True dsX 1.00000 dsY 1.00000
+PROGRAM-KOLON C3: DcrMax 0.7423 (G 0.6045 W 0.7423) rho 0.0150 NBars 6 lu 3100-3300
+PROGRAM-KOLON C2: DcrMax 0.9544 (G 0.8250 W 0.9544) rho 0.0100 NBars 4 lu 3100-3300
+PROGRAM-KOLON C1: DcrMax 0.5989 (G 0.5989 W 0.5891) rho 0.0100 NBars 4 lu 3100-3300
+PROGRAM-KIRIS BG1: 300 x 400 fc 30 AsTop 1461.6 AsBot 873.5 NtMax 0 N; Av/s 0.92400 Vu(d) 125747 N
+PROGRAM-KIRIS BG2: 300 x 350 fc 30 AsTop 964.4 AsBot 595.6 NtMax 0 N; Av/s 1.08331 Vu(d) 88019 N
+=== OTURUM mid G: 23 kombinasyon; SDC atama 1; áeráeve tipi ataniyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+KOLON C1: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafi 2, h tarafi 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafi 2, h tarafi 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 300 x 300 (b = Y, h = X) fc 30 rho 0.0150 NBars 6 (b tarafi 3, h tarafi 2) ETABS NR3 = 3 NR2 = 2
+boyuna/etriye adlari kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0.75
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayit=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0.75|1
+V2b-PREF atama sayisi 132, geri okuma farki 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|G|SDC, áeráeve tipi, K, lu orani, Ds geri okuma|132 overwrite, fark 0; SDC 1|atanan = okunan|GEÄTI|tag mid
+OVERWRITE-TABLO kolon FrameType dagilimi: Non Sway x9, Sway Ordinary x9
+OVERWRITE-TABLO kiris FrameType dagilimi: Sway Ordinary x24
+GATE|V2b-COMBO-DEF|G|kombinasyon tanimi geri okuma|ETABS kombinasyon 23, FEM oturum 23, terim 197|FEM ile esit|GEÄTI|tag mid
+GATE|V2b-COMBO-FZ|G|kombinasyon taban ‰Fz (ve rÅzgÉrda ‰Fx/‰Fy) ETABS  ‰ áarpan x FEM|‰Fz maks bagil fark %0.00000 (G23 ETABS 2245.020 FEM 2245.020); ‰Fh %0.00000 |Û %0,1|GEÄTI|tag mid; ETABS kombinasyon satiri 23
+GATE|V2b-COMBO-FE4|G|kombinasyon uá kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS  FEM|maks bagil fark %0.01607 (G05)|Û %0,1|GEÄTI|tag mid; FEM = ‰ áarpan x FemCore istasyon kuvveti; ara istasyonlar BILGI: maks %0.02651 (G03) Û %0,1
+=== tasarim G01 (U1 1.2D+1.6L fl1 all) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G02 (U1 1.2D+1.6L fl1 damaA) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G03 (U1 1.2D+1.6L fl1 damaB) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G04 (U1 1.2D+1.6L fl1 single0) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G05 (U1 1.2D+1.6L fl1 single1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G06 (U1 1.2D+1.6L fl1 single2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G07 (U1 1.2D+1.6L fl1 single3) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G08 (U1 1.2D+1.6L fl1 pairX1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G09 (U1 1.2D+1.6L fl1 pairX2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G10 (U1 1.2D+1.6L fl1 pairY1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G11 (U1 1.2D+1.6L fl1 pairY2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G12 (U1 1.2D+1.6L fl2 damaA) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G13 (U1 1.2D+1.6L fl2 damaB) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G14 (U1 1.2D+1.6L fl2 single0) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G15 (U1 1.2D+1.6L fl2 single1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G16 (U1 1.2D+1.6L fl2 single2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G17 (U1 1.2D+1.6L fl2 single3) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G18 (U1 1.2D+1.6L fl2 pairX1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G19 (U1 1.2D+1.6L fl2 pairX2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G20 (U1 1.2D+1.6L fl2 pairY1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G21 (U1 1.2D+1.6L fl2 pairY2) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G22 (U1 1.2D+1.6L only fl1) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim G23 (U1 1.2D+1.6L only fl2) StartDesign ret=0 kolon satiri 90 ret 0
+DC-ôZET mid G: kolon satiri 414
+=== OTURUM mid W: 6 kombinasyon; SDC atama 1; áeráeve tipi ataniyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+KOLON C1: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafi 2, h tarafi 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafi 2, h tarafi 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 300 x 300 (b = Y, h = X) fc 30 rho 0.0150 NBars 6 (b tarafi 3, h tarafi 2) ETABS NR3 = 3 NR2 = 2
+boyuna/etriye adlari kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0.75
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayit=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0.75|1
+V2b-PREF atama sayisi 132, geri okuma farki 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|W|SDC, áeráeve tipi, K, lu orani, Ds geri okuma|132 overwrite, fark 0; SDC 1|atanan = okunan|GEÄTI|tag mid
+OVERWRITE-TABLO kolon FrameType dagilimi: Non Sway x9, Sway Ordinary x9
+OVERWRITE-TABLO kiris FrameType dagilimi: Sway Ordinary x24
+GATE|V2b-COMBO-DEF|W|kombinasyon tanimi geri okuma|ETABS kombinasyon 6, FEM oturum 6, terim 40|FEM ile esit|GEÄTI|tag mid
+GATE|V2b-COMBO-FZ|W|kombinasyon taban ‰Fz (ve rÅzgÉrda ‰Fx/‰Fy) ETABS  ‰ áarpan x FEM|‰Fz maks bagil fark %0.00000 (W03 ETABS 1568.565 FEM 1568.565); ‰Fh %0.00000 W05|Û %0,1|GEÄTI|tag mid; ETABS kombinasyon satiri 6
+GATE|V2b-COMBO-FE4|W|kombinasyon uá kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS  FEM|maks bagil fark %0.02097 (W06)|Û %0,1|GEÄTI|tag mid; FEM = ‰ áarpan x FemCore istasyon kuvveti; ara istasyonlar BILGI: maks %0.02937 (W06) Û %0,1
+=== tasarim W01 (U2 1.2D+0.8WX+) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim W02 (U3 1.2D+1.4WX++0.5L) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim W03 (U4 0.9D+1.4WX+) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim W04 (U2 1.2D+0.8WY+) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim W05 (U3 1.2D+1.4WY++0.5L) StartDesign ret=0 kolon satiri 90 ret 0
+=== tasarim W06 (U4 0.9D+1.4WY+) StartDesign ret=0 kolon satiri 90 ret 0
+DC-ôZET mid W: kolon satiri 108

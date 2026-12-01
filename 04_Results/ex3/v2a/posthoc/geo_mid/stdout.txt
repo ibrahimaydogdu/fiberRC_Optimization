@@ -1,0 +1,34 @@
+EtabsEx3Dc geo 2026-11-22T20:37:46Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 c3b2badc7e7133876839f356587104afcbd436668b5395b817500fdf95a701a3
+ELLE-KM kat 1: îz agirlik 257.625 kN, G1 bileskesi 576.000 kN (beklenen 576.000); kÅtle merkezi X 6.000000 Y 5.000000 m; plan merkezi (6.000; 5.000)
+ELLE-KM kat 2: îz agirlik 222.188 kN, G2 bileskesi 651.600 kN (beklenen 651.600); kÅtle merkezi X 6.000000 Y 5.000000 m; plan merkezi (6.000; 5.000)
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+GEO-EXTRA dia nokta 28 (6.000000; 5.000000; 7.000000) GetConnectivity ret=0 bagli nesne=0 diyafram=DefinedDiaphragm/D2
+GEO-EXTRA dia nokta 29 (6.000000; 5.000000; 3.500000) GetConnectivity ret=0 bagli nesne=0 diyafram=DefinedDiaphragm/D1
+GEO-SONUÄ dia: FEM dÅgÅm 27, eslesen (koordinat farki Û 1e-6 m) 27/27, maks fark 0.00E+000 m; analizden ôNCE nokta 27; analizden SONRA nokta 29 (áeráeve 42); fazlalik nokta (áeráeve ucu olmayan) 2; áeráeve ucu olan benzersiz nokta 27
+AVAILABLE-TABLE Assembled Joint Masses | Assembled Joint Masses
+AVAILABLE-TABLE Centers Of Mass And Rigidity | Centers Of Mass And Rigidity
+AVAILABLE-TABLE Diaphragm Center Of Mass Displacements | Diaphragm Center Of Mass Displacements
+AVAILABLE-TABLE Mass Source Definition | Mass Source Definition
+AVAILABLE-TABLE Mass Summary by Diaphragm | Mass Summary by Diaphragm
+AVAILABLE-TABLE Mass Summary by Group | Mass Summary by Group
+AVAILABLE-TABLE Mass Summary by Story | Mass Summary by Story
+AVAILABLE-TABLE Modal Participating Mass Ratios | Modal Participating Mass Ratios
+TABLE Centers Of Mass And Rigidity alanlar=Story|Diaphragm|MassX|MassY|XCM|YCM|CumMassX|CumMassY|XCCM|YCCM|XCR|YCR
+   Story1|D1|85.0061|85.0061|6|5|85.0061|85.0061|6|5||
+   Story2|D2|89.1015|89.1015|6|5|89.1015|89.1015|6|5||
+TABLE Story Definitions kayit=2 alanlar=Tower|Story|Height|IsMaster|SimilarTo|IsSpliced|Color|GUID
+   T1|Story2|3.5|Yes|None|No|Red|3551c20a-84db-43aa-934f-8c6fe383fc23
+   T1|Story1|3.5|No|Story2|No|Magenta|2faf3119-fbdc-4d7d-b8a5-0e10a75f11cd
+ETABS version 22.6.0 (0)
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+GEO-SONUÄ nodia: FEM dÅgÅm 27, eslesen (koordinat farki Û 1e-6 m) 27/27, maks fark 0.00E+000 m; analizden ôNCE nokta 27; analizden SONRA nokta 27 (áeráeve 42); fazlalik nokta (áeráeve ucu olmayan) 0; áeráeve ucu olan benzersiz nokta 27

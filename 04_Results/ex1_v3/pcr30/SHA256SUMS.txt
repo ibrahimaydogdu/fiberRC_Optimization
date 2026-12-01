@@ -1,0 +1,8 @@
+be7894f57171c3c8daee1ede41308ead4822824de8af435a92370d65c9b8a61f *avs_tol_feasibility_bound.csv
+e6663a9924881c0dff4a9b5c7d3b8bd3c83df918120dfbd5715c217437bf1248 *avs_tol_per_design.csv
+b3d9ba3d3dbb69242376f80b7a73cccb564bab44f186590447895ed2548bfc9b *avs_tol_summary.csv
+0a8ef68fec436ea475efbefb12c8059d634daadd55054fb0be21ed8552757295 *scwb_js_q_scan.csv
+8cb040d743d953bfde39d29c89a7e074f8c92fb635b5014408fed83e695d377d *PCR30_ex1_offline_report.md
+44806796b09046ba0d55524228c6a6ccdfba840667f84fda30aa81c738928b73 *../../../03_Code_Execution/tools/pcr30_tol_offline_v2.py
+dccea4e224dc4fbcc31d8a2a0423ac937b4f216f26622d87b1439354fc0141bd *../../../03_Code_Execution/program_work/Ex1ShearTol/Program.vb
+84e223f05b8465fe71bfb1352c7a8b50cb9a611b531ad141bbd623d46d376760 *../../../03_Code_Execution/program_work/Ex1ShearTol/bin/Ex1ShearTol.exe

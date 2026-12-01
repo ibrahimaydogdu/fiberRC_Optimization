@@ -1,0 +1,18 @@
+rows 863 [863, 863, 863, 863]
+REG frozen vs fix legacy/legacy: cost,T,viol identical 863 / 863
+JT ratio: fix legacy vs offline ratioP max rel diff 2.2007533222736338e-16 ; 29a(code) vs offline ratioA (independent) max rel diff 2.2007533222736338e-16 ; missing keys 0
+frozen-equivalent (legacy/legacy): T>0 0/863; cost changed 0/863; JT max ratio min/med/max 0.3944/0.7272/0.9643; JT>1 0; JT>0.95 1; min margin 0.0357
+28a only: T>0 0/863; cost changed 0/863; JT max ratio min/med/max 0.3944/0.7272/0.9643; JT>1 0; JT>0.95 1; min margin 0.0357
+29a only: T>0 0/863; cost changed 0/863; JT max ratio min/med/max 0.3944/0.7296/0.9643; JT>1 0; JT>0.95 1; min margin 0.0357
+28a+29a: T>0 0/863; cost changed 0/863; JT max ratio min/med/max 0.3944/0.7296/0.9643; JT>1 0; JT>0.95 1; min margin 0.0357
+28a (rebuilt) vs earlier shearfix/reeval_863.csv cost,T,viol,Av/s string identical 863 / 863
+29a/legacy JT ratio per design: min 1.0 max 1.2000000000000002 ; >1.01: 35 ; <0.99: 0 ; changed >1e-9: 37
+cost_eval identical across all 5 variants: 863 / 863
+lifsiz 408 T>0 (28a+29a) 0 JT max 0.9498
+lifli 455 T>0 (28a+29a) 0 JT max 0.9643
+BEST 04_Results/phase3/ato_alldim/fibre_A/ATO_fibre_fr1.00_run17.csv 90 cost 1444923.7820063266 T 0 JT 0.66832942973895648 -> 0.66832942973895648
+BEST 04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run29.csv 90 cost 1386277.2947439728 T 0 JT 0.73597777480408211 -> 0.73597777480408211
+BEST 04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run10.csv 0 cost 1392753.2155298733 T 0 JT 0.724911156853686 -> 0.724911156853686
+lifsiz min cost T=0 04_Results/phase3/bto_alldim/plain_A/BTO_plain_fr1.00_run29.csv 1386277.2947439728 T 0
+lifli(90) min cost T=0 04_Results/phase3/20k/fibre_A/ATO_fibre_fr1.00_run05.csv 1393165.1786619541 T 0
+lifli(0TL) min 04_Results/phase3/fibre_price0/fibre_A/BTO_fibre_fr1.00_run10.csv 1392753.2155298733 T 0

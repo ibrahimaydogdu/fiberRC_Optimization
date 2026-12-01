@@ -1,0 +1,4 @@
+36a37
+>     Public JtMaxRatio As Double        'PCR-29a analysis copy: max joint shear ratio Vu/(phi Vn), diagnostic only
+165a167
+>         r.JtMaxRatio = jshear.Max(Function(x) x.G) + 1.0

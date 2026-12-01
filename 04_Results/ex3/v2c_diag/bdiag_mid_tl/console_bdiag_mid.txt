@@ -1,0 +1,44 @@
+﻿EtabsEx3Dc bdiag 2026-11-23T06:15:09Z; tasarım mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 8000268be085f1281cae2a21627fd494f6e0f90c2ca6a53e718442d29d47d095
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0011411716385428283 FEM J 0.0011407499999999994 FEM/ETABS-1 = -0.0369 %
+JPROBE C2 ETABS J 0.0011411716385428283 FEM J 0.0011407499999999994 FEM/ETABS-1 = -0.0369 %
+JPROBE C3 ETABS J 0.0011411716385428283 FEM J 0.0011407499999999994 FEM/ETABS-1 = -0.0369 %
+JPROBE BG1 ETABS J 0.001952790280624229 FEM J 0.0019438505859374995 FEM/ETABS-1 = -0.4578 %
+JPROBE BG2 ETABS J 0.0015360864265497277 FEM J 0.001525513119533527 FEM/ETABS-1 = -0.6883 %
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+AVAILABLE-TABLE Composite Beam Design Preferences - AISC 360-16 | Composite Beam Design Preferences - AISC 360-16
+AVAILABLE-TABLE Concrete Beam Overwrites - ACI 318-14 | Concrete Beam Overwrites - ACI 318-14
+AVAILABLE-TABLE Frame Section Property Definitions - Concrete Beam Reinforcing | Frame Section Property Definitions - Concrete Beam Reinforcing
+=== tasarim G03 (U1 1.2D+1.6L fl1 damaB) StartDesign ret=0
+GetSummaryResultsBeam_2 ret=0 satir 216
+TABLO Concrete Beam Flexure Envelope - ACI 318-14 satir 72 alanlar Story|Label|UniqueName|DesignSect|Location|AsTopCombo|MomentTop|AsTop|AsBotCombo|MomentBot|AsBot|Status
+TABLO Concrete Beam Design Summary - ACI 318-14 satir 216 alanlar Story|Label|UniqueName|DesignSect|Station|Status|AsTopCombo|AsMinTop|AsTop|AsBotCombo|AsMinBot|AsBot|VCombo|VRebar|TLngCombo|TLngRebar|TTrnCombo|TTrnRebar|totTopRebar|totBotRebar|totTrnRebar|WarnMsg|ErrMsg
+=== tasarim G06 (U1 1.2D+1.6L fl1 single2) StartDesign ret=0
+GetSummaryResultsBeam_2 ret=0 satir 216
+TABLO Concrete Beam Flexure Envelope - ACI 318-14 satir 72 alanlar Story|Label|UniqueName|DesignSect|Location|AsTopCombo|MomentTop|AsTop|AsBotCombo|MomentBot|AsBot|Status
+TABLO Concrete Beam Design Summary - ACI 318-14 satir 216 alanlar Story|Label|UniqueName|DesignSect|Station|Status|AsTopCombo|AsMinTop|AsTop|AsBotCombo|AsMinBot|AsBot|VCombo|VRebar|TLngCombo|TLngRebar|TTrnCombo|TTrnRebar|totTopRebar|totBotRebar|totTrnRebar|WarnMsg|ErrMsg
+=== tasarim G10 (U1 1.2D+1.6L fl1 pairY1) StartDesign ret=0
+GetSummaryResultsBeam_2 ret=0 satir 216
+TABLO Concrete Beam Flexure Envelope - ACI 318-14 satir 72 alanlar Story|Label|UniqueName|DesignSect|Location|AsTopCombo|MomentTop|AsTop|AsBotCombo|MomentBot|AsBot|Status
+TABLO Concrete Beam Design Summary - ACI 318-14 satir 216 alanlar Story|Label|UniqueName|DesignSect|Station|Status|AsTopCombo|AsMinTop|AsTop|AsBotCombo|AsMinBot|AsBot|VCombo|VRebar|TLngCombo|TLngRebar|TTrnCombo|TTrnRebar|totTopRebar|totBotRebar|totTrnRebar|WarnMsg|ErrMsg

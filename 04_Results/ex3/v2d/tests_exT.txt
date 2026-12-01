@@ -1,0 +1,174 @@
+PASS T1 27 dÅgÅm  [27]
+PASS T1 42 eleman = 18 kolon + 24 kiris  [42/18]
+PASS T1 X 12 m, Y 10 m, Z 7 m
+PASS T1 mesnet ankastre (9 dÅgÅm)
+PASS T1 rijit diyafram: 2 diyafram, kat dÅgÅmleri atanmis
+PASS T1 rijit uá bîlgesi yok (offset 0)
+PASS T1 kiris gruplari: 12 BG1 (6 m) + 12 BG2 (5 m)
+PASS T1 kolon gruplari C1 2, C2 8, C3 8
+PASS T2 250 (X) x 300 (Y): b = 300, h = 250
+PASS T2 I33 = 3,9063e-4 m4 (ETABS V0c)  [actual 0.00039062499999999997, expected 0.000390625, rel.err 1.39E-016]
+PASS T2 I22 = 5,6250e-4 m4 (ETABS V0c)  [actual 0.0005625, expected 0.0005625, rel.err 0.00E+000]
+PASS T2 kolon eksenleri (0,0,1),(1,0,0),(0,1,0)
+PASS T2 X kirisi (1,0,0),(0,0,1),(0,-1,0)
+PASS T2 Y kirisi (0,1,0),(0,0,1),(1,0,0)
+PASS T2 kolon kesit derinligi (yerel 2 = X) = h, genislik = b
+PASS T2 M3 egrisi derinligi = X boyutu (250), M2 egrisi derinligi = Y boyutu (300)
+PASS T3 6 m kenar trapez alani = 8,75  [actual 8.75, expected 8.75, rel.err 0.00E+000]
+PASS T3 5 m kenar Åágen alani = 6,25  [actual 6.25, expected 6.25, rel.err 0.00E+000]
+PASS T3 panel 4 kenar toplami = 30,0 = 6 x 5 (q = 1)  [actual 30, expected 30, rel.err 0.00E+000]
+PASS T3 Dead levha toplami (kat 4,80 x 120 + áati 5,43 x 120) = 1227,6 kN (mesnet dÅsey tepkisi, G1 + G2)  [actual 1227.6, expected 1227.6, rel.err 0.00E+000]
+PASS T3 Live toplami = 576,00 kN (4,00 x 120 + 0,80 x 120)  [actual 576, expected 576, rel.err 0.00E+000]
+PASS T3 SW tepkisi = 25 x Sum(A L)  [actual 607.9375, expected 607.9375, rel.err 0.00E+000]
+PASS T3 X kenar kirisi (hat 0) birim yÅk = 8,75 (tek panel payi)  [actual 8.75, expected 8.75, rel.err 0.00E+000]
+PASS T3 X orta hat kirisi (hat 1) = 17,5 (iki panel)  [actual 17.5, expected 17.5, rel.err 0.00E+000]
+PASS T3 Y orta hat kirisi (hat 1) = 12,5 (iki panel, Åágen)  [actual 12.5, expected 12.5, rel.err 0.00E+000]
+PASS T4 Wx kat 1 = 0,92 x 3,5 x 10 = 32,20  [actual 32.2, expected 32.2, rel.err 0.00E+000]
+PASS T4 Wx áati = 1,01 x 1,75 x 10 = 17,675  [actual 17.675, expected 17.675, rel.err 0.00E+000]
+PASS T4 Wx toplam kat kuvvetleri = 49,88 (tributary konvansiyonu; 0-1,75 m payi dahil degil)  [actual 49.874999999999879, expected 49.875, rel.err 2.42E-015]
+PASS T4 Wy toplam kat kuvvetleri = 59,85 (38,64 + 21,21)  [actual 59.849999999999753, expected 59.85, rel.err 4.16E-015]
+PASS T4 Wx: windward kolon dÅgÅmlerinde %25/50/25 (3 dÅgÅm / kat)  [0.25,0.5,0.25,0.25,0.5,0.25]
+PASS T4 Wy: %25/50/25
+PASS T4 O-2 WX: %25/50/25 ile merkez tek yÅk uá kuvvetleri farki <= %0,1  [en bÅyÅk bagil fark 0.00E+000]
+PASS T4 O-2 WY: %25/50/25 ile merkez tek yÅk uá kuvvetleri farki <= %0,1  [en bÅyÅk bagil fark 0.00E+000]
+PASS T4 WX kolon M3 baskin, M2 ~ 0; WY kolon M2 baskin, M3 ~ 0 (Ex3_AXES 1)  [WX M3 14.77 M2 3.8E-004; WY M2 20.63 M3 1.4E-004]
+PASS T5 X kirisi: aáiklik momenti sagging (+), mesnet hogging (-)  [orta 19.44, mesnet -10.81]
+PASS T5 Y kirisi: ayni isaret kurali  [orta 11.36, mesnet -8.24]
+PASS T6 rÅzgÉrsiz (Denk. 1) kombinasyon sayisi = 23 (spec ˜ 24: 11 x 2 + 2 tekrarsiz)  [23]
+PASS T6 rÅzgÉrli: Denk. 2-4 x {+X, +Y} = 6, hepsi áatlamis modelde
+PASS T6 rÅzgÉrsiz kombinasyonlar brÅt modelde ve rÅzgÉr iáermez
+PASS T6 Denk. 4: 0,9D + 1,4W
+PASS T6 Denk. 3: 1,2D + 1,4W + 0,5L (tÅm paneller, L kat 4,0 / áati 0,8)
+PASS T6 O-1: W'li kombinasyon kuvveti = áatlamis modelin desen toplami; brÅt toplamdan farkli (tek rejim, sÅperpozisyon yok)  [fark áatlamis 0.0E+000, brÅt-áatlamis 4.0121]
+PASS T6 áatlamis model: kolon 0,70, kiris 0,35 (I22, I33); brÅt 1,0
+PASS T7 áekme dali: saf áekme phiPn = -0,9 fy Ast = -950,0 kN (8O20)  [actual -950.01761844555347, expected -950.01761844555347, rel.err 0.00E+000]
+PASS T7 áekme dali: pu = -50 kN, M = 0 -> D/C = 50/950 (Denk. 4 kîse kolon)  [actual 0.05263060287430401, expected 0.052630602874304017, rel.err 1.32E-016]
+PASS T7 áekme dali sÅrekli ve monoton (P artar, M >= 0)
+PASS T7 [GEVSEK: yalniz pozitiflik/Åst sinir] áekme dalinda moment kapasitesi pozitif ve áekmesiz degerden kÅáÅk  [phiMn(-200 kN) = 60.97 kN m]
+PASS T8 e_min M3 = Pu (15,24 + 0,03 x 250) = 6,822 kN m  [actual 6.822000000000001, expected 6.822, rel.err 1.30E-016]
+PASS T8 e_min M2 = Pu (15,24 + 0,03 x 300) = 7,272 kN m  [actual 7.2720000000000011, expected 7.272, rel.err 1.22E-016]
+PASS T8 e_min her eksende AYRI: D/C = max(yalniz M3, yalniz M2)  [actual 0.20655495280074679, expected 0.20655495280074679, rel.err 0.00E+000]
+PASS T8 e_min eksenlerde ayni anda uygulanmaz: iki momentli D/C daha bÅyÅk  [0.2066 < 0.2566]
+PASS T8 [dairesel: ayni kodun WP-1 în degeri, bagimsiz degil] Pu = 300 kN, M = 0, 8O20 (b 300, h 250, C30): D/C = 0,207 (WP-1 în kontrolÅ ile uyumlu)  [actual 0.20655495280074679, expected 0.207, rel.err 2.15E-003]
+PASS T9 g10: b = 200, O19 kullanilabilir 100 mm, tek sira en áok 2 áubuk (3O19 sigmaz)  [2]
+PASS T9 As = 300 mm2, b = 200: tek sira, d kaymasi 0  [3O12]
+PASS T9 As = 1200 mm2, b = 200: iki sira, agirlik merkezi kaymasi > 0 (d azalir)  [4O20 kayma 22.5]
+PASS T9 As = 5000 mm2, b = 200: iki siraya sigmaz (g10 ihlali)  [AsCap 1963]
+PASS T10 UFix(6, 5) / EI = FEM orta áîkme (sabit uálu, trapez/Åágen)  [actual 8.4650977701118359E-05, expected 8.4650974460757052E-05, rel.err 3.83E-008]
+PASS T10 UFix(5, 6) / EI = FEM orta áîkme (sabit uálu, trapez/Åágen)  [actual 3.5406115600067041E-05, expected 3.54061198150872E-05, rel.err 1.19E-007]
+PASS T11 lifsiz ana seri havuz = 391 910 400  [actual 391910400, expected 391910400, rel.err 0.00E+000]
+PASS T11 N&C kutusu (kiris fc' 25-40) = 783 820 800  [actual 783820800, expected 783820800, rel.err 0.00E+000]
+PASS T11 degisken sayisi: lifsiz 12, lifli 16; Åst sinir 12 degiskende N&C Tablo 3
+PASS T11 Decode: BG1 h 400 b 300, BG2 h 350 b 300, C1 x 300 y 300 (b = y, h = x), kiris fc' 30, kolon fc' 30
+PASS T11 Decode kolon C1 x = 250, y = 400 -> b = 400 (Y), h = 250 (X)
+PASS T11 sinir disi vektîr reddedilir
+PASS T12 plain degerlendirme: maliyet sonlu ve > 0, ceza sonlu  [maliyet 540838 TL, T 0.163, sÅre 0.215 s (ilk áagri JIT dahil)]
+PASS T12 deterministik: iki áagri bit-bit ayni Fpen
+PASS T12 tÅm kisit degerleri sayi (NaN yok), baskin kisit kimligi dolu
+PASS T12 [TUTARLILIK, bagimsiz referans DEGIL; bagimsiz maliyet kontrolÅ T20] maliyet = paráalarin toplami
+PASS T12 Q ve servis îtelenme raporu hesaplandi  [Qx 0.0475;0.0358 Qy 0.0509;0.0407]
+PASS T12 g5 sehim oranlari 24 kiris iáin hesaplandi (sonlu)
+PASS T12 lifli degerlendirme (4D 25 kg/m3 + 5D 30 kg/m3): lif maliyeti > 0, FibreZero = False  [lif TL 33615]
+PASS T12 lifsiz tasarimda FibreZero = True, lif maliyeti 0
+PASS T13 O-3 [IZLENEBILIRLIK, bagimsiz referans DEGIL: ayni fonksiyonlar; bagimsiz referans T19b]: tek sira durumunda Ex3 As = ô2 RequiredFace/MinAs (d = h - 60), ayni girisle ayni D/C  [BG1 AsTop 908.6 D/C(Åst) 1.0000; BG2 AsTop 625.4 D/C(Åst) 1.0000; ]
+INFO mid tasarim (sonuá degildir): lifsiz Fpen 731602, T 0.1631, baskin g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope), rÅzgÉr baglayici True
+INFO FE basina sÅre (ilk áagri): 0.215 s; ikinci áagri îláÅmÅ asagida
+INFO FE basina sÅre (5 áagri ortalamasi): 0.089 s
+INFO servis Åst kat îtelenmesi X 3.334 mm, Y 4.401 mm (esik 14 mm; sonuá degildir)
+PASS T14 Denk. 1: 24 -> 23 rÅzgÉrsiz kombinasyon sayisi (tekrarsiz)  [actual 23, expected 23, rel.err 0.00E+000]
+PASS T14 Denk. 1: 1,2D + 1,6L, canli yÅk kat 1 = 4,0 x 1,6 = 6,4; áati 0,8 x 1,6 = 1,28 (tÅm terimler)
+PASS T14 Denk. 2 (1,2D + 0,8W), 3 (1,2D + 1,4W + 0,5L), 4 (0,9D + 1,4W): tÅm terim katsayilari ve terim sayilari
+PASS T15 SwayPart (M_s) = faktîr x rÅzgÉr deseni uá kuvveti (áatlamis model); rÅzgÉrsiz kombinasyonda 0
+PASS T16 ‰Pu = 1,2 (5,43 x 30 + SW) + 1,6 (0,8 x 30) (kolon tabani dÅsey tepki toplami, elle)  [actual 910.67999999999961, expected 910.68, rel.err 3.75E-016]
+PASS T16 Qx(1) = ‰Pu Îo / (Vus lc) elle (rijit kiris; %3: kiris esnekligi)  [actual 0.097492762760290688, expected 0.097367701509826321, rel.err 1.28E-003]
+PASS T16 Qy(1) = ‰Pu Îo / (Vus lc) elle (kare kolon -> Qy = Qx)  [actual 0.097520250531327179, expected 0.097367701509826321, rel.err 1.57E-003]
+PASS T16 sway sinifi (Q > 0,05) ve dS = 1/(1 - Q)  [Qx 0.0975 dS 1.1080]
+PASS T16 qclass=1 tÅm non-sway, dS = 1
+PASS T17 SwayMoment: M_ns = 10, M_s = 4, dS = 1,2 -> 10 + 4,8 = 14,8  [actual 14.8, expected 14.8, rel.err 0.00E+000]
+PASS T17 SwayMoment isaret karsiti: M_ns = 10, M_s = -10 (toplam 0), dS = 1,1 -> |10 - 11| = 1 (eski kural 0 verirdi)  [actual 1, expected 1, rel.err 0.00E+000]
+PASS T17 SwayMoment: M_s = 0 -> dS uygulanmaz (dS sonsuz olsa da): |M_ns|  [actual 7, expected 7, rel.err 0.00E+000]
+PASS T17 ayristirma: rÅzgÉrsiz (gravite) D/C dS'den ETKILENMEZ (yeni = dS kapali), eski kural gravite D/C'yi bÅyÅtÅr  [yeni 0.4024, dS kapali 0.4024, eski 0.4297]
+PASS T17 rÅzgÉrli D/C: yeni > dS kapali (M_s bÅyÅtÅlÅr); eski >= yeni (tÅm moment x dS)  [yeni 0.4788, dS kapali 0.4300, eski 0.4788]
+PASS T17 DeltaSMax kaydi = 1,25  [actual 1.25, expected 1.25, rel.err 0.00E+000]
+PASS T18a FEM istasyon eksenel kuvveti: +X áekme yÅkÅ -> +100 kN (áekme +) tÅm istasyonlarda  [100.000;100.000;100.000;100.000;100.000;100.000;100.000;100.000;100.000]
+PASS T18b GroupTension: en bÅyÅk áekme 123,4 kN -> 123 400 N (birim kN -> N, basiná -80 yok sayilir)  [actual 123400, expected 123400, rel.err 0.00E+000]
+PASS T18b GroupTension: yalniz basiná -> 0 (áekme yok)  [actual 0, expected 0, rel.err 0.00E+000]
+PASS T19a b = 200, As = 1500: 2 sira, 4O22, agirlik merkezi kaymasi 23,5 mm (elle)  [4O22 rows 2 shift 23.500]
+PASS T19a RowMax(200, 22) = 2; RowMax(200, 12) = 3 (net aralik 4/3 dagg = 26,67)
+PASS T19b DesignFace yakinsadi, iki sira, d = h - 60 - kayma (= 416,5)  [d 416.500 rows 2]
+PASS T19b As = bagimsiz kapali form (Ì = 0,9, d = 416,5; Ó_t >= 0,005 elle: c/d = 0,355)  [actual 1489.7665497764142, expected 1489.766549776414, rel.err 1.53E-016]
+PASS T19b Ó_t = 0,003 (1/(c/d) - 1) >= 0,005 (tension-controlled, Ì = 0,9 varsayimi dogru)  [c/d 0.352]
+PASS T20 beton hacmi = 20,61 m3 (elle: 5,67 + 8,64 + 6,30)  [actual 20.609999999999996, expected 20.61, rel.err 1.72E-016]
+PASS T20 kalip = 214,8 m2 (elle: 75,6 + 79,2 + 60,0)  [actual 214.79999999999995, expected 214.8, rel.err 2.65E-016]
+PASS T20 beton maliyeti = 20,61 x 3649,35 (C30/37, ÄSIDB 15.150.1006)  [actual 75213.103500000012, expected 75213.1035, rel.err 1.93E-016]
+PASS T20 kalip maliyeti = 214,8 x 873,03 (15.180.1002)  [actual 187526.84399999995, expected 187526.844, rel.err 3.10E-016]
+PASS T20 boyuna donati kÅtlesi (eleman sayisi x boy x As, elle toplam)  [actual 3029.5853867706592, expected 3029.5853867706596, rel.err 1.50E-016]
+PASS T20 etriye/bag kÅtlesi (elle: (L/s + 1) x set boyu x kg/m)  [actual 982.0893589355328, expected 982.08935893553269, rel.err 1.16E-016]
+PASS T20 donati maliyeti = etriye/bag x (24,2 + 46,48243) + boyuna x (24,2 + 44,68118) (O <= 12 / > 12 isáilik)  [actual 278097.87871822511, expected 278097.87871822511, rel.err 0.00E+000]
+PASS T20 toplam = beton + kalip + donati (Åá bagimsiz kalem; lifsiz)  [actual 540837.82621822506, expected 540837.82621822506, rel.err 0.00E+000]
+PASS T20 lif maliyeti = lif kÅtlesi x 90 TL/kg (kÅtle = doz x kiris hacmi)  [actual 33615, expected 33615, rel.err 0.00E+000]
+PASS T20 lif kÅtlesi = BG1 doz x 8,64 + BG2 doz x 6,30 m3 (elle hacim, doz Decode'dan)  [actual 373.5, expected 373.5, rel.err 0.00E+000]
+PASS T21 BG1 (X, 6 m) orta nokta sehim (D deseni) = sanal is integrali (kolon kisalmasi hariá, kirise gîre); fark <= %5  [actual 1.3729365264501456, expected 1.4008567505545126, rel.err 1.99E-002]
+PASS T21 BG1 (X, 6 m) sehim asagi (+) ve makul (0,3-30 mm)  [1.373 mm, ref 1.401]
+PASS T21 BG2 (Y, 5 m) orta nokta sehim (D deseni) = sanal is integrali (kolon kisalmasi hariá, kirise gîre); fark <= %5  [actual 0.82833527274487018, expected 0.85355522442218557, rel.err 2.95E-002]
+PASS T21 BG2 (Y, 5 m) sehim asagi (+) ve makul (0,3-30 mm)  [0.828 mm, ref 0.854]
+PASS T22 SHA-256 FemCore.dll = kayitli deger (donmus)  [8da9dfd2e9d6]
+PASS T22 SHA-256 RcCore.dll = kayitli deger (donmus)  [14f84b7552de]
+PASS T22 SHA-256 FemRcModel.dll = kayitli deger (donmus)  [c1a959515607]
+PASS T22 SHA-256 Ex2Model.dll = kayitli deger (donmus)  [f7207d660edb]
+PASS T23 Parallel (4 is paráacigi, 2 x 9 x 3 degerlendirme) = sirali degerlendirme: Fpen ve maliyet bit-bit ayni
+PASS T24 baskin kisit g8 olamaz (g8 ˜ -1e-6 tasarim geregi); ham tanimda g8 gîrÅnebilir  [g2 col rho >= 1 % (ACI 10.6.1.1) / ham g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns)]
+PASS T24 kutu tabani (tÅm indeks 0) degerlendirmesi istisnasiz; LayTop Nothing olabilir (kesit yetersiz) ve yazdirma korumali
+PASS T24 lifli havuz = lifsiz x 11^2 (doz 0 iken tip anlamsiz; kodlanan x 12^2 = 144)  [actual 47421158400, expected 47421158400, rel.err 0.00E+000]
+PASS T24 lifli kodlanan havuz = lifsiz x 144  [actual 56435097600, expected 56435097600, rel.err 0.00E+000]
+PASS J1 kare 0,30 m: J = 0,140577 a^4 (literatur sabiti)  [actual 0.0011386738212690775, expected 0.0011386737, rel.err 1.07E-007]
+PASS J1 b-h simetrik  [actual 0.0012733474786704596, expected 0.0012733474786704596, rel.err 0.00E+000]
+PASS J1 ince serit siniri: a c^3 (1/3 - 0,2092 c/a)  [actual 3.3123250374588388E-07, expected 3.3123183333333337E-07, rel.err 2.02E-006]
+PASS J2 0.3x0.3: |J/J_ETABS-1| <= 0,0002 (kalibre Saint-Venant)  [yeni 0.011 %, Roark 0.037 %]
+PASS J2 0.3x0.3: yeni fark <= Roark farki  [yeni 0.011 %, Roark 0.037 %]
+PASS J2 MakeSection J = EtabsJRatio x SaintVenantJ  [actual 0.0011410422628173173, expected 0.0011410422628173173, rel.err 0.00E+000]
+PASS J2 0.4x0.3: |J/J_ETABS-1| <= 0,0002 (kalibre Saint-Venant)  [yeni 0.010 %, Roark 0.458 %]
+PASS J2 0.4x0.3: yeni fark <= Roark farki  [yeni 0.010 %, Roark 0.458 %]
+PASS J2 MakeSection J = EtabsJRatio x SaintVenantJ  [actual 0.0019529923811013304, expected 0.0019529923811013304, rel.err 0.00E+000]
+PASS J2 0.35x0.3: |J/J_ETABS-1| <= 0,0002 (kalibre Saint-Venant)  [yeni 0.000 %, Roark 0.688 %]
+PASS J2 0.35x0.3: yeni fark <= Roark farki  [yeni 0.000 %, Roark 0.688 %]
+PASS J2 MakeSection J = EtabsJRatio x SaintVenantJ  [actual 0.001536082633556587, expected 0.001536082633556587, rel.err 0.00E+000]
+PASS J2 0.3x0.25: |J/J_ETABS-1| <= 0,0002 (kalibre Saint-Venant)  [yeni 0.000 %, Roark 0.659 %]
+PASS J2 0.3x0.25: yeni fark <= Roark farki  [yeni 0.000 %, Roark 0.659 %]
+PASS J2 MakeSection J = EtabsJRatio x SaintVenantJ  [actual 0.00078030205043171195, expected 0.00078030205043171195, rel.err 0.00E+000]
+PASS J3 mutasyon: yeni J Roark J'sinden farkli (kare 300: > %0,01)  [0.026 %]
+PASS J3 E, G, A, I33 degismedi (kare 300): I33 = b h^3/12  [actual 0.00067499999999999982, expected 0.00067499999999999993, rel.err 1.61E-016]
+PASS J3 G = E/2,4 degismedi  [actual 10726233.417809503, expected 10726233.417809503, rel.err 0.00E+000]
+PASS J4 MakeSections (catlamis = False): tum kesit J = kalibre Saint-Venant
+PASS J4 MakeSections (catlamis = True): tum kesit J = kalibre Saint-Venant
+PASS J5 ServiceModel kesitleri: J = kalibre Saint-Venant
+PASS T1a esik phi Tth (elle) = 2,892 kN.m  [actual 2.8915801113983068, expected 2.8915, rel.err 2.77E-005]
+PASS T1a phi Tcr (elle) = 11,50 kN.m  [actual 11.496643816402909, expected 11.4985, rel.err 1.61E-004]
+PASS T1a esik altinda Tu: Required = False, Al = 0, At/s = 0
+PASS T1b Tu = 3,043 kN.m (> esik): Required
+PASS T1b Aoh = (300-90)(350-90) = 54 600 mm2  [actual 54600, expected 54600, rel.err 0.00E+000]
+PASS T1b ph = 2(210+260) = 940 mm  [actual 940, expected 940, rel.err 0.00E+000]
+PASS T1b At/s talep = Tu/(0,75 x 2 x 0,85 Aoh x 420)  [actual 0.10407581836153265, expected 0.10407581836153265, rel.err 0.00E+000]
+PASS T1b At/s talep ~ 0,10 mm2/mm (hakem hesabi)  [0.1041]
+PASS T1b Al talep ~ 100 mm2 (hakem hesabi)  [97.8]
+PASS T1b At/s tasarim = max(talep, 0,175 bw/fyt = 0,125)  [actual 0.125, expected 0.125, rel.err 0.00E+000]
+PASS T1b Al,min = 0,42 sqrt(fc) Acp/fy - 0,125 ph = 457,5 (elle)  [actual 457.60868538042439, expected 457.60868538042439, rel.err 0.00E+000]
+PASS T1b Al = Al,min = 457,5 mm2; ETABS TLngRebar 459 mm2 ile fark <= %0,5  [457.61 vs 459 (ETABS-DOGRUDAN, V2c)]
+PASS T1b smax burulma = min(ph/8, 300) = 117,5  [actual 117.5, expected 117.5, rel.err 0.00E+000]
+PASS T1c Tu = 10 kN.m: At/s = Tu/(phi 2 Ao fyt)  [actual 0.3420171487398378, expected 0.3420171487398378, rel.err 0.00E+000]
+PASS T1c Tu = 10 kN.m: Al = At/s ph (cot 45 = 1; fyt = fy)  [actual 321.49611981544751, expected 321.49611981544751, rel.err 0.00E+000]
+PASS T1c talep > min: Al = Al,req
+PASS T1d basamak: esigin %0,01 altinda Al = 0; ustunde Al > 400 mm2  [alt 0.0 ust 457.6]
+PASS T1e birlesik kesit siniri g = lhs/rhs - 1 (elle)  [actual -0.73862704682141467, expected -0.73862704682141467, rel.err 0.00E+000]
+PASS T1e burulma gerekmiyorsa g = -1  [actual -1, expected -1, rel.err 0.00E+000]
+PASS T1f mid BG2: burulma gerekli (Tu >= phi Tth), Al ~ 457 mm2 (min)  [Tu 3.284 phiTth 2.892 Al 457.6]
+PASS T1f mid BG2: AlHalf = Al/2 her yuze
+PASS T1f mid BG1 (300x400): burulma gerekmiyor (V2c: yalniz E25/26/29/30 BG2 asiyor)  [Tu 2.185 phiTth 3.507]
+PASS T1g mid BG2 ust As = (lifli-olmayan flexure As + Al/2), Al/2 yuzde artis  [As 1193.1 >= 1193.1]
+PASS T1h mid BG2 etriye: AvPerS >= 2 At/s(talep) ve >= min (9.6.4.2)  [0.5231]
+PASS T1h mid BG2 etriye araligi <= ph/8  [117.5 <= 117.5]
+PASS T1i big: iki grupta da burulma gerekmiyor (V2c: Tmax 3,147 < esik)  [BG1:2.490/9.820 BG2:3.362/7.577]
+PASS T1j burulma zarfi = max(G oturumu, W oturumu) (24 kiris)
+PASS T1j W oturumu kombinasyonu var (rÅzgÉrli, áatlamis)
+
+Ex3 testleri: 168 geáti, 0 basarisiz

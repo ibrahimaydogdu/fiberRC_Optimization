@@ -1,0 +1,42 @@
+EtabsEx3Dc fe4iso 2026-11-22T20:53:14Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 39514c9b2115864a64a003928a4fd92a40e37db36c9fc2331f36bcddeeba1526
+ETABS version 22.6.0 (0)
+ISO BG1 (E19) L 6.000 m; b x h = 0.300 x 0.400; E 25742960; desenler: G1(3 paráa),QP0_1(3 paráa),UNI(1 paráa)
+   G1 paráa: dir 10 D1 0.0000 D2 0.4167 V1 0.0000 V2 12.0000 rel True
+   G1 paráa: dir 10 D1 0.4167 D2 0.5833 V1 12.0000 V2 12.0000 rel True
+   G1 paráa: dir 10 D1 0.5833 D2 1.0000 V1 12.0000 V2 0.0000 rel True
+   QP0_1 paráa: dir 10 D1 0.0000 D2 0.4167 V1 0.0000 V2 2.5000 rel True
+   QP0_1 paráa: dir 10 D1 0.4167 D2 0.5833 V1 2.5000 V2 2.5000 rel True
+   QP0_1 paráa: dir 10 D1 0.5833 D2 1.0000 V1 2.5000 V2 0.0000 rel True
+   UNI paráa: dir 10 D1 0.0000 D2 1.0000 V1 -10.0000 V2 -10.0000 rel True
+ISO-SONUÄ BG1 G1 M_I (uá momenti, I): ETABS 26.104167 kapali form 26.104167 fark -2.167E-013 (%0.00000)
+ISO-SONUÄ BG1 G1 M_J (uá momenti, J): ETABS 26.104167 kapali form 26.104167 fark 2.345E-013 (%0.00000)
+ISO-SONUÄ BG1 G1 V_I (uá kesmesi): ETABS 21.000000 kapali form 21.000000 fark -7.461E-014 (%0.00000)
+   toplam yÅk (kapali form) 42.00000 kN; Euler-Hermite
+ISO-SONUÄ BG1 QP0_1 M_I (uá momenti, I): ETABS 5.438368 kapali form 5.438368 fark -4.796E-014 (%0.00000)
+ISO-SONUÄ BG1 QP0_1 M_J (uá momenti, J): ETABS 5.438368 kapali form 5.438368 fark 3.109E-014 (%0.00000)
+ISO-SONUÄ BG1 QP0_1 V_I (uá kesmesi): ETABS 4.375000 kapali form 4.375000 fark -1.332E-014 (%0.00000)
+   toplam yÅk (kapali form) 8.75000 kN; Euler-Hermite
+ISO-SONUÄ BG1 UNI M_I (uá momenti, I): ETABS 30.000000 kapali form 30.000000 fark -1.457E-013 (%0.00000)
+ISO-SONUÄ BG1 UNI M_J (uá momenti, J): ETABS 30.000000 kapali form 30.000000 fark 3.908E-014 (%0.00000)
+ISO-SONUÄ BG1 UNI V_I (uá kesmesi): ETABS 30.000000 kapali form 30.000000 fark -3.553E-014 (%0.00000)
+   toplam yÅk (kapali form) -60.00000 kN; Euler-Hermite
+ISO BG2 (E25) L 5.000 m; b x h = 0.300 x 0.350; E 25742960; desenler: G1(2 paráa),QP0_1(2 paráa),UNI(1 paráa)
+   G1 paráa: dir 10 D1 0.0000 D2 0.5000 V1 0.0000 V2 12.0000 rel True
+   G1 paráa: dir 10 D1 0.5000 D2 1.0000 V1 12.0000 V2 0.0000 rel True
+   QP0_1 paráa: dir 10 D1 0.0000 D2 0.5000 V1 0.0000 V2 2.5000 rel True
+   QP0_1 paráa: dir 10 D1 0.5000 D2 1.0000 V1 2.5000 V2 0.0000 rel True
+   UNI paráa: dir 10 D1 0.0000 D2 1.0000 V1 -10.0000 V2 -10.0000 rel True
+ISO-SONUÄ BG2 G1 M_I (uá momenti, I): ETABS 15.625000 kapali form 15.625000 fark -1.776E-015 (%0.00000)
+ISO-SONUÄ BG2 G1 M_J (uá momenti, J): ETABS 15.625000 kapali form 15.625000 fark 7.105E-015 (%0.00000)
+ISO-SONUÄ BG2 G1 V_I (uá kesmesi): ETABS 15.000000 kapali form 15.000000 fark -3.553E-015 (%0.00000)
+   toplam yÅk (kapali form) 30.00000 kN; Euler-Hermite
+ISO-SONUÄ BG2 QP0_1 M_I (uá momenti, I): ETABS 3.255208 kapali form 3.255208 fark -7.994E-015 (%0.00000)
+ISO-SONUÄ BG2 QP0_1 M_J (uá momenti, J): ETABS 3.255208 kapali form 3.255208 fark 1.821E-014 (%0.00000)
+ISO-SONUÄ BG2 QP0_1 V_I (uá kesmesi): ETABS 3.125000 kapali form 3.125000 fark -4.441E-015 (%0.00000)
+   toplam yÅk (kapali form) 6.25000 kN; Euler-Hermite
+ISO-SONUÄ BG2 UNI M_I (uá momenti, I): ETABS 20.833333 kapali form 20.833333 fark 1.137E-013 (%0.00000)
+ISO-SONUÄ BG2 UNI M_J (uá momenti, J): ETABS 20.833333 kapali form 20.833333 fark -6.040E-014 (%0.00000)
+ISO-SONUÄ BG2 UNI V_I (uá kesmesi): ETABS 25.000000 kapali form 25.000000 fark 3.197E-014 (%0.00000)
+   toplam yÅk (kapali form) -50.00000 kN; Euler-Hermite

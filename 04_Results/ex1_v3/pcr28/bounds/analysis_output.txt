@@ -1,0 +1,17 @@
+designs 863 groups 3452
+BASE {'maxc': 0.8391, 'medc': 0.5684, 'maxm': 0.6553, 'maxk': -0.5944, 'ndc': 0, 'ndm': 0, 'ndk': 0, 'ngc': 0, 'ngm': 0, 'ngk': 0, 'worst': (0.8390595184281501, ('04_Results/phase2/plain_C/YAKO_plain_fr1.00_run01.csv', 'By_S12'))}
+VC0 {'maxc': 0.8391, 'medc': 0.6094, 'maxm': 1.9292, 'maxk': -0.3557, 'ndc': 0, 'ndm': 863, 'ndk': 0, 'ngc': 0, 'ngm': 3452, 'ngk': 0, 'worst': (0.8390595184281501, ('04_Results/phase2/plain_C/YAKO_plain_fr1.00_run01.csv', 'By_S12'))}
+GRAV {'maxc': 0.8552, 'medc': 0.5607, 'maxm': 0.663, 'maxk': -0.5862, 'ndc': 0, 'ndm': 0, 'ndk': 0, 'ngc': 0, 'ngm': 0, 'ngk': 0, 'worst': (0.8551692742726624, ('04_Results/phase2/plain_C/YAKO_plain_fr1.00_run01.csv', 'By_S12'))}
+SC {'maxc': 0.9438, 'medc': 0.6394, 'maxm': 0.7371, 'maxk': -0.5944, 'ndc': 0, 'ndm': 0, 'ndk': 0, 'ngc': 0, 'ngm': 0, 'ngk': 0, 'worst': (0.9438239802341396, ('04_Results/phase2/plain_C/YAKO_plain_fr1.00_run01.csv', 'By_S12'))}
+ALL {'maxc': 0.9619, 'medc': 0.7012, 'maxm': 0.7458, 'maxk': -0.3396, 'ndc': 0, 'ndm': 0, 'ndk': 0, 'ngc': 0, 'ngm': 0, 'ngk': 0, 'worst': (0.9619451904079442, ('04_Results/phase2/plain_C/YAKO_plain_fr1.00_run01.csv', 'By_S12'))}
+fibre 0 BASE n 408 max uConf 0.8391 max uMid 0.6499
+fibre 0 ALL n 408 max uConf 0.9619 max uMid 0.731
+fibre 1 BASE n 455 max uConf 0.834 max uMid 0.6553
+fibre 1 ALL n 455 max uConf 0.9564 max uMid 0.7458
+BEST lifsiz_O1P idx 806 {'BASE': (0.5964, 0.4383), 'VC0': (0.5964, 1.466), 'GRAV': (0.5407, 0.4383), 'SC': (0.6708, 0.4931), 'ALL': (0.6843, 0.4931)}
+BEST lifli_F1 idx 576 {'BASE': (0.5987, 0.4622), 'VC0': (0.5987, 1.4719), 'GRAV': (0.5416, 0.4893), 'SC': (0.6735, 0.5199), 'ALL': (0.6869, 0.5504)}
+BEST lifli0_run10 idx 863 {'BASE': (0.6018, 0.4923), 'VC0': (0.6033, 1.4794), 'GRAV': (0.6138, 0.5194), 'SC': (0.6769, 0.5538), 'ALL': (0.6932, 0.5842)}
+JT: n 863 max P 0.9643316584674786 max ABC 0.9676215718116381 ABC*(1+err) max 0.988135149134045 n>1 0 n>0.98 1 n>0.95 3
+JT worst 04_Results/phase2/fibre_A/ATO_fibre_fr1.00_run25.csv J114x
+JT fibre 0 0.973278256092789 408
+JT fibre 1 0.988135149134045 455

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- PCR-30 cevrimdisi tolerans etkisi (Ex3). Donmus Ex3Model.dll (0379101b...) dosya referansi; program degismez; ETABS yok. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>Ex3PcrTol</RootNamespace>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <ServerGarbageCollector>true</ServerGarbageCollector>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ex3Model"><HintPath>..\Ex3Feas\bin\Release\net472\Ex3Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemCore"><HintPath>..\..\phase3_bin\FemCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="RcCore"><HintPath>..\..\phase3_bin\RcCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>..\..\phase3_bin\FemRcModel.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>..\..\ex2_campaign4_bin\Ex2Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>..\..\phase3_bin\MathNet.Numerics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>..\..\phase3_bin\System.ValueTuple.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,99 @@
+--- 03_Code_Execution/program_work/Ex1ShearFix/FemRcModelFix/BeamDesign.vb	2026-11-22 02:34:57.144000000 +0300
++++ 03_Code_Execution/program_work/Ex1B3E412/FemRcModelE412/BeamDesign.vb	2026-11-25 12:57:53.485000000 +0300
+@@ -98,6 +98,12 @@
+     Public MrTop, MrBot, Ln As Double         'N.mm, N.mm, mm
+     Public ZeroVc As Boolean                  'ACI 18.6.5.2: Vseis >= Ve/2 -> Vc = 0 in the confinement zones
+     Public NZero, NMembers As Integer         'SHEARFIX: members with Vc = 0 (member rule) and members of the group
++    'PCR-28e OFFLINE EXPLANATORY COPY: diagnostics for both gravity combinations (E411 type (1+ez)G+Q+0.2S, E412 type (0.9-ez)G), independent of the selected variant
++    Public NZero411, NZero412 As Integer      'members with Vc = 0 (member rule) under E411 / E412 gravity
++    Public GrpZero411, GrpZero412 As Boolean  'group-rule (largest-Ve member) ZeroVc decision under E411 / E412 gravity
++    Public AvGrp411, AvGrp412, AvMem411, AvMem412 As Double   'required Av/s (floored at Av,min) under group rule / member rule, E411 / E412 gravity
++    Public Ve412 As Double                    'N: Ve of the largest-Ve member under E412 gravity
++    Public MemberDetail As String             'name:ve411_kN/z411/av411/ve412_kN/z412/av412 per member
+     Public AvConfPerS, AvMidPerS As Double    'required Av/s, mm2/mm
+     Public SConf, SMid As Double              'chosen spacings, mm
+     Public G_Crush As Double                  '(Ve/phi - Vc,conf) / (0.66 sqrt(f'c) bw d) - 1  (ACI 22.5.1.2)
+@@ -106,6 +112,7 @@
+ 
+ Public Module BeamShear
+     Public LegacyGroupZeroVc As Boolean = False    'SHEARFIX: True = frozen group-envelope ZeroVc rule (regression), False = member rule
++    Public E412Envelope As Boolean = False         'PCR-28e explanatory variant: the requirement is the envelope of E411-type and E412-type gravity (False = E411 only, as frozen/28a)
+     Public Const Phi As Double = 0.75           'ACI 21.2.1(b) [ASSUMPTION: TBDY/TS 500 use gamma factors instead]
+     Public Const StirrupDia As Double = 10.0    'mm, two legs [ASSUMPTION]
+     Public Const LongBarDia As Double = 20.0    'mm, for the 8 phi spacing limit [ASSUMPTION]
+@@ -130,6 +137,14 @@
+         Return Math.Abs(w) / 2.0 * 1000.0
+     End Function
+ 
++    'Vdy of one beam under the E412-type gravity: simple-beam shear of (0.9 - ez) G on the clear span (TBDY Eq. 4.12 gravity part; no Q, no S)
++    Public Function VdySimple412(fa As FrameAnalysis, ei As Integer) As Double
++        Dim m = fa.Gross.Model
++        Dim pg = m.PatternIndex("G")
++        Dim f = fa.Rg.FaceForce(pg)(ei)
++        Return Math.Abs((0.9 - fa.Ez) * (f(1) + f(7))) / 2.0 * 1000.0
++    End Function
++
+     Public Function DesignGroup(fa As FrameAnalysis, r As BeamGroupResult, fib As BeamFibre, fctk As Double, fFtuk As Double) As BeamShearResult
+         Dim o As New BeamShearResult With {.Group = r.Group}
+         o.MrTop = MrOf(r, r.AsTop, fib) : o.MrBot = MrOf(r, r.AsBot, fib)
+@@ -140,6 +155,10 @@
+         Dim fytL As Double = 420.0
+         Dim worstReq As Double = -1.0, worstCrush As Double = Double.NegativeInfinity, nZero As Integer = 0, nMem As Integer = 0
+         Dim vcFull As Double = VcOf(r, fib, fctk, fFtuk)
++        Dim avMinF As Double = RcCore.AciBeam.AvMinPerS(r.B, r.Fc, fytL)
++        Dim worstReq2 As Double = -1.0, worstCrush2 As Double = Double.NegativeInfinity, nZero2 As Integer = 0
++        Dim worst2 As Double = -1.0, gVe2 As Double = 0.0, gVs2 As Double = 0.0
++        Dim detail As New System.Text.StringBuilder
+         For ei As Integer = 0 To m.Elements.Count - 1
+             Dim e = m.Elements(ei)
+             If e.Group <> r.Group Then Continue For
+@@ -153,11 +172,30 @@
+             Dim vcI As Double = If(zeroI, 0.0, vcFull)
+             Dim reqI As Double = Math.Max(ve / Phi - vcI, 0.0) / (fytL * r.D)
+             Dim crushI As Double = (ve / Phi - vcI) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
++            Dim vdy2 As Double = VdySimple412(fa, ei)
++            Dim ve2 As Double = vdy2 + vs
++            Dim zero2 As Boolean = vs >= 0.5 * ve2
++            If zero2 Then nZero2 += 1
++            Dim vc2 As Double = If(zero2, 0.0, vcFull)
++            Dim req2 As Double = Math.Max(ve2 / Phi - vc2, 0.0) / (fytL * r.D)
++            Dim crush2 As Double = (ve2 / Phi - vc2) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
++            If req2 > worstReq2 Then worstReq2 = req2
++            If crush2 > worstCrush2 Then worstCrush2 = crush2
++            If ve2 > worst2 Then worst2 = ve2 : gVe2 = ve2 : gVs2 = vs
++            detail.Append(e.Name & ":" & (ve / 1000.0).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) & "/" & If(zeroI, 1, 0) & "/" & Math.Max(reqI, avMinF).ToString("F4", System.Globalization.CultureInfo.InvariantCulture) & "/" & (ve2 / 1000.0).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) & "/" & If(zero2, 1, 0) & "/" & Math.Max(req2, avMinF).ToString("F4", System.Globalization.CultureInfo.InvariantCulture) & "|")
+             If reqI > worstReq Then worstReq = reqI
+             If crushI > worstCrush Then worstCrush = crushI
+             If ve > worst Then worst = ve : o.Ve = ve : o.Vdy = vdy : o.Vseis = vs : o.Ln = ln
+         Next
+         o.NZero = nZero : o.NMembers = nMem
++        o.NZero411 = nZero : o.NZero412 = nZero2
++        o.MemberDetail = detail.ToString().TrimEnd("|"c)
++        o.Ve412 = gVe2
++        Dim zeroG2 As Boolean = gVs2 >= 0.5 * gVe2
++        o.GrpZero412 = zeroG2
++        Dim vcG2 As Double = If(zeroG2, 0.0, vcFull)
++        Dim avG2 As Double = Math.Max(gVe2 / Phi - vcG2, 0.0) / (fytL * r.D)
++        Dim crushG2 As Double = (gVe2 / Phi - vcG2) / (0.66 * Math.Sqrt(r.Fc) * r.B * r.D) - 1.0
+         o.ZeroVc = o.Vseis >= 0.5 * o.Ve
+         Dim fyt As Double = 420.0
+         Dim av As Double = 2.0 * Math.PI * StirrupDia * StirrupDia / 4.0
+@@ -170,6 +208,18 @@
+             o.G_Crush = worstCrush
+             o.AvConfPerS = worstReq
+         End If
++        o.GrpZero411 = o.ZeroVc
++        o.AvGrp411 = Math.Max(Math.Max(o.Ve / Phi - vcConf, 0.0) / (fyt * r.D), avMinF) : o.AvGrp412 = Math.Max(avG2, avMinF)
++        o.AvMem411 = Math.Max(worstReq, avMinF) : o.AvMem412 = Math.Max(worstReq2, avMinF)
++        If E412Envelope Then
++            If LegacyGroupZeroVc Then
++                o.AvConfPerS = Math.Max(o.AvConfPerS, avG2)
++                o.G_Crush = Math.Max(o.G_Crush, crushG2)
++            Else
++                o.AvConfPerS = Math.Max(o.AvConfPerS, worstReq2)
++                o.G_Crush = Math.Max(o.G_Crush, worstCrush2)
++            End If
++        End If
+         o.AvConfPerS = Math.Max(o.AvConfPerS, RcCore.AciBeam.AvMinPerS(r.B, r.Fc, fyt))
+         Dim sLimConf As Double = Math.Min(Math.Min(r.D / 4.0, 6.0 * LongBarDia), 150.0)       'ACI 18.6.4.4: d/4, 6 db, 150 mm
+         o.SConf = Math.Max(50.0, Math.Min(av / o.AvConfPerS, sLimConf))

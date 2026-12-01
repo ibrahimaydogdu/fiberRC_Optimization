@@ -1,0 +1,39 @@
+A0 {}
+  fibre 0 n 408 kalan 408 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 455 min 1392753.22 yeni min 1392753.22 artis% 0.0
+SCWB {'SCWB': 0.01}
+  fibre 0 n 408 kalan 389 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 430 min 1392753.22 yeni min 1392753.22 artis% 0.0
+SCWB {'SCWB': 0.025}
+  fibre 0 n 408 kalan 323 min 1386277.29 yeni min 1392240.35 artis% 0.43
+  fibre 1 n 455 kalan 346 min 1392753.22 yeni min 1392753.22 artis% 0.0
+SCWB {'SCWB': 0.03}
+  fibre 0 n 408 kalan 303 min 1386277.29 yeni min 1392240.35 artis% 0.43
+  fibre 1 n 455 kalan 324 min 1392753.22 yeni min 1392753.22 artis% 0.0
+SCWB {'SCWB': 0.05}
+  fibre 0 n 408 kalan 193 min 1386277.29 yeni min 1400374.39 artis% 1.02
+  fibre 1 n 455 kalan 223 min 1392753.22 yeni min 1398569.72 artis% 0.42
+JS {'JS': 0.03}
+  fibre 0 n 408 kalan 408 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 455 min 1392753.22 yeni min 1392753.22 artis% 0.0
+JS {'JS': 0.05}
+  fibre 0 n 408 kalan 408 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 454 min 1392753.22 yeni min 1392753.22 artis% 0.0
+Q {'Q': 0.0005}
+  fibre 0 n 408 kalan 390 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 442 min 1392753.22 yeni min 1392753.22 artis% 0.0
+Q {'Q': 0.005}
+  fibre 0 n 408 kalan 249 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 303 min 1392753.22 yeni min 1392753.22 artis% 0.0
+Q {'Q': 0.01}
+  fibre 0 n 408 kalan 167 min 1386277.29 yeni min 1386277.29 artis% 0.0
+  fibre 1 n 455 kalan 211 min 1392753.22 yeni min 1394954.29 artis% 0.16
+Q {'Q': 0.03}
+  fibre 0 n 408 kalan 36 min 1386277.29 yeni min 1396102.79 artis% 0.71
+  fibre 1 n 455 kalan 64 min 1392753.22 yeni min 1403363.32 artis% 0.76
+SCWB+JS+Q {'SCWB': 0.03, 'JS': 0.03, 'Q': 0.005}
+  fibre 0 n 408 kalan 182 min 1386277.29 yeni min 1392240.35 artis% 0.43
+  fibre 1 n 455 kalan 226 min 1392753.22 yeni min 1392753.22 artis% 0.0
+SCWB+JS+Q hi {'SCWB': 0.05, 'JS': 0.05, 'Q': 0.01}
+  fibre 0 n 408 kalan 79 min 1386277.29 yeni min 1400374.39 artis% 1.02
+  fibre 1 n 455 kalan 108 min 1392753.22 yeni min 1398569.72 artis% 0.42

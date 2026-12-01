@@ -1,0 +1,437 @@
+# program: Ex3Model.dll sha256=0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; Ex3Feas.exe sha256=20b62367f34fae8ab69cd9f692594717fc65f8a7d14f2bd9e4cdba4beea35cf2; Ex3Model built=2026-11-22T19:26:41Z; ETABS=not used (FEM only)
+# n_random=2000, seed=20261122, fibre price 90 TL/kg, fR scale 1.0, shear format delta, opts: drift report on, g9 not constraint, beam axial on, defl check on; mid = (Lb+Ub+1)\2
+# baslangic UTC 2026-11-22T19:43:14
+[random PLAIN_main bitti] 2026-11-22T19:44:31
+[random FIBRE_main bitti] 2026-11-22T19:45:35
+[random PLAIN_fullbox bitti] 2026-11-22T19:46:36
+
+## A. Dort kesin nokta (kisit basina en buyuk normalize g; g <= 0 uygun; T = ceza toplami)
+### PLAIN_main / CEILING: x=[6 4 5 4 5 5 5 5 5 5 1 3] maliyet 724315 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.6732
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2857
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9725
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.0053
+    maxG g2 col rho <= 4 % (grid bound) = -0.7487
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.7647
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -1.0000
+    maxG g4 beam stirrup spacing >= 50 = -0.7727
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.8571
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.8742
+### PLAIN_main / FLOOR: x=[0 0 0 0 0 0 0 0 0 0 0 0] maliyet 397720 TL; T=3.4214; uygun=False; baskin=g3 beam section capacity (As finite); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = 0.5482  <-- IHLAL (ceza 0.5482)
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.6558  <-- IHLAL (ceza 0.6558)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.6139
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.7513
+    maxG g2 col rho <= 4 % (grid bound) = 0.0053  <-- IHLAL (ceza 0.0053)
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -0.9969
+    maxG col tie spacing >= 50 = -0.4737
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.1111
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.3295
+    maxG g4 beam stirrup spacing >= 50 = 0.2121  <-- IHLAL (ceza 0.2121)
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -1.0000
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+### PLAIN_main / MID: x=[3 2 3 2 3 3 3 3 3 3 1 2] maliyet 561227 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.4625
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2307
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9391
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.1512
+    maxG g2 col rho <= 4 % (grid bound) = -0.7055
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.6667
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.9257
+    maxG g4 beam stirrup spacing >= 50 = -0.7059
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.7104
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.3349
+### PLAIN_main / NC_TABLE4_geom(beam fc30,col fc30): x=[1 0 1 0 0 2 1 0 1 0 0 1] maliyet 370390 TL; T=2.1402; uygun=False; baskin=g3 beam section capacity (As finite); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.0716
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.1402  <-- IHLAL (ceza 0.1402)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.7501
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.3037
+    maxG g2 col rho <= 4 % (grid bound) = -0.1622
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.5833
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.1111
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.4341
+    maxG g4 beam stirrup spacing >= 50 = -0.2453
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -1.0000
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+### PLAIN_main / NC_TABLE4_geom(beam fc40,col fc30): x=[1 0 1 0 0 2 1 0 1 0 1 1] maliyet 527643 TL; T=3.7660; uygun=False; baskin=g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.0195
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.1449  <-- IHLAL (ceza 0.1449)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.7627
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.3037
+    maxG g2 col rho <= 4 % (grid bound) = -0.3717
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.5833
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.4286
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.5392
+    maxG g4 beam stirrup spacing >= 50 = -0.5349
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = 1.6211  <-- IHLAL (ceza 1.6211)
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+### FIBRE_main / CEILING: x=[6 4 5 4 5 5 5 5 5 5 1 3 0 0 0 0] maliyet 724315 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.6732
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2857
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9725
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.0053
+    maxG g2 col rho <= 4 % (grid bound) = -0.7487
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.7647
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -1.0000
+    maxG g4 beam stirrup spacing >= 50 = -0.7727
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.8571
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.8742
+### FIBRE_main / FLOOR: x=[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0] maliyet 397720 TL; T=3.4214; uygun=False; baskin=g3 beam section capacity (As finite); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = 0.5482  <-- IHLAL (ceza 0.5482)
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.6558  <-- IHLAL (ceza 0.6558)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.6139
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.7513
+    maxG g2 col rho <= 4 % (grid bound) = 0.0053  <-- IHLAL (ceza 0.0053)
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -0.9969
+    maxG col tie spacing >= 50 = -0.4737
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.1111
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.3295
+    maxG g4 beam stirrup spacing >= 50 = 0.2121  <-- IHLAL (ceza 0.2121)
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -1.0000
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+### FIBRE_main / MID: x=[3 2 3 2 3 3 3 3 3 3 1 2 1 3 1 3] maliyet 604157 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.4625
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2307
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9391
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.1512
+    maxG g2 col rho <= 4 % (grid bound) = -0.7055
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.6667
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -1.0000
+    maxG g4 beam stirrup spacing >= 50 = -0.7059
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.7197
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.3275
+### PLAIN_fullbox / CEILING: x=[6 4 5 4 5 5 5 5 5 5 3 3] maliyet 724315 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.6732
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2857
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9725
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.0053
+    maxG g2 col rho <= 4 % (grid bound) = -0.7487
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.7647
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -1.0000
+    maxG g4 beam stirrup spacing >= 50 = -0.7727
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.8571
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.8742
+### PLAIN_fullbox / FLOOR: x=[0 0 0 0 0 0 0 0 0 0 0 0] maliyet 390300 TL; T=3.2708; uygun=False; baskin=g3 beam section capacity (As finite); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = 0.5662  <-- IHLAL (ceza 0.5662)
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.6467  <-- IHLAL (ceza 0.6467)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.6006
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.7513
+    maxG g2 col rho <= 4 % (grid bound) = 0.0053  <-- IHLAL (ceza 0.0053)
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -0.9891
+    maxG col tie spacing >= 50 = -0.4737
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.1111
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.2630
+    maxG g4 beam stirrup spacing >= 50 = 0.0526  <-- IHLAL (ceza 0.0526)
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -1.0000
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+### PLAIN_fullbox / MID: x=[3 2 3 2 3 3 3 3 3 3 2 2] maliyet 559400 TL; T=0.0000; uygun=True; baskin=g2 col rho >= 1 % (ACI 10.6.1.1); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.4570
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = -0.2308
+    maxG g7 storey Q <= 1/3 (x and y) = -0.9376
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.1512
+    maxG g2 col rho <= 4 % (grid bound) = -0.7055
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.8438
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.6667
+    maxG g3 beam section capacity (As finite) = -1.0000
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = -1.0000
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = 0.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.9038
+    maxG g4 beam stirrup spacing >= 50 = -0.7059
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -0.7088
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -0.2789
+### PLAIN_fullbox / NC_TABLE4(beam fc25,col fc30): x=[1 0 1 0 0 2 1 0 1 0 0 1] maliyet 370693 TL; T=2.1373; uygun=False; baskin=g3 beam section capacity (As finite); ruzgar baglayici=True
+    maxG g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) = -0.0562
+    maxG g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) = 0.1373  <-- IHLAL (ceza 0.1373)
+    maxG g7 storey Q <= 1/3 (x and y) = -0.7416
+    maxG g2 col rho >= 1 % (ACI 10.6.1.1) = -0.3037
+    maxG g2 col rho <= 4 % (grid bound) = -0.1622
+    maxG col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) = -1.0000
+    maxG col tie spacing >= 50 = -0.4737
+    maxG g10 col bar net spacing (ACI 25.2.3) = -0.1111
+    maxG g3 beam section capacity (As finite) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g3 beam eps_t >= 0.004 (ACI 9.3.3.1) = 1.0000  <-- IHLAL (ceza 1.0000)
+    maxG g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) = -1.0000
+    maxG g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) = -0.3594
+    maxG g4 beam stirrup spacing >= 50 = -0.2453
+    maxG g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) = -1.0000
+    maxG g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) = -1.0000
+
+## B. Tavan komsulari (bilgi: tavandan bir adim asagi)
+PLAIN_main CEIL_NEIGHBOUR_x1-1: T=0.0000 uygun=True maliyet 712916 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x2-1: T=0.0000 uygun=True maliyet 706741 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x3-1: T=0.0000 uygun=True maliyet 712775 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x4-1: T=0.0000 uygun=True maliyet 709158 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x5-1: T=0.0000 uygun=True maliyet 722619 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x6-1: T=0.0000 uygun=True maliyet 722617 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x7-1: T=0.0000 uygun=True maliyet 719484 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x8-1: T=0.0000 uygun=True maliyet 718875 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x9-1: T=0.0000 uygun=True maliyet 718491 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x10-1: T=0.0000 uygun=True maliyet 718486 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x11-1: T=0.0000 uygun=True maliyet 706795 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_main CEIL_NEIGHBOUR_x12-1: T=0.0000 uygun=True maliyet 722462 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x1-1: T=0.0000 uygun=True maliyet 712916 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x2-1: T=0.0000 uygun=True maliyet 706741 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x3-1: T=0.0000 uygun=True maliyet 712775 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x4-1: T=0.0000 uygun=True maliyet 709158 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x5-1: T=0.0000 uygun=True maliyet 722619 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x6-1: T=0.0000 uygun=True maliyet 722617 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x7-1: T=0.0000 uygun=True maliyet 719484 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x8-1: T=0.0000 uygun=True maliyet 718875 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x9-1: T=0.0000 uygun=True maliyet 718491 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x10-1: T=0.0000 uygun=True maliyet 718486 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x11-1: T=0.0000 uygun=True maliyet 706795 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+FIBRE_main CEIL_NEIGHBOUR_x12-1: T=0.0000 uygun=True maliyet 722462 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x1-1: T=0.0000 uygun=True maliyet 712916 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x2-1: T=0.0000 uygun=True maliyet 706741 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x3-1: T=0.0000 uygun=True maliyet 712775 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x4-1: T=0.0000 uygun=True maliyet 709158 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x5-1: T=0.0000 uygun=True maliyet 722619 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x6-1: T=0.0000 uygun=True maliyet 722617 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x7-1: T=0.0000 uygun=True maliyet 719484 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x8-1: T=0.0000 uygun=True maliyet 718875 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x9-1: T=0.0000 uygun=True maliyet 718491 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x10-1: T=0.0000 uygun=True maliyet 718486 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x11-1: T=0.0000 uygun=True maliyet 715837 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+PLAIN_fullbox CEIL_NEIGHBOUR_x12-1: T=0.0000 uygun=True maliyet 722462 baskin=g2 col rho >= 1 % (ACI 10.6.1.1)
+
+## C. Lifli tavan, 144 (tip, doz) kombinasyonu
+uygun kombinasyon sayisi: 144 / 144; lif>0 uygun: 140; lif=0 uygun: 4; en kucuk T: 0.0000 (x13..16=0 0 0 0)
+en ucuz uygun lifli-tavan: 724315 TL
+
+## D. Rastgele ornekleme (n=2000, tohum 20261122)
+### PLAIN_main: uygun 608 / 2000 (30.40 %); hata 0
+  en ucuz uygun: 475210 TL x=[5 0 3 0 4 1 2 1 0 1 1 0]; uygun maliyet medyani 559426
+  T dagilimi: min 0.000, %10 0.000, medyan 0.291, maks 4.700
+  kisit basina: ihlal eden nokta orani | medyan maxG | baskin-kisit sayisi
+    g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) | 1.0 % | -0.251 | 7
+    g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) | 24.5 % | -0.128 | 327
+    g7 storey Q <= 1/3 (x and y) | 0.0 % | -0.894 | 0
+    g2 col rho >= 1 % (ACI 10.6.1.1) | 0.0 % | -0.045 | 467
+    g2 col rho <= 4 % (grid bound) | 1.4 % | -0.651 | 0
+    col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) | 0.0 % | -1.000 | 0
+    col tie spacing >= 50 | 0.0 % | -0.800 | 0
+    g10 col bar net spacing (ACI 25.2.3) | 0.0 % | -0.636 | 0
+    g3 beam section capacity (As finite) | 22.4 % | -1.000 | 424
+    g3 beam eps_t >= 0.004 (ACI 9.3.3.1) | 35.1 % | -1.000 | 113
+    g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) | 0.0 % | 0.000 | 0
+    g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) | 0.0 % | -0.818 | 0
+    g4 beam stirrup spacing >= 50 | 1.7 % | -0.655 | 0
+    g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) | 13.5 % | -0.676 | 164
+    g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) | 24.8 % | -0.459 | 498
+### FIBRE_main: uygun 592 / 2000 (29.60 %); hata 0
+  en ucuz uygun: 486147 TL x=[5 0 3 1 2 4 2 2 1 1 1 0 1 0 0 0]; uygun maliyet medyani 600201
+  lif>0 uygun: 577; lif=0 uygun: 15; en ucuz lif>0 uygun 509707 TL
+  T dagilimi: min 0.000, %10 0.000, medyan 0.326, maks Infinity
+  kisit basina: ihlal eden nokta orani | medyan maxG | baskin-kisit sayisi
+    g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) | 0.9 % | -0.254 | 6
+    g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) | 25.1 % | -0.128 | 328
+    g7 storey Q <= 1/3 (x and y) | 0.0 % | -0.894 | 0
+    g2 col rho >= 1 % (ACI 10.6.1.1) | 0.0 % | -0.045 | 450
+    g2 col rho <= 4 % (grid bound) | 1.5 % | -0.651 | 0
+    col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) | 0.0 % | -1.000 | 0
+    col tie spacing >= 50 | 0.0 % | -0.800 | 0
+    g10 col bar net spacing (ACI 25.2.3) | 0.0 % | -0.636 | 0
+    g3 beam section capacity (As finite) | 30.1 % | -1.000 | 598
+    g3 beam eps_t >= 0.004 (ACI 9.3.3.1) | 34.0 % | -1.000 | 53
+    g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) | 0.0 % | 0.000 | 0
+    g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) | 26.4 % | -1.000 | 0
+    g4 beam stirrup spacing >= 50 | 10.8 % | -0.655 | 0
+    g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) | 2.9 % | -0.718 | 29
+    g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) | 27.3 % | -0.431 | 536
+### PLAIN_fullbox: uygun 592 / 2000 (29.60 %); hata 0
+  en ucuz uygun: 475210 TL x=[5 0 3 0 4 1 2 1 0 1 3 0]; uygun maliyet medyani 557241
+  T dagilimi: min 0.000, %10 0.000, medyan 0.339, maks 4.700
+  kisit basina: ihlal eden nokta orani | medyan maxG | baskin-kisit sayisi
+    g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) | 1.0 % | -0.244 | 9
+    g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) | 24.3 % | -0.129 | 319
+    g7 storey Q <= 1/3 (x and y) | 0.0 % | -0.891 | 0
+    g2 col rho >= 1 % (ACI 10.6.1.1) | 0.0 % | -0.045 | 454
+    g2 col rho <= 4 % (grid bound) | 1.6 % | -0.651 | 0
+    col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) | 0.0 % | -1.000 | 0
+    col tie spacing >= 50 | 0.0 % | -0.800 | 0
+    g10 col bar net spacing (ACI 25.2.3) | 0.0 % | -0.636 | 0
+    g3 beam section capacity (As finite) | 27.5 % | -1.000 | 530
+    g3 beam eps_t >= 0.004 (ACI 9.3.3.1) | 39.1 % | -1.000 | 107
+    g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) | 0.0 % | 0.000 | 0
+    g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) | 0.0 % | -0.794 | 0
+    g4 beam stirrup spacing >= 50 | 3.2 % | -0.655 | 0
+    g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) | 13.0 % | -0.686 | 145
+    g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) | 22.1 % | -0.504 | 436
+
+## E. Kisit-kisit gevsetme (rastgele ornekte: kisit k yok sayilirsa uygun nokta sayisi; tavanda: ihlal eden kisitlar)
+### PLAIN_main rastgele: tek kisit gevsetme
+    gevset: g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) -> uygun 608 / 2000
+    gevset: g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) -> uygun 792 / 2000
+    gevset: g7 storey Q <= 1/3 (x and y) -> uygun 608 / 2000
+    gevset: g2 col rho >= 1 % (ACI 10.6.1.1) -> uygun 608 / 2000
+    gevset: g2 col rho <= 4 % (grid bound) -> uygun 608 / 2000
+    gevset: col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) -> uygun 608 / 2000
+    gevset: col tie spacing >= 50 -> uygun 608 / 2000
+    gevset: g10 col bar net spacing (ACI 25.2.3) -> uygun 608 / 2000
+    gevset: g3 beam section capacity (As finite) -> uygun 608 / 2000
+    gevset: g3 beam eps_t >= 0.004 (ACI 9.3.3.1) -> uygun 618 / 2000
+    gevset: g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) -> uygun 608 / 2000
+    gevset: g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) -> uygun 608 / 2000
+    gevset: g4 beam stirrup spacing >= 50 -> uygun 608 / 2000
+    gevset: g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) -> uygun 608 / 2000
+    gevset: g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) -> uygun 967 / 2000
+  (aile bazinda)
+    gevset aile g1 -> uygun 608 / 2000
+    gevset aile g6 -> uygun 792 / 2000
+    gevset aile g7 -> uygun 608 / 2000
+    gevset aile g2 -> uygun 608 / 2000
+    gevset aile col-shear -> uygun 608 / 2000
+    gevset aile col-tie -> uygun 608 / 2000
+    gevset aile g10 -> uygun 608 / 2000
+    gevset aile g3 -> uygun 905 / 2000
+    gevset aile g8 -> uygun 608 / 2000
+    gevset aile g4 -> uygun 608 / 2000
+    gevset aile g5 -> uygun 967 / 2000
+  en etkili 5 ikili gevsetme:
+    {g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 1283
+    {g3 beam eps_t >= 0.004 (ACI 9.3.3.1) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 977
+    {g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 967
+    {g7 storey Q <= 1/3 (x and y) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 967
+    {g2 col rho >= 1 % (ACI 10.6.1.1) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 967
+  TAVAN ihlal eden kisitlar (0): 
+### FIBRE_main rastgele: tek kisit gevsetme
+    gevset: g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) -> uygun 592 / 2000
+    gevset: g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) -> uygun 768 / 2000
+    gevset: g7 storey Q <= 1/3 (x and y) -> uygun 592 / 2000
+    gevset: g2 col rho >= 1 % (ACI 10.6.1.1) -> uygun 592 / 2000
+    gevset: g2 col rho <= 4 % (grid bound) -> uygun 592 / 2000
+    gevset: col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) -> uygun 592 / 2000
+    gevset: col tie spacing >= 50 -> uygun 592 / 2000
+    gevset: g10 col bar net spacing (ACI 25.2.3) -> uygun 592 / 2000
+    gevset: g3 beam section capacity (As finite) -> uygun 592 / 2000
+    gevset: g3 beam eps_t >= 0.004 (ACI 9.3.3.1) -> uygun 614 / 2000
+    gevset: g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) -> uygun 592 / 2000
+    gevset: g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) -> uygun 592 / 2000
+    gevset: g4 beam stirrup spacing >= 50 -> uygun 592 / 2000
+    gevset: g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) -> uygun 592 / 2000
+    gevset: g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) -> uygun 988 / 2000
+  (aile bazinda)
+    gevset aile g1 -> uygun 592 / 2000
+    gevset aile g6 -> uygun 768 / 2000
+    gevset aile g7 -> uygun 592 / 2000
+    gevset aile g2 -> uygun 592 / 2000
+    gevset aile col-shear -> uygun 592 / 2000
+    gevset aile col-tie -> uygun 592 / 2000
+    gevset aile g10 -> uygun 592 / 2000
+    gevset aile g3 -> uygun 677 / 2000
+    gevset aile g8 -> uygun 592 / 2000
+    gevset aile g4 -> uygun 592 / 2000
+    gevset aile g5 -> uygun 988 / 2000
+  en etkili 5 ikili gevsetme:
+    {g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 1306
+    {g3 beam eps_t >= 0.004 (ACI 9.3.3.1) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 1010
+    {g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 988
+    {g7 storey Q <= 1/3 (x and y) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 988
+    {g2 col rho >= 1 % (ACI 10.6.1.1) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 988
+  TAVAN ihlal eden kisitlar (0): 
+### PLAIN_fullbox rastgele: tek kisit gevsetme
+    gevset: g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) -> uygun 592 / 2000
+    gevset: g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) -> uygun 766 / 2000
+    gevset: g7 storey Q <= 1/3 (x and y) -> uygun 592 / 2000
+    gevset: g2 col rho >= 1 % (ACI 10.6.1.1) -> uygun 592 / 2000
+    gevset: g2 col rho <= 4 % (grid bound) -> uygun 592 / 2000
+    gevset: col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2) -> uygun 592 / 2000
+    gevset: col tie spacing >= 50 -> uygun 592 / 2000
+    gevset: g10 col bar net spacing (ACI 25.2.3) -> uygun 592 / 2000
+    gevset: g3 beam section capacity (As finite) -> uygun 592 / 2000
+    gevset: g3 beam eps_t >= 0.004 (ACI 9.3.3.1) -> uygun 598 / 2000
+    gevset: g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns) -> uygun 592 / 2000
+    gevset: g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2) -> uygun 592 / 2000
+    gevset: g4 beam stirrup spacing >= 50 -> uygun 592 / 2000
+    gevset: g10 beam bar fit (ACI 25.2.1, 25.2.2; <= 2 rows; d from row centroid) -> uygun 592 / 2000
+    gevset: g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope) -> uygun 912 / 2000
+  (aile bazinda)
+    gevset aile g1 -> uygun 592 / 2000
+    gevset aile g6 -> uygun 766 / 2000
+    gevset aile g7 -> uygun 592 / 2000
+    gevset aile g2 -> uygun 592 / 2000
+    gevset aile col-shear -> uygun 592 / 2000
+    gevset aile col-tie -> uygun 592 / 2000
+    gevset aile g10 -> uygun 592 / 2000
+    gevset aile g3 -> uygun 935 / 2000
+    gevset aile g8 -> uygun 592 / 2000
+    gevset aile g4 -> uygun 592 / 2000
+    gevset aile g5 -> uygun 912 / 2000
+  en etkili 5 ikili gevsetme:
+    {g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 1203
+    {g3 beam section capacity (As finite) ; g3 beam eps_t >= 0.004 (ACI 9.3.3.1)} -> 935
+    {g3 beam eps_t >= 0.004 (ACI 9.3.3.1) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 918
+    {g1 col biaxial P-M D/C (ACI 22.4, 6.6.4.5) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 912
+    {g7 storey Q <= 1/3 (x and y) ; g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)} -> 912
+  TAVAN ihlal eden kisitlar (0): 
+
+## F. Lif probu (duz kolda uygun bulunan kesitlerde 144 (tip, doz) kombinasyonu)
+taban nokta sayisi: 21; toplam FE 3024; uygun 3024; lif>0 uygun 2940; lif=0 uygun 84
+  taban [5 0 3 0 4 1 2 1 0 1 1 0] duz maliyet 475210; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 482777 TL (1.59 %)
+  taban [4 0 4 0 0 5 1 3 2 2 1 1] duz maliyet 485821; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 495107 TL (1.91 %)
+  taban [5 1 2 2 1 1 2 2 0 0 0 0] duz maliyet 488538; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 497906 TL (1.92 %)
+  taban [3 1 5 0 1 5 1 3 1 1 0 3] duz maliyet 489370; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 499821 TL (2.14 %)
+  taban [5 0 4 0 1 1 5 1 2 2 0 1] duz maliyet 490649; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 499688 TL (1.84 %)
+  taban [4 0 5 0 3 1 3 0 5 0 1 0] duz maliyet 492770; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 503241 TL (2.12 %)
+  taban [4 1 3 1 2 1 1 0 3 0 1 3] duz maliyet 493458; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 503345 TL (2.00 %)
+  taban [6 0 3 0 3 5 5 0 1 2 1 0] duz maliyet 493483; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 501013 TL (1.53 %)
+  taban [5 1 4 1 4 3 2 2 0 1 0 3] duz maliyet 496452; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 508064 TL (2.34 %)
+  taban [4 2 4 0 3 4 5 0 0 0 1 1] duz maliyet 498196; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 507365 TL (1.84 %)
+  taban [5 0 5 1 4 3 0 2 0 3 0 3] duz maliyet 498583; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 511415 TL (2.57 %)
+  taban [5 1 3 0 1 2 5 1 3 0 0 1] duz maliyet 498933; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 506112 TL (1.44 %)
+  taban [4 0 5 1 3 5 0 1 3 0 0 2] duz maliyet 499925; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 509799 TL (1.98 %)
+  taban [4 1 3 2 1 4 4 0 0 0 1 1] duz maliyet 499934; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 512190 TL (2.45 %)
+  taban [4 0 5 1 5 4 0 1 0 2 1 1] duz maliyet 500781; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 511769 TL (2.19 %)
+  taban [6 1 3 0 3 1 0 5 1 3 0 0] duz maliyet 500913; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 508244 TL (1.46 %)
+  taban [4 0 5 1 5 1 4 0 4 0 0 0] duz maliyet 501115; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 512156 TL (2.20 %)
+  taban [4 0 2 2 2 3 0 3 0 3 1 3] duz maliyet 501229; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 511315 TL (2.01 %)
+  taban [3 1 5 0 4 2 0 5 2 1 1 0] duz maliyet 502010; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 512578 TL (2.11 %)
+  taban [6 0 3 1 4 3 0 2 5 0 0 0] duz maliyet 503094; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 512649 TL (1.90 %)
+  taban [6 4 5 4 5 5 5 5 5 5 1 3] duz maliyet 724315; lif>0 uygun kombinasyon 140 / 140; en ucuz lifli 745915 TL (2.98 %)
+  lifli en ucuz kombinasyonun duz tabandan ucuz oldugu taban sayisi: 0 / 21 (betimsel; 90 TL/kg; 'lif ekonomik' iddiasi degildir)
+
+## G. Toplam FE: 9216; FE sure toplami 1726 s; ortalama 0.1872 s/FE (8 is parcacigi paralel)
+# bitis UTC 2026-11-22T19:50:16

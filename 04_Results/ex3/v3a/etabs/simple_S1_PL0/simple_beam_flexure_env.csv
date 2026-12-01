@@ -1,0 +1,4 @@
+﻿Story;Label;UniqueName;DesignSect;Location;AsTopCombo;MomentTop;AsTop;AsBotCombo;MomentBot;AsBot;Status
+Story1;B1;S1;B1;End-I;U1;0;0;U1;142.5;0.001062;
+Story1;B1;S1;B1;Middle;U1;0;0;U1;216;0.001713;
+Story1;B1;S1;B1;End-J;U1;0;0;U1;142.5;0.001062;

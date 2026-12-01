@@ -105,3 +105,21 @@ Kutu üretildikten sonra Baseline-A'nın (mevcut 360 koşu) en iyi uygun çözü
 - **Ölçütler (önceden donduruldu):** uygunsuz kalan tasarım sayısı; `G_Crush > 0` ve `SConf` değişen tasarım sayısı; maliyet farkı dağılımı; kampanya en iyilerinin (hücre en iyileri ve Ö1 V3'ün sekiz tasarımı) uygunluğu ve sıralaması; lifli (VRdF) ve lifsiz ayrı.
 - **Karar kuralı:** etkilenen yok/ihmal → yalnız sınırlama beyanı; en iyiler korunuyor → beyan + yeniden değerlendirilmiş tablo; en iyiler uygunsuz veya sıra anlamlı kayıyor → **kısmi yeniden koşu önerisi (A, ABC; lifsiz + lifli; 30 koşu; 10 000 FE)** ayrıca IA kararıyla. Tam yeniden koşu önerilmez. Eşikler ve eski KALDI satırları değişmez.
 - **Beyan:** donmuş sonuçlara sürüm SHA'lı sınırlama cümlesi PCR-28 (d). İddia sınırı: "kampanya etkilenmedi" ancak bu protokolün sonucu ile yazılır.
+
+## §11 IA kararı — ATO hamle yapısı (2026-11-22, gerçek kullanıcı mesajı: "ato için ia önerisi kabul ederiz")
+- Karar: IA'nın "ATO tek boyutta iyi ise kalsın" önerisi kabul edildi → ATO ana seride **tek boyut (`--onedim 1`)** kalır; tüm-boyut ATO (Faz 3b/3c) kontrol/ek materyal serisidir.
+- Dürüst kayıt (kural 11): hakemler bu notu sonuca bağlı seçim saydı; veri: tüm-boyut ATO tek-boyuttan %0,3–3,6 ucuz (5/6 Holm anlamlı; lifsiz C anlamsız). Makalede iki seri de etiketli verilir, seçim gerekçesi (IA kararı, a priori değil, veri görüldükten sonra) açıkça yazılır; "ATO tek-boyut üstündür" ve algoritma üstünlüğü iddiası YASAK. BTO için karar bu maddeyi kapsamaz (BTO tüm-boyut ana seri önerisi hakemlerle aynı, ayrı IA kararı bekler).
+
+## §12 Eklenti notu (2026-11-24, append-only; Claude Code): Faz 2↔Faz 3 regresyon ve `--fibrex0` kapanış kaydı
+- ÖLÇÜM: phase3_bin (FemRcModel c1a95951…, FemCore 8da9dfd2…, RcCore 14f84b75…) `--onedim 1 --dop 1`, BTO/ATO × lifsiz/lifli × A/C/ABC × tohum 1001–1003 (36 koşu), arşiv Faz 2 CSV'leriyle (phase2_bin a2b418c2…) FE sayısı, en iyi maliyet, x vektörü ve tüm geçmiş bakımından 36/36 aynı. phase2_bin yeniden koşulmadı; YAKO ve tohum 1004+ kapsam dışı. Ayrıntı: `04_Results/regression_phase2_phase3/REGRESSION_REPORT.md`.
+- ÖLÇÜM: `--fibrex0 1` (lifli C/ABC, BTO ve ATO) x0 maliyetini değiştirmedi (1 664 921), ön tasarım FE'sini 44'ten 363'e çıkardı (+319 FE). Bu, §9/§Faz 3c'deki "363 FE fark"ın ölçülmüş kapanış kaydıdır; yörünge etkisi AÇIK.
+
+## §13 IA kararı — BTO/ATO ana seri tüm-boyut (2026-11-25, gerçek kullanıcı onayı "4 kararı da onaylıyorum"; hakemler: Review_Round_Ex1_open4b_ic/dis.md) — append-only, POST-HOC kayıt
+- KARAR: BTO ve ATO ana serisi tüm-boyut hamle. §11 ATO kararı yürürlükten kalktı. Tek-boyut sonuçlar (Faz 2, 3 tek-boyut) ek materyalde "post-hoc" etiketli. PCR-12 beyanı ana metinde (5 cümle).
+- Gerekçe: tek-boyut seçimi veri görüldükten sonra "kalsın" olurdu (sonuca bağlı seçim). Tüm-boyut tek-boyuttan ucuz: BTO %3,5–11,6, ATO %0,3–3,6 (30 koşu).
+- Çekinceler: ATO ABC medyanı kutu tabanında (yorum A ve C kollarından); lifli C/ABC hücrelerinde `--fibrex0` dipnotu (+319 FE); YAKO 30k (n=10) ile BTO/ATO 10k (n=30) aynı panelde verilmez; "optimum", "lif pahalı/ekonomik" yasak.
+- Açık iş: `--fibrex0 0/1` aynı tohum tam bütçe karşılaştırması (CPU, ETABS yok).
+
+## §14 Kapanış notu (2026-11-25, append-only; Claude Code): `--fibrex0` aynı tohum tam bütçe karşılaştırması
+- ÖLÇÜM: phase3_bin kopyası, tüm-boyut (`--onedim` yok), lifli, BTO/ATO × C/ABC × tohum 1001–1003 (12 çift = 24 koşu, 10 000 FE, `--dop 1`). 12/12 çiftte `--fibrex0 1` iyileşme geçmişi, `--fibrex0 0` geçmişinin arama-FE 9 637'de kesilmişine birebir eşit; fark yalnız arama bütçesi 9 956 → 9 637 (−319 FE). Nihai maliyet farkı (fx1−fx0)/fx0: 0 ile +%0,664 (6/12 eşit, 6/12 fx1 daha pahalı, 0/12 daha ucuz).
+- Kapsam sınırı: yalnız n=3 tohum (planlanan 5 tohum süre nedeniyle 3'e indirildi); istatistik testi yok; 30 koşuluk Faz 3c hücrelerinin tamamına genelleme yapılmaz. Ayrıntı: `04_Results/fibrex0_fullbudget/REPORT.md`.

@@ -1,0 +1,193 @@
+﻿EtabsEx3 V1/V2-a 2026-11-23T05:52:39Z; tasarım big x=6,4,5,4,3,3,3,3,3,3,0,1
+KOLON C1 X 400 x Y 400 mm, fc 30
+KOLON C2 X 400 x Y 400 mm, fc 30
+KOLON C3 X 400 x Y 400 mm, fc 30
+KİRİŞ BG1 b 400 x h 600 mm, fc 30
+KİRİŞ BG2 b 400 x h 500 mm, fc 30
+Ex3Model.dll F:\My Drive\MyProjects\Makale Çalışmaları\2027\SedaDoktora3\03_Code_Execution\program_work\EtabsEx3J\bin\Release\Ex3Model.dll SHA-256 fea9969f95f2fca09a5a27ebd4b9f1c900d76a452b2345be2351d73b84187e41
+EtabsEx3.exe SHA-256 5895527285aae4f88a8ff2d4c0636884255e8c6dcec731d298d7cc29430bc79f
+FEM analizi tamam: 42 eleman, 15 desen
+ETABS version 22.6.0 (0), model G BRÜT (1,0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+TANI: analizden ÖNCE ETABS nokta sayısı = 27 (kapı satırı analizden sonra ölçülür)
+--- G: 15 desen: SW,G1,G2,QP0_1,QP1_1,QP2_1,QP3_1,QP0_2,QP1_2,QP2_2,QP3_2,WX,WY,HX,HY
+ACTIVE DOF (UX,UY,UZ,RX,RY,RZ) = True,True,True,True,True,True
+GATE|V1-DOF-J|G|GetActiveDOF altısı True|T,T,T,T,T,T|altısı True|GEÇTİ|ETABS-DOĞRUDAN
+CENTER-NODE frame E5 (E5) pts 9-10
+CENTER-NODE frame E14 (E14) pts 10-23
+CENTER-NODE frame E21 (E21) pts 8-10
+CENTER-NODE frame E22 (E22) pts 10-12
+CENTER-NODE frame E27 (E27) pts 4-10
+CENTER-NODE frame E28 (E28) pts 10-16
+CENTER-NODE frame E33 (E33) pts 22-23
+CENTER-NODE frame E34 (E34) pts 23-24
+CENTER-NODE frame E39 (E39) pts 20-23
+CENTER-NODE frame E40 (E40) pts 23-26
+EXTRA POINT (frame ucu degil) 28 (6.000,5.000,7.000)
+EXTRA POINT (frame ucu degil) 29 (6.000,5.000,3.500)
+GATE|V1-GEO-J|G|nokta/çerçeve sayısı ve uç koordinatları|29 nokta, 42 çerçeve; maks koordinat farkı 0.00E+000 m|27/42; ≤ 1e-6 m|KALDI|FEM 27 düğüm / 42 eleman
+ORIENT C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+ORIENT C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+ORIENT C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+GATE|V1-SEC-J|G|kesit boyutu (T3/T2) ↔ FEM|maks fark 0.00E+000 m|≤ 1e-9 m|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|G|I33, I22 (GetSectProps) ↔ FEM|maks bağıl fark 6.66E-016|≤ 1e-4|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|G|yönlendirme kosinüsleri (yerel 1, 2, 3) ↔ FEM Axes|maks fark 0.00E+000|≤ 1e-6|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|G|kolon yönelimi (X boyutu, Y boyutu) ↔ tasarım|C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400|eşit|GEÇTİ|yerel 2 = X; X boyutu = Depth (Ex3_AXES)
+GATE|V1-DIA-J|G|kat diyaframı atamaları (D1, D2 rijit)|18 kat düğümü atanmış; semi-rigid False|FEM ile eşit|GEÇTİ|taban düğümleri diyaframsız
+GATE|V1-RES-J|G|mesnet (9 taban düğümü, altı DOF tutulu)|9 mesnet düğümü|FEM ile eşit|GEÇTİ|
+GATE|V1-LOAD-J|G|taban reaksiyonu ↔ ELLE kapalı form (SW, G1, G2, QPk_f, WX, WY, HX, HY)|maks bağıl fark %0.00000 (SW Fz ETABS 984.0000 elle 984.0000)|≤ %0,1|GEÇTİ|SW elle = 984.000 kN; rüzgâr ΣFx/ΣFy elle 49.875/59.850
+GATE|V2a-G-J|G|ΣFz (SW, G1, G2, QPk_f) ETABS ↔ FEM|maks bağıl fark %0.00000 (SW ETABS 984.0000 FEM 984.0000)|≤ %0,1|GEÇTİ|
+GATE|V2a-FE2-J|G|taban kesmesi (WX Fx, WY Fy, HX, HY) ETABS ↔ FEM|maks bağıl fark %0.00000 (HY ETABS -2.0000 FEM -2.0000)|≤ %0,1|GEÇTİ|statik
+mod 1  T(ETABS) 0.36938  T(FEM) 0.36938  fark 0.0000 %
+mod 2  T(ETABS) 0.35011  T(FEM) 0.35011  fark 0.0000 %
+mod 3  T(ETABS) 0.31567  T(FEM) 0.31567  fark -0.0001 %
+mod 4  T(ETABS) 0.12162  T(FEM) 0.12162  fark 0.0000 %
+mod 5  T(ETABS) 0.11921  T(FEM) 0.11921  fark 0.0000 %
+mod 6  T(ETABS) 0.10726  T(FEM) 0.10726  fark -0.0001 %
+kütle katılımı FEM (X, Y, toplam kütle t): mod1 X 0.000 Y 0.910 | mod2 X 0.918 Y 0.000 | mod3 X 0.000 Y 0.000 ; toplam kütle X 219.0962 Y 219.0962 kN s2/m
+GATE|V2a-FE1-J|G|periyotlar (6 mod; ETABS 6, FEM 6) ETABS ↔ FEM|maks |fark| %0.0001|≤ %0,5 (uyarı %0,3)|GEÇTİ|T1 ETABS 0.36938 s
+GATE|V2a-FE3-J|G|düğüm yer değiştirmeleri (27 düğüm x 15 desen, U ve R ayrı) ETABS ↔ FEM|maks bağıl fark %0.00072 (QP3_2 dönme)|≤ %0,5|GEÇTİ|en büyük farkın desen içi en büyük değere oranı
+GATE|V2a-FE4-J|G|çubuk uç kuvvetleri (42 eleman x 15 desen; P V2 V3 T M2 M3)|maks bağıl fark %0.00073 (QP3_2)|≤ %0,1|GEÇTİ|ETABS M2 = −FEM(StationForces M2) dönüşümü; ilk/son istasyon
+GATE|V2a-FE4st-J|G|ara istasyon kuvvetleri (kiriş 9, kolon 5 istasyon)|maks bağıl fark %0.00060 (QP3_2)|≤ %0,1|GEÇTİ|ETABS çıkış istasyonlarında
+C9-PREF 1 Number of interaction curves = 24
+C9-PREF 2 Number of interaction points = 11
+C9-PREF 3 Consider minimum eccentricity = 1
+C9-PREF 4 Design for B/C capacity ratio = 2
+C9-PREF 5 Seismic design category = 4
+C9-PREF 6 Design system Omega0 = 2
+C9-PREF 7 Design system Rho = 1
+C9-PREF 8 Design system Sds = 0.5
+C9-PREF 9 Consider ICC_ESR 2017 = 1
+C9-PREF 10 Phi tension controlled = 0.9
+C9-PREF 11 Phi compression controlled tied = 0.65
+C9-PREF 12 Phi compression controlled spiral = 0.75
+C9-PREF 13 Phi shear = 0.75
+C9-PREF 14 Phi shear seismic = 0.6
+C9-PREF 15 Phi shear joint = 0.85
+C9-PREF 16 Pattern live load factor = 0.75
+C9-PREF 17 Utilization factor limit = 1
+C9-OVERWRITE E1 1 Framing type (0 = program determined? see value) = 1 (program determined)
+C9-OVERWRITE E1 2 Live load reduction factor = 1 (program determined)
+C9-OVERWRITE E1 3 Unbraced length ratio major = 1 (program determined)
+C9-OVERWRITE E1 4 Unbraced length ratio minor = 1 (program determined)
+C9-OVERWRITE E1 5 K major = 1 (program determined)
+C9-OVERWRITE E1 6 K minor = 1 (program determined)
+C9-OVERWRITE E1 7 Cm major = 1 (program determined)
+C9-OVERWRITE E1 8 Cm minor = 1 (program determined)
+C9-OVERWRITE E1 9 Db major = 1 (program determined)
+C9-OVERWRITE E1 10 Db minor = 1 (program determined)
+C9-OVERWRITE E1 11 Ds major = 1 (program determined)
+C9-OVERWRITE E1 12 Ds minor = 1 (program determined)
+C9-OVERWRITE E1 13 Consider minimum eccentricity = 1 (program determined)
+C9-OVERWRITE E19 1 Framing type (0 = program determined? see value) = 1 (program determined)
+C9-OVERWRITE E19 2 Live load reduction factor = 1 (program determined)
+C9-OVERWRITE E19 3 Unbraced length ratio major = 1 (program determined)
+C9-OVERWRITE E19 4 Unbraced length ratio minor = 1 (program determined)
+C9-OVERWRITE E19 5 K major = 1 (program determined)
+C9-OVERWRITE E19 6 K minor = 1 (program determined)
+C9-OVERWRITE E19 7 Cm major = 1 (program determined)
+C9-OVERWRITE E19 8 Cm minor = 1 (program determined)
+C9-OVERWRITE E19 9 Db major = 1 (program determined)
+C9-OVERWRITE E19 10 Db minor = 1 (program determined)
+C9-OVERWRITE E19 11 Ds major = 1 (program determined)
+C9-OVERWRITE E19 12 Ds minor = 1 (program determined)
+C9-OVERWRITE E19 13 Consider minimum eccentricity = 1 (program determined)
+C9-MODIFIERS G C1 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,1,1,1,1 | FEM = 1,1,1,1,1,1,1,1
+C9-MODIFIERS G C2 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,1,1,1,1 | FEM = 1,1,1,1,1,1,1,1
+C9-MODIFIERS G C3 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,1,1,1,1 | FEM = 1,1,1,1,1,1,1,1
+C9-MODIFIERS G BG1 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,1,1,1,1 | FEM = 1,1,1,1,1,1,1,1
+C9-MODIFIERS G BG2 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,1,1,1,1 | FEM = 1,1,1,1,1,1,1,1
+C9-ANALİZ: yük durumları doğrusal statik (P-Δ ve geometrik doğrusalsızlık tanımlanmadı); ETABS δs = 1 eşlemesi bu turda kullanılmadı
+ETABS version 22.6.0 (0), model W ÇATLAMIŞ (kolon 0,70 / kiriş 0,35)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+TANI: analizden ÖNCE ETABS nokta sayısı = 27 (kapı satırı analizden sonra ölçülür)
+--- W: 15 desen: SW,G1,G2,QP0_1,QP1_1,QP2_1,QP3_1,QP0_2,QP1_2,QP2_2,QP3_2,WX,WY,HX,HY
+ACTIVE DOF (UX,UY,UZ,RX,RY,RZ) = True,True,True,True,True,True
+GATE|V1-DOF-J|W|GetActiveDOF altısı True|T,T,T,T,T,T|altısı True|GEÇTİ|ETABS-DOĞRUDAN
+CENTER-NODE frame E5 (E5) pts 9-10
+CENTER-NODE frame E14 (E14) pts 10-23
+CENTER-NODE frame E21 (E21) pts 8-10
+CENTER-NODE frame E22 (E22) pts 10-12
+CENTER-NODE frame E27 (E27) pts 4-10
+CENTER-NODE frame E28 (E28) pts 10-16
+CENTER-NODE frame E33 (E33) pts 22-23
+CENTER-NODE frame E34 (E34) pts 23-24
+CENTER-NODE frame E39 (E39) pts 20-23
+CENTER-NODE frame E40 (E40) pts 23-26
+EXTRA POINT (frame ucu degil) 28 (6.000,5.000,7.000)
+EXTRA POINT (frame ucu degil) 29 (6.000,5.000,3.500)
+GATE|V1-GEO-J|W|nokta/çerçeve sayısı ve uç koordinatları|29 nokta, 42 çerçeve; maks koordinat farkı 0.00E+000 m|27/42; ≤ 1e-6 m|KALDI|FEM 27 düğüm / 42 eleman
+ORIENT C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+ORIENT C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+ORIENT C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400
+GATE|V1-SEC-J|W|kesit boyutu (T3/T2) ↔ FEM|maks fark 0.00E+000 m|≤ 1e-9 m|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|W|I33, I22 (GetSectProps) ↔ FEM|maks bağıl fark 6.66E-016|≤ 1e-4|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|W|yönlendirme kosinüsleri (yerel 1, 2, 3) ↔ FEM Axes|maks fark 0.00E+000|≤ 1e-6|GEÇTİ|42 çerçeve
+GATE|V1-SEC-J|W|kolon yönelimi (X boyutu, Y boyutu) ↔ tasarım|C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400|eşit|GEÇTİ|yerel 2 = X; X boyutu = Depth (Ex3_AXES)
+GATE|V1-DIA-J|W|kat diyaframı atamaları (D1, D2 rijit)|18 kat düğümü atanmış; semi-rigid False|FEM ile eşit|GEÇTİ|taban düğümleri diyaframsız
+GATE|V1-RES-J|W|mesnet (9 taban düğümü, altı DOF tutulu)|9 mesnet düğümü|FEM ile eşit|GEÇTİ|
+GATE|V1-LOAD-J|W|taban reaksiyonu ↔ ELLE kapalı form (SW, G1, G2, QPk_f, WX, WY, HX, HY)|maks bağıl fark %0.00000 (SW Fz ETABS 984.0000 elle 984.0000)|≤ %0,1|GEÇTİ|SW elle = 984.000 kN; rüzgâr ΣFx/ΣFy elle 49.875/59.850
+GATE|V2a-G-J|W|ΣFz (SW, G1, G2, QPk_f) ETABS ↔ FEM|maks bağıl fark %0.00000 (SW ETABS 984.0000 FEM 984.0000)|≤ %0,1|GEÇTİ|
+GATE|V2a-FE2-J|W|taban kesmesi (WX Fx, WY Fy, HX, HY) ETABS ↔ FEM|maks bağıl fark %0.00000 (HY ETABS -2.0000 FEM -2.0000)|≤ %0,1|GEÇTİ|statik
+mod 1  T(ETABS) 0.49835  T(FEM) 0.49835  fark 0.0000 %
+mod 2  T(ETABS) 0.46349  T(FEM) 0.46349  fark 0.0000 %
+mod 3  T(ETABS) 0.40764  T(FEM) 0.40764  fark 0.0000 %
+mod 4  T(ETABS) 0.15137  T(FEM) 0.15137  fark 0.0000 %
+mod 5  T(ETABS) 0.14748  T(FEM) 0.14748  fark 0.0000 %
+mod 6  T(ETABS) 0.13118  T(FEM) 0.13118  fark -0.0001 %
+kütle katılımı FEM (X, Y, toplam kütle t): mod1 X 0.000 Y 0.891 | mod2 X 0.902 Y 0.000 | mod3 X 0.000 Y 0.000 ; toplam kütle X 219.0962 Y 219.0962 kN s2/m
+GATE|V2a-FE1-J|W|periyotlar (6 mod; ETABS 6, FEM 6) ETABS ↔ FEM|maks |fark| %0.0001|≤ %0,5 (uyarı %0,3)|GEÇTİ|T1 ETABS 0.49835 s
+GATE|V2a-FE3-J|W|düğüm yer değiştirmeleri (27 düğüm x 15 desen, U ve R ayrı) ETABS ↔ FEM|maks bağıl fark %0.00098 (QP3_2 dönme)|≤ %0,5|GEÇTİ|en büyük farkın desen içi en büyük değere oranı
+GATE|V2a-FE4-J|W|çubuk uç kuvvetleri (42 eleman x 15 desen; P V2 V3 T M2 M3)|maks bağıl fark %0.00096 (QP3_2)|≤ %0,1|GEÇTİ|ETABS M2 = −FEM(StationForces M2) dönüşümü; ilk/son istasyon
+GATE|V2a-FE4st-J|W|ara istasyon kuvvetleri (kiriş 9, kolon 5 istasyon)|maks bağıl fark %0.00096 (QP3_2)|≤ %0,1|GEÇTİ|ETABS çıkış istasyonlarında
+C9-PREF 1 Number of interaction curves = 24
+C9-PREF 2 Number of interaction points = 11
+C9-PREF 3 Consider minimum eccentricity = 1
+C9-PREF 4 Design for B/C capacity ratio = 2
+C9-PREF 5 Seismic design category = 4
+C9-PREF 6 Design system Omega0 = 2
+C9-PREF 7 Design system Rho = 1
+C9-PREF 8 Design system Sds = 0.5
+C9-PREF 9 Consider ICC_ESR 2017 = 1
+C9-PREF 10 Phi tension controlled = 0.9
+C9-PREF 11 Phi compression controlled tied = 0.65
+C9-PREF 12 Phi compression controlled spiral = 0.75
+C9-PREF 13 Phi shear = 0.75
+C9-PREF 14 Phi shear seismic = 0.6
+C9-PREF 15 Phi shear joint = 0.85
+C9-PREF 16 Pattern live load factor = 0.75
+C9-PREF 17 Utilization factor limit = 1
+C9-OVERWRITE E1 1 Framing type (0 = program determined? see value) = 1 (program determined)
+C9-OVERWRITE E1 2 Live load reduction factor = 1 (program determined)
+C9-OVERWRITE E1 3 Unbraced length ratio major = 1 (program determined)
+C9-OVERWRITE E1 4 Unbraced length ratio minor = 1 (program determined)
+C9-OVERWRITE E1 5 K major = 1 (program determined)
+C9-OVERWRITE E1 6 K minor = 1 (program determined)
+C9-OVERWRITE E1 7 Cm major = 1 (program determined)
+C9-OVERWRITE E1 8 Cm minor = 1 (program determined)
+C9-OVERWRITE E1 9 Db major = 1 (program determined)
+C9-OVERWRITE E1 10 Db minor = 1 (program determined)
+C9-OVERWRITE E1 11 Ds major = 1 (program determined)
+C9-OVERWRITE E1 12 Ds minor = 1 (program determined)
+C9-OVERWRITE E1 13 Consider minimum eccentricity = 1 (program determined)
+C9-OVERWRITE E19 1 Framing type (0 = program determined? see value) = 1 (program determined)
+C9-OVERWRITE E19 2 Live load reduction factor = 1 (program determined)
+C9-OVERWRITE E19 3 Unbraced length ratio major = 1 (program determined)
+C9-OVERWRITE E19 4 Unbraced length ratio minor = 1 (program determined)
+C9-OVERWRITE E19 5 K major = 1 (program determined)
+C9-OVERWRITE E19 6 K minor = 1 (program determined)
+C9-OVERWRITE E19 7 Cm major = 1 (program determined)
+C9-OVERWRITE E19 8 Cm minor = 1 (program determined)
+C9-OVERWRITE E19 9 Db major = 1 (program determined)
+C9-OVERWRITE E19 10 Db minor = 1 (program determined)
+C9-OVERWRITE E19 11 Ds major = 1 (program determined)
+C9-OVERWRITE E19 12 Ds minor = 1 (program determined)
+C9-OVERWRITE E19 13 Consider minimum eccentricity = 1 (program determined)
+C9-MODIFIERS W C1 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,0.7,0.7,1,1 | FEM = 1,1,1,1,0.7,0.7,1,1
+C9-MODIFIERS W C2 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,0.7,0.7,1,1 | FEM = 1,1,1,1,0.7,0.7,1,1
+C9-MODIFIERS W C3 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,0.7,0.7,1,1 | FEM = 1,1,1,1,0.7,0.7,1,1
+C9-MODIFIERS W BG1 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,0.35,0.35,1,1 | FEM = 1,1,1,1,0.35,0.35,1,1
+C9-MODIFIERS W BG2 (A,As2,As3,J,I22,I33,m,w) ETABS = 1,1,1,1,0.35,0.35,1,1 | FEM = 1,1,1,1,0.35,0.35,1,1
+C9-ANALİZ: yük durumları doğrusal statik (P-Δ ve geometrik doğrusalsızlık tanımlanmadı); ETABS δs = 1 eşlemesi bu turda kullanılmadı

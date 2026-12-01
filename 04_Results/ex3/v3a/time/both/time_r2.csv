@@ -1,0 +1,10 @@
+mid;median_ms;160.15;min_ms;152.81;max_ms;170.76
+big;median_ms;85.17;min_ms;80.58;max_ms;102.13
+min;median_ms;82.26;min_ms;75.49;max_ms;90.06
+ort;median_ms;86.53;min_ms;81.79;max_ms;102.48
+3_1_3_0_1_1_1_2_0_0_0_1;median_ms;115.17;min_ms;112.31;max_ms;136.53
+4_0_3_0_0_5_0_1_0_0_0_1;median_ms;84.99;min_ms;81.47;max_ms;100.93
+4_0_3_0_1_1_0_1_0_0_0_1;median_ms;86.24;min_ms;80.88;max_ms;103.86
+4_0_3_0_1_1_1_0_0_0_0_2;median_ms;86.48;min_ms;81.67;max_ms;104.26
+4_0_3_0_1_1_1_1_0_0_0_0;median_ms;86.90;min_ms;80.41;max_ms;110.85
+4_0_3_0_1_2_0_1_0_0_0_0;median_ms;87.73;min_ms;80.67;max_ms;110.58

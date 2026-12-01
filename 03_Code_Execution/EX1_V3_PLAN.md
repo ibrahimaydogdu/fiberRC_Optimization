@@ -366,3 +366,8 @@ B2(i) 7/8, B3 8/8 tasarımda KALDI. **Kiriş başına sayım (eşik altı kaç k
 
 ### 12.5 JT çevrimdışı yeniden değerlendirme (2026-11-22, Claude Code fork; PCR-29 taslağı girdisi)
 863 T = 0 tasarım, donmuş ikili (c1a95951…) ile program JT oranı ve ETABS-uyumlu okuma (a: yön-bazlı kuşatma, b: min(ΣMpr;ΣMnc)/H [ÇIKARIM], c: katsayı ölçeği) yeniden hesaplandı (PROGRAM/ELLE; ETABS açılmadı). Sonuç: T > 0 olan 0/863; maks oran P 0,9643, ABC 0,9676; min marj 0,0357 / 0,0324; JT hiçbir tasarımda en dar kısıt değil (Q 784, SCWB 79); maliyet değişmez. "JT doğrulandı" yazılamaz (ETABS karşılaştırması yenilenmedi). Ham: `04_Results/ex1_v3/jt_offline/` (`JT_offline_report.md`, `jt_offline_863.csv`, SHA256SUMS.txt); araç `program_work/Ex1JtOffline/`; talep `PROGRAM_CHANGE_REQUESTS.md` PCR-29.
+
+## IA ONAYI — Ö1 V3 (2026-11-22, gerçek kullanıcı mesajı: "ö1v3 ü onaylıyorum")
+- Kapsam yorumu: Ö1 V3 doğrulama turunun (Kademe 1/2, zorlama SC1–SC7, R10, JT ayrıştırması/çevrimdışı, V3-PAT) **daraltılmış sunumla** kabulü; dış hakem KÜÇÜK REVİZYON (yalnız daraltılmış sunum), iç Critic KOŞULLU ONAY (stress_columns/REPORT.md düzeltmeleriyle).
+- Değişmeyenler: "ETABS ile doğrulanmış uygunluk", "tüm optimumlar doğrulandı", "JT/kolon P-M-M/SCWB/B3 doğrulandı", "lifli tasarımı ETABS doğruladı" iddiaları hâlâ YASAK; lifli tasarımlar için ETABS lif katkısı yok. Bulgular bölümüne giriş S2 (SFRC deney verisi) ve açık kalemlerle birlikte kapanır; açık: V3-REP (P2/ACT1/Z1), B koşusu sapması, bağımsız lif Excel'i, SOURCE_SHA256.txt, PCR-27, hakem maddeleri (JT Vu/φVn, SCWB ΣMnc, lifli ayrı sınıf, güvenli/güvensiz işaret sütunu).
+- Sunum: PCR-28/29a uygulandıktan sonra sürüm SHA'larıyla sınırlama paragrafı; 29b/29c yalnız beyan.

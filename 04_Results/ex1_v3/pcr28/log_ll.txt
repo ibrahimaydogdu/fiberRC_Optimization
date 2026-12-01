@@ -1,0 +1,19 @@
+mode legacy, rows 863, library F:\My Drive\MyProjects\Makale €alismalari\2027\SedaDoktora3\03_Code_Execution\program_work\Ex1ShearFix\bin\Run\FemRcModelFix.dll
+[50/863] 0.1 min
+[100/863] 0.1 min
+[150/863] 0.2 min
+[200/863] 0.2 min
+[250/863] 0.2 min
+[300/863] 0.3 min
+[350/863] 0.3 min
+[400/863] 0.4 min
+[450/863] 0.4 min
+[500/863] 0.5 min
+[550/863] 0.5 min
+[600/863] 0.6 min
+[650/863] 0.6 min
+[700/863] 0.7 min
+[750/863] 0.7 min
+[800/863] 0.8 min
+[850/863] 0.8 min
+rows written 863, non-empty 863 in 0.9 min

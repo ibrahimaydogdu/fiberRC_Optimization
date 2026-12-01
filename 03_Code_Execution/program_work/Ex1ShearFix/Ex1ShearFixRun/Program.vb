@@ -9,7 +9,7 @@ Imports FemRcModel
 Imports RcCore
 
 'Ex1ShearFixRun: ETABS-free re-evaluation of recorded design vectors with the analysis copy FemRcModelFix (BeamShear ZeroVc per member, PCR-28 draft) or, with --mode legacy, the frozen group-envelope rule.
-'Usage: Ex1ShearFixRun --list <all_runs.csv> --mode legacy|member --out <csv> [--only <file-substring>] [--all 1] [--dop N]. Default: rows with T = 0 in the source, unique by (fibre flag, fibre price, x).
+'Usage: Ex1ShearFixRun --list <all_runs.csv> --mode legacy|member [--jt legacy|etabs] --out <csv> [--only <file-substring>] [--all 1] [--dop N]. Default: rows with T = 0 in the source, unique by (fibre flag, fibre price, x).
 'Results are collected in an array and written once by one thread (no parallel file writes). Label: PROGRAM (analysis copy).
 Module Program
     Dim ci As CultureInfo = CultureInfo.InvariantCulture
@@ -28,6 +28,14 @@ Module Program
 #End If
     End Function
 
+    Function JtInfo(ev As Ex1Result) As String
+#If FROZEN Then
+        Return "na"
+#Else
+        Return ev.JtMaxRatio.ToString("R", ci)
+#End If
+    End Function
+
     Class Row
         Public Idx As Integer, File As String, Dll8 As String, Method As String, Fibre As Integer, Price As Double, TOrig As Double, CostOrig As Double, X As Integer(), Dup As Integer
     End Class
@@ -36,6 +44,7 @@ Module Program
         Dim mode As String = Arg(args, "mode", "member")
 #If Not FROZEN Then
         BeamShear.LegacyGroupZeroVc = (mode = "legacy")
+        JointShear.LegacyConfinementClass = (Arg(args, "jt", "etabs") = "legacy")   'PCR-29a flag: legacy = frozen joint class rule, etabs = shear-direction class
 #End If
         Dim only As String = Arg(args, "only", "")
         Dim all As String = Arg(args, "all", "0")
@@ -83,7 +92,7 @@ Module Program
                                                       Dim s = BeamShear.DesignGroup(fa, ev.BeamRes(g), b.Fibre, fctk, fftuk)
                                                       sb.Append(";" & g & ":Av" & s.AvConfPerS.ToString("F4", ci) & "/s" & s.SConf.ToString("F0", ci) & "/z" & ZeroInfo(s) & "/Ve" & (s.Ve / 1000.0).ToString("F1", ci) & "/crush" & s.G_Crush.ToString("F3", ci))
                                                   Next
-                                                  res(i) = String.Join(",", New String() {r.Idx.ToString(), r.File, r.Dll8, r.Method, r.Fibre.ToString(), r.Price.ToString("R", ci), (r.Dup + 1).ToString(), r.TOrig.ToString("R", ci), r.CostOrig.ToString("R", ci), ev.Cost.Total.ToString("R", ci), ev.T.ToString("R", ci), """" & viol & """", """" & sb.ToString().TrimStart(";"c) & """"})
+                                                  res(i) = String.Join(",", New String() {r.Idx.ToString(), r.File, r.Dll8, r.Method, r.Fibre.ToString(), r.Price.ToString("R", ci), (r.Dup + 1).ToString(), r.TOrig.ToString("R", ci), r.CostOrig.ToString("R", ci), ev.Cost.Total.ToString("R", ci), ev.T.ToString("R", ci), JtInfo(ev), """" & viol & """", """" & sb.ToString().TrimStart(";"c) & """"})
                                               Catch ex As Exception
                                                   res(i) = r.Idx & "," & r.File & ",ERROR,""" & ex.Message.Replace(vbCr, " ").Replace(vbLf, " ") & """"
                                               End Try
@@ -91,7 +100,7 @@ Module Program
                                               If n Mod 50 = 0 Then Console.WriteLine("[" & n & "/" & rows.Count & "] " & (sw.ElapsedMilliseconds / 60000.0).ToString("F1", ci) & " min")
                                           End Sub)
         Dim outPath As String = Arg(args, "out", "out.csv")
-        System.IO.File.WriteAllText(outPath, "idx,file,dll8,method,fibre,fibreprice,n_dup_vectors,T_src,cost_src,cost_eval,T_eval,violated_constraints,beam_groups_AvConf_Sconf_zeroVc_Ve_crush" & vbLf & String.Join(vbLf, res) & vbLf)
+        System.IO.File.WriteAllText(outPath, "idx,file,dll8,method,fibre,fibreprice,n_dup_vectors,T_src,cost_src,cost_eval,T_eval,jt_max_ratio,violated_constraints,beam_groups_AvConf_Sconf_zeroVc_Ve_crush" & vbLf & String.Join(vbLf, res) & vbLf)
         Console.WriteLine("rows written " & res.Length & ", non-empty " & res.Count(Function(s) s <> Nothing) & " in " & (sw.ElapsedMilliseconds / 60000.0).ToString("F1", ci) & " min")
     End Sub
 End Module

@@ -1,0 +1,46 @@
+--- 03_Code_Execution/program_work/Ex1ShearFix/Ex1ShearFixRun/Program.vb	2026-11-22 21:34:44.222000000 +0300
++++ 03_Code_Execution/program_work/Ex1B3E412/Ex1B3E412Run/Program.vb	2026-11-25 12:58:05.476000000 +0300
+@@ -44,6 +44,7 @@
+         Dim mode As String = Arg(args, "mode", "member")
+ #If Not FROZEN Then
+         BeamShear.LegacyGroupZeroVc = (mode = "legacy")
++        BeamShear.E412Envelope = (Arg(args, "e412", "0") = "1")      'PCR-28e explanatory variant
+         JointShear.LegacyConfinementClass = (Arg(args, "jt", "etabs") = "legacy")   'PCR-29a flag: legacy = frozen joint class rule, etabs = shear-direction class
+ #End If
+         Dim only As String = Arg(args, "only", "")
+@@ -68,6 +69,7 @@
+         Next
+         Console.WriteLine("mode " & mode & ", rows " & rows.Count & ", library " & GetType(Ex1Problem).Assembly.Location)
+         Dim res(rows.Count - 1) As String
++        Dim det(rows.Count - 1) As String
+         Dim sw = Diagnostics.Stopwatch.StartNew()
+         Dim done As Integer = 0
+         Dim opts As New ParallelOptions With {.MaxDegreeOfParallelism = Integer.Parse(Arg(args, "dop", "4"))}
+@@ -83,6 +85,7 @@
+                                                   Dim fa = ev.Analysis
+                                                   Dim viol = String.Join("|", ev.Violations.Where(Function(v) v.Item2 > 0.0).Select(Function(v) v.Item1.Split(" "c)(0) & "=" & v.Item2.ToString("G6", ci)))
+                                                   Dim sb As New System.Text.StringBuilder
++                                                  Dim sd As New System.Text.StringBuilder
+                                                   For Each g In fa.Gross.BeamGroups
+                                                       Dim b = d.Beams(g)
+                                                       Dim fctk As Double = 0.0, fftuk As Double = 0.0
+@@ -90,8 +93,10 @@
+                                                           fctk = SfrcBeam.FctkMin(b.Fc) : fftuk = SfrcBeam.FFtukShear(b.Fibre.Params)
+                                                       End If
+                                                       Dim s = BeamShear.DesignGroup(fa, ev.BeamRes(g), b.Fibre, fctk, fftuk)
++                                                      sd.Append(r.Idx & "," & r.File & "," & g & "," & s.AvConfPerS.ToString("R", ci) & "," & s.SConf.ToString("R", ci) & "," & s.G_Crush.ToString("R", ci) & "," & s.AvGrp411.ToString("R", ci) & "," & s.AvGrp412.ToString("R", ci) & "," & s.AvMem411.ToString("R", ci) & "," & s.AvMem412.ToString("R", ci) & "," & If(s.GrpZero411, 1, 0) & "," & If(s.GrpZero412, 1, 0) & "," & s.NZero411 & "," & s.NZero412 & "," & s.NMembers & "," & (s.Ve / 1000.0).ToString("R", ci) & "," & (s.Ve412 / 1000.0).ToString("R", ci) & "," & (b.B).ToString("R", ci) & "," & (s.MemberDetail) & vbLf)
+                                                       sb.Append(";" & g & ":Av" & s.AvConfPerS.ToString("F4", ci) & "/s" & s.SConf.ToString("F0", ci) & "/z" & ZeroInfo(s) & "/Ve" & (s.Ve / 1000.0).ToString("F1", ci) & "/crush" & s.G_Crush.ToString("F3", ci))
+                                                   Next
++                                                  det(i) = sd.ToString()
+                                                   res(i) = String.Join(",", New String() {r.Idx.ToString(), r.File, r.Dll8, r.Method, r.Fibre.ToString(), r.Price.ToString("R", ci), (r.Dup + 1).ToString(), r.TOrig.ToString("R", ci), r.CostOrig.ToString("R", ci), ev.Cost.Total.ToString("R", ci), ev.T.ToString("R", ci), JtInfo(ev), """" & viol & """", """" & sb.ToString().TrimStart(";"c) & """"})
+                                               Catch ex As Exception
+                                                   res(i) = r.Idx & "," & r.File & ",ERROR,""" & ex.Message.Replace(vbCr, " ").Replace(vbLf, " ") & """"
+@@ -101,6 +106,8 @@
+                                           End Sub)
+         Dim outPath As String = Arg(args, "out", "out.csv")
+         System.IO.File.WriteAllText(outPath, "idx,file,dll8,method,fibre,fibreprice,n_dup_vectors,T_src,cost_src,cost_eval,T_eval,jt_max_ratio,violated_constraints,beam_groups_AvConf_Sconf_zeroVc_Ve_crush" & vbLf & String.Join(vbLf, res) & vbLf)
++        Dim detPath As String = Arg(args, "detail", "")
++        If detPath <> "" Then System.IO.File.WriteAllText(detPath, "idx,file,group,AvConf_selected,SConf,G_Crush,AvGrp411,AvGrp412,AvMem411,AvMem412,GrpZero411,GrpZero412,NZero411,NZero412,NMembers,Ve411_kN,Ve412_kN,b,member_detail(name:ve411/z411/av411/ve412/z412/av412)" & vbLf & String.Join("", det.Where(Function(x) x IsNot Nothing)))
+         Console.WriteLine("rows written " & res.Length & ", non-empty " & res.Count(Function(s) s <> Nothing) & " in " & (sw.ElapsedMilliseconds / 60000.0).ToString("F1", ci) & " min")
+     End Sub
+ End Module

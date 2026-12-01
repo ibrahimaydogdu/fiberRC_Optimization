@@ -34,6 +34,7 @@ Public Class Ex1Result
     Public Analysis As FrameAnalysis
     Public Drift As DriftResult
     Public Q As Double
+    Public JtMaxRatio As Double        'PCR-29a analysis copy: max joint shear ratio Vu/(phi Vn), diagnostic only
     Public SteelKg As Double, FibreKg As Double, ConcreteM3 As Double
 End Class
 
@@ -163,6 +164,7 @@ Public Module Ex1Evaluator
         r.Q = Stability.MaxQ(fa, spec, tp)
         Dim joints = Checks.StrongColumn(fa, spec, r.ColRes, r.BeamRes, fibs)
         Dim jshear = JointShear.Check(fa, spec, r.ColRes, colShear, r.BeamRes, fibs)
+        r.JtMaxRatio = jshear.Max(Function(x) x.G) + 1.0
 
         'cost: members one by one
         For ei As Integer = 0 To m.Elements.Count - 1

@@ -1,0 +1,30 @@
+﻿GATE|V1-DOF|G|GetActiveDOF altısı True|T,T,T,T,T,T|altısı True|GEÇTİ|ETABS-DOĞRUDAN
+GATE|V1-GEO|G|nokta/çerçeve sayısı ve uç koordinatları|29 nokta, 42 çerçeve; maks koordinat farkı 0.00E+000 m|27/42; ≤ 1e-6 m|KALDI|FEM 27 düğüm / 42 eleman
+GATE|V1-SEC|G|kesit boyutu (T3/T2) ↔ FEM|maks fark 0.00E+000 m|≤ 1e-9 m|GEÇTİ|42 çerçeve
+GATE|V1-SEC|G|I33, I22 (GetSectProps) ↔ FEM|maks bağıl fark 6.66E-016|≤ 1e-4|GEÇTİ|42 çerçeve
+GATE|V1-SEC|G|yönlendirme kosinüsleri (yerel 1, 2, 3) ↔ FEM Axes|maks fark 0.00E+000|≤ 1e-6|GEÇTİ|42 çerçeve
+GATE|V1-SEC|G|kolon yönelimi (X boyutu, Y boyutu) ↔ tasarım|C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400|eşit|GEÇTİ|yerel 2 = X; X boyutu = Depth (Ex3_AXES)
+GATE|V1-DIA|G|kat diyaframı atamaları (D1, D2 rijit)|18 kat düğümü atanmış; semi-rigid False|FEM ile eşit|GEÇTİ|taban düğümleri diyaframsız
+GATE|V1-RES|G|mesnet (9 taban düğümü, altı DOF tutulu)|9 mesnet düğümü|FEM ile eşit|GEÇTİ|
+GATE|V1-LOAD|G|taban reaksiyonu ↔ ELLE kapalı form (SW, G1, G2, QPk_f, WX, WY, HX, HY)|maks bağıl fark %0.00000 (SW Fz ETABS 984.0000 elle 984.0000)|≤ %0,1|GEÇTİ|SW elle = 984.000 kN; rüzgâr ΣFx/ΣFy elle 49.875/59.850
+GATE|V2a-G|G|ΣFz (SW, G1, G2, QPk_f) ETABS ↔ FEM|maks bağıl fark %0.00000 (SW ETABS 984.0000 FEM 984.0000)|≤ %0,1|GEÇTİ|
+GATE|V2a-FE2|G|taban kesmesi (WX Fx, WY Fy, HX, HY) ETABS ↔ FEM|maks bağıl fark %0.00000 (HY ETABS -2.0000 FEM -2.0000)|≤ %0,1|GEÇTİ|statik
+GATE|V2a-FE1|G|periyotlar (6 mod; ETABS 6, FEM 6) ETABS ↔ FEM|maks |fark| %0.0045|≤ %0,5 (uyarı %0,3)|GEÇTİ|T1 ETABS 0.36938 s
+GATE|V2a-FE3|G|düğüm yer değiştirmeleri (27 düğüm x 15 desen, U ve R ayrı) ETABS ↔ FEM|maks bağıl fark %0.03734 (QP1_2 dönme)|≤ %0,5|GEÇTİ|en büyük farkın desen içi en büyük değere oranı
+GATE|V2a-FE4|G|çubuk uç kuvvetleri (42 eleman x 15 desen; P V2 V3 T M2 M3)|maks bağıl fark %0.04789 (QP1_2)|≤ %0,1|GEÇTİ|ETABS M2 = −FEM(StationForces M2) dönüşümü; ilk/son istasyon
+GATE|V2a-FE4st|G|ara istasyon kuvvetleri (kiriş 9, kolon 5 istasyon)|maks bağıl fark %0.03939 (QP1_2)|≤ %0,1|GEÇTİ|ETABS çıkış istasyonlarında
+GATE|V1-DOF|W|GetActiveDOF altısı True|T,T,T,T,T,T|altısı True|GEÇTİ|ETABS-DOĞRUDAN
+GATE|V1-GEO|W|nokta/çerçeve sayısı ve uç koordinatları|29 nokta, 42 çerçeve; maks koordinat farkı 0.00E+000 m|27/42; ≤ 1e-6 m|KALDI|FEM 27 düğüm / 42 eleman
+GATE|V1-SEC|W|kesit boyutu (T3/T2) ↔ FEM|maks fark 0.00E+000 m|≤ 1e-9 m|GEÇTİ|42 çerçeve
+GATE|V1-SEC|W|I33, I22 (GetSectProps) ↔ FEM|maks bağıl fark 6.66E-016|≤ 1e-4|GEÇTİ|42 çerçeve
+GATE|V1-SEC|W|yönlendirme kosinüsleri (yerel 1, 2, 3) ↔ FEM Axes|maks fark 0.00E+000|≤ 1e-6|GEÇTİ|42 çerçeve
+GATE|V1-SEC|W|kolon yönelimi (X boyutu, Y boyutu) ↔ tasarım|C3: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C2: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400; C1: ETABS X 400.0 x Y 400.0 mm; beklenen X 400 x Y 400|eşit|GEÇTİ|yerel 2 = X; X boyutu = Depth (Ex3_AXES)
+GATE|V1-DIA|W|kat diyaframı atamaları (D1, D2 rijit)|18 kat düğümü atanmış; semi-rigid False|FEM ile eşit|GEÇTİ|taban düğümleri diyaframsız
+GATE|V1-RES|W|mesnet (9 taban düğümü, altı DOF tutulu)|9 mesnet düğümü|FEM ile eşit|GEÇTİ|
+GATE|V1-LOAD|W|taban reaksiyonu ↔ ELLE kapalı form (SW, G1, G2, QPk_f, WX, WY, HX, HY)|maks bağıl fark %0.00000 (SW Fz ETABS 984.0000 elle 984.0000)|≤ %0,1|GEÇTİ|SW elle = 984.000 kN; rüzgâr ΣFx/ΣFy elle 49.875/59.850
+GATE|V2a-G|W|ΣFz (SW, G1, G2, QPk_f) ETABS ↔ FEM|maks bağıl fark %0.00000 (SW ETABS 984.0000 FEM 984.0000)|≤ %0,1|GEÇTİ|
+GATE|V2a-FE2|W|taban kesmesi (WX Fx, WY Fy, HX, HY) ETABS ↔ FEM|maks bağıl fark %0.00000 (WX ETABS -49.8750 FEM -49.8750)|≤ %0,1|GEÇTİ|statik
+GATE|V2a-FE1|W|periyotlar (6 mod; ETABS 6, FEM 6) ETABS ↔ FEM|maks |fark| %0.0126|≤ %0,5 (uyarı %0,3)|GEÇTİ|T1 ETABS 0.49835 s
+GATE|V2a-FE3|W|düğüm yer değiştirmeleri (27 düğüm x 15 desen, U ve R ayrı) ETABS ↔ FEM|maks bağıl fark %0.06022 (QP0_2 dönme)|≤ %0,5|GEÇTİ|en büyük farkın desen içi en büyük değere oranı
+GATE|V2a-FE4|W|çubuk uç kuvvetleri (42 eleman x 15 desen; P V2 V3 T M2 M3)|maks bağıl fark %0.07003 (QP2_2)|≤ %0,1|GEÇTİ|ETABS M2 = −FEM(StationForces M2) dönüşümü; ilk/son istasyon
+GATE|V2a-FE4st|W|ara istasyon kuvvetleri (kiriş 9, kolon 5 istasyon)|maks bağıl fark %0.06993 (QP2_2)|≤ %0,1|GEÇTİ|ETABS çıkış istasyonlarında

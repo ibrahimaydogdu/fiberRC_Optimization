@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- V2c B1 tanisi: ETABS tasarim momenti (Flexure Envelope tablosu) -> programin RequiredFace (Ex3Model.dll 0379101b..., donmus). ETABS yok. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ex3Model"><HintPath>..\EtabsEx3Dd_dll\old\Ex3Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>..\EtabsEx3Dd_dll\old\Ex2Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemCore"><HintPath>..\EtabsEx3Dd_dll\old\FemCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="RcCore"><HintPath>..\EtabsEx3Dd_dll\old\RcCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>..\EtabsEx3Dd_dll\old\FemRcModel.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>..\EtabsEx3Dd_dll\old\MathNet.Numerics.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>..\EtabsEx3Dd_dll\old\System.ValueTuple.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+</Project>

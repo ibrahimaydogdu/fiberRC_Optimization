@@ -1,0 +1,126 @@
+# Ek Materyal
+
+## S1. ETABS-OAPI karşılaştırması ve yeniden analiz
+
+Program çıktıları ETABS (sürüm 22.6.0) ile OAPI üzerinden karşılaştırılır. Karşılaştırma sıralı kapılardan oluşur (V0-V5); her kapı eşiğine göre değerlendirilir ve geçilemeyen kapı geçilemedi olarak raporlanır. Eşikler ilgili ETABS okumasından önce yazılmıştır. Eşikleri aynı ajan (yazarların kullandığı bir yapay zekâ asistanı) yazmış ve onaylamıştır; bağımsız inceleme iç Critic ve kıdemli yazar tarafından sonradan yapılmıştır. V3-CD3 kapısının tanımı V2i adımından sonra düzeltilmiştir: plan onu kapı değil olarak tanımlıyordu ve bu V2i çizelgesiyle uyumsuzdu. Eşik, bir tasarımı geçirmek için gevşetilmez.
+
+V0 ortam kapısı ETABS ve OAPI sürümünü, derleme ortamını ve kaynak koddan derlemenin başarısını, ayrıca kullanılan ikililerin SHA-256 özetlerini kayda alır. V1 model kapısı geometri, yük, kombinasyon, malzeme ve grup tanımlarının kaynak belgeye ve makale tanıtımına karşı kontrolüdür. V2 kapısı program ile ETABS'in aynı model ve yükle ürettiği sonuçların (periyot, taban kesmesi, yer değiştirme, çubuk kuvvetleri, kolon talep/kapasite oranı, kiriş donatısı) eşikler içinde örtüşmesini sınar. V3 kapısı, makalede raporlanan tasarımların ETABS'e yazılıp düzeltmesiz yeniden analiz edilerek tasarım kapasite oranlarının okunmasını kapsar. V4 kapısı ötelenme birim zincirinin elle kontrolüdür. V5 kapısı maliyet tablosunun formüllü Excel ile ve programın amaç değeriyle uyumunu sınar (≤ %0,5).
+
+Örnek 3 için V3 kapıları Çizelge S1'de özetlenmiştir. ETABS lifin kesit dayanımına ve kapasite kesmesine katkısını içermez; bu nedenle lifli tasarımlarda ETABS'in sonucu lifsiz donatıyla çalışır ve "ETABS lif katkısız" olarak etiketlenir. Lifli kesitlerin doğrudan ETABS testi, aynı kesitlerin lif sıfır alınmış varyantıyla yapılır. Lif katkısı ve kapasite zinciri, programdan bağımsız yazılmış formüllü bir Excel hesabıyla ayrıca denetlenir; her hücre bir formüldür ve girdiler ETABS'ten alınmış dondurulmuş değerlerdir.
+
+Table: Çizelge S1. Örnek 3 ETABS karşılaştırma kapıları (eşikler ETABS okumalarından önce yazılmış)
+
+| Kapı | Ölçüt | Eşik |
+|:---|:---|:---|
+| V3-FE1 | Periyotlar (12 mod), program ↔ ETABS | ≤ %0,5 |
+| V3-FE2 | Taban kesmesi | ≤ %0,5 |
+| V3-FE3 | Köşe yer değiştirmesi (ek dış merkezlik %5) | ≤ %0,5 |
+| V3-FE4 | Çubuk kuvvetleri: statik; mod birleştirmeli | ≤ %0,1; ≤ %0,5 |
+| V3-G | Toplam kat ağırlığı ve reaksiyon toplamı | ≤ %0,1 |
+| V3-CD1 | ETABS D/C > 1 iken programda ≤ 1 olan kolon × birleşim sayısı | 0 |
+| V3-CD2 | Kolon D/C, program / ETABS | ≥ 0,95 |
+| V3-CD3 | Kritik kolon D/C, güvensiz yönde fark | ≤ %5 |
+| V3-B1 | Kiriş gerekli $A_s$, program / ETABS | 0,98-1,10 |
+| V3-B1b | ETABS gerekli $A_s$ / programın sağladığı $A_s$ (lifsiz tasarımlar) | ≤ 1 |
+| V3-B2 / B2b | Gravite $A_v/s$, program / ETABS; ham ETABS gereksinimi / sağlanan | 0,98-1,02; ≤ 1 |
+| V3-B3 | Kapasite kesmesi, program / ETABS | ≥ 0,95 |
+| V3-CV | Kolon kapasite kesmesi, program ≥ ETABS | ≥ 1,00 |
+| V3-JT | Birleşim kesmesi oranı, program ↔ ETABS | ±%5 |
+| V3-SCWB | $\Sigma M_{nc}/\Sigma M_{nb}$, program ETABS'ten güvensiz yönde yüksek olmamalı | ≤ %2 |
+| V3-DR; V3-Q | Ötelenme ve stabilite indeksi (ETABS çıktısından sonradan işlenir) | ≤ %0,5; ≤ %1 |
+| V3-N | Kiriş eksenel çekmesi $P_t/(\phi f_y A_s)$ | ≤ %2 (ihmal edilebilir) |
+
+Örnek 3'teki kolon P-M-M kapasite oranı, kiriş gerekli donatısı, gravite ve kapasite kesmesi donatısı, kolon kapasite kesmesi, birleşim kesmesi ve güçlü kolon oranı ETABS çıktılarıyla karşılaştırılan bileşenlerdir. Sarılma bölgesi etriye yerleşimi, TBDY boyut-oran sınırları ve ACI 18.7.2.1(b) gibi program kontrolleri, stabilite indeksi $Q$ (ETABS'te hesaplanmaz) ve ara büyütme değerleri ($EI_{eff}$, $\beta_{dns}$, $P_c$; OAPI'den okunamaz) ETABS ile doğrudan karşılaştırılamaz. Bu bileşenler için ETABS'ten kuvvet ve yer değiştirme çıktıları alınıp sonradan işlenir veya bağımsız hesapla denetlenir ve her satır PROGRAM, ETABS-DOĞRUDAN, ETABS-LİF-KATKISIZ, ETABS-EŞLEMELİ veya UYGULAMA-BAĞIMSIZ etiketlerinden biriyle işaretlenir.
+
+Örnek 1 ve 2 için karşılaştırma aynı kapı düzenini izler; kısıt kümesi farkından dolayı kapılar bu örneklere özgü planlarda tanımlanmıştır (kuvvet karşılaştırması, kolon ve kiriş talep/kapasite oranları, sehim bacağı, lif katkısının Excel'de denetimi). Örnek 1 için eşikler ilk ETABS geçişinden önce 2026-11-20'de yazılmış ve V2-a adımından itibaren değiştirilmemiştir. Örnek 2 için kapı planı dondurulmamış bir taslaktır (dondurma tarihi açıktır) ve kampanya koşulmamıştır; eşikleri, kampanyada bulunan en iyi tasarımlar analiz edilmeden önce yazılı olarak sabitlenecektir. ETABS'te yeniden analiz edilen tasarımları seçen kural sonuçlar görüldükten sonra tanımlanmıştır; kural ve seçim betikleri kayıtlıdır.
+
+## Ek materyal öğeleri
+
+S-1 ile S-19 arasındaki öğeler Ek Materyal için hazır test, karşılaştırma ve duyarlılık sonuçlarını listeler. Tüm öğeler taslaktır; hiçbiri Critic ve IA kapıları geçilmeden ana metne alınmaz. (S-n öğe etiketleri, lifli kesit modelinin deneylerle karşılaştırılması olan S2 kapısından farklıdır.)
+
+| No. | Öğe | Kaynak (proje köküne göre) | Durum |
+|:---|:---|:---|:---|
+| S-1 | Örnek 1 model birim testleri (T1-T27) | `03_Code_Execution/ex2_work/Ex2Model.Tests/Program.vb` | TASLAK, Critic bekler |
+| S-2 | Lifsiz yol bit düzeyi regresyonu (PCR-23) | `03_Code_Execution/ex2_work/regression_pcr23/` | TASLAK, Critic bekler |
+| S-3 | Örnek 3 ikili regresyonu (Faz 2 ↔ Faz 3) | `04_Results/regression_dll/; 04_Results/regression_phase2_phase3/` | TASLAK, Critic bekler |
+| S-4 | Bayat-lcs denetimi | `04_Results/ex2/o1_required_audit.md` | TASLAK, Critic bekler |
+| S-5 | Örnek 1 ETABS V1/V2-a kayıtları | `03_Code_Execution/EX2_VALIDATION_REPORT.md; 04_Results/ex2/v1_v2a_etabs/` | TASLAK, Critic bekler |
+| S-6 | Örnek 1 ETABS yeniden analizi (dayanım, desenler, sehim) ve bağımsız lifli Excel | `04_Results/ex2/v3_etabs/; EX2_VALIDATION_REPORT.md §8-§11` | TASLAK, Critic bekler |
+| S-7 | Örnek 1 kampanyaları 1-4 (istatistik ve analizler) | `04_Results/ex2_stats*.md; 04_Results/ex2_analysis*.md` | TASLAK, Critic bekler |
+| S-8 | Örnek 1 deterministik araçlar ve duyarlılıklar; lif fiyatı sıfır sonucu ve F0 tasarımı, sehim varsayımı çizelgesiyle | `04_Results/ex2/analysis2/; 04_Results/ex2/analysis4/sensitivity_defl/; 04_Results/ex2/price0_check/` | TASLAK, Critic bekler |
+| S-9 | Lif fiyatı eşiği (başabaş) | `04_Results/fibre_breakeven/` | TASLAK, Critic bekler |
+| S-10 | Örnek 3 kampanyaları (Faz 0-3, tek-boyut BTO/ATO serisi sonradan seçilmiş varyant olarak) | `04_Results/campaign_stats.md; ablation_stats.md; phase2_stats.md; phase3_stats.md` | TASLAK, Critic bekler |
+| S-11 | Örnek 3 lif fiyatı sıfır ve ön tasarım bayrağı kontrolü | `04_Results/phase3/fibre_price0/; 04_Results/fibrex0_fullbudget/REPORT.md` | TASLAK, Critic bekler |
+| S-12 | Örnek 3 ETABS yeniden analizi, kapı çizelgeleri ve aktif kısıt marjları | `04_Results/ex1_v3/; 03_Code_Execution/EX1_V3_PLAN.md §12` | TASLAK, Critic bekler |
+| S-13 | Örnek 3 çevrimdışı yeniden değerlendirmeler (JT, PCR-28/29a, sınırlar, E412) | `04_Results/ex1_v3/jt_offline/; pcr28/; pcr28/bounds/; open4/pcr28e/` | TASLAK, Critic bekler |
+| S-14 | Örnek 1 min Av/s birim sistemi kontrolü | `04_Results/ex2/minAvs_check.md` | TASLAK, Critic bekler |
+| S-15 | Conforti vd. (2013) sınırlı tutarlılık kontrolü | `04_Results/s2_conforti/` | TASLAK, Critic bekler |
+| S-16 | Örnek 2 ETABS yeniden analiz kayıtları | `04_Results/ex3/v3a/; 04_Results/ex3/v2a/ ve v2b_dc/` | TASLAK, Critic bekler |
+| S-17 | Örnek 3 ek yük varsayımları (Çizelge S3) | `03_Code_Execution/EX1_SPEC.md` (yük çizelgesi) | TASLAK, Critic bekler |
+| S-18 | Conforti vd. (2013) $f_R$ çarpanı duyarlılığı (sonradan yapılmış) | `04_Results/s2_conforti/addendum_fr_sensitivity/` | TASLAK, Critic bekler |
+| S-19 | Literatür tarama protokolü (Bölüm S5) | `01_Literature/LITERATURE_REVIEW_NOTES.md` | TASLAK, Critic bekler |
+
+## S2. Örnek numaralarının proje kodlarıyla eşleşmesi
+
+Örnekler bu makalede artan boyuta göre numaralanmıştır. Bu belgede anılan proje dosyaları, sonuç klasörleri ve kaynak yolları proje kodlarını kullanır.
+
+Çizelge S0. Makale örnek numaraları ve proje kodları
+
+| Makale | Sistem | Proje kodu | Ana klasörler |
+|:---|:---|:---|:---|
+| Örnek 1 | 2B, 3 kat, 21 eleman, düşey yük | Ö2 (EX2) | `04_Results/ex2/`, `04_Results/ex2_stats*.md` |
+| Örnek 2 | 3B, 2 kat, 42 eleman, düşey ve rüzgâr yükü | Ö3 (EX3) | `04_Results/ex3/` |
+| Örnek 3 | 3B, 4 kat, 116 eleman, deprem yükü | Ö1 (EX1) | `04_Results/ex1_v3/`, `04_Results/phase2_stats.md`, `04_Results/phase3_stats.md` |
+
+## S3. Ön tasarım ve koşu kolları (ayrıntı)
+
+Örnek 3'ün ön tasarımı. İlk aşamada (yönlendirmeli ölçekleme) geniş bir başlangıç tasarımı, ötelenme veya stabilite ihlali varsa ilgili katın kolon ve kirişleri, başka bir ihlal varsa tüm gruplar bir adım büyütülerek uygun hale getirilir. İkinci aşamada (tam gerilmeli tasarım, FSD) kirişler kolonlardan önce olmak üzere, kullanım oranı tetikleyicinin altındaki gruplar birer adım küçültülür (kolon talep/kapasite oranı 0,85, kiriş donatı oranı 0,7); çerçeve uygun kalıyorsa adım korunur, aksi halde geri alınır ve grup dondurulur. Çıktı, başlangıç tasarımı $\mathbf{x}_0$ ile değişken başına arama kutusudur: kutu, ön tasarım indeksinin 2 adım altı ile 3 adım üstü arasındadır ve havuz sınırlarına kırpılır. Beton sınıfı, lif tipi ve lif dozu kutuda daraltılmaz. Ön tasarımın fonksiyon değerlendirmeleri toplam bütçeye dahildir; aramaya kalan bütçe, toplam FE'den ön tasarım FE'sinin çıkarılmasıyla bulunur ve her koşu günlüğüne kaydedilir.
+
+Lifli senaryo. Ön tasarım, lifli kapasite modeliyle ve dört kiriş grubunda aynı (lif tipi, doz) çiftiyle yinelenir: iki lif tipi ile beş pozitif doz değeri ve lifsiz aday bir ızgara oluşturur ve en düşük cezalı maliyetli aday başlangıç tasarımı olur. Bu adayların tümünün FE'si bütçeye dahildir. Lifsiz senaryoda ön tasarım lifsiz kapasite modeliyle yapılır. Lifli senaryonun ön tasarımı, ilk aşama sonuçları görüldükten sonra devreye alınmıştır (makalenin Çizelge 18'i).
+
+Koşu kolları. Eski düzen kolu (kod adı R), değişken türetmesi ve ön tasarımın bulunmadığı eski düzendir (tasarım vektöründe 44 değişken; bunların lifsiz senaryoda 36'sı değişir; rastgele başlangıç, tam havuz). Türetilmiş kol (A), kolon donatı oranı ve kolon beton sınıfını tasarım kurallarından türeterek değişken sayısını 24'e (lifli senaryoda 32'ye) düşürür. ÖT-başlangıç kolu (C), türetilmiş kola ön tasarım başlangıç noktasını ekler; ÖT-kutu kolu, ÖT-başlangıç koluna ön tasarım kutusunu ekler.
+
+## S4. Sonuçlar görüldükten sonra alınan kararların kronolojisi
+
+Çizelge S2. Sonuçlar görüldükten sonra alınan kararlar, proje kaydıyla
+
+| Adım | Tarih | Karardan önce görülen sonuç | Proje kaydı |
+|:---|:---|:---|:---|
+| Ön tasarım protokolü ve kapsama eşiği | 2026-11-02 | hayır | `03_Code_Execution/PREDESIGN_PROTOCOL.md` §6 |
+| Ön tasarım kutusunun kapsama testi (10'da 0, 30'da 0) | 2026-11-03 | hayır | `00_System/HANDOFF.md` madde 71-72 |
+| İlk aşama, 1 000 FE | 2026-11-03 ile 2026-11-05 | hayır | `04_Results/ablation_stats.md` |
+| BTO ve ATO için tek boyutlu hamle (ikinci aşama, 540 koşu, 10 000 FE) | 2026-11-05 ile 2026-11-09 | evet | `04_Results/phase2_stats.md`; protokol §8 |
+| Lifli kapasiteli ön tasarım | 2026-11-09 | evet | protokol §9 |
+| 20 000 ve 30 000 FE kontrol noktaları | 2026-11-09 ile 2026-11-13 | evet | `04_Results/phase3_stats.md` Bölüm 1 |
+| Ana seri olarak tüm-boyut hamle (üçüncü aşama, 240 koşu) | karar 2026-11-13; bitiş 2026-11-15 | evet | `04_Results/phase3_stats.md` Bölüm 2 |
+| Örnek 1'de sehim kısıtı, kampanyalar 1-4 | 2026-11-18 ve 2026-11-19 | evet | `04_Results/ex2_stats_campaign4.md` |
+| ETABS'te yeniden analiz edilen tasarımların seçim kuralı | Kasım 2026 | evet | `04_Results/ex1_v3/` |
+| Örnek 2 kampanya kuralları | dondurulmadı | kampanya koşulmadı | `03_Code_Execution/EX3_CAMPAIGN_PREREG.md` |
+
+Çizelge S3. Örnek 3 ek yük varsayımları (kalınlıklar varsayımdır; bunlar için kaynak girilmemiştir)
+
+| Kalem | Türetme | Değer | Dayanak |
+|:---|:---|:---|:---|
+| Betonarme birim hacim ağırlığı | 24 + 1 | 25 kN/m³ | EN 1991-1-1 Tablo A.1; TS ISO 9194 Ek A |
+| Döşeme öz ağırlığı | 0,150 m × 25 | 3,75 kN/m² | döşeme kalınlığı 150 mm (yazar kararı); program hesaplar |
+| Şap, normal kat | 21 kN/m³ × 0,05 m | 1,05 kN/m² | birim ağırlık TS ISO 9194; kalınlık varsayım |
+| Zemin kaplaması | 24 kN/m³ × 0,02 m | 0,48 kN/m² | birim ağırlık TS ISO 9194; kalınlık varsayım |
+| Tavan sıvası | 19 kN/m³ × 0,015 m | 0,29 kN/m² | EN 1991-1-1 Tablo A.1; kalınlık varsayım |
+| İç bölme duvarı (8,5 cm yatay delikli tuğla, sıvalı) | 1,50 kN/m² duvar × 2,5 m × 0,35 m/m² | 1,3 kN/m² | birim ağırlık aralığı TS ISO 9194; plandaki duvar yoğunluğu varsayım |
+| Normal kat ek ölü yükü (toplam, öz ağırlık hariç) | 1,05 + 0,48 + 0,29 + 1,3 | 3,12 kN/m² | |
+| Dış duvar (13,5 cm yatay delikli tuğla, sıvalı), kirişlerde çizgisel yük | 2,23 kN/m² × 2,5 m | 5,6 kN/m | duvar kalınlıkları (yazar kararı) |
+| Çatı ek ölü yükü (eğim ve koruma şapı, yalıtım, tavan sıvası) | yaklaşık 0,10 m × 21 kN/m³ = 2,1; yalıtım ve su yalıtımı yaklaşık 0,15; sıva 0,29 | yaklaşık 2,5 kN/m² | tabaka kalınlıkları varsayım; kaynak girilmemiş |
+| Kat hareketli yükü | | 2,0 kN/m² | TS 498:2021 Çizelge 6; hareketli yük azaltması yok |
+| Çatı kar yükü | | 0,75 kN/m² | TS 498:2021, kar bölgesi 1, 0-200 m; şekil katsayısı 1 |
+
+## S5. Literatür tarama protokolü
+
+Lif içeren betonla çerçeve optimize eden çalışmaların taraması (Giriş) 2026-12-01'de aşağıdaki kaynaklarla yapılmıştır. Crossref bibliyografik sorguları (`query.bibliographic`): "steel fibre reinforced concrete frame structure optimum design cost fibre volume fraction metaheuristic"; "optimization of fiber reinforced concrete beam cross-section and fiber content minimum cost design code"; "celik lifli betonarme cerceve optimizasyon meta sezgisel maliyet"; "multi-objective optimization steel fibre reinforced concrete structural elements cost carbon fibre dosage"; "structural optimization fibre reinforced concrete frames seismic steel fibers reduced reinforcement cost comparison"; "life cycle cost steel fibre reinforced concrete beams replacing stirrups cost saving optimisation"; "optimum design steel fiber reinforced concrete beams genetic algorithm cost"; "cost optimization of steel fibre reinforced concrete beams flexure shear metaheuristic"; "steel fiber reinforced concrete beams optimum design harmony search"; "reinforced concrete frame optimization ETABS OAPI metaheuristic"; "ETABS API integration optimization reinforced concrete building metaheuristic". Web aramaları: "steel fiber OR steel fibre reinforced concrete frame structure cost optimization metaheuristic fiber content design variable ETABS"; "optimum design of steel fiber reinforced concrete frame structures metaheuristic cost optimization fibre dosage beams"; "optimization of reinforced concrete beams with steel fibers minimum cost fibre dosage genetic algorithm OR harmony search OR particle swarm fib Model Code".
+
+Kullanılan veri tabanları Crossref ve açık web'dir. Scopus, Web of Science, Google Scholar ve yayıncı platformlarında tam metin araması kullanılmamıştır. Türkçe literatür (DergiPark, ulusal tez veri tabanı) yalnız bir Crossref sorgusuyla taranmıştır ve yeterli değildir. Tarih aralığı belirlenmemiştir. Tek elemanlı SFRC kiriş veya döşeme maliyet optimizasyonu çalışmaları (çerçeve olmayan) ayrıca taranmamıştır. Aramanın yazarlarca yukarıdaki dizelerle Scopus ve Web of Science'ta tekrarlanması gönderimden önce önerilir.
+
+## S6. Conforti vd. (2013) kiriş deneyleriyle karşılaştırmaya ilişkin notlar
+
+Karşılaştırma, $l_{cs} = 0{,}7h$ karakteristik uzunluğuyla (programın $M_{pr}$ yolunda kullanılan değer), 100 mm ve 200 mm $l_{cs}$ değerleriyle ve rijit-plastik yasayla duyarlılık varyantları olarak koşturulmuştur. Programın üretim tasarım yolunun kullandığı yinelemeli kural (Denklem 20, $l_{cs} = \max(h - c, 0{,}2h)$) ayrıca koşturulmamıştır; karşılaştırma bu nedenle o kuralı sınamaz. Yayımlanmış $f_R$ değerleri üzerindeki çarpan duyarlılığı (0,8 ve 0,6) sonradan yapılmıştır ve ön kayıtlı değildir (öğe S-18): sekiz lifli kirişte ölçülen momentin hesaplanan momente ortalama oranı $R$, 1,0; 0,8 ve 0,6 çarpanlarında sırasıyla 1,028, 1,051 ve 1,075'tir.
+
+Başka bir deney serisine ilişkin yönsel not: Pająk ve Wandzik (2021) çalışmasında Tablo 7'deki oran yazarların belirttiği %20 yerine +%21,1'dir; bu verilerle hesap yapılmamıştır ve yazara yöneltilen soru yanıtlanmamıştır (karar günü 2026-12-08).

@@ -1,0 +1,19 @@
+Ex3Runner plain nvars 12 fR x1 fibre price 90 TL/kg, 16 runs, 1500 FEs, dop 6
+Ex3Model.dll sha256=5a9cd40044b32baeb0aa57ef78a4fc3da48c2dfd9ea911f9eb5a1311b089fca3; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3RunnerT.exe sha256=403f818060edc40dd98368b15811079d59cf5f18fd60f0154cdc94e44e2afc68; Ex3Model built=2026-11-23T06:30:34Z; ETABS=not used (FEM only)
+OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True
+[1/16] EX3_YAKO_plain_fr1.00_fp90_run01 Fpen=460532 T=0.000 errors=0 296.24 s
+[2/16] EX3_YAKO_plain_fr1.00_fp90_run03 Fpen=480098 T=0.000 errors=0 301.85 s
+[3/16] EX3_BTO_plain_fr1.00_fp90_run01 Fpen=459402 T=0.000 errors=0 304.43 s
+[4/16] EX3_ATO_plain_fr1.00_fp90_run01 Fpen=457779 T=0.000 errors=0 305.31 s
+[5/16] EX3_BTO_plain_fr1.00_fp90_run03 Fpen=462992 T=0.000 errors=0 307.65 s
+[6/16] EX3_ATO_plain_fr1.00_fp90_run03 Fpen=458863 T=0.000 errors=0 308.71 s
+[7/16] EX3_YAKO_plain_fr1.00_fp90_run02 Fpen=479683 T=0.000 errors=0 295.62 s
+[8/16] EX3_YAKO_plain_fr1.00_fp90_run04 Fpen=482492 T=0.000 errors=0 302.00 s
+[9/16] EX3_BTO_plain_fr1.00_fp90_run02 Fpen=461579 T=0.000 errors=0 303.09 s
+[10/16] EX3_ATO_plain_fr1.00_fp90_run02 Fpen=459079 T=0.000 errors=0 303.70 s
+[11/16] EX3_BTO_plain_fr1.00_fp90_run04 Fpen=459130 T=0.000 errors=0 305.13 s
+[12/16] EX3_ATO_plain_fr1.00_fp90_run04 Fpen=456409 T=0.000 errors=0 305.54 s
+[13/16] EX3_RAND_plain_fr1.00_fp90_run01 Fpen=486865 T=0.000 errors=0 137.78 s
+[14/16] EX3_RAND_plain_fr1.00_fp90_run03 Fpen=484637 T=0.000 errors=0 131.95 s
+[15/16] EX3_RAND_plain_fr1.00_fp90_run02 Fpen=486463 T=0.000 errors=0 127.24 s
+[16/16] EX3_RAND_plain_fr1.00_fp90_run04 Fpen=476104 T=0.000 errors=0 124.82 s

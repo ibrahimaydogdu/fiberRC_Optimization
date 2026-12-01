@@ -1,0 +1,7 @@
+dc_pat0 mid 2026-11-23T05:31:08Z
+dc_pat0 big 2026-11-23T05:34:45Z
+dc_pat0 ort 2026-11-23T05:38:23Z
+dc_pat0 min 2026-11-23T05:42:02Z
+dc mid_sdcD_assign 2026-11-23T05:45:41Z
+dc mid_sdcA_default 2026-11-23T05:49:19Z
+ALL_DONE

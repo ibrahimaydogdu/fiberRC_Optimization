@@ -1,0 +1,17 @@
+# Figure captions (EN) - Paper 1
+
+Figure numbers match the placeholders in `02_Methods_EN.md` and `03_Results_EN.md` (1-7). Example numbering is the paper's (Example 1 = 2-D 21-member, Example 2 = 3-D 42-member, Example 3 = 3-D 116-member). File names: `figures/FigNN_*_EN.png|svg` (300 dpi PNG + vector SVG); generator scripts in `figures/_src/`.
+
+**Figure 1** (`Fig01_workflow_EN`). Optimisation and re-analysis flow. Inside the dashed frame, each function evaluation (FE) decodes one design vector, analyses the frame with the authors' three-dimensional beam-element finite element (FE) solver, designs all members, computes the cost and the constraint penalty $F_p$ (Eq. 4) and returns it to the search algorithm; ETABS is not called inside the loop. The ETABS models of the examples are built once through the Open Application Programming Interface (OAPI) and read by the FE solver. The pre-design start is used in Example 3 only. After the optimisation, the selected designs are re-analysed in ETABS-OAPI and the design capacity ratios are read from ETABS.
+
+**Figure 2** (`Fig02_algorithms_EN`). Flow of the three search algorithms as implemented: artificial bee colony (ABC), biogeography-based optimisation (BBO) and tree-seed algorithm (TSA). Parameters follow Table 3 (ABC: 100 food sources, trial limit 50, one random dimension per move; BBO: 100 habitats, mutation probability 0.1, all dimensions; TSA: 20 trees, search tendency 0.5, 2-5 seeds per tree, all dimensions). All methods share the FE counter (upper limit 10,000 FE), the bounds and the penalised cost.
+
+**Figure 3** (`Fig03_example1_EN`). Example 1: two-dimensional, three-storey, three-bay frame with 21 members (bays 5.0-6.0-5.0 m, storey height 3.3 m, fixed bases). The nine design groups are the edge columns of storeys 1-3 (C1-C3), the middle columns of storeys 1-3 (C4-C6) and the beams of storeys 1-3 (B1-B3). Group labels are used only in this figure and are not the member numbers of the model.
+
+**Figure 4** (`Fig04_example2_EN`). Example 2: three-dimensional, two-storey frame with 42 members (18 columns, 24 beams; two bays of 6.0 m in x and two bays of 5.0 m in y; storey height 3.5 m; fixed bases). (a) Oblique view; (b) plan, the same in both storeys. Beam groups: B1 (x direction, 6 m, 12 members) and B2 (y direction, 5 m, 12 members). Column groups: C1 interior (2 members), C2 edge (8) and C3 corner (8), the same group in both storeys.
+
+**Figure 5** (`Fig05_example3_EN`). Example 3: three-dimensional, four-storey residential frame without shear walls, 116 members (48 columns, 68 beams; three bays of 5.0 m in x, two bays of 5.0 m in y; storey height 3.0 m; fixed bases). (a) Oblique view with one labelled member per group; (b) plan. Ten design groups: corner (C1, C2), edge (C3, C4) and interior (C5, C6) columns for storeys 1-2 and 3-4, and beams along x (B1, B2) and along y (B3, B4) for storeys 1-2 and 3-4. Dark tones: storeys 1-2; light tones: storeys 3-4. Fibre is present only in beams.
+
+**Figure 6** (`Fig06_fibre_threshold_TEMPLATE_EN`; results pending). Fibre unit price threshold by section for Example 1 (TL/kg), computed with the section fixed. *Template only; no data are plotted.*
+
+**Figure 7** (`Fig07_cost_vs_FE_TEMPLATE_EN`; results pending). Median best cost against the number of function evaluations, Example 3. (a) 30 runs up to 10,000 FE, pre-design FEs included; (b) control points of 10 runs at 10,000, 20,000 and 30,000 FE, shown separately from the 30-run series. *Template only; no data are plotted.*

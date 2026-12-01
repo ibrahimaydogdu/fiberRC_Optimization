@@ -1,0 +1,122 @@
+﻿EtabsEx3Dc dc 2026-11-23T05:34:46Z; tasarım ort x=3,1,2,3,0,2,1,3,2,0,1,2
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 8000268be085f1281cae2a21627fd494f6e0f90c2ca6a53e718442d29d47d095
+PROGRAM: maliyet 506580 TL, T = 0.107008, kombinasyon 29 (gravite 23, rüzgâr 6), QMax 0.0360, sway (kat,yön) 0
+PROGRAM-Q kat 1: QX 0.03600 QY 0.03428 non-sway X True Y True dsX 1.00000 dsY 1.00000
+PROGRAM-Q kat 2: QX 0.02752 QY 0.02907 non-sway X True Y True dsX 1.00000 dsY 1.00000
+PROGRAM-KOLON C3: DcrMax 0.9094 (G 0.7148 W 0.9094) rho 0.0100 NBars 4 lu 3050-3275
+PROGRAM-KOLON C2: DcrMax 0.8393 (G 0.7568 W 0.8393) rho 0.0100 NBars 4 lu 3050-3275
+PROGRAM-KOLON C1: DcrMax 0.5228 (G 0.5228 W 0.5057) rho 0.0100 NBars 4 lu 3050-3275
+PROGRAM-KİRİŞ BG1: 250 x 450 fc 40 AsTop 1188.1 AsBot 751.1 NtMax 0 N; Av/s 0.80554 Vu(d) 123592 N
+PROGRAM-KİRİŞ BG2: 350 x 350 fc 40 AsTop 873.1 AsBot 560.7 NtMax 0 N; Av/s 1.08331 Vu(d) 85707 N
+=== OTURUM ort G: 23 kombinasyon; SDC atama 1; çerçeve tipi atanıyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0010242492721624817 FEM J 0.0010203986728620018 FEM/ETABS-1 = -0.3759 %
+JPROBE C2 ETABS J 0.0019527902806242266 FEM J 0.0019438505859374995 FEM/ETABS-1 = -0.4578 %
+JPROBE C3 ETABS J 0.0010242492721624827 FEM J 0.0010203986728620018 FEM/ETABS-1 = -0.3759 %
+JPROBE BG1 ETABS J 0.0015318021385193222 FEM J 0.0015299494051021186 FEM/ETABS-1 = -0.1210 %
+JPROBE BG2 ETABS J 0.0021141613457880629 FEM J 0.0021133802083333326 FEM/ETABS-1 = -0.0369 %
+KOLON C1: 350 x 250 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 400 x 300 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 250 x 350 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adları kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayıt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0|1
+V2b-PREF atama sayısı 114, geri okuma farkı 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|G|SDC, çerçeve tipi, K, lu oranı, Ds geri okuma|114 overwrite, fark 0; SDC 1|atanan = okunan|GEÇTİ|tag ort
+OVERWRITE-TABLO kolon FrameType dağılımı: Non Sway x18
+OVERWRITE-TABLO kiriş FrameType dağılımı: Sway Ordinary x24
+GATE|V2b-COMBO-DEF|G|kombinasyon tanımı geri okuma|ETABS kombinasyon 23, FEM oturum 23, terim 197|FEM ile eşit|GEÇTİ|tag ort
+GATE|V2b-COMBO-FZ|G|kombinasyon taban ΣFz (ve rüzgârda ΣFx/ΣFy) ETABS ↔ Σ çarpan × FEM|ΣFz maks bağıl fark %0.00000 (G23 ETABS 2282.895 FEM 2282.895); ΣFh %0.00000 |≤ %0,1|GEÇTİ|tag ort; ETABS kombinasyon satırı 23
+GATE|V2b-COMBO-FE4|G|kombinasyon uç kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS ↔ FEM|maks bağıl fark %0.00102 (G05)|≤ %0,1|GEÇTİ|tag ort; FEM = Σ çarpan × FemCore istasyon kuvveti; ara istasyonlar BİLGİ: maks %0.00164 (G03) ≤ %0,1
+=== tasarım G01 (U1 1.2D+1.6L fl1 all) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G02 (U1 1.2D+1.6L fl1 damaA) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G03 (U1 1.2D+1.6L fl1 damaB) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G04 (U1 1.2D+1.6L fl1 single0) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G05 (U1 1.2D+1.6L fl1 single1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G06 (U1 1.2D+1.6L fl1 single2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G07 (U1 1.2D+1.6L fl1 single3) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G08 (U1 1.2D+1.6L fl1 pairX1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G09 (U1 1.2D+1.6L fl1 pairX2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G10 (U1 1.2D+1.6L fl1 pairY1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G11 (U1 1.2D+1.6L fl1 pairY2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G12 (U1 1.2D+1.6L fl2 damaA) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G13 (U1 1.2D+1.6L fl2 damaB) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G14 (U1 1.2D+1.6L fl2 single0) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G15 (U1 1.2D+1.6L fl2 single1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G16 (U1 1.2D+1.6L fl2 single2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G17 (U1 1.2D+1.6L fl2 single3) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G18 (U1 1.2D+1.6L fl2 pairX1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G19 (U1 1.2D+1.6L fl2 pairX2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G20 (U1 1.2D+1.6L fl2 pairY1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G21 (U1 1.2D+1.6L fl2 pairY2) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G22 (U1 1.2D+1.6L only fl1) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım G23 (U1 1.2D+1.6L only fl2) StartDesign ret=0 kolon satırı 90 ret 0
+DC-ÖZET ort G: kolon satırı 414
+=== OTURUM ort W: 6 kombinasyon; SDC atama 1; çerçeve tipi atanıyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0010242492721624823 FEM J 0.0010203986728620018 FEM/ETABS-1 = -0.3759 %
+JPROBE C2 ETABS J 0.0019527902806242266 FEM J 0.0019438505859374995 FEM/ETABS-1 = -0.4578 %
+JPROBE C3 ETABS J 0.0010242492721624825 FEM J 0.0010203986728620018 FEM/ETABS-1 = -0.3759 %
+JPROBE BG1 ETABS J 0.0015318021385193213 FEM J 0.0015299494051021186 FEM/ETABS-1 = -0.1210 %
+JPROBE BG2 ETABS J 0.0021141613457880612 FEM J 0.0021133802083333326 FEM/ETABS-1 = -0.0369 %
+KOLON C1: 350 x 250 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 400 x 300 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 250 x 350 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adları kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayıt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0|1
+V2b-PREF atama sayısı 114, geri okuma farkı 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|W|SDC, çerçeve tipi, K, lu oranı, Ds geri okuma|114 overwrite, fark 0; SDC 1|atanan = okunan|GEÇTİ|tag ort
+OVERWRITE-TABLO kolon FrameType dağılımı: Non Sway x18
+OVERWRITE-TABLO kiriş FrameType dağılımı: Sway Ordinary x24
+GATE|V2b-COMBO-DEF|W|kombinasyon tanımı geri okuma|ETABS kombinasyon 6, FEM oturum 6, terim 40|FEM ile eşit|GEÇTİ|tag ort
+GATE|V2b-COMBO-FZ|W|kombinasyon taban ΣFz (ve rüzgârda ΣFx/ΣFy) ETABS ↔ Σ çarpan × FEM|ΣFz maks bağıl fark %0.00000 (W03 ETABS 1596.971 FEM 1596.971); ΣFh %0.00000 W05|≤ %0,1|GEÇTİ|tag ort; ETABS kombinasyon satırı 6
+GATE|V2b-COMBO-FE4|W|kombinasyon uç kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS ↔ FEM|maks bağıl fark %0.00233 (W06)|≤ %0,1|GEÇTİ|tag ort; FEM = Σ çarpan × FemCore istasyon kuvveti; ara istasyonlar BİLGİ: maks %0.00373 (W06) ≤ %0,1
+=== tasarım W01 (U2 1.2D+0.8WX+) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım W02 (U3 1.2D+1.4WX++0.5L) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım W03 (U4 0.9D+1.4WX+) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım W04 (U2 1.2D+0.8WY+) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım W05 (U3 1.2D+1.4WY++0.5L) StartDesign ret=0 kolon satırı 90 ret 0
+=== tasarım W06 (U4 0.9D+1.4WY+) StartDesign ret=0 kolon satırı 90 ret 0
+DC-ÖZET ort W: kolon satırı 108

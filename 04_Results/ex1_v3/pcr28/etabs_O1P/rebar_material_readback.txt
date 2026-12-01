@@ -1,0 +1,77 @@
+ApplicationStart ret=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = C:/etabs_v3_work/pcr28_rebarmat/m.Y_
+OpenFile C:/etabs_v3_work/pcr28_rebarmat/m.EDB ret=0
+DESIGNCODE ACI 318-19
+ACI318_14 pref item 1 ret=1 value=0
+ACI318_14 pref item 2 ret=1 value=0
+ACI318_14 pref item 3 ret=1 value=0
+ACI318_14 pref item 4 ret=1 value=0
+ACI318_14 pref item 5 ret=1 value=0
+ACI318_14 pref item 6 ret=1 value=0
+ACI318_14 pref item 7 ret=1 value=0
+ACI318_14 pref item 8 ret=1 value=0
+ACI318_14 pref item 9 ret=1 value=0
+ACI318_14 pref item 10 ret=1 value=0
+ACI318_14 pref item 11 ret=1 value=0
+ACI318_14 pref item 12 ret=1 value=0
+ACI318_14 pref item 13 ret=1 value=0
+ACI318_14 pref item 14 ret=1 value=0
+ACI318_14 pref item 15 ret=1 value=0
+ACI318_14 pref item 16 ret=1 value=0
+ACI318_14 pref item 17 ret=1 value=0
+ACI318_14 pref item 18 ret=1 value=0
+ACI318_14 pref item 19 ret=1 value=0
+ACI318_14 pref item 20 ret=1 value=0
+ACI318_14 pref item 21 ret=1 value=0
+ACI318_14 pref item 22 ret=1 value=0
+ACI318_14 pref item 23 ret=1 value=0
+ACI318_14 pref item 24 ret=1 value=0
+ACI318_14 pref item 25 ret=1 value=0
+ACI318_14 pref item 26 ret=1 value=0
+ACI318_14 pref item 27 ret=1 value=0
+ACI318_14 pref item 28 ret=1 value=0
+ACI318_14 pref item 29 ret=1 value=0
+ACI318_14 pref item 30 ret=1 value=0
+ACI318_14 pref item 31 ret=1 value=0
+ACI318_14 pref item 32 ret=1 value=0
+ACI318_14 pref item 33 ret=1 value=0
+ACI318_14 pref item 34 ret=1 value=0
+ACI318_14 pref item 35 ret=1 value=0
+ACI318_14 pref item 36 ret=1 value=0
+ACI318_14 pref item 37 ret=1 value=0
+ACI318_14 pref item 38 ret=1 value=0
+ACI318_14 pref item 39 ret=1 value=0
+ACI318_14 pref item 40 ret=1 value=0
+MATERIAL A992Fy50 type=Steel
+MATERIAL 4000Psi type=Concrete
+MATERIAL A615Gr60 type=Rebar
+REBAR A615Gr60 GetORebar_1 ret=0 Fy=0.413685473370947 Fu=0.62052821005642 eFy=0.455054020708041 eFu=0.682581031062062 (kN/mm2 = x1000 MPa) FyMPa=413.685473370947 FuMPa=620.52821005642 eFyMPa=455.054020708041 eFuMPa=682.581031062062
+MATERIAL A416Gr270 type=Tendon
+MATERIAL C30 type=Concrete
+MATERIAL C40 type=Concrete
+MATERIAL R420 type=Rebar
+REBAR R420 GetORebar_1 ret=0 Fy=0.42 Fu=0.5 eFy=0.462 eFu=0.55 (kN/mm2 = x1000 MPa) FyMPa=420 FuMPa=500 eFyMPa=462 eFuMPa=550
+PropFrame.GetNameList ret=0 n=0
+FrameObj n=116
+FRAMEPROP CCorner_S12
+BEAMPROP CCorner_S12 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP CEdge_S12
+BEAMPROP CEdge_S12 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP CInter_S12
+BEAMPROP CInter_S12 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP CCorner_S34
+BEAMPROP CCorner_S34 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP CEdge_S34
+BEAMPROP CEdge_S34 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP CInter_S34
+BEAMPROP CInter_S34 longMat=A615Gr60 confMat=A615Gr60 ret=0
+FRAMEPROP Bx_S12
+BEAMPROP Bx_S12 longMat=R420 confMat=R420 ret=0
+FRAMEPROP By_S12
+BEAMPROP By_S12 longMat=R420 confMat=R420 ret=0
+FRAMEPROP Bx_S34
+BEAMPROP Bx_S34 longMat=R420 confMat=R420 ret=0
+FRAMEPROP By_S34
+BEAMPROP By_S34 longMat=R420 confMat=R420 ret=0

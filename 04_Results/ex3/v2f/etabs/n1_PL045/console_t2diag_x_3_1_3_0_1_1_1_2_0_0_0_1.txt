@@ -1,0 +1,137 @@
+﻿EtabsEx3Dg t2diag 2026-11-23T09:16:07Z; tasarım x:3,1,3,0,1,1,1,2,0,0,0,1 x=3,1,3,0,1,1,1,2,0,0,0,1
+Ex3Model.dll SHA-256 8ddbb86216b210d6129d5bef18ce81b9fa97f0b6febc70656de1df42dc52dfd9
+EtabsEx3Dg.exe SHA-256 81ca0b5be60f393c824dbddf5e195a6b35c16fbbaaad49cd9c82c4b40f3fa583
+TASARIM x SHA-256 20660ffa1a66aabb4f219d5bed9e3fdea0fa0b947c1c5e696a59c7bb1064cb57 (3,1,3,0,1,1,1,2,0,0,0,1)
+GATES dosyasi YOK/belirtilmedi
+ETABS-DOSYA SHA-256 e672b6a1d375c5053dc840f73cd0894bcd1ead48e8bbe541225353aef51ebe3a ETABS.exe 22.6.0.4035
+ETABS-DOSYA SHA-256 1c7ade5ffef67267265c4f582e4698137761fb9c3094cec2d3c60b97302d1e63 ETABSv1.dll 2.8.0.0
+PatLLF argumani: 0.45
+PROGRAM: maliyet 473575 TL; DIAG kiriş örtüsü 60.0 mm
+=== OTURUM n1_PL045 G: 23 kombinasyon; SDC atama 1; çerçeve tipi atanıyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0011411716385428283 FEM J 0.0011410422628173173 FEM/ETABS-1 = -0.0113 %
+JPROBE C2 ETABS J 0.0015360864265497286 FEM J 0.001536082633556587 FEM/ETABS-1 = -0.0002 %
+JPROBE C3 ETABS J 0.00055033354482196659 FEM J 0.00055027115297903045 FEM/ETABS-1 = -0.0113 %
+JPROBE BG1 ETABS J 0.0015318021385193224 FEM J 0.0015319927273622577 FEM/ETABS-1 = 0.0124 %
+JPROBE BG2 ETABS J 0.00073307274549113538 FEM J 0.00073330347205172869 FEM/ETABS-1 = 0.0315 %
+KOLON C1: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 350 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 250 x 250 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adları kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0.45
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayıt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0.45|1
+V2b-PREF atama sayısı 114, geri okuma farkı 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|G|SDC, çerçeve tipi, K, lu oranı, Ds geri okuma|114 overwrite, fark 0; SDC 1|atanan = okunan|GEÇTİ|tag n1_PL045
+DIAG-B1 kombinasyon sayısı (StartDesign ÖNCE) 23
+AVAILABLE-TABLE Load Combination Definitions | Load Combination Definitions
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G01 StartDesign ret 0 kiriş satırı 216
+AVAILABLE-TABLE Beam Bays | Beam Bays
+AVAILABLE-TABLE Beam Object Connectivity | Beam Object Connectivity
+AVAILABLE-TABLE Composite Beam Design Preferences - AISC 360-16 | Composite Beam Design Preferences - AISC 360-16
+AVAILABLE-TABLE Concrete Beam Design Summary - ACI 318-14 | Concrete Beam Design Summary - ACI 318-14
+AVAILABLE-TABLE Concrete Beam Flexure Envelope - ACI 318-14 | Concrete Beam Flexure Envelope - ACI 318-14
+AVAILABLE-TABLE Concrete Beam Overwrites - ACI 318-14 | Concrete Beam Overwrites - ACI 318-14
+AVAILABLE-TABLE Concrete Beam Shear Envelope - ACI 318-14 | Concrete Beam Shear Envelope - ACI 318-14
+AVAILABLE-TABLE Design Forces - Beams | Design Forces - Beams
+AVAILABLE-TABLE Element Forces - Beams | Element Forces - Beams
+AVAILABLE-TABLE Frame Section Property Definitions - Concrete Beam Reinforcing | Frame Section Property Definitions - Concrete Beam Reinforcing
+BTAB-ALANLAR Concrete Beam Flexure Envelope - ACI 318-14 kayit 72 alanlar=Story|Label|UniqueName|DesignSect|Location|AsTopCombo|MomentTop|AsTop|AsBotCombo|MomentBot|AsBot|Status
+BTAB G01 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G01|-93.7809|0.000675|G01|7.1646|6.5E-05|
+BTAB G01 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G01|0|0|G01|98.1338|0.000708|
+BTAB G01 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G01|-163.7854|0.001241|G01|0|0|
+BTAB G01 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G01|-68.5268|0.000573|G01|0|0|
+BTAB G01 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G01|0|0|G01|57.1468|0.000472|
+BTAB G01 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G01|-89.9304|0.000772|G01|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G02 StartDesign ret 0 kiriş satırı 216
+BTAB G02 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G02|-73.159|0.000519|G02|0|0|
+BTAB G02 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G02|0|0|G02|73.2338|0.00052|
+BTAB G02 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G02|-122.3518|0.000898|G02|0|0|
+BTAB G02 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G02|-52.9284|0.000435|G02|0|0|
+BTAB G02 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G02|0|0|G02|42.1468|0.000342|
+BTAB G02 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G02|-66.8052|0.000557|G02|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G03 StartDesign ret 0 kiriş satırı 216
+BTAB G03 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G03|-73.159|0.000519|G03|0|0|
+BTAB G03 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G03|0|0|G03|73.2338|0.00052|
+BTAB G03 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G03|-122.3518|0.000898|G03|0|0|
+BTAB G03 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G03|-52.9284|0.000435|G03|0|0|
+BTAB G03 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G03|0|0|G03|42.1468|0.000342|
+BTAB G03 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G03|-66.8052|0.000557|G03|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G05 StartDesign ret 0 kiriş satırı 216
+BTAB G05 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G05|-49.4744|0.000346|G05|0|0|
+BTAB G05 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G05|-1.3967|1.3E-05|G05|43.6911|0.00032|
+BTAB G05 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G05|-92.7183|0.000666|G05|0|0|
+BTAB G05 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G05|-54.6608|0.00045|G05|0|0|
+BTAB G05 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G05|0|0|G05|42.8337|0.000348|
+BTAB G05 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G05|-61.3385|0.000509|G05|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G08 StartDesign ret 0 kiriş satırı 216
+BTAB G08 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G08|-73.159|0.000519|G08|0|0|
+BTAB G08 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G08|0|0|G08|73.2338|0.00052|
+BTAB G08 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G08|-122.3518|0.000898|G08|0|0|
+BTAB G08 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G08|-71.9916|0.000604|G08|0|0|
+BTAB G08 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G08|0|0|G08|58.6724|0.000485|
+BTAB G08 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G08|-78.9969|0.000669|G08|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G10 StartDesign ret 0 kiriş satırı 216
+BTAB G10 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G10|-99.9061|0.000722|G10|7.1646|6.5E-05|
+BTAB G10 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G10|0|0|G10|105.4085|0.000764|
+BTAB G10 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G10|-140.1852|0.001043|G10|0|0|
+BTAB G10 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G10|-52.9284|0.000435|G10|0|0|
+BTAB G10 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G10|0|0|G10|42.1468|0.000342|
+BTAB G10 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G10|-66.8052|0.000557|G10|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G11 StartDesign ret 0 kiriş satırı 216
+BTAB G11 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G11|-46.4118|0.000324|G11|0|0|
+BTAB G11 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G11|-9.4812|8.6E-05|G11|39.3224|0.00032|
+BTAB G11 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G11|-104.5184|0.000757|G11|0|0|
+BTAB G11 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G11|-52.9284|0.000435|G11|0|0|
+BTAB G11 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G11|0|0|G11|42.1468|0.000342|
+BTAB G11 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G11|-66.8052|0.000557|G11|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G15 StartDesign ret 0 kiriş satırı 216
+BTAB G15 Concrete Beam Flexure En Story1|B3|E21|BG1|End-I|G15|-92.5063|0.000665|G15|7.1646|6.5E-05|
+BTAB G15 Concrete Beam Flexure En Story1|B3|E21|BG1|Middle|G15|0|0|G15|98.1338|0.000708|
+BTAB G15 Concrete Beam Flexure En Story1|B3|E21|BG1|End-J|G15|-164.1119|0.001244|G15|0|0|
+BTAB G15 Concrete Beam Flexure En Story1|B9|E27|BG2|End-I|G15|-67.9792|0.000568|G15|0|0|
+BTAB G15 Concrete Beam Flexure En Story1|B9|E27|BG2|Middle|G15|0|0|G15|57.1468|0.000472|
+BTAB G15 Concrete Beam Flexure En Story1|B9|E27|BG2|End-J|G15|-90.5183|0.000778|G15|0|0|
+BTAB Concrete Beam Summary - ACI 318-14: okunamadi/bos
+DIAG-B3 state 1 seçili G01 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G02 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G03 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G05 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G08 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G10 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G11 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G15 StartDesign ret 0 kiriş satırı 216

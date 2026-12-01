@@ -1,0 +1,38 @@
+EtabsEx3Dc ds 2026-11-22T21:14:11Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 39514c9b2115864a64a003928a4fd92a40e37db36c9fc2331f36bcddeeba1526
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+DS kat 1 y”n X: ë_lin(HX) 1.1040E-004 m, ë_PD artis 1.1528E-004 m, bytme ETABS 1.04420; program Q 0.04752 -> 1/(1-Q) 1.04989, programin kullandigi ës 1.00000 (non-sway); fark (ETABS - 1/(1-Q)) -0.00569
+DS kat 2 y”n X: ë_lin(HX) 1.0059E-004 m, ë_PD artis 1.0468E-004 m, bytme ETABS 1.04069; program Q 0.03577 -> 1/(1-Q) 1.03710, programin kullandigi ës 1.00000 (non-sway); fark (ETABS - 1/(1-Q)) 0.00359
+DS kat 1 y”n Y: ë_lin(HX) 1.1830E-004 m, ë_PD artis 1.2395E-004 m, bytme ETABS 1.04775; program Q 0.05092 -> 1/(1-Q) 1.05365, programin kullandigi ës 1.05365 (sway); fark (ETABS - 1/(1-Q)) -0.00591
+DS kat 2 y”n Y: ë_lin(HX) 1.1443E-004 m, ë_PD artis 1.1964E-004 m, bytme ETABS 1.04553; program Q 0.04069 -> 1/(1-Q) 1.04242, programin kullandigi ës 1.00000 (non-sway); fark (ETABS - 1/(1-Q)) 0.00311
+GATE|V2b-DS|W|ës eslemesi: ETABS P-ë bytmesi  programin 1/(1-Q) (her kat x 2 y”n)|maks |fark| 0.00591 (kat 1 Y)|ó 0,02 (mutlak)|GE€TI|”nyk 1,2D+1,6L tm paneller; P-ë dogrusal olmayan statik durum

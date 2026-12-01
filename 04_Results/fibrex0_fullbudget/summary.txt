@@ -1,0 +1,4 @@
+BTO C n=3: final fx1<fx0 in 0, fx1>fx0 in 3, equal 0; median paired diff 0.284% (min 0.264, max 0.391); median cost fx0 1405906 fx1 1409617
+BTO ABC n=3: final fx1<fx0 in 0, fx1>fx0 in 0, equal 3; median paired diff 0.000% (min 0.000, max 0.000); median cost fx0 1426838 fx1 1426838
+ATO C n=3: final fx1<fx0 in 0, fx1>fx0 in 2, equal 1; median paired diff 0.087% (min 0.000, max 0.664); median cost fx0 1475828 fx1 1476508
+ATO ABC n=3: final fx1<fx0 in 0, fx1>fx0 in 1, equal 2; median paired diff 0.000% (min 0.000, max 0.218); median cost fx0 1424611 fx1 1424611

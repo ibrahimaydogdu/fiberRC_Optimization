@@ -1,0 +1,10 @@
+133a134,135
+>     'PCR-29a (analysis copy, IA approval 2026-11-22): True = frozen rule (two-opposite-faces test in either direction, direction-independent class); False = class by the beams in the shear direction (ETABS reading; 4 faces -> 1.7; 3 faces or two inline faces -> 1.2; else 1.0). PCR-29b/29c are NOT coded.
+>     Public LegacyConfinementClass As Boolean = False
+200c202,205
+<                         Dim coef As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse faceCountX = 2 OrElse faceCountY = 2, 1.2, 1.0))
+---
+>                         Dim inlineFaces As Integer = If(dir = 0, faceCountX, faceCountY)   'PCR-29a: faces in the shear direction
+>                         Dim coefLegacy As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse faceCountX = 2 OrElse faceCountY = 2, 1.2, 1.0))
+>                         Dim coefDir As Double = If(nConf = 4, 1.7, If(nConf = 3 OrElse inlineFaces = 2, 1.2, 1.0))
+>                         Dim coef As Double = If(LegacyConfinementClass, coefLegacy, coefDir)

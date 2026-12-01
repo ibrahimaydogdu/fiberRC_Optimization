@@ -1,0 +1,17 @@
+# Şekil alt yazıları (TR) - Makale 1
+
+Şekil numaraları `02_Methods_EN.md` ve `03_Results_EN.md` içindeki yer tutucularla eşleşir (1-7). Örnek numaralaması makaleninkidir (Örnek 1 = 2B 21 elemanlı, Örnek 2 = 3B 42 elemanlı, Örnek 3 = 3B 116 elemanlı). Dosyalar: `figures/FigNN_*_TR.png|svg`; üretici betikler `figures/_src/` altındadır. Alt yazılar EN dosyayla birebir karşılıklıdır.
+
+**Şekil 1** (`Fig01_workflow_TR`). Optimizasyon ve yeniden analiz akışı. Kesikli çerçevenin içinde her fonksiyon değerlendirmesi (FD) bir tasarım vektörünü çözer, çerçeveyi yazarların üç boyutlu çubuk-elemanlı sonlu eleman (SE) çözücüsüyle analiz eder, tüm elemanları tasarlar, maliyeti ve kısıt cezasını $F_p$ (Denk. 4) hesaplar ve arama algoritmasına döndürür; ETABS döngü içinde çağrılmaz. Örneklerin ETABS modelleri Open Application Programming Interface (OAPI) ile bir kez kurulur ve SE çözücüsü tarafından okunur. Ön tasarım başlangıcı yalnız Örnek 3'te kullanılır. Optimizasyondan sonra seçilen tasarımlar ETABS-OAPI ile yeniden analiz edilir ve tasarım kapasite oranları ETABS'ten okunur.
+
+**Şekil 2** (`Fig02_algorithms_TR`). Üç arama algoritmasının uygulandığı hâliyle akışı: yapay arı kolonisi (YAKO), biyocoğrafya tabanlı optimizasyon (BTO) ve ağaç-tohum algoritması (ATO). Parametreler Çizelge 3'tedir (YAKO: 100 besin kaynağı, deneme sınırı 50, hamle başına bir rastgele boyut; BTO: 100 habitat, mutasyon olasılığı 0,1, tüm boyutlar; ATO: 20 ağaç, arama eğilimi 0,5, ağaç başına 2-5 tohum, tüm boyutlar). Tüm yöntemler FD sayacını (üst sınır 10 000 FD), sınırları ve cezalı maliyeti paylaşır.
+
+**Şekil 3** (`Fig03_example1_TR`). Örnek 1: 21 elemanlı, iki boyutlu, üç katlı, üç açıklıklı çerçeve (açıklıklar 5,0-6,0-5,0 m, kat yüksekliği 3,3 m, ankastre mesnetler). Dokuz tasarım grubu: 1-3. katların kenar kolonları (C1-C3), orta kolonları (C4-C6) ve kirişleri (B1-B3). Grup etiketleri yalnız bu şekilde kullanılır; modeldeki eleman numaraları değildir.
+
+**Şekil 4** (`Fig04_example2_TR`). Örnek 2: 42 elemanlı (18 kolon, 24 kiriş), üç boyutlu, iki katlı çerçeve (x yönünde 6,0 m'lik iki, y yönünde 5,0 m'lik iki açıklık; kat yüksekliği 3,5 m; ankastre mesnetler). (a) Eğik görünüş; (b) plan, iki katta aynıdır. Kiriş grupları: B1 (x yönü, 6 m, 12 eleman) ve B2 (y yönü, 5 m, 12 eleman). Kolon grupları: C1 iç (2 eleman), C2 kenar (8) ve C3 köşe (8); iki katta aynı grup.
+
+**Şekil 5** (`Fig05_example3_TR`). Örnek 3: perdesiz, üç boyutlu, dört katlı konut çerçevesi, 116 eleman (48 kolon, 68 kiriş; x yönünde 5,0 m'lik üç, y yönünde 5,0 m'lik iki açıklık; kat yüksekliği 3,0 m; ankastre mesnetler). (a) Her gruptan bir elemanın etiketlendiği eğik görünüş; (b) plan. On tasarım grubu: 1-2. ve 3-4. katlar için köşe (C1, C2), kenar (C3, C4) ve iç (C5, C6) kolonlar ile x yönü (B1, B2) ve y yönü (B3, B4) kirişleri. Koyu tonlar: 1-2. katlar; açık tonlar: 3-4. katlar. Lif yalnız kirişlerdedir.
+
+**Şekil 6** (`Fig06_fibre_threshold_TEMPLATE_TR`; sonuç bekleniyor). Örnek 1 için kesit sabitken kesite göre lif birim fiyat eşiği (TL/kg). *Yalnız şablon; veri çizilmemiştir.*
+
+**Şekil 7** (`Fig07_cost_vs_FE_TEMPLATE_TR`; sonuç bekleniyor). Örnek 3'te ortanca en iyi maliyetin fonksiyon değerlendirmesi sayısına göre değişimi. (a) 10 000 FD'ye kadar 30 koşu, ön tasarım FD'leri dahil; (b) 10 000, 20 000 ve 30 000 FD'deki 10 koşuluk kontrol noktaları, 30 koşuluk seriden ayrı gösterilir. *Yalnız şablon; veri çizilmemiştir.*

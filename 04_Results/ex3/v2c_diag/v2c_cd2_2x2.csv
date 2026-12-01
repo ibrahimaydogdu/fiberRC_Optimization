@@ -1,0 +1,15 @@
+﻿küme;koşu;SDC;çerçeve_tipi_atanmış;oturum;maks_ETABS_DC;CD1_ihlal;CD2_min;CD2_düşük_satır;CD2_durum;CD2b_satır;CD2b_min;CD2b_durum;CD3_fark_%;CD3_durum
+P75;mid;A;evet;G;0.8304;0;0.939;14;KALDI;264;0.939;KALDI;0.65;GEÇTİ
+P75;mid;A;evet;W;0.9122;0;0.940;2;KALDI;41;0.962;GEÇTİ;-4.63;GEÇTİ
+P75;big;A;evet;G;0.3424;0;0.988;0;GEÇTİ;339;0.991;GEÇTİ;-10.97;GEÇTİ
+P75;big;A;evet;W;0.3409;0;0.968;0;GEÇTİ;61;0.968;GEÇTİ;-44.58;GEÇTİ
+P75;min;A;evet;G;1.3555;0;0.994;0;GEÇTİ;342;0.995;GEÇTİ;-12.69;GEÇTİ
+P75;min;A;evet;W;1.3386;0;1.007;0;GEÇTİ;57;1.007;GEÇTİ;-10.28;GEÇTİ
+P75;ort;A;evet;G;0.7565;0;0.944;1;KALDI;186;0.971;GEÇTİ;-0.03;GEÇTİ
+P75;ort;A;evet;W;0.8160;0;0.955;0;GEÇTİ;34;0.999;GEÇTİ;-11.44;GEÇTİ
+P75;mid_sdcD;D;hayır;G;0.8407;0;0.937;26;KALDI;264;0.937;KALDI;1.88;GEÇTİ
+P75;mid_sdcD;D;hayır;W;0.9234;0;0.936;2;KALDI;40;0.962;GEÇTİ;-3.36;GEÇTİ
+V2c;mid_sdcD_assign;D;evet;G;0.8407;0;0.937;26;KALDI;264;0.937;KALDI;1.88;GEÇTİ
+V2c;mid_sdcD_assign;D;evet;W;0.9234;0;0.936;2;KALDI;41;0.962;GEÇTİ;-3.36;GEÇTİ
+V2c;mid_sdcA_default;A;hayır;G;0.8304;0;0.939;14;KALDI;264;0.939;KALDI;0.65;GEÇTİ
+V2c;mid_sdcA_default;A;hayır;W;0.9122;0;0.940;2;KALDI;41;0.962;GEÇTİ;-4.63;GEÇTİ

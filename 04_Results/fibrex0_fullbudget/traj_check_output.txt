@@ -1,0 +1,13 @@
+BTO C 1001 history(fx0 truncated at search FE 9637)==history(fx1): True
+BTO C 1002 history(fx0 truncated at search FE 9637)==history(fx1): True
+BTO C 1003 history(fx0 truncated at search FE 9637)==history(fx1): True
+BTO ABC 1001 history(fx0 truncated at search FE 9637)==history(fx1): True
+BTO ABC 1002 history(fx0 truncated at search FE 9637)==history(fx1): True
+BTO ABC 1003 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO C 1001 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO C 1002 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO C 1003 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO ABC 1001 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO ABC 1002 history(fx0 truncated at search FE 9637)==history(fx1): True
+ATO ABC 1003 history(fx0 truncated at search FE 9637)==history(fx1): True
+12 of 12

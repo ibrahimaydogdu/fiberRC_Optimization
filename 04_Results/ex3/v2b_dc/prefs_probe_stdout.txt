@@ -1,0 +1,64 @@
+EtabsEx3Dc prefs 2026-11-22T20:36:47Z; tasarim mid x=2,2,2,2,1,1,1,1,1,1,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 c3b2badc7e7133876839f356587104afcbd436668b5395b817500fdf95a701a3
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+Cannot open file
+BufferFileIn::BufferFileIn(): 
+fileName = .Y_
+DESIGN-CODE ACI 318-14
+AVAILABLE-TABLE Composite Beam Design Preferences - AISC 360-16 | Composite Beam Design Preferences - AISC 360-16
+AVAILABLE-TABLE Composite Column Design Preferences - AISC 360-16 | Composite Column Design Preferences - AISC 360-16
+AVAILABLE-TABLE Concrete Beam Overwrites - ACI 318-14 | Concrete Beam Overwrites - ACI 318-14
+AVAILABLE-TABLE Concrete Column Overwrites - ACI 318-14 | Concrete Column Overwrites - ACI 318-14
+AVAILABLE-TABLE Concrete Frame Design Preferences - ACI 318-14 | Concrete Frame Design Preferences - ACI 318-14
+AVAILABLE-TABLE Concrete Slab Design Overwrites - Punching Shear - General | Concrete Slab Design Overwrites - Punching Shear - General
+AVAILABLE-TABLE Concrete Slab Design Preferences - ACI 318-19 | Concrete Slab Design Preferences - ACI 318-19
+AVAILABLE-TABLE Preferences - Graphics | Preferences - Graphics
+AVAILABLE-TABLE Preferences - Tolerance | Preferences - Tolerance
+AVAILABLE-TABLE Shear Wall Design Preferences - ACI 318-19 | Shear Wall Design Preferences - ACI 318-19
+AVAILABLE-TABLE Shear Wall Design Preferences - ACI 530-11 Masonry | Shear Wall Design Preferences - ACI 530-11 Masonry
+AVAILABLE-TABLE Shear Wall Design Preferences - AISC 360-22 Composite | Shear Wall Design Preferences - AISC 360-22 Composite
+AVAILABLE-TABLE Steel Frame Design Preferences - AISC 360-16 | Steel Frame Design Preferences - AISC 360-16
+AVAILABLE-TABLE Steel Joist Design Preferences - SJI-2010 | Steel Joist Design Preferences - SJI-2010
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 4
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0.75
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayit=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|D|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0.75|1
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 1): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,1) ret=0 geri okuma 1 tablo: SDC=A;
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 2): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,2) ret=0 geri okuma 2 tablo: SDC=B;
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 3): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,3) ret=0 geri okuma 3 tablo: SDC=C;
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 4): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,4) ret=0 geri okuma 4 tablo: SDC=D;
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 5): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,5) ret=0 geri okuma 5 tablo: SDC=E;
+SDC-SINAMA program belirlemeli ‡er‡eve tipi okumasi (SDC 6): deger 0 programDetermined=True
+SDC-SINAMA SetPreference(5,6) ret=0 geri okuma 6 tablo: SDC=F;
+OVERWRITE-TABLO alanlar=Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc
+   Story1|C1|E1|Column|Program Determined|Program Determined|0|0|0|0|0|0|0|0|0|0|0|Program Determined
+FRAMING-SINAMA SetOverwrite(1,0) ret=0 geri okuma 0 (program determined=True) tablo: FrameType=Program Determined;
+FRAMING-SINAMA SetOverwrite(1,1) ret=0 geri okuma 1 (program determined=False) tablo: FrameType=Sway Special;
+FRAMING-SINAMA SetOverwrite(1,2) ret=0 geri okuma 2 (program determined=False) tablo: FrameType=Sway Intermediate;
+FRAMING-SINAMA SetOverwrite(1,3) ret=0 geri okuma 3 (program determined=False) tablo: FrameType=Sway Ordinary;
+FRAMING-SINAMA SetOverwrite(1,4) ret=0 geri okuma 4 (program determined=False) tablo: FrameType=Non Sway;
+FRAMING-SINAMA SetOverwrite(1,5) ret=1 geri okuma 4 (program determined=False) tablo: FrameType=Non Sway;

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- V2d bit-bit regresyon: Ex3Model.dll (J veya T; DllDir) ile Analysis3D kuvvetleri + Ex3Result ozeti dokumu. ETABS yok. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <DllDir>..\Ex3ModelT2N\bin\Release\net472</DllDir>
+    <DefineConstants>TDLL=True</DefineConstants>
+    <AssemblyName>Ex3DumpT2N</AssemblyName>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ex3Model"><HintPath>$(DllDir)\Ex3Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>$(DllDir)\Ex2Model.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemCore"><HintPath>$(DllDir)\FemCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="RcCore"><HintPath>$(DllDir)\RcCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>$(DllDir)\FemRcModel.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>$(DllDir)\MathNet.Numerics.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>$(DllDir)\System.ValueTuple.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+</Project>

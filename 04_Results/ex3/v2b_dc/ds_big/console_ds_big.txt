@@ -1,0 +1,11 @@
+﻿EtabsEx3Dc ds 2026-11-22T21:15:28Z; tasarım big x=6,4,5,4,3,3,3,3,3,3,0,1
+Ex3Model.dll SHA-256 0379101b7c167f3b3273fb51111a9167cc6b15f58441994490c99c94ec2a8bd6
+EtabsEx3Dc.exe SHA-256 39514c9b2115864a64a003928a4fd92a40e37db36c9fc2331f36bcddeeba1526
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+DS kat 1 yön X: Δ_lin(HX) 3.1893E-005 m, Δ_PD artış 3.2373E-005 m, büyütme ETABS 1.01504; program Q 0.01629 -> 1/(1-Q) 1.01656, programın kullandığı δs 1.00000 (non-sway); fark (ETABS − 1/(1−Q)) -0.00152
+DS kat 2 yön X: Δ_lin(HX) 2.6471E-005 m, Δ_PD artış 2.6813E-005 m, büyütme ETABS 1.01294; program Q 0.01154 -> 1/(1-Q) 1.01168, programın kullandığı δs 1.00000 (non-sway); fark (ETABS − 1/(1−Q)) 0.00126
+DS kat 1 yön Y: Δ_lin(HX) 3.5387E-005 m, Δ_PD artış 3.5980E-005 m, büyütme ETABS 1.01674; program Q 0.01808 -> 1/(1-Q) 1.01841, programın kullandığı δs 1.00000 (non-sway); fark (ETABS − 1/(1−Q)) -0.00167
+DS kat 2 yön Y: Δ_lin(HX) 3.2345E-005 m, Δ_PD artış 3.2842E-005 m, büyütme ETABS 1.01536; program Q 0.01410 -> 1/(1-Q) 1.01430, programın kullandığı δs 1.00000 (non-sway); fark (ETABS − 1/(1−Q)) 0.00105
+GATE|V2b-DS|W|δs eşlemesi: ETABS P-Δ büyütmesi ↔ programın 1/(1−Q) (her kat x 2 yön)|maks |fark| 0.00167 (kat 1 Y)|≤ 0,02 (mutlak)|GEÇTİ|önyük 1,2D+1,6L tüm paneller; P-Δ doğrusal olmayan statik durum
