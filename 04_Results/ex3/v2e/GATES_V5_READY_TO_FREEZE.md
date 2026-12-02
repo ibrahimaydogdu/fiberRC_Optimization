@@ -1,6 +1,6 @@
 # GATES_V5_READY_TO_FREEZE.md: dondurmaya hazır sürüm adayı (2026-12-02)
 
-**DURUM: DONDURULMUŞ DEĞİL.** Bu dosya `GATES_V5_DRAFT.md` + K1–K7 (IA onaylı 2026-12-02) + T-1…T-5 düzeltmelerinin birleşik metnidir; `GATES_V5.md` değildir. `GATES_V5_DRAFT.md`, `GATES_V5_FREEZE_RECORD_DRAFT.md`, `N2_PLAN_v2.md`, `v5_gate_table.py` baytlarına DOKUNULMADI. Dondurma yalnız IA-7 (AGENTS kural 10 açık onayı) + Gemini commit hash'i ile olur. IA'nın "K1–K7 onaylıyorum" mesajı **dondurma onayı değildir**. "Kurallar donduruldu", "ön kayıtlı", "N2 başladı" denmez. Hiçbir sonuç makale bulgusu değildir.
+**DURUM: DONDURULMUŞ DEĞİL** (IA-7 onayı verildi 2026-12-02 ama geçerlilik koşulu: `GATES_V5.md` yazımı, T-5 kararı, Gemini commit hash'i). Bu dosya `GATES_V5_DRAFT.md` + K1–K7 (IA onaylı 2026-12-02) + T-1…T-5 düzeltmelerinin birleşik metnidir; `GATES_V5.md` değildir. `GATES_V5_DRAFT.md`, `GATES_V5_FREEZE_RECORD_DRAFT.md`, `N2_PLAN_v2.md`, `v5_gate_table.py` baytlarına DOKUNULMADI. Dondurma yalnız IA-7 (AGENTS kural 10 açık onayı) + Gemini commit hash'i ile olur. IA'nın "K1–K7 onaylıyorum" mesajı **dondurma onayı değildir**. "Kurallar donduruldu", "ön kayıtlı", "N2 başladı" denmez. Hiçbir sonuç makale bulgusu değildir.
 
 ## 0. K1–K7 (IA onaylı 2026-12-02; K2 tutarsızlığı kapatıldı)
 
@@ -34,9 +34,9 @@ GATES_V5_DRAFT §3 tablosu aynen (V5-PREF, COMBO-DEF/FZ/FE4, REG, UNIT, B1/B1b, 
 - Eşikler: B1 0,98–1,10; B1b ≤ 1 + R-TOL; KESME B 0,98–1,02, A BİLGİ; CD1 = 0 (boş-geçiş uyarısı); CD3 alt ≥ 0,95, üst ≤ 1,10, ek ≥ 0,90; CD2/CD2b ≥ 0,95. Hiçbiri gevşetilmez.
 
 ## 4. Tasarım sınıfları ve N2 (T-3 düzeltmesi)
-`v5_gate_table.py` **yazıldı** (V3a; yalnız `--dry` kuru koşu sınandı, gerçek mod N2 verisiyle sınanmadı: T-5). SHA dondurmada yeniden ölçülür ve P00 koşusu başladıktan sonra dosya düzenlenmez.
+`v5_gate_table.py` **yazıldı** (V3a; yalnız `--dry` kuru koşu sınandı, gerçek mod N2 verisiyle sınanmadı: T-5); T-5c ile `v5_gate_table_v2.py` (N2 VU okuyucusu; yalnız sentetik denendi) aday. SHA dondurmada yeniden ölçülür ve P00 koşusu başladıktan sonra dosya düzenlenmez.
 
-**N2 kapsamı (net):** N2 = 7 sınıf-tasarımı (A1, A2, B, C, D, E, F) için FEM-only üretimli adayların hold-out sınıf-kapsama ve kapı kontrolüdür. **N2 optimum doğrulaması değildir.** Gerçek optimumlar N2'ye karıştırılmaz; optimum doğrulaması V3 hold-out'tur (≥ 3 gerçek optimum, ETABS yeniden analiz). `Ex3PlanN2` kodu YAZILMADI (IA-6).
+**N2 kapsamı (net):** N2 = 7 sınıf-tasarımı (A1, A2, B, C, D, E, F) için FEM-only üretimli adayların hold-out sınıf-kapsama ve kapı kontrolüdür. **N2 optimum doğrulaması değildir.** Gerçek optimumlar N2'ye karıştırılmaz; optimum doğrulaması V3 hold-out'tur (≥ 3 gerçek optimum, ETABS yeniden analiz). `Ex3PlanN2` kodu YAZILDI (IA-6, 2026-12-02; `n2_plan/N2_CODE_REPORT.md`): FEM-only aday kümesi B, D (+ post-hoc okumayla F); A1, A2, C, E "ARANDI, BULUNAMADI" (IA kararı: tanımlar değişmez). N2 ETABS koşusu yapılmadı.
 
 ## 5. ELENENLER, 6. Koşu günlüğü (dörtlü SHA), 7. Yasak iddialar, 8. Kullanım sınırı
 GATES_V5_DRAFT §5–§8 aynen. Yasak ek: "T-1…T-5 dondurulmuş metinde çözüldü" (IA-7 öncesi), "betik N2 verisiyle sınandı", "N2 optimumları doğruladı".
@@ -49,7 +49,7 @@ GATES_V5_DRAFT §5–§8 aynen. Yasak ek: "T-1…T-5 dondurulmuş metinde çöz�
 | T-2 | Sütun tanımı (2 ↔ 3 sütun) | **Kapatıldı:** §2 betikle hizalı |
 | T-3 | Eskimiş "yazılmadı" cümleleri | **Kapatıldı:** §4 |
 | T-4 | V5-DESEN / K4 | **Kapatıldı:** §3 (dd BİLGİ) |
-| T-5 | Betik gerçek modda N2 dizin düzeniyle sınanmadı (R-4) | **AÇIK:** N2 öncesi boş deneme (hata testi) gerekir; yapılmadı |
+| T-5 | Betik gerçek modda N2 dizin düzeniyle sınanmadı (R-4) | **KISMEN: IA 2026-12-02 b VE c ONAYLADI; UYGULANDI (FEM-only, ETABS'siz); a karar bekliyor (öneri 1).** (b) `colnoex_N2-{B,D,F}.csv` + `beamvu_N2-{B,D,F}.csv` üretildi (`n2_plan/colnoex_n2/`, SHA `T5_REPORT.md` §1; kopya `v2e/colnoex/`, `v2e/beamvu/`). (c) `tools/v5_gate_table_v2.py` (SHA `5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63`; eski `e7ff2e71…c378` bayt aynı; yalnız ekleme, 0 satır silindi; mevcut girdilerde çıktı eşit: `n2_plan/T5_REGRESS/`). Sentetik dry-run (SENTETİK, kanıt değil: `T5_SENTETIK_v2`) tam+kısmi düzen hatasız; kısmi düzende eksik dosya hücreyi sessizce ÜRETMİYOR (6 beklenen N2/P00 hücresi sayılmalı). Açık: VU yorumu (FEM uç Vu mu, ETABS uç V2 ek tur mu), ETABS kurucu T1 DLL notu. Rapor: `n2_plan/T5_REPORT.md`; **GATES_V5.md yazılmadı** |
 
 Not: "kapatıldı" bu hazır-sürüm metninde demektir; resmî kapanış IA-7 dondurmasıdır.
 
@@ -58,12 +58,12 @@ Not: "kapatıldı" bu hazır-sürüm metninde demektir; resmî kapanış IA-7 do
 | Adım | Sorumlu | Durum |
 |---|---|---|
 | 1 K1–K7 yazılı karar | IA | **YAPILDI** (2026-12-02) |
-| 2 PCR-Ö3-T3 onayı; PCR-Ö3-AX kararı | IA | **AÇIK** (IA-2, IA-3) |
-| 3 T3↔T0 / T3↔T2 regresyonu; PCR-AX uygulanırsa runner bit-bit regresyonu | Claude | T3↔T0 YAPILDI; PCR-AX bekler |
+| 2 PCR-Ö3-T3 onayı; PCR-Ö3-AX kararı | IA | **YAPILDI** (IA-2, IA-3 onaylı 2026-12-02) |
+| 3 T3↔T0 / T3↔T2 regresyonu; PCR-AX uygulanırsa runner bit-bit regresyonu | Claude | **YAPILDI** (T3↔T0; `v3c_ax/REGRESS_AX.md` 18/18) |
 | 4 `GATES_V5.md` yazımı (bu dosya + IA-7 sonrası son düzeltmeler) | Claude | Hazır sürüm bu dosya; donmuş `GATES_V5.md` IA-7 sonrası |
-| 5 Gemini commit (GATES_V5.md, betik, T3 klasörleri vb.); hash = zaman damgası | Gemini | Bekliyor |
+| 5 Gemini commit (GATES_V5.md, betik, T3 klasörleri vb.); hash = zaman damgası | Gemini | İkili kümesi/WP-8 betiği/`Ex3PlanN2` commit'i YAPILDI (`bcff70a4004540f146dc5392a8da6f6f279772b0`); `GATES_V5.md` commit'i bekliyor |
 | 6 Kayıt tablosu doldurulur; sonra düzenlenmez | Claude → Gemini | Bekliyor |
-| 7 `Ex3PlanN2` + ELENENLER şablonu; IA açık onayı | Claude/IA | Bekliyor (IA-6) |
+| 7 `Ex3PlanN2` + ELENENLER şablonu; IA açık onayı | Claude/IA | **YAPILDI** (IA-6; `run1`/`run2`, `run2_Fposthoc` iki bağımsız çalıştırma; N2 doğrulaması değil) |
 | 8 N2 ETABS koşusu (P00 sonra P75, tek örnek, 22.6.0.4035) | IA/ETABS | Bekliyor |
 
 ## 11. Kayıt tablosu
@@ -77,9 +77,9 @@ Not: "kapatıldı" bu hazır-sürüm metninde demektir; resmî kapanış IA-7 do
 | IA kararı K5 | `MAX_RULE.md` aynen (onaylı 2026-12-02) |
 | IA kararı K6 | FEM'e eklenmez (onaylı 2026-12-02) |
 | IA kararı K7 (DLL SHA-256) | `0828f28f…3477` (onaylı 2026-12-02) |
-| `v5_gate_table.py` SHA-256 | aday `e7ff2e71…c378`; Gemini commit sonrası doldurulacak (dondurma anında yeniden ölçülür) |
+| `v5_gate_table.py` SHA-256 | **aday (T-5c, IA onaylı): `v5_gate_table_v2.py` `5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63`** (eski `e7ff2e71…c378` bayt aynı, geri dönüş mümkün); Gemini commit sonrası doldurulacak (dondurma anında yeniden ölçülür) |
 | `GATES_V5.md` SHA-256 + bayt | Gemini commit sonrası doldurulacak |
-| Koşucu SHA-256 | Gemini commit sonrası doldurulacak (PCR-AX kararına bağlı) |
-| `Ex3PlanN2` SHA-256 | yazılmadı |
-| Gemini commit hash'i | Gemini commit sonrası doldurulacak |
-| **IA dondurma onayı (IA-7, AGENTS kural 10)** | **BEKLEMEDE (verilmedi)** |
+| Koşucu SHA-256 | `Ex3RunnerT3AX.exe` `8bcc277ff906fab3dc1666d74f9f407553f648af8898e9238a6f76fa1b8362e1` (IA-3 onaylı) |
+| `Ex3PlanN2` SHA-256 | iki derleme: varsayılan kural `70abe00bab4f0b479c36f1de4e59dee3bca6b8038fd94839f529d0130eeb6898`; `--fRule posthoc` bayraklı `a4ca235fe2b25860e47e09df569ec55ca302d8a9d5c39391abf8440362807bb4` (N2 aday listeleri: FREEZE_RECORD_DRAFT §1) |
+| Gemini commit hash'i | ikili kümesi/WP-8 hazırlığı: `bcff70a4004540f146dc5392a8da6f6f279772b0`; `GATES_V5.md` dondurma commit'i: doldurulacak |
+| **IA dondurma onayı (IA-7, AGENTS kural 10)** | **ONAYLI (IA 2026-12-02): dondurma Gemini commit sonrası SHA ile; T-5 kararlarını KAPSAMAZ; dosya hâlâ DONDURULMADI** |

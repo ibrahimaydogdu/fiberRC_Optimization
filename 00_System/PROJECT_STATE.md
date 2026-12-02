@@ -1,5 +1,8 @@
 # 📍 PROJECT_STATE.md
 
+**Oturum 178 (2026-12-02, Claude Code alt ajanı):** IA kararıyla T-5 b+c uygulandı: N2-B/D/F `colnoex`+`beamvu` (FEM-only) ve `tools/v5_gate_table_v2.py` (`5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63`; eski betik bayt aynı) üretildi, sentetik dry-run (kanıt değil); a ve VU yorumu açık; `GATES_V5.md` YOK, DONDURULMADI (HANDOFF 178, `n2_plan/T5_REPORT.md`).
+
+**Oturum 177 (2026-12-02, Claude Code alt ajanı):** IA kararlarıyla N2-F post-hoc kuralı (`Ex3PlanN2 --fRule posthoc`) ve `EX3_CAMPAIGN_PREREG_v0.3_FINAL.md` (DONDURULMADI) yazıldı; N2 FEM adayları yalnız B, D, F(post-hoc); A1/A2/C/E ARANDI, BULUNAMADI; T-5 IA kararı bekliyor; ETABS/kampanya/dondurma yok (HANDOFF 177).
 **Oturum 174 (2026-12-02, Claude Code):** K1–K7, IA-2/3/4/5/7 IA onaylı; PCR-Ö3-T3 ve PCR-Ö3-AX uygulandı (`Ex3RunnerT3AX`, regresyon 18/18); N2 kampanyadan önce; resmî WP-8 betiği hazır, Gemini dondurma commit'i bekliyor; Tablo 18/S2 kronolojisi düzeltildi. Kampanya başlamadı; dondurma/doğrulama iddiası yok (HANDOFF 174).
 
 **Oturum 171 (2026-12-01, Claude Code):** pilot WP-8 --dop 2 tekrarı eski koşuyla 98/98 bit-bit aynı (ön-dondurma teknik pilot); T3-kapalı ↔ T0 bit-bit DEĞİL (0/18, J/T1 burulma kaynaklı); PCR-Ö3-AX, prereg v0.3 ve GATES_V5 dondurma kaydı TASLAK; Ek S7, Maliyet_Metraj.xlsx (7 tasarım, geri çözülmüş miktarlar) yazıldı. Dondurma/doğrulama iddiası yok; IA kararları ve ETABS N2 bekliyor (`04_Results/ex3/IA_ACTION_LIST.md`, HANDOFF 171).

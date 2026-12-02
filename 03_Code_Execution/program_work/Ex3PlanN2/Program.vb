@@ -94,6 +94,9 @@ Module Program
         Dim nB As Integer = Integer.Parse(Arg(args, "poolb", "2000"))
         Dim nBExt As Integer = Integer.Parse(Arg(args, "poolbext", "6000"))
         Dim dseed As Integer = Integer.Parse(Arg(args, "dseed", "8242"))
+        Dim fRule As String = Arg(args, "fRule", "default")
+        If fRule <> "default" AndAlso fRule <> "posthoc" Then Console.Error.WriteLine("--fRule default|posthoc") : Return 2
+        N2Rules.FRule = fRule
         Directory.CreateDirectory(outDir)
         Dim sw = Diagnostics.Stopwatch.StartNew()
 
@@ -287,6 +290,7 @@ Module Program
         md.Add("# ELENENLER.md: N2 aday uretimi (FEM-only; ETABS GORULMEDEN; uretici cikti, elle duzenlenmez)")
         md.Add("")
         md.Add("Etiket: Ex3PlanN2 ciktisi. Hicbir sayi makale bulgusu degil; 'N2 dogrulama sonucu' degil. Elenenler SILINMEZ: tam tablo `ELENENLER_FULL.csv` (SHA-256 `" & Sha256Of(elPath) & "`), her aday x her sinif durumu. n1-n9 ve V2d/V2e/V2f ETABS ciktilari secimde kullanilmadi (yalniz n1-n9 x vektorleri Hamming icin).")
+        If fRule = "posthoc" Then md.Add("") : md.Add("**POST-HOC ETIKETI:** N2-F kurali (`--fRule posthoc`: etriye araligi belirleyici = `strength` VEYA `smax(Av/s by strength)`) havuz sonuclari gorulduktan sonra secildi (IA karari 2026-12-02). Onceki (varsayilan) kuralla N2-F bos. B ve D secimleri bu kuraldan etkilenmez (ardisik atama; F son sinif).")
         md.Add("")
         md.Add("## Havuz")
         md.Add("| Kaynak | Deger |")
@@ -331,6 +335,7 @@ Module Program
         lg.Add("# N2_SELECTION_LOG (deterministik kisim; sure N2_RUNTIME.txt'de)")
         lg.Add("version: " & VersionLine())
         lg.Add("flags: " & flags)
+        lg.Add("fRule: " & fRule & If(fRule = "posthoc", " (N2-F 'etriye araligi belirleyici' = strength VEYA smax(Av/s by strength); POST-HOC: havuz sonuclari gorulduktan sonra, IA karari 2026-12-02)", " (varsayilan: yalniz strength)"))
         lg.Add("seeds: poolA seed0=" & seed0 & " runs=" & runs & " (tohum " & (seed0 + 1) & ".." & (seed0 + runs) & "); descent " & dseed & "; poolB " & bseed)
         lg.Add("budget: fes=" & fes & " per run; poolB " & nB & " (ext " & nBExt & " kullanildi=" & extUsed & ")")
         lg.Add("poolB eval errors: " & evalBErrors)

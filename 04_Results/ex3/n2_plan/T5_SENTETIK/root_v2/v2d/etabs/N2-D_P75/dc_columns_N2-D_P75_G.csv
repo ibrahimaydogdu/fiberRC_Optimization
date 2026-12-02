@@ -1,0 +1,4 @@
+﻿design;session;tag;combo;element;group;story;etabs_dcr;prog_dcr;etabs_pmm_combo
+N2-D;G;N2-D_P75;G01;E11;C1;1;0.6;0.6;G01
+N2-D;G;N2-D_P75;G01;E12;C2;1;0.7;0.7;G01
+N2-D;G;N2-D_P75;G01;E13;C3;1;0.8;0.8;G01

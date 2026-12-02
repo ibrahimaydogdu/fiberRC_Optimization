@@ -120,6 +120,16 @@ Module Program
         c.Groups(1).AvsRatioG = 1.149 : Check("F bir grup 1.149 RED", Not Ev(c, "F").Ok)
         c.Groups(1).AvsRatioG = 2.0 : c.Groups(1).TorsionRequired = True : Check("F burulmali grup sayilmaz RED", Not Ev(c, "F").Ok)
         c.Groups(1).TorsionRequired = False : c.Groups(1).StirrupGov = "smax(Av/s by strength)" : Check("F aralik smax RED", Not Ev(c, "F").Ok)
+        'post-hoc okuma (IA 2026-12-02): smax(Av/s by strength) de kabul; digerleri (Avmin, smax-nominal, smax(Av/s by Avmin)) hala RED; varsayilan geri yuklenir
+        N2Rules.FRule = "posthoc"
+        Check("F posthoc smax(by strength) KABUL", Ev(c, "F").Ok)
+        c.Groups(1).StirrupGov = "smax(Av/s by Avmin)" : Check("F posthoc smax(by Avmin) RED", Not Ev(c, "F").Ok)
+        c.Groups(1).StirrupGov = "smax-nominal" : Check("F posthoc smax-nominal RED", Not Ev(c, "F").Ok)
+        c.Groups(1).StirrupGov = "smax(Av/s by strength)" : c.Groups(1).AvsRatioG = 1.149 : Check("F posthoc oran 1.149 RED", Not Ev(c, "F").Ok)
+        c.Groups(1).AvsRatioG = 1.15 : c.Groups(1).TorsionRequired = True : Check("F posthoc burulmali RED", Not Ev(c, "F").Ok)
+        c.Groups(1).TorsionRequired = False : c.Groups(1).StirrupGov = "strength"
+        N2Rules.FRule = "default"
+        c.Groups(1).StirrupGov = "smax(Av/s by strength)" : Check("F varsayilan geri yuklendi: smax RED", Not Ev(c, "F").Ok)
     End Sub
 
     Sub TestSelection()

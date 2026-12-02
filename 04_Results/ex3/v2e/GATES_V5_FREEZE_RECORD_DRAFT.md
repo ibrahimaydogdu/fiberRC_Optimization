@@ -11,7 +11,10 @@
 | `04_Results/ex3/v2e/N2_PLAN_v2.md` | `d3b99b7ecb7f40ca3f938a9990d3e68f574cfd294da73451e2a7bbce9f34a5e9` | 5 502 | V2F `SHA256SUMS.txt:157` ile aynı |
 | `Ex3Model.dll` (T3) | `0828f28fe8f91e9227ea211b805605fb2530d25c5554ff40fd02a3e181a23477` | (dondurmada) | K7; T3 IA onayı + Gemini commit gerekir |
 | T3 koşucu `Ex3RunnerT3.exe` | pilot: `d5b1fb9b417f00aacf70c9eeb9b00031374e39ffb9c84b2b71479dbaf6970383` | (dondurmada) | PCR-Ö3-AX uygulanırsa SHA değişir; dondurma o sürümle |
-| `Ex3PlanN2` ve aday listesi | (yazılmadı) | — | gereksinimler: `N2_PLAN_v3_REQUIREMENTS.md` |
+| `Ex3PlanN2.exe` (varsayılan kural; `run1/`, `run2/`) | `70abe00bab4f0b479c36f1de4e59dee3bca6b8038fd94839f529d0130eeb6898` | — | önceki derleme; bayt kopyası `04_Results/ex3/n2_plan/prev_exe/Ex3PlanN2.exe`; kaynak `Classify.vb` `aebf90d2…69e2`, `Program.vb` `08262f07…61a4` (2026-12-02 güncellemesi, §6) |
+| `Ex3PlanN2.exe` (`--fRule posthoc` bayrağı eklenmiş; `run2_Fposthoc/`) | `a4ca235fe2b25860e47e09df569ec55ca302d8a9d5c39391abf8440362807bb4` | — | kaynak `Classify.vb` `967787c4…8020`, `Program.vb` `a7be061c…44c1`, `Features.vb` `5b99c891…e4ab` (değişmedi), `Ex3PlanN2.Tests/Program.vb` `47bf712f…c171`; 92/92 PASS |
+| `N2_CANDIDATES.csv` run1 = run2 (varsayılan kural) | `4dbe456eb3852087b194ef88cfe6603c54fa260f4a541c1a694b018341602c6a` | — | yalnız B, D; `ELENENLER_FULL.csv` `525bcdf2…b1d187` |
+| `N2_CANDIDATES.csv` run2_Fposthoc (POST-HOC F) | `cb1f5939915a7c5a511466925679308c729d2df428560adca715ad2cf63ba2ed` | — | B, D, F; `ELENENLER_FULL.csv` `f8ff623734002669f828bff59a0b3f890f5ea65314586eb48df9a0eaf9909d8a` |
 
 ## 2. Dondurma öncesi çözülmesi gereken tutarsızlıklar (kod/belge okumasından; düzeltme dondurma sürümünde yapılır, taslak bayt değişmez)
 
@@ -47,8 +50,8 @@
 | IA kararı K7 (DLL SHA-256) | (beklemede; aday: `0828f28f…3477`) |
 | `v5_gate_table.py` SHA-256 | aday: `e7ff2e71…c378` (beklemede: dondurma anında yeniden ölçülür; düzenlenirse değişir) |
 | `GATES_V5.md` SHA-256 + bayt | (yazılmadı) |
-| Koşucu SHA-256 | (beklemede; PCR-AX kararına bağlı) |
-| `Ex3PlanN2` SHA-256 | (yazılmadı) |
+| Koşucu SHA-256 | `Ex3RunnerT3AX.exe` `8bcc277ff906fab3dc1666d74f9f407553f648af8898e9238a6f76fa1b8362e1` (IA-3 onaylı, uygulandı; `v3c_ax/REGRESS_AX.md`) |
+| `Ex3PlanN2` SHA-256 | yazıldı: bkz. §1 ve §6 (iki derleme: varsayılan `70abe00b…6898`; `--fRule posthoc` `a4ca235f…7bb4`); Gemini commit sonrası commit hash'i eklenecek |
 | Gemini commit hash'i | (beklemede) |
 | IA açık onayı (tarih) | (beklemede) |
 
@@ -57,3 +60,40 @@ Her ETABS koşu günlüğünün başı: (1) DLL + EXE + tasarım x SHA; (2) `GAT
 
 ## 6. Yapılamaz iddialar
 GATES_V5_DRAFT §7 listesi aynen; ek: "T-1…T-5 çözüldü" (IA onaylamadan), "betik N2 verisiyle sınandı" (yalnız --dry kuru koşu yapıldı, V3A_REPORT §5).
+
+## 6. Güncelleme 2026-12-02 (N2 kodu, post-hoc F, SHA kaydı; DONDURULMADI)
+
+**Kaynaklar:** IA gerçek kullanıcı kararları (2026-12-02): A1/A2 "ARANDI, BULUNAMADI" kalır; N2-F "etriye aralığı belirleyici" = `strength` veya `smax(Av/s by strength)` (**POST-HOC**, havuz görüldükten sonra); atama kuralı sıralı kalır; IA-4 ve IA-7 onaylı (IA-7: dondurma Gemini commit sonrası SHA ile). T-5 ONAYLANMADI.
+
+**Yeni SHA'lar:** §1 tablosu (Ex3PlanN2 iki derleme, N2_CANDIDATES run1/run2 ve run2_Fposthoc). Dondurma commit (ikili kümesi + WP-8 betiği): `bcff70a4004540f146dc5392a8da6f6f279772b0`; `Ex3RunnerT3AX` `8bcc277f…62e1`. **Uyarı:** `--fRule posthoc` bayrağını içeren `Ex3PlanN2` kaynak/derleme `bcff70a`'dan SONRA yazıldı; bayraklı sürüm Gemini commit'ine girene kadar zaman damgası yoktur. `Ex3PlanN2` ve aday listeleri `GATES_V5.md` dondurmasının dosya kümesi DEĞİLDİR (N2 araç/aday kaydı ayrı tutulur); IA/Critic farklı isterse bu satır güncellenir.
+
+**T-5, üç bulgu için seçenekler (karar IA'da; betik ve `GATES_V5.md` DEĞİŞTİRİLMEDİ; `v5_gate_table.py` SHA `e7ff2e71…c378` aynı):**
+
+| Bulgu | Seçenek | Etki | Claude önerisi |
+|---|---|---|---|
+| **a) Giriş düzeni** (betik `<ROOT>/v2d/etabs/<tasarım>_<P00|P75>/dc_{beams,columns}_<tag>_<G|W>.csv` okur) | 1: N2 ETABS çıktıları bu düzende yerleştirilir (betik/SHA değişmez) | en az risk; klasör adı `v2d` N2 için yanıltıcı, README ile açıklanır | **1** |
+|  | 2: betiğe `--root/--layout` bayrağı (yeni sürüm, yeni SHA, yeniden sentetik + gerçek deneme) | düzen temiz; dondurma kümesi ve P00 öncesi tarih değişir | — |
+|  | 3: `n2/` düzeni için ayrı ince dönüştürücü betik (kapı betiği aynı kalır) | kapı betiği SHA korunur; ek kod dondurulmalı | alternatif |
+| **b) `v2e/colnoex/colnoex_<tasarım>.csv` eksik** (A/P00 kolon CD3 karar hücresi dosya yoksa sessizce üretilmiyor) | 1: N2 tasarımları (B, D, F) için muafiyetsiz FEM D/C dosyaları ETABS'ten ÖNCE üretilir (kampanya konfigürasyonu `--noex 1` zaten muafiyetsiz; mevcut `colnoex` üretim aracıyla) ve dondurma kaydına SHA'sıyla yazılır | hücre üretilir, kapı gevşemez; ek bir ön adım | **1** |
+|  | 2: dosya yoksa hücre "ÜRETİLMEDİ" olarak raporlanır ve bu GATES_V5'e yazılır (CD3 A/P00 N2'de karar hücresi yok) | kapsam boşluğu; kapı tanımı fiilen daralır, Critic gerekçe ister | — |
+|  | 3: betiğe eksik-giriş uyarısı (stderr) ekle | sessiz atlama kalkar; yeni SHA | alternatif (1'e ek) |
+| **c) V5-KESME B/P00 (kimlik) hücresi N2'de üretilmiyor** (gerçek modda yalnız `v2f/vu/VU_TWO_COLUMNS.md` (n1 E21) kaynağından; N2 için yalnız A sütunu BİLGİ) | 1: kapsam boşluğu beyanı: KESME-B kimlik hücresi yalnız n1 E21 (V2f) için karar hücresi, N2'de BİLGİ; `GATES_V5.md`'ye yazılır | kapı gevşemez; N2'de kesme kimliği ölçülmez (N2-F'nin amacı Av,min üstü kesme olduğundan zayıf) | — |
+|  | 2: betiğe N2 için VU girdi okuyucusu (ETABS Vu uç istasyonu) ekle; dondurmadan ÖNCE; yeni SHA; sentetik + gerçek deneme | N2-F için KESME-B kimliği ölçülür; en kapsamlı | **2** (N2-F seçildiği için) |
+|  | 3: dondurmadan sonra, ETABS koşusu sonrası "post-hoc, etiketli" hücre üret | zaman damgası dışı; sonradan eklenen kural; denetim zayıf | önerilmez |
+
+**Not:** a ve b için öneri (1) betiği değiştirmez; c için öneri (2) betiği değiştirir ⇒ IA-7 dondurma anından önce karar gerekir. IA-7 onayı T-5'i kapsamaz. "T-1…T-5 çözüldü" denmez.
+
+## 7. Güncelleme 2026-12-02 (T-5 b + c: IA onaylı, UYGULANDI; DONDURULMADI)
+
+**Kaynak:** IA gerçek kullanıcı kararı (2026-12-02): T-5 seçenek **b VE c ONAYLI** (a karar bekliyor; öneri 1). Rapor: `04_Results/ex3/n2_plan/T5_REPORT.md`. `GATES_V5.md` OLUŞTURULMADI; ETABS/git/kampanya yok. "T-1…T-5 çözüldü" denmez.
+
+| Öğe | Durum | SHA-256 |
+|---|---|---|
+| (b) `colnoex_N2-B.csv` (x `3,0,2,2,2,2,4,0,1,3,0,0`) | UYGULANDI, FEM-only; araç `Ex3ColNoExT3 --campaign` (T3 DLL `0828f28f…3477`, K2 AÇIK K4 KAPALI); mevcut ikililere dokunulmadı | `026d3d09…fe74` |
+| (b) `colnoex_N2-D.csv` (x `4,0,3,0,2,1,1,1,2,1,1,2`) | aynı | `4970c0a9…2600` |
+| (b) `colnoex_N2-F.csv` (x `5,0,3,0,3,3,1,0,1,0,0,1`, POST-HOC) | aynı | `3620eeb0…867c` |
+| (c) `beamvu_N2-{B,D,F}.csv` (okuyucu girdisi, FEM uç Vu) | UYGULANDI | `1c026eb8…85ba`, `9d4457c1…6c37`, `f8e5d67f…2bda6` (tam SHA: `colnoex_n2/SHA256SUMS.txt`) |
+| (c) `tools/v5_gate_table_v2.py` | UYGULANDI (yalnız ekleme: 0 silindi, 44 eklendi; `n2_plan/v5_gate_table_v1_v2.diff`); mevcut girdilerde (`--dry` ve gerçek mod, `04_Results/ex3`) çıktı eski betikle eşit (`T5_REGRESS/`); sentetik dry-run tam+kısmi hatasız | `5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63` |
+| Eski `tools/v5_gate_table.py` | DEĞİŞMEDİ | `e7ff2e71…c378` |
+
+**Dondurma kaydında `v5_gate_table.py` adayı = `v5_gate_table_v2.py` (yukarıdaki SHA)**, eski sürüm geri dönüş. Açık: (a) giriş düzeni kararı; VU yorumu (FEM uç Vu mu, ETABS uç V2 ek turu mu); ETABS kurucu `EtabsEx3Dh` T1 DLL notu (N2-B/D/F için donatı bayraktan bağımsız: 0/414 fark); gerçek ETABS verisiyle sınanmadı; Gemini commit.

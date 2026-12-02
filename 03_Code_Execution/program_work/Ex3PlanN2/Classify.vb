@@ -77,6 +77,14 @@ Public Module N2Rules
     Public Const E_Margin As Double = 1.1, E_ColLo As Double = 0.8
     Public Const F_Ratio As Double = 1.15, F_Groups As Integer = 2
     Public Const ColHi As Double = 1.0
+    'N2-F "etriye araligi belirleyici" okumasi. "default" = StirrupGov = "strength" (onceki kural, varsayilan).
+    '"posthoc" = "strength" VEYA "smax(Av/s by strength)" (IA karari 2026-12-02, POST-HOC: havuz sonuclari gorulduktan sonra; havuzda 2 804 aday).
+    Public FRule As String = "default"
+
+    Public Function FStirrupOk(gov As String) As Boolean
+        If gov = "strength" Then Return True
+        Return FRule = "posthoc" AndAlso gov = "smax(Av/s by strength)"
+    End Function
 
     Private Function Fmt(v As Double) As String
         Return v.ToString("R", CultureInfo.InvariantCulture)
@@ -139,7 +147,7 @@ Public Module N2Rules
                 If Double.IsPositiveInfinity(best) Then Return Fail("ic aks alt yuz marji <= 1.10 olan kiris yok")
                 Return New ClassEval With {.Ok = True, .Key = best, .Detail = "elem=" & bestEl & ";margin=" & Fmt(best)}
             Case "F"
-                Dim q = c.Groups.Where(Function(g) Not g.TorsionRequired AndAlso g.AvsRatioG >= F_Ratio AndAlso g.StirrupGov = "strength").ToList()
+                Dim q = c.Groups.Where(Function(g) Not g.TorsionRequired AndAlso g.AvsRatioG >= F_Ratio AndAlso FStirrupOk(g.StirrupGov)).ToList()
                 If q.Count < F_Groups Then Return Fail("Av/s >= 1.15 Av,min, burulmasiz, aralik=dayanim olan grup sayisi " & q.Count & " < 2")
                 Dim mn As Double = q.Min(Function(g) g.AvsRatioG)
                 Return New ClassEval With {.Ok = True, .Key = -mn, .Detail = "minAvsRatio=" & Fmt(mn)}

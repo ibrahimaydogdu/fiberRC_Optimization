@@ -1,0 +1,88 @@
+﻿tasarım;PatLLF;kapı;sütun;oturum;durum;ölçülen;dolu;boş
+N2-B;P00;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P00;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P00;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P00;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P00;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-B;P00;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-B;P00;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;GEÇTİ;"min 1.000000 (E2), max 1.000000 (E2); band dışı 0; Nt>0 satır 0 (formülde Vc düşürür)";6;2
+N2-B;P00;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-B;P00;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-B;P00;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-B;P00;V5-CD3;"A (bayrak AÇIK; yönlü: eşleşme kanıtı DEĞİL)";G;GEÇTİ;"satır 3; min 1.000, maks 1.000; <0,95: 0; kritik satır program/ETABS 1.000; ETABS>=0,5xkritik satırlarda <0,90: 0, >1,15 (BİLGİ): 0; işaret: program>ETABS 0 / <ETABS 0";3;0
+N2-B;P00;V5-CD3;"B (ETABS-hizalı; bayrak AÇIK = A kolon tarafı)";G;GEÇTİ;"A ile aynı (kolon tarafında B = A); kimlik iddiası yalnız B/P00 kesme ve eğilme kapılarından";3;0
+N2-B;P00;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-B;P00;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-B;P00;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-B;P75;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P75;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P75;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P75;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-B;P75;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-B;P75;V5-P75 (rapor);X;G+W;BİLGİ;"P75 eksik: 0 yüz, ≈ 0.00 kg (üst sınır kütle; ETABS iç mekanizma AÇIK)";;
+N2-B;P75;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-B;P75;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;BİLGİ(GEÇTİ);"min 1.000000 (E2), max 1.000000 (E2); band dışı 0; Nt>0 satır 0 (formülde Vc düşürür)";6;2
+N2-B;P75;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-B;P75;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-B;P75;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-B;P75;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-B;P75;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-B;P75;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-D;P00;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P00;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P00;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P00;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P00;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-D;P00;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-D;P00;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;KALDI;"min 0.952381 (E2), max 0.952381 (E6); band dışı 6; Nt>0 satır 0 (formülde Vc düşürür)";6;2
+N2-D;P00;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-D;P00;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-D;P00;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-D;P00;V5-CD3;"A (bayrak AÇIK; yönlü: eşleşme kanıtı DEĞİL)";G;GEÇTİ;"satır 3; min 1.000, maks 1.000; <0,95: 0; kritik satır program/ETABS 1.000; ETABS>=0,5xkritik satırlarda <0,90: 0, >1,15 (BİLGİ): 0; işaret: program>ETABS 0 / <ETABS 0";3;0
+N2-D;P00;V5-CD3;"B (ETABS-hizalı; bayrak AÇIK = A kolon tarafı)";G;GEÇTİ;"A ile aynı (kolon tarafında B = A); kimlik iddiası yalnız B/P00 kesme ve eğilme kapılarından";3;0
+N2-D;P00;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-D;P00;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-D;P00;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-D;P75;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P75;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P75;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P75;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-D;P75;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-D;P75;V5-P75 (rapor);X;G+W;BİLGİ;"P75 eksik: 0 yüz, ≈ 0.00 kg (üst sınır kütle; ETABS iç mekanizma AÇIK)";;
+N2-D;P75;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-D;P75;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;BİLGİ(KALDI);"min 0.952381 (E2), max 0.952381 (E6); band dışı 6; Nt>0 satır 0 (formülde Vc düşürür)";6;2
+N2-D;P75;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-D;P75;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-D;P75;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-D;P75;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-D;P75;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-D;P75;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-F;P00;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P00;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P00;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P00;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P00;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-F;P00;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-F;P00;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;GİRDİ-EKSİK;"beamvu dosyasında olmayan ETABS elemanı: 1 (E7...); hücre ÜRETİLEMEDİ";0;8
+N2-F;P00;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-F;P00;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-F;P00;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-F;P00;V5-CD3;"A (bayrak AÇIK; yönlü: eşleşme kanıtı DEĞİL)";G;GEÇTİ;"satır 3; min 1.000, maks 1.000; <0,95: 0; kritik satır program/ETABS 1.000; ETABS>=0,5xkritik satırlarda <0,90: 0, >1,15 (BİLGİ): 0; işaret: program>ETABS 0 / <ETABS 0";3;0
+N2-F;P00;V5-CD3;"B (ETABS-hizalı; bayrak AÇIK = A kolon tarafı)";G;GEÇTİ;"A ile aynı (kolon tarafında B = A); kimlik iddiası yalnız B/P00 kesme ve eğilme kapılarından";3;0
+N2-F;P00;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-F;P00;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-F;P00;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-F;P75;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P75;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P75;V5-B1 üst;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P75;V5-B1 alt;A=B;W;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";8;0
+N2-F;P75;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";16;0
+N2-F;P75;V5-P75 (rapor);X;G+W;BİLGİ;"P75 eksik: 0 yüz, ≈ 0.00 kg (üst sınır kütle; ETABS iç mekanizma AÇIK)";;
+N2-F;P75;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(GEÇTİ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";6;2
+N2-F;P75;V5-KESME;"B (hesap yeniden üretimi; Vu uç FEM + ETABS sabitleri; N2 okuyucu v2)";G;GİRDİ-EKSİK;"beamvu dosyasında olmayan ETABS elemanı: 1 (E7...); hücre ÜRETİLEMEDİ";0;8
+N2-F;P75;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-F;P75;V5-T-ENV;A=B;W;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;8
+N2-F;P75;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-F;P75;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
+N2-F;P75;V5-CD3;X (muafiyetli, BİLGİ);W;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-F;P75;V5-CD1;X (muafiyetli program sütunu);W;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1
