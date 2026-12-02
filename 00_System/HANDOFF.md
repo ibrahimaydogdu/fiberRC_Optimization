@@ -374,3 +374,11 @@ Yeni/değişen: `05_Drafts/Paper1/OPEN_ITEMS_REPORT.md` (rapor), `05_Supplementa
 - **Gemini commit listesi:** pilot_wp8_rerun_dop2/, v3b_regress/, ex3/IA_ACTION_LIST.md, ex3/v2e/ (2 yeni dosya), EX3_CAMPAIGN_PREREG_v0.3_DRAFT.md, PROGRAM_CHANGE_REQUESTS.md, 05_Drafts/Paper1/* (OPEN_ITEMS_REPORT, 05_Supplementary_*, 04_Discussion_*, REFERENCES_*), SUPPLEMENTARY_INDEX.md, 04_Results/Maliyet_Metraj.xlsx, HANDOFF.md, PROJECT_STATE.md.
 
 | 2026-12-02 (50) | Gemini | GEMINI.md okundu; Pilot WP-8 dop2, O3 hazirlik paketi ve makale acik kalemleri commit edildi (a215e46, 280 dosya); push tamam | 00_System/*, 03_Code_Execution/*, 04_Results/*, 05_Drafts/*, HANDOFF.md | IA kararlari (K1-K7), N2 ETABS, S2 (12-08) ve kampanya baslatma (12-15) |
+
+### (172) Claude Code (alt ajan) — K1–K7 IA onayı işlendi; v0.3 ve GATES_V5 hazır sürüm (2026-12-02; IA: "K1–K7 önerilerini onaylıyorum, devam et")
+- **Onaylanan:** yalnız `EX3_CAMPAIGN_PREREG_v0.3_DRAFT.md` §3 Claude önerileri: K1 ph/8 AÇIK; K2 `NoNonSwayExemption` AÇIK (GATES_V5_DRAFT §0 KAPALI çelişkisi kapandı); K3 kodlanmaz; K4 dd KAPALI; K5, K6 taslak gibi; K7 T3 `Ex3Model.dll` `0828f28f…3477`.
+- **ONAYLANMADI (onaylı yazılmadı):** IA-2 PCR-Ö3-T3 ve ikili kümesi T0→T3 geçişi (K7 yalnız SHA), IA-3 PCR-Ö3-AX, IA-5 resmî WP-8, IA-6 N2 kodlama izni, IA-7 GATES_V5 dondurma (AGENTS kural 10), kampanya başlatma.
+- **Yeni dosyalar:** `03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3.md` (K1–K7 kayıt tablosu, T3 ikili kümesi, regresyon ölçütü T3-kapalı ≡ T1 ≡ T2 bazlı, T0 bit-bit aranmaz; dondurulmadı); `04_Results/ex3/v2e/GATES_V5_READY_TO_FREEZE.md` (T-1…T-4 metinde kapandı, T-5 açık; SHA alanları Gemini commit sonrası). Değişen: `04_Results/ex3/IA_ACTION_LIST.md`. Eski taslaklar (v0.3_DRAFT, GATES_V5_DRAFT, FREEZE_RECORD_DRAFT, N2_PLAN_v3_REQUIREMENTS) baytları değişmedi.
+- **N2 kapsam notu:** N2 = 7 sınıf-tasarımı hold-out kapsama/kapı kontrolü; optimum doğrulaması DEĞİL (o V3 hold-out). IA'da yanlış anlama olasılığı: sorulmalı.
+- **Gemini commit listesi:** EX3_CAMPAIGN_PREREG_v0.3.md, GATES_V5_READY_TO_FREEZE.md, IA_ACTION_LIST.md, HANDOFF.md, PROJECT_STATE.md. Kod/ETABS/koşu/git YOK.
+- **IA'dan gereken açık onaylar:** IA-2, IA-3, IA-5, IA-6, IA-7, kampanya başlatma, IA-4 makine/dop.
