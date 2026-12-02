@@ -70,7 +70,7 @@ Table: Maliyet hesabında kullanılan birim fiyatlar (ÇŞİDB 2026 fiyat listes
 
 Fiyatlar Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 2026 birim fiyat listesindendir (ÇŞİDB, 2026). Donatı bedeli, malzeme fiyatı ile çapa bağlı işçilik fiyatının toplamıdır; etriye Ø8-12 sınıfında, boyuna donatı Ø14-28 sınıfında fiyatlandırılır. Lifli betonda yalnız lif bedeli eklenir; listede lifli beton için ayrı bir fark kalemi bulunmadığından beton fiyatı lifsiz betonla aynıdır. Ana senaryoda lif fiyatı 90 TL/kg'dır; diğer fiyat noktaları, lif ve işçilik fiyat noktaları dahil, ek materyalde verilmiştir.
 
-Tasarım değişkenleri; geometrik değişkenler (kolon grupları için kesit boyutları $b$ ve $h$; kiriş grupları için gövde genişliği $b_w$ ve yükseklik $h$) ile malzeme değişkenlerinden (beton sınıfı ve kirişlerde lif tipi ile lif dozajı) oluşmaktadır. Tüm tasarım değişkenleri ayrık ve indekslidir; donatı detayları sürekli değişken olarak aranmaz ve her değişken oluşturulan kesit ve malzeme kataloğundan seçilir. Elemanlar tasarım gruplarına bağlanır ve aynı gruptaki elemanlar aynı kesit, malzeme ve (kirişlerde) lif tanımını paylaşır. Boyuna donatı oranı ve etriye aralığı tasarım değişkeni değil; tasarım kurallarından ve minimum donatı koşullarından türetilen çıktılardır (Bölüm 2.2). Örneklere özgü havuz sınırları Bölüm 2.4'te verilmiştir.
+Tasarım değişkenleri; geometrik değişkenler (kolon grupları için kesit boyutları $b$ ve $h$; kiriş grupları için gövde genişliği $b_w$ ve yükseklik $h$) ile malzeme değişkenlerinden (beton sınıfı ve kirişlerde lif tipi ile lif dozajı) oluşmaktadır. Tüm tasarım değişkenleri ayrık ve indekslidir; donatı detayları sürekli değişken olarak aranmaz ve her değişken oluşturulan kesit ve malzeme kataloğundan seçilir. Elemanlar tasarım gruplarına bağlanır ve aynı gruptaki elemanlar aynı kesit, malzeme ve (kirişlerde) lif tanımını paylaşır. Boyuna donatı oranı ve etriye aralığı tasarım değişkeni değil; tasarım kurallarından ve minimum donatı koşullarından türetilen çıktılardır (Bölüm 2.2); türetme adımları Ek Materyalde (Bölüm S7) sözde-kod olarak verilmiştir. Örneklere özgü havuz sınırları Bölüm 2.4'te verilmiştir.
 
 Kısıt sayısı örnekten örneğe değişir. Deprem tasarımında 22 kısıt türü dokuz ailede toplanır (Çizelge 2); diğer örneklerin kısıt kümeleri Çizelge 6'da verilmiştir. Her kısıt, talep $D$ ve kapasite veya sınır değeri $C$ ile normalize edilerek (kapasite hesapları Bölüm 2.2'de) Denklem 2'deki kısıt fonksiyonuna dönüştürülür; $g_{ij} \le 0$ kısıtın sağlandığını gösterir.
 
@@ -479,7 +479,7 @@ Koşu kayıtları. İki kampanya sürümünün (Faz 2 ve Faz 3) ikilileri arası
 
 Çizelge 18, sonuçlar görüldükten sonra alınan kararları alındıkları sırayla listeler.
 
-Çizelge 18. Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
+Table: Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
 
 | Adım | Tarih | Karardan önce görülen sonuç | Sonuç |
 |:---|:---|:---|:---|
@@ -566,7 +566,7 @@ Colombo, M., Conforti, A., di Prisco, M., Leporace-Guimil, B., Plizzari, G., & Z
 
 Conforti, A., Minelli, F., & Plizzari, G. A. (2013). Wide-shallow beams with and without steel fibres: A peculiar behaviour in shear and flexure. *Composites Part B: Engineering, 51*, 282-290. https://doi.org/10.1016/j.compositesb.2013.03.033
 
-Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *2026 yılı birim fiyatları* [2026 unit prices]. [✱ IA/ST: official title and publication details of the price list, 1 January 2026]
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *Birim fiyatlar, 1 Ocak 2026 tarihinden itibaren geçerli* [Unit prices, valid from 1 January 2026] [Price list]. Yüksek Fen Kurulu Başkanlığı. [✱ IA/ST: the official title of the list and its web address could not be verified (cover page of the copy held carries no title); fill in before submission]
 
 Dancygier, A. N., & Berkover, E. (2016). Cracking localization and reduced ductility in fiber-reinforced concrete beams with low reinforcement ratios. *Engineering Structures, 111*, 411-424. https://doi.org/10.1016/j.engstruct.2015.11.046
 

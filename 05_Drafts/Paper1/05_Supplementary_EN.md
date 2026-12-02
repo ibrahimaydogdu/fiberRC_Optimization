@@ -124,3 +124,54 @@ The databases used were Crossref and the open web. Scopus, Web of Science, Googl
 The comparison was run with the characteristic length $l_{cs} = 0.7h$ (the value used in the $M_{pr}$ path of the program), with $l_{cs}$ of 100 mm and 200 mm and with the rigid-plastic law as sensitivity variants. The iterative rule of Eq. 20 ($l_{cs} = \max(h - c, 0.2h)$), which the production design path of the program uses, was not run separately; the comparison therefore does not test that rule. The multiplier sensitivity on the published $f_R$ values (0.8 and 0.6) is post hoc and was not pre-registered (item S-18): mean ratio of measured to computed moment $R$ of the eight fibre beams 1.028, 1.051 and 1.075 at the multipliers 1.0, 0.8 and 0.6.
 
 A directional note on a further test series: in Pająk and Wandzik (2021) the ratio in their Table 7 is +21.1% where the authors state 20%; no calculation was made with these data, and the query to the author has not been answered (decision date 2026-12-08).
+
+
+## S7. Derivation of reinforcement from the design variables (pseudo-code)
+
+Source: `FemRcModel/Ex1Evaluator.vb`, `BeamDesign.vb`, `ColumnDesign.vb`, `RcCore/AciBeam.vb`, `Cost.vb`, `Penalty.vb` (Example 3); `Ex2Model/GravityDesign.vb`, `Ex2Evaluator.vb` and `Ex3Model/Design3D.vb`, `Ex3Evaluator.vb` (Examples 1 and 2). The pseudo-code follows the code; constants are those of the code (N, mm, MPa; $f_y = f_{yt} = 420$ MPa). Reinforcement is not selected as bar diameters and counts in the beams: the required steel areas are continuous quantities, and the cost uses area times length times density. Column bars are counted for a 20 mm bar; ties and stirrups are 10 mm with two legs (beams) or one leg per supported perimeter bar (columns).
+
+Algorithm S7-1. Evaluation of one design vector (Example 3)
+
+```
+Input: design vector x (group sections, beam concrete class, fibre type and dose per beam group)
+1  Decode x into column groups (b, h) and beam groups (bw, h, class, fibre or none).
+   Column rho and column class are NOT in x in the derived arms (A, C, PD-box).
+2  Column class: set every column group to C30.
+3  Analyse the frame (gross sections; load combinations of the example).
+4  For each column group g: if the P-M demand/capacity ratio of g (rho = 4 %) > 1 in C30,
+   set the class of g to C40 and mark "switched". If switched, analyse the frame again.
+5  Beams, for each beam group (envelope over all members of the group):
+   5a  d = h - 60 ;  Mu_top, Mu_bot = envelope of hogging / sagging moments over all combinations
+   5b  As_req = steel area giving phi*Mn >= Mu (plain: ACI closed form with phi iteration;
+       fibre: bisection on As, 60 steps, characteristic length l_cs = max(h - c, 0.2 h) iterated)
+   5c  As_min = max( ACI 9.6.1.2 minimum , 0.8 f_ctd / (f_y/1.15) * bw * d )
+   5d  As_top = max(As_req_top, As_min) ;  As_bot = max(As_req_bot, As_min, 0.5 As_top)
+   5e  constraints: As <= 0.02 bw d ;  eps_t >= 0.004 at the provided area
+6  Column rho (derived arms): for each column group g
+   6a  rho_i = 1 % + 0.25 % * i, i = 0..12 ; D/C(rho) does not increase with rho
+   6b  if D/C(rho_0) <= 1: i = 0; elseif D/C(rho_12) > 1: i = 12; else bisection for the smallest i with D/C <= 1
+   6c  repeat up to 13 passes: evaluate the strong-column condition (ACI 18.7.3.2) at every joint;
+       for each violating joint raise i by one step for every column group meeting at the joint (i <= 12);
+       stop when no joint raises a group
+   6d  number of bars N = ceil(rho b h / A_bar), at least 4, made even (A_bar = pi 20^2 / 4);  As_col = N A_bar
+7  Column ties (confinement zone length L_k, spacings S_conf and S_mid), per direction d:
+   Ash/s = bc * max( 0.3 (Ag/Ach - 1) f'c/f_yt , 0.09 f'c/f_yt , axial term when Pu is high )  (ACI Table 18.7.5.4)
+   Av/s (shear) = max(Ve/phi - Vc, 0) / (f_yt d_eff), Ve from the probable moment strengths (capacity design)
+   S_conf = max(50, min( s_lim , legs * A_tie / max(Ash/s, Av/s) )),  s_lim = min(least dim/4, 6 db, s_o)
+   S_mid = min(6 db, 150, legs * A_tie / (Av/s outside the confinement zone))
+8  Beam stirrups: Ve = (Mpr_top + Mpr_bot)/ln + gravity shear (Mpr with 1.25 f_y, phi = 1)
+   Vc = 0 in the confinement zones when the earthquake part of Ve >= Ve/2 (ACI 18.6.5.2); the fibre part is also 0
+   Av/s_conf = max( (Ve/phi - Vc_conf)/(f_yt d), Av,min/s );  S_conf = max(50, min(Av/(Av/s_conf), d/4, 6 db, 150))
+   S_mid = max(50, min(Av/(Av/s_mid), d/2, 300)), with Vc (plain) or the fibre shear strength acting
+9  Quantities per member: concrete b*h*clear length; formwork (column 2(b+h) L, beam (b + 2 max(h - slab, 0)) L);
+   longitudinal steel A_s * density * centre-to-centre length; stirrups/ties = number of sets * length per set * area * density
+   (number of sets from the zone lengths and spacings; one extra set per member; hooks 12 dtie per hook)
+10 Cost = sum over members of Cost.Member (class price * volume + formwork + reinforcement + fibre dose * volume * price)
+   (Table 1 prices; stirrup/tie mass at the small-diameter price, longitudinal mass at the large-diameter price)
+11 Constraints g_j (22 types); group violation = max(0, max over members of g); T = sum of group violations;
+   F_pen = F (1 + T)^2 ; F_pen = F when T = 0
+```
+
+Differences in Examples 1 and 2 (gravity regime, ACI 318M-14 without Chapter 18; `Ex2Evaluator.vb`, `Ex3Evaluator.vb`): steps 6c, 7 and 8 are replaced as follows. Column rho: the same grid and bisection of step 6b without the strong-column pass. Beam steel: As_bot = max(As_req_bot, As_min) (no 50 % rule, no 2 % cap); the axial tension of the group is added where present; for fibre beams the capacity is the fixed point of the characteristic length. Beam stirrups: one spacing per group, Av/s = max((Vu/phi - Vc,f)/(f_yt d), Av,min/s when Vu > 0.5 phi Vc), S = min(Av/(Av/s), s_max) with s_max = d/2 (600 mm) or d/4 (300 mm) when Vs > 0.33 sqrt(f'c) bw d (ACI Table 9.7.6.2.2), Vu at distance d from the support face. Column ties: one spacing, s <= min(16 db, 48 dtie, least dimension) (ACI 25.7.2.1(b)), Av,min and shear as for beams, with Vc from ACI 22.5.6.1 or 22.5.7.1. In Example 1 the column class is C30 fixed; in Example 2 it is a design variable.
+
+Assumptions of the code that affect the quantities (all marked as assumptions in the code): cover to bar centroid 60 mm (cover 40 mm, tie 10 mm, half of a 20 mm bar); tie centreline 45 mm; longitudinal bars run over the centre-to-centre length without laps or development lengths; hook length 12 dtie; beam bar diameter 20 mm in the 6 db spacing limit and in the joint-width condition; no reduction of the tie quantity in the joint. The cost is therefore a material and formwork quantity cost under these detailing assumptions and not a detailed bar schedule.

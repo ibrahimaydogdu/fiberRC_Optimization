@@ -1,0 +1,8 @@
+18 rows
+scenario,method,n,feasibleRuns,bestFeasCost(min/med/max),meanSecPerFE,firstFeasFE(med),feasEvals/100(mean),windBindFeasEvals(mean),windBindBeamAny,windBindColAny,driftOverH500(sum),maxDriftRatio,errors,fibreZeroRuns
+fibre,ATO,3,3,462496/463679/468060,0.0400,6,543.7,543.7,0,3,0,0.00078188,0,2
+fibre,BTO,3,3,472715/477514/478823,0.0422,6,664.7,664.7,0,3,0,0.00074048,0,2
+fibre,YAKO,3,3,495326/498536/509006,0.0413,6,461.0,461.0,0,3,0,0.00072437,0,1
+plain,ATO,3,3,464637/465722/465939,0.0406,9,594.0,594.0,0,3,0,0.00078399,0,3
+plain,BTO,3,3,464569/466931/470051,0.0396,9,643.7,643.7,0,3,0,0.00082985,0,3
+plain,YAKO,3,3,467649/492558/498307,0.0401,9,414.3,414.3,0,3,0,0.00069159,0,3

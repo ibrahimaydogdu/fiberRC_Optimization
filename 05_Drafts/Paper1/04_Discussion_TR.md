@@ -30,7 +30,7 @@ Koşu kayıtları. İki kampanya sürümünün (Faz 2 ve Faz 3) ikilileri arası
 
 Çizelge 18, sonuçlar görüldükten sonra alınan kararları alındıkları sırayla listeler.
 
-Çizelge 18. Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
+Table: Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
 
 | Adım | Tarih | Karardan önce görülen sonuç | Sonuç |
 |:---|:---|:---|:---|

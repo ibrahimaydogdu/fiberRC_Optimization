@@ -14,7 +14,7 @@ Eklenen/değişen kaynaklar (2026-12-02): Conforti, Minelli & Plizzari (2013) ek
 | 4 | Camp & Huq (2013) | KISMEN | YALNIZ KÜNYE | Crossref 10.1016/j.engstruct.2012.09.004. |
 | 5 | Camp vd. (2003) | KISMEN | YALNIZ KÜNYE | Crossref 10.1061/(asce)0733-9445(2003)129:1(105). |
 | 6 | Colombo vd. (2023) | DOĞRULANDI | YALNIZ KÜNYE (PDF Papers/'ta; tam okunmadı) | `Papers/Structural Concrete - 2023 - Colombo ...pdf` ilk sayfa (Structural Concrete 2023;24:4406-4423, DOI 10.1002/suco.202300114); Crossref aynı. Metinde yalnız başlıkla desteklenen ifade ("slabs and shallow beams", MC2020 süneklik) kullanıldı. |
-| 7 | ÇŞİDB (2026) | DOĞRULANAMADI (başlık) | YALNIZ KÜNYE | `01_Literature/PRICES_2026.md`; 90 TL/kg lif (poz 10.300.4014) ve C30/37 3 649,35 TL/m³ (poz 15.150.1006) Yöntem Çizelge 1 ile aynı. Resmî başlık ve yayın künyesi yazardan sorulur. |
+| 7 | ÇŞİDB (2026) | DOĞRULANAMADI (başlık) | YALNIZ KÜNYE | `01_Literature/PRICES_2026.md`; 90 TL/kg lif (poz 10.300.4014) ve C30/37 3 649,35 TL/m³ (poz 15.150.1006) Yöntem Çizelge 1 ile aynı. Künye çalışması (2026-12-01, `Evidence/BirimFiyatlar/2026/CSIDB_BirimFiyatlar_2026_v20260119.pdf`, SHA-256 d8495a6b…b307, 15 596 975 bayt, 741 sayfa; PDF CreationDate 2026-01-15, ModDate 2026-01-19): kapakta yayıncı "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Yüksek Fen Kurulu Başkanlığı" ve "1934" yazar; metin: "(1 Ocak 2026 tarihinden itibaren geçerlidir.)". Kapakta liste başlığı YOK; resmî başlık ve web adresi DOĞRULANAMADI. REFERENCES_ALL girişi bu nedenle betimleyici köşeli parantezlidir ve [✱] taşır. Mayıs 2026 listesi (`n-aat-…Lif.pdf`) resmî ÇŞİDB belgesi değildir (PRICES_2026.md); atıf yapılmaz. |
 | 8 | Dancygier & Berkover (2016) | DOĞRULANDI | TAM METİN (özet+giriş) | `Papers/Dancygier2016.pdf` s.1: "Ductility ratios of fibrous RC beam specimens were reduced by 50–80% compared with corresponding ratios measured on control specimens"; ρ < 0,5%. |
 | 9 | de Montaignac vd. (2012) | DOĞRULANDI | ÖZET | `Papers/s11527-011-9785-y.pdf` (DOI başlıkta); Crossref aynı. İçerik atfı: "flexural behaviour prediction" modeli. |
 | 10 | Duysak vd. (2023) | KISMEN | YALNIZ KÜNYE | `Sources/tez_sonuç tablo grafik/Referans örneklerin makaleleri/Örnek2_06_05_24_...pdf` s.1 (ResearchGate: "Conference Paper · September 2023", başlık, 3 yazar); kongre adı/yeri EX2_SPEC §0'dan. DOI taraması: BULUNAMADI. Crossref'te aynı yazarların 2026 tarihli dergi makalesi var (10.23967/j.rimni.2026.10.71897, "Cost Optimization of Reinforced Concrete Frames Using Metaheuristic Algorithms"): bildirinin dergi versiyonu olup olmadığı DOĞRULANAMADI, atıf yapılmadı. |
@@ -58,3 +58,18 @@ Eklenen/değişen kaynaklar (2026-12-02): Conforti, Minelli & Plizzari (2013) ek
 - Phan & Van Phan (2026), *Innov. Infrastruct. Solut.* 11(4), 215, doi 10.1007/s41062-026-02619-9 (Crossref künye; arama sonucu özetine göre ETABS-OAPI + Jaya/GA, 3B çerçeve; Springer sayfasına erişilemedi, içerik DOĞRULANAMADI).
 
 - Phan & Phan (2026) (2026-12-02, IA indirdi): `Papers/s41062-026-02619-9.pdf` (3 408 256 bayt, SHA-256 21a504e3…; tam metin okundu: özet ve giriş). Python programı BK-HSH; Jaya + GA; ETABS-OAPI bağlantısı; 3 ve 6 katlı 3B betonarme çerçeve; beton + donatı maliyeti; TCVN 5574:2018; lif tasarım değişkeni değil (lif yalnız literatür özetinde, MOC çimentolu betonlar bağlamında). Durum: DOĞRULANDI (TAM METİN). Giriş metni buna göre güncellendi. Sonuç: ETABS-OAPI ile optimizasyon bağlantısı tek başına yenilik değil.
+
+---
+
+## SedaDoktora2 makalesi: hazır kaynakça girişi (metne ve REFERENCES_ALL'a GİRMEDİ; 2026-12-01)
+
+Neden girmedi: taslakta bu makaleye metin içi atıf yok; REFERENCES_ALL ile metin birebir eşleşmelidir (AGENTS kural 6). IA atıf yerini onaylarsa (ör. Yöntem 2.2 lif verisi cümlesi ve Data availability: "lif verisi, Turan vd. (2026) çalışmasındaki üretici veri setiyle aynıdır") giriş REFERENCES_ALL'a taşınır.
+
+Kaynak: `../SedaDoktora2/MajorRevisionRequestEmail.md` ve `../SedaDoktora2/Manuscript_04_09_2026.docx` (başlık ve yazar satırı okundu; fR değeri içermez). Dergi yazışması: Structural Concrete, büyük revizyon istendi, iade tarihi 25 Şubat 2027.
+
+APA 7 girişi (durum: hakemlik/revizyon aşamasında):
+
+Turan, S., Emsen, E., Koçkal, N. U., & Aydoğdu, İ. (2026). *Effect of experimental crack mouth opening displacement data on optimum design cost of fiber-reinforced concrete beams* [Manuscript under review]. Structural Concrete.
+
+Metin içi: (Turan vd., 2026) / (Turan et al., 2026). Not: yazar adlarının yazımı (Aydoğdu/Aydogdu, Koçkal) özgün yazar satırında ASCII "Aydogdu"; gönderimde kullanılan biçim IA'dan teyit edilir. Revizyon durumu gönderim gününde güncellenir (kabul edilirse cilt/sayfa/DOI).
+

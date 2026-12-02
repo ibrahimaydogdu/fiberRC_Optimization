@@ -1,0 +1,26 @@
+# Ex3Model.dll sha256=8ddbb86216b210d6129d5bef18ce81b9fa97f0b6febc70656de1df42dc52dfd9; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3Runner.exe sha256=46ab7eaeb9292da4c29330781f0e320509f74b693cbc39d3563bb2b791a9228c; Ex3Model built=2026-12-01T17:30:07Z; ETABS=not used (FEM only)
+# OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True
+cost_TL,464988.05574792303,T,0,Fpen,464988.05574792303,concrete,61061.52,rebar,215002.85,formwork,188923.69,fibre,0.00
+governing(g8 excluded),g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6),governingRaw,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns),windBinding,True,windBindingBeam,False,windBindingCol,True,fibreZero,True,QMax,0.06205,swayStoreyDirs,2,QnearThreshold,True
+g,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5),-0.090040
+g,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6),-0.004536
+g,g7 storey Q <= 1/3 (x and y),-0.813859
+g,g2 col rho >= 1 % (ACI 10.6.1.1),-0.283803
+g,g2 col rho <= 4 % (grid bound),-0.497345
+g,col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2),-1.000000
+g,col tie spacing >= 50,-0.583333
+g,g10 col bar net spacing (ACI 25.2.3),-0.636364
+g,g3 beam section capacity (As finite),-1.000000
+g,g3 beam eps_t >= 0.004 (ACI 9.3.3.1),-1.000000
+g,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns),-0.000001
+g,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2),-0.699561
+g,g4 beam stirrup spacing >= 50,-0.705882
+g,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid),-0.381179
+g,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope),-0.058743
+Qx,0.05451;0.03437,Qy,0.06205;0.04436,driftTopX_mm,3.7070,driftTopY_mm,5.3294,driftRatioMax,7.6134E-004,limit,2.0E-03 (H/500; rapor)
+beam,BG1,b,200,h,500,AsTop,1215.1,AsBot,702.5,rowsTop,2,rowsBot,1,convTop,True,convBot,True,dTop,417.5,dBot,440.0,DcFlex,1.0000,windGoverns,False
+beam,BG2,b,200,h,400,AsTop,822.9,AsBot,512.0,rowsTop,1,rowsBot,1,convTop,True,convBot,True,dTop,340.0,dBot,340.0,DcFlex,1.0000,windGoverns,False
+col,C3,b(Y),250,h(X),250,rho,0.0100,DC,0.9043,DC_grav,0.6984,DC_wind,0.9043,ratio626,1.2808
+col,C2,b(Y),300,h(X),300,rho,0.0100,DC,0.9100,DC_grav,0.7578,DC_wind,0.9100,ratio626,1.2761
+col,C1,b(Y),300,h(X),300,rho,0.0100,DC,0.7922,DC_grav,0.7131,DC_wind,0.7922,ratio626,1.3937
+wallSeconds,0.182

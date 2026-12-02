@@ -70,7 +70,7 @@ Table: Unit prices used in the cost calculation (ÇŞİDB 2026 price list, Janua
 
 The prices are taken from the 2026 unit price list of the Ministry of Environment, Urbanisation and Climate Change (ÇŞİDB, 2026). The reinforcement cost is the sum of the material price and the diameter-dependent labour price; stirrups are priced in the Ø8-12 class and longitudinal bars in the Ø14-28 class. In fibre concrete only the fibre cost is added, and the concrete price is the same as for plain concrete because the list has no separate difference item for fibre concrete. In the main scenario the fibre price is 90 TL/kg; other price points, including fibre and labour price points, are given in the Supplementary Material.
 
-The design variables consist of geometric variables (the section dimensions $b$ and $h$ for column groups; the web width $b_w$ and the depth $h$ for beam groups) and material variables (the concrete class and, for beams, the fibre type and the fibre dosage). All design variables are discrete and indexed, so that reinforcement details are not searched as continuous variables: each variable is selected from a section and material catalogue. Members are assigned to design groups, and all members of a group share the same section, material and, for beams, the same fibre definition. The longitudinal reinforcement ratio and the stirrup spacing are not design variables; they are outputs derived from the design rules and the minimum reinforcement conditions (Section 2.2). The pool limits specific to each example are given in Section 2.4.
+The design variables consist of geometric variables (the section dimensions $b$ and $h$ for column groups; the web width $b_w$ and the depth $h$ for beam groups) and material variables (the concrete class and, for beams, the fibre type and the fibre dosage). All design variables are discrete and indexed, so that reinforcement details are not searched as continuous variables: each variable is selected from a section and material catalogue. Members are assigned to design groups, and all members of a group share the same section, material and, for beams, the same fibre definition. The longitudinal reinforcement ratio and the stirrup spacing are not design variables; they are outputs derived from the design rules and the minimum reinforcement conditions (Section 2.2); the derivation steps are given as pseudo-code in the Supplementary Material (Section S7). The pool limits specific to each example are given in Section 2.4.
 
 The number of constraints varies from example to example. The seismic design includes 22 constraint types in nine families (Table 2); the constraint sets of the other examples are given in Table 6. Each constraint is normalised by its demand $D$ and its capacity or limit value $C$ (capacity calculations in Section 2.2), which gives the constraint function of Eq. 2; $g_{ij} \le 0$ means that the constraint is satisfied.
 
@@ -479,7 +479,7 @@ Run records. The bit-level comparison between the binaries of two campaign versi
 
 Table 18 lists the decisions taken after results were seen, in the order in which they were taken.
 
-Table 18. Decisions taken after results were seen (dates from the project record)
+Table: Decisions taken after results were seen (dates from the project record)
 
 | Step | Date | Results seen before the decision | Consequence |
 |:---|:---|:---|:---|
@@ -566,7 +566,7 @@ Colombo, M., Conforti, A., di Prisco, M., Leporace-Guimil, B., Plizzari, G., & Z
 
 Conforti, A., Minelli, F., & Plizzari, G. A. (2013). Wide-shallow beams with and without steel fibres: A peculiar behaviour in shear and flexure. *Composites Part B: Engineering, 51*, 282-290. https://doi.org/10.1016/j.compositesb.2013.03.033
 
-Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *2026 yılı birim fiyatları* [2026 unit prices]. [✱ IA/ST: official title and publication details of the price list, 1 January 2026]
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *Birim fiyatlar, 1 Ocak 2026 tarihinden itibaren geçerli* [Unit prices, valid from 1 January 2026] [Price list]. Yüksek Fen Kurulu Başkanlığı. [✱ IA/ST: the official title of the list and its web address could not be verified (cover page of the copy held carries no title); fill in before submission]
 
 Dancygier, A. N., & Berkover, E. (2016). Cracking localization and reduced ductility in fiber-reinforced concrete beams with low reinforcement ratios. *Engineering Structures, 111*, 411-424. https://doi.org/10.1016/j.engstruct.2015.11.046
 

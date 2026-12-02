@@ -30,7 +30,7 @@ Run records. The bit-level comparison between the binaries of two campaign versi
 
 Table 18 lists the decisions taken after results were seen, in the order in which they were taken.
 
-Table 18. Decisions taken after results were seen (dates from the project record)
+Table: Decisions taken after results were seen (dates from the project record)
 
 | Step | Date | Results seen before the decision | Consequence |
 |:---|:---|:---|:---|

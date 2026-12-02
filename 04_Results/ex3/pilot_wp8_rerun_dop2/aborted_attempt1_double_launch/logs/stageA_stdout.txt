@@ -1,0 +1,33 @@
+Ex3Runner plain nvars 12 fR x1 fibre price 90 TL/kg, 40 runs, 100 FEs, dop 2
+Ex3Model.dll sha256=0828f28fe8f91e9227ea211b805605fb2530d25c5554ff40fd02a3e181a23477; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3RunnerT3.exe sha256=d5b1fb9b417f00aacf70c9eeb9b00031374e39ffb9c84b2b71479dbaf6970383; Ex3Model built=2026-12-01T16:11:41Z; ETABS=not used (FEM only)
+NoNonSwayExemption=True; IncludeDD=False; OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True
+[1/40] EX3_ATO_plain_fr1.00_fp90_run01 Fpen=510739 T=0.000 errors=0 5.12 s
+[2/40] EX3_YAKO_plain_fr1.00_fp90_run01 Fpen=490504 T=0.000 errors=0 5.35 s
+[3/40] EX3_ATO_plain_fr1.00_fp90_run02 Fpen=525771 T=0.018 errors=0 5.06 s
+[4/40] EX3_YAKO_plain_fr1.00_fp90_run02 Fpen=504304 T=0.000 errors=0 5.38 s
+[5/40] EX3_ATO_plain_fr1.00_fp90_run03 Fpen=507594 T=0.000 errors=0 5.17 s
+[6/40] EX3_YAKO_plain_fr1.00_fp90_run03 Fpen=486989 T=0.000 errors=0 4.90 s
+[7/40] EX3_ATO_plain_fr1.00_fp90_run04 Fpen=507526 T=0.018 errors=0 5.26 s
+[8/40] EX3_YAKO_plain_fr1.00_fp90_run04 Fpen=498930 T=0.000 errors=0 5.00 s
+[9/40] EX3_YAKO_plain_fr1.00_fp90_run05 Fpen=493434 T=0.000 errors=0 5.29 s
+[10/40] EX3_ATO_plain_fr1.00_fp90_run05 Fpen=517152 T=0.000 errors=0 5.53 s
+[11/40] EX3_YAKO_plain_fr1.00_fp90_run06 Fpen=512368 T=0.000 errors=0 5.55 s
+[12/40] EX3_ATO_plain_fr1.00_fp90_run06 Fpen=494268 T=0.000 errors=0 5.47 s
+[13/40] EX3_ATO_plain_fr1.00_fp90_run07 Fpen=528883 T=0.000 errors=0 5.39 s
+[14/40] EX3_YAKO_plain_fr1.00_fp90_run07 Fpen=487484 T=0.000 errors=0 5.66 s
+[15/40] EX3_YAKO_plain_fr1.00_fp90_run08 Fpen=509213 T=0.000 errors=0 5.77 s
+[16/40] EX3_ATO_plain_fr1.00_fp90_run08 Fpen=519061 T=0.000 errors=0 5.93 s
+[17/40] EX3_YAKO_plain_fr1.00_fp90_run09 Fpen=534218 T=0.000 errors=0 5.33 s
+[18/40] EX3_ATO_plain_fr1.00_fp90_run09 Fpen=507698 T=0.000 errors=0 5.30 s
+[19/40] EX3_ATO_plain_fr1.00_fp90_run10 Fpen=495738 T=0.000 errors=0 5.43 s
+[20/40] EX3_YAKO_plain_fr1.00_fp90_run10 Fpen=495738 T=0.000 errors=0 5.53 s
+YAKO_plain_fr1.00_fp90_run05 Fpen=493434 T=0.000 errors=0 5.14 s
+[10/40] EX3_ATO_plain_fr1.00_fp90_run05 Fpen=517152 T=0.000 errors=0 5.41 s
+[11/40] EX3_YAKO_plain_fr1.00_fp90_run06 Fpen=512368 T=0.000 errors=0 5.81 s
+[12/40] EX3_ATO_plain_fr1.00_fp90_run06 Fpen=494268 T=0.000 errors=0 5.75 s
+[13/40] EX3_YAKO_plain_fr1.00_fp90_run07 Fpen=487484 T=0.000 errors=0 5.69 s
+[14/40] EX3_ATO_plain_fr1.00_fp90_run07 Fpen=528883 T=0.000 errors=0 5.52 s
+[15/40] EX3_YAKO_plain_fr1.00_fp90_run08 Fpen=509213 T=0.000 errors=0 5.32 s
+[16/40] EX3_ATO_plain_fr1.00_fp90_run08 Fpen=519061 T=0.000 errors=0 5.41 s
+[17/40] EX3_YAKO_plain_fr1.00_fp90_run09 Fpen=534218 T=0.000 errors=0 5.48 s
+[18/40] EX3_ATO_plain_fr1.00_fp90_run09 Fpen=507698 T=0.000 errors=0 5.36 s

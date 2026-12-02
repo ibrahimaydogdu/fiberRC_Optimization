@@ -21,7 +21,7 @@ Colombo, M., Conforti, A., di Prisco, M., Leporace-Guimil, B., Plizzari, G., & Z
 
 Conforti, A., Minelli, F., & Plizzari, G. A. (2013). Wide-shallow beams with and without steel fibres: A peculiar behaviour in shear and flexure. *Composites Part B: Engineering, 51*, 282-290. https://doi.org/10.1016/j.compositesb.2013.03.033
 
-Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *2026 yılı birim fiyatları* [2026 unit prices]. [✱ IA/ST: official title and publication details of the price list, 1 January 2026]
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığı. (2026). *Birim fiyatlar, 1 Ocak 2026 tarihinden itibaren geçerli* [Unit prices, valid from 1 January 2026] [Price list]. Yüksek Fen Kurulu Başkanlığı. [✱ IA/ST: the official title of the list and its web address could not be verified (cover page of the copy held carries no title); fill in before submission]
 
 Dancygier, A. N., & Berkover, E. (2016). Cracking localization and reduced ductility in fiber-reinforced concrete beams with low reinforcement ratios. *Engineering Structures, 111*, 411-424. https://doi.org/10.1016/j.engstruct.2015.11.046
 

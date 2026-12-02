@@ -1,5 +1,7 @@
 # 📍 PROJECT_STATE.md
 
+**Oturum 171 (2026-12-01, Claude Code):** pilot WP-8 --dop 2 tekrarı eski koşuyla 98/98 bit-bit aynı (ön-dondurma teknik pilot); T3-kapalı ↔ T0 bit-bit DEĞİL (0/18, J/T1 burulma kaynaklı); PCR-Ö3-AX, prereg v0.3 ve GATES_V5 dondurma kaydı TASLAK; Ek S7, Maliyet_Metraj.xlsx (7 tasarım, geri çözülmüş miktarlar) yazıldı. Dondurma/doğrulama iddiası yok; IA kararları ve ETABS N2 bekliyor (`04_Results/ex3/IA_ACTION_LIST.md`, HANDOFF 171).
+
 **Ö3 güncelleme (2026-11-23, V2e; İÇ+DIŞ HAKEM, otomatik mod; IA'ya raporlanır, geri alınabilir):** V2d hakem turu sonrası ucuz ETABS teşhisleri (n1, mid): PatLLF eşiği 0,4–0,5 (alt yüz, adı konmuş kombinasyon yok, mekanizma AÇIK); B2 nedeni d değil, ETABS sabitleri (fyt = min(fy; 413,685), Vc 0,1661√f'c; ACI sabitli program/ETABS 0,926–0,966); PCR-Ö3-T2 TASLAK (d bağlanmadı; ph/8 bayrağı ayrı kopyada 175/175, bit-bit); desen ACI 6.4.2/6.4.3.3 FEM karşılaştırması; `V2D_ERRATA.md`, `N2_PLAN.md`; N2 ETABS koşusu YAPILMADI; hiçbir sayı makale bulgusu değildir. Rapor: `04_Results/ex3/v2e/V2E_REPORT.md`.
 
 **PCR-28/29a (2026-11-22, oturum 122):** IA onayıyla PCR-28a (kiriş bazlı ZeroVc) ve PCR-29a (ETABS yön-bazlı kuşatma) ayrı kopyada (`program_work/Ex1ShearFix`) uygulandı; donmuş ikili değişmedi; 863 T=0 tasarım: T>0 yok, maliyet aynı; kısmi yeniden koşu önerilmez (koşulmadı); 28b/28c/28d/29b/29c kodlanmadı (makale beyanı). Rapor `04_Results/ex1_v3/pcr28/PCR28_29a_report.md`. PCR-29 diğer maddeleri ve başka PCR'lar onaysız.
