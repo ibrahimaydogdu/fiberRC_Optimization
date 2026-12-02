@@ -39,7 +39,7 @@ Komut: `04_Results/ex3/n2_plan/colnoex_n2/run_colnoex_n2.sh` = `Ex3ColNoExT3.exe
 
 ## 2. (c) Betik v2: N2 için V5-KESME B/P00 (VU okuyucusu)
 
-**Dosyalar.** Eski `03_Code_Execution/tools/v5_gate_table.py` **bayt aynı** (`e7ff2e71…c378`, 22 310 bayt). Yeni `03_Code_Execution/tools/v5_gate_table_v2.py`: SHA-256 **`5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63`**, 26 016 bayt. Fark `n2_plan/v5_gate_table_v1_v2.diff` (**yalnız ekleme: 0 satır silindi, 44 eklendi**: 6 satır başlık yorumu + 38 satır `T5-c` bloğu; `THR`, diğer tüm kod aynı).
+**Dosyalar.** Eski `03_Code_Execution/tools/v5_gate_table.py` **bayt aynı** (`e7ff2e71…c378`, 22 310 bayt). Yeni `03_Code_Execution/tools/v5_gate_table_v2.py`: SHA-256 **`2c8181a45caba8d740a069474c0a41510e09b87bfa16a64388c7b3fcc3447362`**, 27 206 bayt (**v2.1: T5-b3 stderr uyarısı eklendi, IA onayı 2026-12-02 karar 4**). Fark `n2_plan/v5_gate_table_v1_v2.diff` (**yalnız ekleme: 0 satır silindi, 52 eklendi**; `THR`, diğer tüm kod aynı). **Eski v2 `5cddd468…1d63` (26 016 bayt) SUPERSEDED**; baytları `n2_plan/prev_script/v5_gate_table_v2_SUPERSEDED_5cddd468.py` altında korunur (v2 → v2.1: 12 satır eklendi, 0 silindi). Not: ilk v2 Gemini commit 83fe9d5 içindedir; bu sürüm onun üzerine değişiklik olarak commit edilir.
 
 **Okuyucu neye bağlı.**
 - ETABS tarafı: mevcut ETABS-DOĞRUDAN çıktı `v2d/etabs/<tasarım>_<P00|P75>/dc_beams_<tag>_G.csv` sütunları `element`, `group`, `etabs_av_s` (eleman zarfı, G oturumu). Yeni ETABS çıktısı yok.
@@ -55,11 +55,11 @@ Komut: `04_Results/ex3/n2_plan/colnoex_n2/run_colnoex_n2.sh` = `Ex3ColNoExT3.exe
 
 `T5_SENTETIK/make_synthetic_v2.py`; `root_v2/` (tam), `root_v2_partial/` (kısmi); çıktılar `out_root_v2/`, `out_root_v2_partial/`. Uydurma yuvarlak sayılar; ETABS çıktısı değildir.
 - **Tam** (N2-B/D/F × P00/P75 × G/W, colnoex + beamvu var): hatasız; KESME-B: N2-B GEÇTİ (oran 1,000000), N2-D KALDI (oran 0,952381; ETABS Av/s kasıtlı %5 yüksek), N2-F GİRDİ-EKSİK (beamvu'da bir eleman kasıtlı yok); P75 satırları `BİLGİ(...)` önekli; `V5-CD3` A/B hücreleri üretildi. Karar ağacı satırı "B/P00 KALDI → DURDUR" tetiklenebilir (betik yalnız tabloyu yazar, durdurma kararı insan/Critic).
-- **Kısmi** (yalnız G/P00): N2-B beamvu yok → **KESME-B hücresi sessizce ÜRETİLMİYOR**; N2-D colnoex yok → **CD3 A/P00 hücresi sessizce ÜRETİLMİYOR**; çökme yok. Bu, (b) dosyalarının zorunlu olduğunu gösterir; gerçek koşuda beklenen hücre sayısı sayılmalı: **her N2 tasarımı için P00'da 1 KESME-B + 1 CD3-A satırı** (3 + 3 = 6). Eksikse koşu "tamam" sayılmaz (b3 uyarı seçeneği uygulanmadı, IA isterse eklenir; yeni SHA).
+- **Kısmi** (yalnız G/P00): N2-B beamvu yok → **KESME-B hücresi sessizce ÜRETİLMİYOR**; N2-D colnoex yok → **CD3 A/P00 hücresi sessizce ÜRETİLMİYOR**; çökme yok. Bu, (b) dosyalarının zorunlu olduğunu gösterir; gerçek koşuda beklenen hücre sayısı sayılmalı: **her N2 tasarımı için P00'da 1 KESME-B + 1 CD3-A satırı** (3 + 3 = 6). Eksikse koşu "tamam" sayılmaz (b3 uyarısı sonradan EKLENDİ: bkz. §6).
 
 ## 4. Dondurma kaydı için yeni SHA'lar ve durum
 
-`v5_gate_table.py` adayı **değişti: aday artık `v5_gate_table_v2.py` `5cddd468…1d63`** (IA onaylarsa; eski `e7ff2e71…c378` baytları korunmuştur ve v2 ile mevcut girdilerde çıktı aynıdır). Dondurmadan önce kalan: a kararı (öneri 1; N2 ETABS çıktıları `v2d/etabs/N2-X_P00/` düzeninde), yorum seçimi (§2), ETABS kurucu DLL notu (§1 madde 5), Gemini commit.
+`v5_gate_table.py` adayı **`v5_gate_table_v2.py` `2c8181a4…7362`** (önceki v2 `5cddd468…1d63` SUPERSEDED) (IA onaylarsa; eski `e7ff2e71…c378` baytları korunmuştur ve v2 ile mevcut girdilerde çıktı aynıdır). Dondurmadan önce kalan: a kararı (öneri 1; N2 ETABS çıktıları `v2d/etabs/N2-X_P00/` düzeninde), yorum seçimi (§2), ETABS kurucu DLL notu (§1 madde 5), Gemini commit.
 
 **Yasak ifadeler:** "T-5 çözüldü", "betik N2 verisiyle sınandı" (yalnız sentetik; gerçek ETABS verisi yok), "N2 doğrulandı", "KESME-B GEÇTİ" (gerçek veri yok).
 
@@ -68,4 +68,15 @@ Komut: `04_Results/ex3/n2_plan/colnoex_n2/run_colnoex_n2.sh` = `Ex3ColNoExT3.exe
 - **Tasarımlar:** N2-B, N2-D, N2-F (A1, A2, C, E: ARANDI, BULUNAMADI; ETABS'e gitmez). Sıra B, D, F; her biri P00 sonra P75 (N2_PLAN_v2 §8).
 - **Çıktı biçimi (betik v2 için):** her tasarım ve PatLLF için `04_Results/ex3/v2d/etabs/<N2-B|N2-D|N2-F>_<P00|P75>/` altında `dc_beams_<tag>_G.csv`, `dc_beams_<tag>_W.csv`, `dc_columns_<tag>_G.csv`, `dc_columns_<tag>_W.csv` (V2d/V3a ile aynı sütunlar; `Dc2.vb` üretir). Kombinasyon adları `G01…` (G oturumu, Gross; W oturumu `W01…`). `combo_map_*` dosyaları beklenir (eşleme kanıtı).
 - **Kurucu araç:** mevcut `EtabsEx3Dh` T1 DLL ile (bayrak yok); N2-B/D/F'de donatı aynı çıktığı için model aynı; ya IA bunu kabul edip kayda yazar ya da T3 DLL'li kurucu yapılır.
-- **Betik:** `v5_gate_table_v2.py <04_Results/ex3> <çıktı dizini>` (gerçek mod, `--dry` değil); ETABS görülmeden önce bu betik SHA'sı dondurma kaydına girmeli. Karar: ETABS ek tur (alternatif 2) gerekli mi?
+- **Betik:** `v5_gate_table_v2.py <04_Results/ex3> <çıktı dizini>` (gerçek mod, `--dry` değil; SHA `2c8181a4…7362`); ETABS görülmeden önce bu betik SHA'sı dondurma kaydına girmeli. ETABS ek tur (alternatif 2) GEREKMEZ (IA karar 1).
+
+## 6. IA kararları 1-4 (2026-12-02) ve v2.1 (stderr uyarısı)
+
+IA onayı: (1) FEM uç Vu + ETABS `etabs_av_s` yolu yeterli (ETABS uç V2 ek turu YOK); (2) N2 ETABS çıktıları `04_Results/ex3/v2d/etabs/N2-X_P00/` (ve `_P75`) altında; (3) ETABS kurucusu `EtabsEx3Dh` T1 DLL'li kalır, **yalnız not** (T3 DLL'li kurucu YAPILMAZ; üç tasarımda donatı bayraktan bağımsız aynı: bayrak KAPALI ↔ AÇIK 0/414 satır fark); (4) eksik girdi için stderr uyarısı eklensin.
+
+**v2.1 (T5-b3).** Yalnız `N2-*` tasarımları için, eksik girdide stderr'e `UYARI-GIRDI-EKSIK: <tasarım> <girdi> eksik: <yol> (ilgili hücre ÜRETİLMEYECEK; koşu TAMAM sayılmaz)` yazılır: `dc_beams` / `dc_columns` (G ve W), `combo_map` (G ve W; betik dosyayı okumaz, yalnız varlığını denetler), P00'da `beamvu` (KESME-B hücresi) ve `colnoex` (CD3 A/P00 hücresi). Hücre yine üretilmez, çökme yok; md/csv çıktıları değişmez. Eski girdilerde (N2 dışı tasarımlar) stderr boş.
+
+**Yeniden koşu (v2.1, SHA `2c8181a4…7362`):**
+- Regresyon: `T5_REGRESS/new3` (gerçek) ve `new3_dry`: `v5_gate_summary(_dry).csv` hem eski `v5_gate_table.py` çıktısıyla hem önceki v2 çıktısıyla **bayt aynı**; `V5_GATE_TABLE(_DRY).md` Betik SHA satırı hariç aynı; stderr 0 bayt.
+- Sentetik (SENTETİK, kanıt değil): `T5_SENTETIK/out_root_v2_b3` (tam) ve `out_root_v2_partial_b3` (kısmi): çıktı CSV ve md (Betik SHA satırı hariç) önceki v2 ile **bayt aynı**, rc 0. Tam düzende stderr 12 uyarı (yalnız `combo_map`: sentetik kökte combo_map dosyası yok; 3 tasarım x 2 PatLLF x 2 oturum). Kısmi düzende 10 uyarı: N2-B beamvu yok (KESME-B hücresi üretilmedi), N2-D colnoex yok (CD3 A/P00 hücresi üretilmedi), W oturumu dc_beams/dc_columns ve combo_map eksikleri. Önceden sessiz olan iki eksik artık görünür.
+- Eski `v5_gate_table.py` bayt aynı (`e7ff2e71…c378`).

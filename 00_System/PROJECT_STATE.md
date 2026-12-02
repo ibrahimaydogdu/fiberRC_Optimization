@@ -1,5 +1,7 @@
 # 📍 PROJECT_STATE.md
 
+**Oturum 179 (2026-12-02, Claude Code alt ajanı):** IA T-5 kararları 1-4 ONAYLI; `v5_gate_table_v2.py` v2.1 (eksik-girdi stderr uyarısı; SHA `2c8181a45caba8d740a069474c0a41510e09b87bfa16a64388c7b3fcc3447362`, 27 206 bayt; önceki v2 `5cddd468…1d63` SUPERSEDED, `n2_plan/prev_script/`); çıktılar önceki betikle bayt aynı; T-5 kapandı, ETABS oturumu için hazır; `GATES_V5.md` YOK, DONDURULMADI, Gemini commit + IA kaydı bekliyor (HANDOFF 179).
+
 **Oturum 178 (2026-12-02, Claude Code alt ajanı):** IA kararıyla T-5 b+c uygulandı: N2-B/D/F `colnoex`+`beamvu` (FEM-only) ve `tools/v5_gate_table_v2.py` (`5cddd468b28750289d40a674c5e7589d762eba11b9033c77a8b2f8ce98c41d63`; eski betik bayt aynı) üretildi, sentetik dry-run (kanıt değil); a ve VU yorumu açık; `GATES_V5.md` YOK, DONDURULMADI (HANDOFF 178, `n2_plan/T5_REPORT.md`).
 
 **Oturum 177 (2026-12-02, Claude Code alt ajanı):** IA kararlarıyla N2-F post-hoc kuralı (`Ex3PlanN2 --fRule posthoc`) ve `EX3_CAMPAIGN_PREREG_v0.3_FINAL.md` (DONDURULMADI) yazıldı; N2 FEM adayları yalnız B, D, F(post-hoc); A1/A2/C/E ARANDI, BULUNAMADI; T-5 IA kararı bekliyor; ETABS/kampanya/dondurma yok (HANDOFF 177).

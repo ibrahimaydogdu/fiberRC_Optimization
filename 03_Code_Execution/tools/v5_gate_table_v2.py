@@ -4,6 +4,7 @@
 #   Ek girdi (yalniz N2 icin; dosya yoksa betik eski betikle AYNI cikti verir): <ROOT>/v2e/beamvu/beamvu_<tasarim>.csv (FEM-only; Ex3ColNoExT3 --campaign; sutunlar: design;combo;element;group;b_mm;h_mm;fc_MPa;vu_end_N;nt_max_N).
 #   Formul (Ex3PlanN2/Features.vb AvsEtabs ile ayni; GATES_V5_READY §2): d=h-60; Vc=0,1661*min(sqrt(fc);8,3)*b*d*max(0;1-Nt/(3,5 b h)); phi=0,75; fyt=413,685; Av,min=max(0,062 sqrt(fc);0,35)*b/420;
 #     Vu<=0,5 phi Vc ise 0, aksi halde max((Vu/phi-Vc)/(fyt d); Av,min). Kombinasyon bazinda hesaplanir, eleman zarfi (max) ETABS 'etabs_av_s' zarfiyla (G oturumu) kiyaslanir.
+#   v2 (T5-b3, 2026-12-02; IA karar 4): YALNIZ N2-* tasarimlari icin eksik girdi (dc_beams/dc_columns G ve W, combo_map, colnoex, beamvu) STDERR'e 'UYARI-GIRDI-EKSIK' yazar; hucre yine uretilmez, cokme yok, cikti dosyalari (md/csv) degismez. Onceki v2 (5cddd468...1d63) SUPERSEDED.
 #   Karar kapisi: oran [KESME_B_LO; KESME_B_HI] (eski esik); dolu eleman < KESME_MIN_DOLU_ELEMAN ise BOS-GECIS. ETABS Vu'su OKUNMAZ: Vu uc, FEM istasyon kuvvetidir (V2E §3/V2F: ETABS uc V2 ile birebir; N2'de DOGRULANMADI, oran bunu dolayli sinar).
 # Ö3 V3a: v5_gate_table.py (GATES_V5 TASLAK ile birlikte; 2026-11-23; DURUM: TASLAK, DONDURULMADI).
 # Etiket: İÇ+DIŞ HAKEM, otomatik mod; IA'ya raporlanır, geri alınabilir. Önceki betikler (v2b/v4_gate_table.py) DEĞİŞMEDİ; bu betik yeni, salt-ekleme.
@@ -49,6 +50,12 @@ def rd(path):
         return list(csv.DictReader(fh, delimiter=';'))
 
 
+def warn_missing(design, what, path):
+    # T5-b3: yalniz stderr; N2-* disinda sessiz (eski girdilerde stderr bos kalir)
+    if design.startswith('N2-'):
+        sys.stderr.write('UYARI-GIRDI-EKSIK: %s %s eksik: %s (ilgili hucre URETILMEYECEK; koşu TAMAM sayilmaz)\n' % (design, what, path))
+
+
 def num(rows, keys):
     for r in rows:
         for k in keys:
@@ -85,6 +92,9 @@ for dd in dirs:
     for sess in ('G', 'W'):
         bm = rd(os.path.join(dd, 'dc_beams_%s_%s.csv' % (tag, sess)))
         cm = rd(os.path.join(dd, 'dc_columns_%s_%s.csv' % (tag, sess)))
+        if bm is None: warn_missing(design, 'dc_beams', os.path.join(dd, 'dc_beams_%s_%s.csv' % (tag, sess)))
+        if cm is None: warn_missing(design, 'dc_columns', os.path.join(dd, 'dc_columns_%s_%s.csv' % (tag, sess)))
+        if not os.path.exists(os.path.join(dd, 'combo_map_%s_%s.csv' % (tag, sess))): warn_missing(design, 'combo_map', os.path.join(dd, 'combo_map_%s_%s.csv' % (tag, sess)))
         if bm is not None:
             num(bm, ['etabs_top_req', 'etabs_bot_req', 'etabs_av_s', 'prov_top', 'prov_bot', 'prog_av_s_etabsform', 'prov_av_s', 'etabs_tlng', 'etabs_ttrn', 'prog_tu_kNm', 'prog_phiTth_kNm',
                      'prog_t_req', 'prog_al', 'prog_atps_req', 'prog_top_t1', 'prog_bot_t1', 'prog_vreb_t1'])
@@ -166,6 +176,7 @@ for dd in dirs:
 
     # ---- T5-c (v2): V5-KESME B (kimlik; hesap yeniden uretimi) N2 tasarimlari icin: FEM Vu uc (beamvu) + ETABS sabitleri formulu / ETABS Av/s (G oturumu zarfi)
     bvf = os.path.join(V2E, 'beamvu', 'beamvu_%s.csv' % design)
+    if not os.path.exists(bvf) and pat == 'P00': warn_missing(design, 'beamvu (V5-KESME B/P00 hucresi)', bvf)
     if os.path.exists(bvf) and 'G' in envs:
         bv = rd(bvf)
         fvu = {}; ntpos = 0
@@ -230,6 +241,7 @@ for dd in dirs:
             cnf = os.path.join(V2E, 'colnoex', 'colnoex_%s.csv' % design)
             if not os.path.exists(cnf): cnf = os.path.join(V2E, 'colnoex', 'colnoex_%s.csv' % xs)
             cn = rd(cnf)
+            if cn is None and pat == 'P00': warn_missing(design, 'colnoex (V5-CD3 A/P00 hucresi)', cnf)
         for col, key_p, rows in (('X (muafiyetli, BİLGİ)', 'p', cm),):
             sel = [r for r in rows if r['e'] > 0.3]
             if sel:
