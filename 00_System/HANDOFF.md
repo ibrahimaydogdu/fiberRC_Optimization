@@ -382,3 +382,5 @@ Yeni/değişen: `05_Drafts/Paper1/OPEN_ITEMS_REPORT.md` (rapor), `05_Supplementa
 - **N2 kapsam notu:** N2 = 7 sınıf-tasarımı hold-out kapsama/kapı kontrolü; optimum doğrulaması DEĞİL (o V3 hold-out). IA'da yanlış anlama olasılığı: sorulmalı.
 - **Gemini commit listesi:** EX3_CAMPAIGN_PREREG_v0.3.md, GATES_V5_READY_TO_FREEZE.md, IA_ACTION_LIST.md, HANDOFF.md, PROJECT_STATE.md. Kod/ETABS/koşu/git YOK.
 - **IA'dan gereken açık onaylar:** IA-2, IA-3, IA-5, IA-6, IA-7, kampanya başlatma, IA-4 makine/dop.
+
+| 2026-12-02 (51) | Gemini | GEMINI.md okundu; K1-K7 IA onayi, EX3 prereg v0.3 ve GATES_V5_READY_TO_FREEZE commit edildi (8353a50, 5 dosya); push tamam | 00_System/*, 03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3.md, 04_Results/ex3/*, HANDOFF.md | IA acik onaylari (IA-2, IA-3, IA-5, IA-6, IA-7, IA-4, kampanya) |
