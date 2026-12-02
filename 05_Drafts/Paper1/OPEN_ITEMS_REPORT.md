@@ -45,3 +45,15 @@ Güvenle üretilenler: kampanya koşu dosyasında kalem kalem TL (beton, donatı
 4. ÇŞİDB resmî liste başlığı ve web adresi (IA/ST; kapakta başlık yok; kapakta "1934" yazıyor, anlamı doğrulanamadı).
 5. Bağımsız metraj için salt okur miktar raporu aracı (donmuş DLL'ye bağlı) yazılsın mı; Tablo 16'da hangi tasarımların gösterileceği (best-known ve "en iyi lifli" seçimi kapı sonrası); Örnek 1 için 0 TL/kg ve F0 satırlarının ek materyale eklenip eklenmeyeceği.
 6. Bulgular Tablo 7–17 başlıkları girene kadar docx'te Tablo 18 başlığı "Table 7" görünür; geçici olarak düz metne geri alınsın mı, yoksa Bulgular tablolarının gelmesi beklensin mi.
+
+## Güncelleme 2026-12-02 (IA onayı: kalem 2 ve 6)
+**Kalem 2 (kronoloji): YAPILDI (kısmen, aşağıdaki istisnalarla).** Dosyalar: `04_Discussion_EN.md`, `04_Discussion_TR.md` (Tablo 18); `05_Supplementary_EN.md`, `05_Supplementary_TR.md` (Çizelge S2). Uygulananlar (HANDOFF 68, 71–72, 74–75, 77, 79, PREDESIGN §9 ile doğrulandı):
+- Birinci aşama bitişi 11-04; ikinci aşama başlangıcı 11-04 (HANDOFF 77).
+- Protokol satırı: "hayır" yerine "evet (360 koşuluk önceki kampanya ve kapsama ölçümü, 2026-11-01)" (HANDOFF 68). S2'de yalnız protokol satırı değişti; S2'deki "kapsama testi 2026-11-03" satırı karar değil ölçüm olduğundan olduğu gibi bırakıldı.
+- Birinci aşama satırı: "kısmen (2 tohumluk pilot ve başarısız kapsama testi görüldü; protokol koşulardan önce donduruldu)" (HANDOFF 71–75).
+- Tüm-boyut: koşular 11-13'te kararlaştırıldı, ana seri statüsü 11-16 (PREDESIGN §9), bitiş 11-15.
+- ETABS seçim kuralı: Örnek 1 (proje Ö2) 11-20 (HANDOFF 90, EX2_V3_PLAN), Örnek 3 (proje Ö1) 11-21 (HANDOFF 101/104, EX1_V3_PLAN; 1 040 koşudan betikle seçim). Bu eşleşme önceki raporun §2 madde 8'i ve Ek 3.x'teki "Örnek 1 eşikleri 2026-11-20" cümlesiyle tutarlıdır; makale Ö2 (3B42) bu satırda yoktur.
+- 20k/30k kontrol noktaları: "yaklaşık ... (bir gün belirsiz)" notu eklendi.
+**Değiştirilmeyenler (teyit edilemedi):** 20k/30k kesin bitiş tarihleri (dosya zamanları kontrol edilmedi); Örnek 1 sehim satırına karar tarihleri (11-18/11-19) eklenmedi (isteğe bağlıydı); `phase3` 11-10/11-12 belirsizliği olduğu gibi. Satırlardaki "2026-12-02" etiketlerine ve HANDOFF/PROJECT_STATE'e dokunulmadı.
+**Kalem 6 (Tablo 18 başlığı): YAPILDI.** `Table:` / `Table: ` biçiminden çıkıldı; başlık düz metin ("Table 18. ..." EN, "Çizelge 18. ..." TR). Metin içi "Table 18" atıfları yerinde. Bulgular Tablo 7–17 gerçek `Table:` başlıklarını alınca Tablo 18 başlığı yeniden `Table:` biçimine ve otomatik numaralamaya döndürülmeli (aksi halde Tablo 18'de elle numara kalır).
+**Yeniden derleme:** `assemble.py all` çalıştı (EN, TR; MANUSCRIPT ve SUPPLEMENTARY .md/.docx). Numaralama taraması: Çizelge başlığı 6 (Tablo 18 artık başlıklı değil, docx numaralamasında 7–18 boşluğu yok: numaralı başlıklar 1–6), Şekil 1–7 sürekli, blok denklem 27 (görünür atıf 1–16, 18–26; Denk. 17 "Eqs. 16 and 17" biçiminde, tarayıcı yakalamıyor, önceki turla aynı); başlığı olmayan Çizelge atıfları 7–18 (Bulgular iskeleti, beklenen); [SONUÇ BEKLİYOR] 28, [✱] 13 (değişmedi).

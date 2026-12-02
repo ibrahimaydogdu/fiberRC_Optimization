@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ex3PlanN2 (IA-6, 2026-12-02): N2 aday uretici/siniflandirici. Yalniz FEM; ETABS yok. DLL'ler T3 kopyasi (Ex3RunnerT3AX\dll ile bayt ayni; Ex3Model.dll 0828f28f...3477). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>Ex3PlanN2</RootNamespace>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <ServerGarbageCollector>true</ServerGarbageCollector>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <Deterministic>true</Deterministic>
+    <UseAppHost>false</UseAppHost>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ex3Model"><HintPath>dll\Ex3Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemCore"><HintPath>dll\FemCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="RcCore"><HintPath>dll\RcCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>dll\FemRcModel.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>dll\Ex2Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>dll\MathNet.Numerics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>dll\System.ValueTuple.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

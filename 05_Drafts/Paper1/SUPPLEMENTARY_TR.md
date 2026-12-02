@@ -86,15 +86,15 @@ Koşu kolları. Eski düzen kolu (kod adı R), değişken türetmesi ve ön tasa
 
 | Adım | Tarih | Karardan önce görülen sonuç | Proje kaydı |
 |:---|:---|:---|:---|
-| Ön tasarım protokolü ve kapsama eşiği | 2026-11-02 | hayır | `03_Code_Execution/PREDESIGN_PROTOCOL.md` §6 |
+| Ön tasarım protokolü ve kapsama eşiği | 2026-11-02 | evet (360 koşuluk önceki kampanya ve kutu kapsama ölçümü, 2026-11-01; `00_System/HANDOFF.md` madde 68) | `03_Code_Execution/PREDESIGN_PROTOCOL.md` §6 |
 | Ön tasarım kutusunun kapsama testi (10'da 0, 30'da 0) | 2026-11-03 | hayır | `00_System/HANDOFF.md` madde 71-72 |
-| İlk aşama, 1 000 FE | 2026-11-03 ile 2026-11-05 | hayır | `04_Results/ablation_stats.md` |
-| BTO ve ATO için tek boyutlu hamle (ikinci aşama, 540 koşu, 10 000 FE) | 2026-11-05 ile 2026-11-09 | evet | `04_Results/phase2_stats.md`; protokol §8 |
+| İlk aşama, 1 000 FE | 2026-11-03 ile 2026-11-04 | kısmen (2 tohumluk pilot ve başarısız kapsama testi görüldü; protokol koşulardan önce donduruldu) | `04_Results/ablation_stats.md` |
+| BTO ve ATO için tek boyutlu hamle (ikinci aşama, 540 koşu, 10 000 FE) | 2026-11-04 ile 2026-11-09 | evet | `04_Results/phase2_stats.md`; protokol §8 |
 | Lifli kapasiteli ön tasarım | 2026-11-09 | evet | protokol §9 |
-| 20 000 ve 30 000 FE kontrol noktaları | 2026-11-09 ile 2026-11-13 | evet | `04_Results/phase3_stats.md` Bölüm 1 |
-| Ana seri olarak tüm-boyut hamle (üçüncü aşama, 240 koşu) | karar 2026-11-13; bitiş 2026-11-15 | evet | `04_Results/phase3_stats.md` Bölüm 2 |
+| 20 000 ve 30 000 FE kontrol noktaları | yaklaşık 2026-11-09 ile 2026-11-13 (bir gün belirsiz) | evet | `04_Results/phase3_stats.md` Bölüm 1 |
+| Ana seri olarak tüm-boyut hamle (üçüncü aşama, 240 koşu) | koşular 2026-11-13'te kararlaştırıldı; ana seri statüsü 2026-11-16; bitiş 2026-11-15 | evet | `04_Results/phase3_stats.md` Bölüm 2 |
 | Örnek 1'de sehim kısıtı, kampanyalar 1-4 | 2026-11-18 ve 2026-11-19 | evet | `04_Results/ex2_stats_campaign4.md` |
-| ETABS'te yeniden analiz edilen tasarımların seçim kuralı | Kasım 2026 | evet | `04_Results/ex1_v3/` |
+| ETABS'te yeniden analiz edilen tasarımların seçim kuralı | Örnek 1: 2026-11-20; Örnek 3: 2026-11-21 | evet | `04_Results/ex1_v3/` |
 | Örnek 2 kampanya kuralları | dondurulmadı | kampanya koşulmadı | `03_Code_Execution/EX3_CAMPAIGN_PREREG.md` |
 
 Çizelge S3. Örnek 3 ek yük varsayımları (kalınlıklar varsayımdır; bunlar için kaynak girilmemiştir)

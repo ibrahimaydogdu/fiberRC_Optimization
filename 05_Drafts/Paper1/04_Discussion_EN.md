@@ -30,18 +30,18 @@ Run records. The bit-level comparison between the binaries of two campaign versi
 
 Table 18 lists the decisions taken after results were seen, in the order in which they were taken.
 
-Table: Decisions taken after results were seen (dates from the project record)
+Table 18. Decisions taken after results were seen (dates from the project record)
 
 | Step | Date | Results seen before the decision | Consequence |
 |:---|:---|:---|:---|
-| Pre-design protocol and coverage threshold (at least 9 of 10; margin -2/+3) | 2026-11-02 | no | box did not pass the test on 2026-11-03 (0 of 10); PD-box arm reported as a control arm |
-| First stage, 1,000 FE, arms R, A, C, PD-box | 2026-11-03 to 2026-11-05 | no (protocol frozen first) | arms A and C continue |
-| One-dimension move for BBO and TSA (k = 1), second stage, 540 runs at 10,000 FE | 2026-11-05 to 2026-11-09 | yes (first-stage results) | later reversed for the main series (see below) |
+| Pre-design protocol and coverage threshold (at least 9 of 10; margin -2/+3) | 2026-11-02 | yes (a 360-run earlier campaign and a coverage measurement of the box, 2026-11-01) | box did not pass the test on 2026-11-03 (0 of 10); PD-box arm reported as a control arm |
+| First stage, 1,000 FE, arms R, A, C, PD-box | 2026-11-03 to 2026-11-04 | partly (results of a 2-seed pilot and of the failed coverage test were seen; the ablation protocol was frozen before the runs) | arms A and C continue |
+| One-dimension move for BBO and TSA (k = 1), second stage, 540 runs at 10,000 FE | 2026-11-04 to 2026-11-09 | yes (first-stage results) | later reversed for the main series (see below) |
 | Fibre-capacity pre-design (fibre type and dose grid) | 2026-11-09 | yes (second-stage results) | recorded in the pre-design protocol, §9 |
-| Control points at 20,000 and 30,000 FE (ABC, TSA; n = 10) | 2026-11-09 to 2026-11-13 | yes | budget stated as an upper limit |
-| Return to the all-dimension move of BBO and TSA as the main series (third stage, 240 runs at 10,000 FE) | decided 2026-11-13; finished 2026-11-15 | yes (one-dimension results) | the one-dimension series is a post hoc variant (Supplementary Material) |
+| Control points at 20,000 and 30,000 FE (ABC, TSA; n = 10) | approximately 2026-11-09 to 2026-11-13 (dates uncertain by one day) | yes | budget stated as an upper limit |
+| Return to the all-dimension move of BBO and TSA as the main series (third stage, 240 runs at 10,000 FE) | runs decided 2026-11-13; main-series status decided 2026-11-16; finished 2026-11-15 | yes (one-dimension results) | the one-dimension series is a post hoc variant (Supplementary Material) |
 | Deflection constraint of Example 1 made binding; campaigns 1-4 | campaign 3 finished 2026-11-18; campaign 4 finished 2026-11-19 | yes (earlier campaigns and an external review) | campaigns 1-4 reported together |
-| Rule for the designs re-analysed in ETABS | November 2026, after the optimisation results | yes | the set is a selected set |
+| Rule for the designs re-analysed in ETABS | Example 1: 2026-11-20; Example 3: 2026-11-21 (both after the optimisation results) | yes | the set is a selected set |
 | Campaign rules of Example 2 (pre-registration) | not frozen; freezing date open | no campaign run | campaign not run |
 
 Fibre data and price. The residual flexural strengths $f_{R1}$ and $f_{R3}$ are characteristic values supplied by the fibre manufacturer; their statistical basis is not documented. The values are commercially confidential and are not reproduced; results are therefore reported with the $f_R \times 0.8$ and $\times 0.6$ sensitivity [RESULT PENDING: sensitivity results for the examples; Critic, IA]. If the supplied values were means and not characteristic values, the fibre contribution would be overestimated. The fibre unit price of 90 TL/kg is from the ÇŞİDB 2026 item; the supplier did not provide a quotation, and sensitivity analyses on the fibre price, including a zero price and the break-even price, are in the Supplementary Material. The fibre prices in the thesis (3.50 and 4.75 $/kg) could not be linked to a source and are not used in the main scenario. In the fibre scenarios the share of runs with a positive fibre dose is reported [RESULT PENDING: share of runs with fibre dose > 0 per example and method; recount from the run files; Critic, IA]. The fibre search space contains the plain design, so a difference between the scenarios mixes the fibre effect with the search efficiency, and the share of positive doses is information and not a finding on economy. The results depend on the section model, the unit prices and the search space, so no general statement is made on whether fibres are economical.

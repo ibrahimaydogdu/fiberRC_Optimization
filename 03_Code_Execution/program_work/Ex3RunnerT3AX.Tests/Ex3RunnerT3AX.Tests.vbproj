@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- PCR-Oe3-AX birim testleri: AxRatio.vb dogrudan baglanir (kosucu Exe'sine bagimlilik yok). DLL'ler T3 kopyasi (Ex3RunnerT3AX\dll). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>Ex3RunnerT3AXTests</RootNamespace>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <Deterministic>true</Deterministic>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Ex3RunnerT3AX\AxRatio.vb" Link="AxRatio.vb" />
+    <Reference Include="Ex3Model"><HintPath>..\Ex3RunnerT3AX\dll\Ex3Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemCore"><HintPath>..\Ex3RunnerT3AX\dll\FemCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="RcCore"><HintPath>..\Ex3RunnerT3AX\dll\RcCore.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>..\Ex3RunnerT3AX\dll\FemRcModel.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Ex2Model"><HintPath>..\Ex3RunnerT3AX\dll\Ex2Model.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>..\Ex3RunnerT3AX\dll\MathNet.Numerics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>..\Ex3RunnerT3AX\dll\System.ValueTuple.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,87 @@
+PASS Hamming ayni = 0
+PASS Hamming 3 fark = 3
+PASS Hamming 4 fark = 4
+PASS XCompare sozluk
+PASS A1 0.974 RED (gevsetme yok)
+PASS A1 0.975 KABUL
+PASS A1 1.000 KABUL
+PASS A1 1.0001 RED
+PASS A1 W belirleyici RED
+PASS A1 T<>0 RED
+PASS A1 anahtar = -D/C (buyuk D/C once)
+PASS B oran 1.00 KABUL
+PASS B oran 1.15 KABUL
+PASS B oran 0.999 RED
+PASS B oran 1.151 RED
+PASS B anahtar |oran-1.05| (0 ~ 0)
+PASS B kolon 0.84 RED
+PASS B grup burulma gerektirmiyor RED
+PASS C oran 0.95/0.80 (1.1874999999999998 ~ 1.1875)
+PASS C KABUL
+PASS C oran 1.10 (sinir; kayan nokta payi 1e-12) KABUL
+PASS C oran 1.0989 RED
+PASS C D/C(W) 0.89 RED
+PASS C ruzgar kirisi yok RED
+PASS D FaceDc 0.95 iki sira KABUL
+PASS D FaceDc 0.9499 RED
+PASS D tek sira RED
+PASS D As,min belirleyici RED
+PASS D alt yuz KABUL
+PASS E marj 1.10 KABUL
+PASS E marj 1.1001 RED
+PASS E dis aks RED
+PASS E tek sira RED
+PASS E As,min belirleyici RED
+PASS E kolon 0.79 RED
+PASS E anahtar: marj kucuk once
+PASS F 2 grup 1.15 KABUL
+PASS F bir grup 1.149 RED
+PASS F burulmali grup sayilmaz RED
+PASS F aralik smax RED
+PASS secim: A1 = aday 0
+PASS secim: D = aday 1 (aday 0 A1'e atandi)
+PASS secim: atanan aday durumu atandi:A1
+PASS secim: A2 bos
+PASS secim: B, C, E, F bos
+PASS Hamming: n1'e 2 fark -> A1 bos
+PASS N2 ici Hamming: A1 = p1
+PASS N2 ici Hamming: A2 p2 degil (Hamming<4), p3
+PASS A2 ayrisma: ayni kolon+kisit -> ARANDI, BULUNAMADI
+PASS siralama: D/C esit -> maliyet kucuk (r2)
+PASS Ext aday A1'e giremez
+PASS Ext aday izin yokken E'ye giremez
+PASS Ext aday E izinliyken girer
+PASS bos havuz: hicbir sinif secilmez
+PASS AvsEtabs elle hesap (b300 h500 fc30 Vu200 kN) (0.805275646097349 ~ 0.805275646097349)
+PASS Av,min elle hesap (0.25 ~ 0.25)
+PASS AvsEtabs Av,min bolgesi disi = 0 (Vu <= 0,5 phi Vc) (0 ~ 0)
+PASS AvsEtabs dusuk Vu: Av,min (0.25 ~ 0.25)
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 kolon D/C maks = ColRes (0.96316311841213875 ~ 0.96316311841213875)
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 belirlenimlilik (iki cikarim ayni)
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 ic aks kiris sayisi = 8
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 kiris eleman sayisi = 24
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 BG1 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 BG2 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 ic aks marjlari >= 1 (saglanan >= gerekli)
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 BG1 Av/s oran bagimsiz elle (2.4610943900609623 ~ 2.4610943900609623)
+PASS 3,1,3,0,1,1,1,2,0,0,0,1 BG2 Av/s oran bagimsiz elle (2.2841082649433093 ~ 2.2841082649433093)
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 kolon D/C maks = ColRes (0.97884768307067449 ~ 0.97884768307067449)
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 belirlenimlilik (iki cikarim ayni)
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 ic aks kiris sayisi = 8
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 kiris eleman sayisi = 24
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 BG1 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 BG2 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 ic aks marjlari >= 1 (saglanan >= gerekli)
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 BG1 Av/s oran bagimsiz elle (3.3028749122249121 ~ 3.3028749122249121)
+PASS 4,0,3,0,1,2,0,1,0,0,0,0 BG2 Av/s oran bagimsiz elle (2.5311127651177188 ~ 2.5311127651177188)
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 kolon D/C maks = ColRes (0.94254335734460748 ~ 0.94254335734460748)
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 belirlenimlilik (iki cikarim ayni)
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 ic aks kiris sayisi = 8
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 kiris eleman sayisi = 24
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 BG1 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 BG2 TorsionRequired <=> max Tu/phiTth >= 1
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 ic aks marjlari >= 1 (saglanan >= gerekli)
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 BG1 Av/s oran bagimsiz elle (2.653217098235475 ~ 2.653217098235475)
+PASS 3,0,1,3,3,4,3,2,0,1,1,0 BG2 Av/s oran bagimsiz elle (1 ~ 1)
+PASS DLL testi: en az bir tasarim uygun (T = 0)
+Toplam: PASS 86, FAIL 0

@@ -1,0 +1,20 @@
+ref dosya: 18 ax dosya: 18 ayni ad kumesi: True
+AYNI  EX3_ATO_fibre_fr1.00_fp90_run01.csv  ff58942db6fc ff58942db6fc
+AYNI  EX3_ATO_fibre_fr1.00_fp90_run02.csv  a86d996074b7 a86d996074b7
+AYNI  EX3_ATO_fibre_fr1.00_fp90_run03.csv  54e75e2bb213 54e75e2bb213
+AYNI  EX3_ATO_plain_fr1.00_fp90_run01.csv  7b19f22ce469 7b19f22ce469
+AYNI  EX3_ATO_plain_fr1.00_fp90_run02.csv  a1614e48cecb a1614e48cecb
+AYNI  EX3_ATO_plain_fr1.00_fp90_run03.csv  29531cf19733 29531cf19733
+AYNI  EX3_BTO_fibre_fr1.00_fp90_run01.csv  b166346df2b2 b166346df2b2
+AYNI  EX3_BTO_fibre_fr1.00_fp90_run02.csv  f5c44b4a85a9 f5c44b4a85a9
+AYNI  EX3_BTO_fibre_fr1.00_fp90_run03.csv  f8a87eefdbff f8a87eefdbff
+AYNI  EX3_BTO_plain_fr1.00_fp90_run01.csv  a83b36948903 a83b36948903
+AYNI  EX3_BTO_plain_fr1.00_fp90_run02.csv  def8b7217d28 def8b7217d28
+AYNI  EX3_BTO_plain_fr1.00_fp90_run03.csv  e63769882332 e63769882332
+AYNI  EX3_YAKO_fibre_fr1.00_fp90_run01.csv  442ee5bd2e72 442ee5bd2e72
+AYNI  EX3_YAKO_fibre_fr1.00_fp90_run02.csv  ab59ab44d2b2 ab59ab44d2b2
+AYNI  EX3_YAKO_fibre_fr1.00_fp90_run03.csv  ecca5b48d1bf ecca5b48d1bf
+AYNI  EX3_YAKO_plain_fr1.00_fp90_run01.csv  0fd332e75d09 0fd332e75d09
+AYNI  EX3_YAKO_plain_fr1.00_fp90_run02.csv  8a4c03a09773 8a4c03a09773
+AYNI  EX3_YAKO_plain_fr1.00_fp90_run03.csv  2c9e7c6324db 2c9e7c6324db
+OZET: aynı 18 fark 0 toplam 18

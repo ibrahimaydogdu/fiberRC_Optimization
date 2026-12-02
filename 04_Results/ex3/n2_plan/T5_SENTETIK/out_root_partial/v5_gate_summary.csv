@@ -1,0 +1,8 @@
+﻿tasarım;PatLLF;kapı;sütun;oturum;durum;ölçülen;dolu;boş
+N2-A1;P00;V5-B1 üst;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";4;0
+N2-A1;P00;V5-B1 alt;A=B;G;GEÇTİ;"min 1.0000 (E1), max 1.0000 (E1); band dışı 0; sentinel 0";4;0
+N2-A1;P00;V5-B1b;A=B;G+W;GEÇTİ;"max 0.980392 (E1 üst); tolerans dışı 0 yüz";8;0
+N2-A1;P00;V5-KESME;"A (Vu(d) + ETABS sabitleri; V4-B2 tanımı; BİLGİ)";G;BİLGİ(BOŞ-GEÇİŞ);"min 1.0000 (E2), max 1.0000 (E2); band dışı 0 (beklenen < 1: Vu(d) < Vu uç)";2;2
+N2-A1;P00;V5-T-ENV;A=B;G;BOŞ-GEÇİŞ;"durum uyuşmazlığı 0; eşik-yakını muaf 0";0;4
+N2-A1;P00;V5-CD3;X (muafiyetli, BİLGİ);G;BİLGİ;"satır 3 (ETABS D/C > 0,3); min 1.000, maks 1.000; <0,95: 0; kritik satır 1.000";3;0
+N2-A1;P00;V5-CD1;X (muafiyetli program sütunu);G;BOŞ-GEÇİŞ;"ETABS D/C > 1 ve program ≤ 1: 0 satır; ETABS kritik 0.8000; program D/C > 1: 0";0;1

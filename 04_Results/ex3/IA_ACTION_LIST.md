@@ -2,18 +2,20 @@
 
 **Güncelleme 2026-12-02:** IA "K1–K7 önerilerini onaylıyorum, devam et" dedi (IA-1 tamam). Onaylanan yalnız v0.3 taslağındaki Claude önerileri ve K7 T3 SHA'sıdır; IA-2 (PCR-Ö3-T3 ve ikili kümesi geçişi), IA-3, IA-5, IA-6, IA-7 (GATES_V5 dondurma) ve kampanya başlatma ONAYLANMADI. Yeni belgeler: `03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3.md`, `04_Results/ex3/v2e/GATES_V5_READY_TO_FREEZE.md` (dondurulmuş değil).
 
+**Güncelleme 2026-12-02 (2, gerçek kullanıcı onayı):** IA-2 (PCR-Ö3-T3 + ön kayıt ikili kümesi T0 → T3), IA-3 (PCR-Ö3-AX kodlama) ve IA-5 (resmî WP-8 turu) ONAYLANDI. IA-3 uygulandı: `v3c_ax/REGRESS_AX.md` (yeni koşucu `Ex3RunnerT3AX.exe` `8bcc277f…62e1`; 18/18 bit-bit aynı; birim test 12/12). IA-5 için betik hazır, KOŞULMADI (`wp8_official/README.md`; dondurma Gemini commit hash'i bekler). IA-4 (kampanya makinesi/dop) ve IA-7 (GATES_V5 dondurma) ONAYLANMADI/bekliyor; IA-6 (N2) ERTELENDİ (N2 kodu ve ETABS yazılmadı); kampanya başlatma ONAYLANMADI. `EX3_CAMPAIGN_PREREG_v0.3.md` baytları değişmedi (koşucu SHA'sı güncellemesi dondurma kaydına/v0.3 son metnine, Gemini commit sonrası).
+
 **TASLAK.** Baz: `pilot_wp8/PILOT_STATUS.md` §6–§7 (güncellendi). Karar günü **2026-12-15** (IA kararı 2026-12-02; `HANDOFF` 168): önkoşullar P3, P5, P6, P7 tamam değilse Ö3 optimizasyon iddiası makaleden çıkar (metin koşullu). Sayaç: 2026-11-22 + 42 gün = **2027-01-03** (hesaplanmış). Belgeler: `03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3_DRAFT.md` (v0.3), `v3b_regress/REGRESS_T3_T0.md`, `PROGRAM_CHANGE_REQUESTS.md` PCR-Ö3-AX, `v2e/GATES_V5_FREEZE_RECORD_DRAFT.md`, `v2e/N2_PLAN_v3_REQUIREMENTS.md`. Hiçbir şey dondurulmadı/onaylanmadı.
 
 ## 1. IA kararı (öncelik sırasıyla; Claude önerisi parantezde)
 | # | Karar | Son tarih (öneri) | Önerisi / not |
 |---|---|---|---|
 | IA-1 | ✅ **TAMAM 2026-12-02:** **K1–K7** onaylandı (v0.3 §3; K2 AÇIK çelişkisi kapandı) | 12-03 | K1 ph/8 AÇIK; **K2 AÇIK** (GATES_V5_DRAFT §0 "KAPALI" diyor; PCR-T3, pilot, `v5_gate_table.py:30` AÇIK: tutarsızlık, `FREEZE_RECORD` T-1); K3 kodlanmaz; **K4 dd KAPALI** (+%33,8 FE süresi); K5, K6 taslak gibi; K7 T3 `0828f28f…` |
-| IA-2 | **KISMEN:** K7 ile T3 `Ex3Model.dll` SHA'sı (`0828f28f…`) onaylandı. **Ayrı açık onay hâlâ gerekir:** PCR-Ö3-T3 onayı ve ön kaydın ikili kümesinin T0 → T3 geçişi (`EX3_CAMPAIGN_PREREG_v0.3.md` §2) | 12-03 | T3-kapalı ≡ T1 ≡ T2; T0'dan farkı J + burulma tasarımı, beklenmeyen kaynak yok (`REGRESS_T3_T0.md`); T0 ile bit-bit aranmaz |
-| IA-3 | (AÇIK, onaylanmadı) **PCR-Ö3-AX** (kiriş eksenel çekme oranı günlüğü): oran tanımı, uygulama dondurmadan önce | 12-04 | Yalnız koşucu değişir, DLL değişmez; uygulanmazsa PREREG:46 ölçütü "ölçülemedi" kalır |
-| IA-4 | (AÇIK) **Kampanya makinesi ve dop** | 12-04 | Bu makine (i5-11400H, 12 mantıksal) ≈ 0,03–0,055 s/FE; pilot makinesi 0,22–0,31 s/FE (≈ 5–7×). 2,4 M FE: dop 2'de ≈ 13–18 saat (bu makine) ile ≈ 90 saat (pilot makinesi) arası (hesaplanmış, ölçülmedi). Kampanya makinesinde ≥ 1 000 FE ölçümü şart |
-| IA-5 | (AÇIK, onaylanmadı) Resmî WP-8 turu (dondurulmuş ikili, `--dop 2`, tohum 4001–4010, 100 FE) mi, bu teknik pilot kayıt mı | 12-04 | Öneri: ikinci tur resmî kayıt |
-| IA-6 | N2: R-1 (FE-başına x akışı) ve R-2 (E sınıfı marj tanımı) kararı; `Ex3PlanN2` kodlama izni | 12-05 | `N2_PLAN_v3_REQUIREMENTS.md` §6–7. **N2 kapsam notu:** N2 = 7 sınıf-tasarımı (A1, A2, B, C, D, E, F) hold-out kapsama/kapı kontrolüdür; kampanya optimumlarının doğrulaması DEĞİLDİR. Optimum doğrulaması V3 hold-out'tur (E-2, ≥ 3 gerçek optimum). Onay açık değil, kod yazılmadı |
-| IA-7 | GATES_V5 dondurma (K'lar + T-1…T-5 + açık onay, AGENTS kural 10) | 12-08 | K'lar tamam; **dondurma açık onayı verilmedi**. Aday: `v2e/GATES_V5_READY_TO_FREEZE.md` (T-1…T-4 metinde kapandı, T-5 açık); `FREEZE_RECORD` §3 adım 2, 7 |
+| IA-2 | ✅ **ONAYLANDI 2026-12-02:** PCR-Ö3-T3 ve ön kaydın ikili kümesinin T0 → T3 geçişi (K7 T3 `Ex3Model.dll` SHA'sı `0828f28f…` zaten onaylıydı). Dondurma = Gemini commit hash'i + IA-7; `PROGRAM_CHANGE_REQUESTS.md` PCR-Ö3-T3 durumu güncellendi | 12-03 | T3-kapalı ≡ T1 ≡ T2; T0'dan farkı J + burulma tasarımı, beklenmeyen kaynak yok (`REGRESS_T3_T0.md`); T0 ile bit-bit aranmaz |
+| IA-3 | ✅ **ONAYLANDI ve UYGULANDI 2026-12-02:** **PCR-Ö3-AX** (kiriş eksenel çekme oranı günlüğü; tanım PCR metni aynen). Kopya koşucu `program_work/Ex3RunnerT3AX/`, SHA `8bcc277f…62e1`; regresyon `v3c_ax/REGRESS_AX.md` | 12-04 | Yalnız koşucu değişir, DLL değişmez; uygulanmazsa PREREG:46 ölçütü "ölçülemedi" kalır |
+| IA-4 | (AÇIK, **ONAYLANMADI**) **Kampanya makinesi ve dop** | 12-04 | Bu makine (i5-11400H, 12 mantıksal) ≈ 0,03–0,055 s/FE; pilot makinesi 0,22–0,31 s/FE (≈ 5–7×). 2,4 M FE: dop 2'de ≈ 13–18 saat (bu makine) ile ≈ 90 saat (pilot makinesi) arası (hesaplanmış, ölçülmedi). Kampanya makinesinde ≥ 1 000 FE ölçümü şart |
+| IA-5 | ✅ **ONAYLANDI 2026-12-02:** resmî WP-8 turu (dondurulmuş ikili, `--dop 2`, tohum 4001–4010, 100 FE). Betik HAZIR, **KOŞULMADI**: `wp8_official/run_wp8_official.sh` + `README.md`; koşu ancak Gemini dondurma commit hash'i (`FROZEN_COMMIT`) ve SHA doğrulamasından sonra | 12-04 | Öneri: ikinci tur resmî kayıt |
+| IA-6 | **ERTELENDİ (IA 2026-12-02): N2 kodu/ETABS yazılmaz.** N2: R-1 (FE-başına x akışı) ve R-2 (E sınıfı marj tanımı) kararı; `Ex3PlanN2` kodlama izni | 12-05 | `N2_PLAN_v3_REQUIREMENTS.md` §6–7. **N2 kapsam notu:** N2 = 7 sınıf-tasarımı (A1, A2, B, C, D, E, F) hold-out kapsama/kapı kontrolüdür; kampanya optimumlarının doğrulaması DEĞİLDİR. Optimum doğrulaması V3 hold-out'tur (E-2, ≥ 3 gerçek optimum). Onay açık değil, kod yazılmadı |
+| IA-7 | (**ONAYLANMADI, bekliyor**) GATES_V5 dondurma (K'lar + T-1…T-5 + açık onay, AGENTS kural 10) | 12-08 | K'lar tamam; **dondurma açık onayı verilmedi**. Aday: `v2e/GATES_V5_READY_TO_FREEZE.md` (T-1…T-4 metinde kapandı, T-5 açık); `FREEZE_RECORD` §3 adım 2, 7 |
 | IA-8 | 12-11 ara karar; **12-15 karar günü** (iddia kalır / çıkar) | 12-11, 12-15 | W-2 lif fiyatı yanıtsız: 90 TL/kg ÇŞİDB kalır |
 
 ## 2. Gemini (git; Claude yazmaz)
@@ -25,9 +27,9 @@
 ## 3. Claude (IA kararından sonra; ETABS yok)
 | # | İş | Süre | Önkoşul |
 |---|---|---|---|
-| C-1 | PCR-AX kodlama + bit-bit regresyon (T3-kapalı çıktısına karşı, ≥ 3 tohum, `--dop 1`) | 0,5 gün | IA-3 |
+| C-1 | ✅ **YAPILDI 2026-12-02:** PCR-AX kodlama + bit-bit regresyon (T3-kapalı çıktısına karşı, 3 tohum, `--dop 1`: 18/18 aynı) | 0,5 gün | IA-3 |
 | C-2 | v0.3 son metin (v0.3.md yazıldı, dondurulmadı); `GATES_V5.md` (donmuş sürüm; READY_TO_FREEZE yazıldı) + kayıt tablosu | 1 gün | IA-2, IA-7, G-1 (IA-1 tamam) |
-| C-3 | Resmî WP-8 (~10 dk, tek sayfa) | 0,5 gün | G-1/IA-5, dondurulmuş ikili |
+| C-3 | Resmî WP-8 (~10 dk, tek sayfa); betik hazır (`wp8_official/`), KOŞULMADI | 0,5 gün | Gemini dondurma commit'i (`FROZEN_COMMIT`), IA-5 ✅ |
 | C-4 | `Ex3PlanN2` kodu + iki bağımsız çalıştırma + `ELENENLER.md` | 1–2 gün | IA-6, K2/K4 |
 | C-5 | Kampanya başlatma (IDE açık, makine uyumaz) | `PILOT_STATUS` §7: en geç 12-12 (dop 4, 33 saat varsayımıyla); **dop 2 + pilot makinesi hızında ≈ 90 saat ⇒ en geç ≈ 12-10/11**; bu makinede ≈ 13–18 saat ⇒ 12-14'e kadar | P3, P5, P6, P7 tamam + IA açık onayı |
 
@@ -50,4 +52,4 @@
 | 12-10 – 12-14 | C-5 kampanya başlangıcı (yalnız tüm önkoşullar tamamsa; başlangıç dop/makine hızına bağlı, yukarıda) | Claude (IDE açık) |
 | 12-15 | **Karar günü** (önkoşullar tam + kampanya sürüyor/bitmiş ⇒ iddia kalır) | IA |
 
-**Önkoşul durumu (2026-12-02):** K1–K7 = tamam; IA-2/3/5/6/7 = açık. P4 (T3 ↔ T0) = ölçüldü, bit-bit değil, fark açıklandı (`REGRESS_T3_T0.md`); P9 = PCR-AX taslağı yazıldı, uygulanmadı; P3, P5, P6, P7, P8, P10 = **SAĞLANMADI/AÇIK** (IA-2, IA-7, G-1, E-1 bekliyor; IA-1 tamam). Uyarı: "önkoşullar tamam" = 12-15 eşiği; "Ö3 sonucu hazır" değildir.
+**Önkoşul durumu (2026-12-02, güncel):** K1–K7 = tamam; IA-2/3/5 = onaylı; IA-4/IA-7 = bekliyor; IA-6 = ertelendi. P4 (T3 ↔ T0) = ölçüldü, bit-bit değil, fark açıklandı (`REGRESS_T3_T0.md`); **P9 = PCR-AX uygulandı (günlük alanı var; 12 × 100 FE ölçümünde uygun FE'lerde en büyük oran 0; resmî WP-8'de yeniden ölçülür)**; P3, P5, P6, P7, P8, P10 = **SAĞLANMADI/AÇIK** (IA-2, IA-7, G-1, E-1 bekliyor; IA-1 tamam). Uyarı: "önkoşullar tamam" = 12-15 eşiği; "Ö3 sonucu hazır" değildir.

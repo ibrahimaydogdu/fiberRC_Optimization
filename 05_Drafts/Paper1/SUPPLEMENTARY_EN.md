@@ -86,15 +86,15 @@ Table S2. Decisions taken after results were seen, with the project record
 
 | Step | Date | Results seen before the decision | Project record |
 |:---|:---|:---|:---|
-| Pre-design protocol and coverage threshold | 2026-11-02 | no | `03_Code_Execution/PREDESIGN_PROTOCOL.md` §6 |
+| Pre-design protocol and coverage threshold | 2026-11-02 | yes (360-run earlier campaign and box coverage measurement, 2026-11-01; `00_System/HANDOFF.md` item 68) | `03_Code_Execution/PREDESIGN_PROTOCOL.md` §6 |
 | Coverage test of the pre-design box (0 of 10, 0 of 30) | 2026-11-03 | no | `00_System/HANDOFF.md` items 71-72 |
-| First stage, 1,000 FE | 2026-11-03 to 2026-11-05 | no | `04_Results/ablation_stats.md` |
-| One-dimension move for BBO and TSA (second stage, 540 runs, 10,000 FE) | 2026-11-05 to 2026-11-09 | yes | `04_Results/phase2_stats.md`; protocol §8 |
+| First stage, 1,000 FE | 2026-11-03 to 2026-11-04 | partly (2-seed pilot and failed coverage test seen; protocol frozen before the runs) | `04_Results/ablation_stats.md` |
+| One-dimension move for BBO and TSA (second stage, 540 runs, 10,000 FE) | 2026-11-04 to 2026-11-09 | yes | `04_Results/phase2_stats.md`; protocol §8 |
 | Fibre-capacity pre-design | 2026-11-09 | yes | protocol §9 |
-| Control points at 20,000 and 30,000 FE | 2026-11-09 to 2026-11-13 | yes | `04_Results/phase3_stats.md` Part 1 |
-| All-dimension move as the main series (third stage, 240 runs) | decided 2026-11-13; finished 2026-11-15 | yes | `04_Results/phase3_stats.md` Part 2 |
+| Control points at 20,000 and 30,000 FE | approximately 2026-11-09 to 2026-11-13 (uncertain by one day) | yes | `04_Results/phase3_stats.md` Part 1 |
+| All-dimension move as the main series (third stage, 240 runs) | runs decided 2026-11-13; main-series status decided 2026-11-16; finished 2026-11-15 | yes | `04_Results/phase3_stats.md` Part 2 |
 | Deflection constraint of Example 1, campaigns 1-4 | 2026-11-18 and 2026-11-19 | yes | `04_Results/ex2_stats_campaign4.md` |
-| Rule for the designs re-analysed in ETABS | November 2026 | yes | `04_Results/ex1_v3/` |
+| Rule for the designs re-analysed in ETABS | Example 1: 2026-11-20; Example 3: 2026-11-21 | yes | `04_Results/ex1_v3/` |
 | Campaign rules of Example 2 | not frozen | no campaign run | `03_Code_Execution/EX3_CAMPAIGN_PREREG.md` |
 
 Table S3. Additional load assumptions of Example 3 (thicknesses are assumptions; no source has been entered for them)

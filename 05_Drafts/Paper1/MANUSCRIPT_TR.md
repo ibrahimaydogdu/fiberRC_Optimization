@@ -479,18 +479,18 @@ Koşu kayıtları. İki kampanya sürümünün (Faz 2 ve Faz 3) ikilileri arası
 
 Çizelge 18, sonuçlar görüldükten sonra alınan kararları alındıkları sırayla listeler.
 
-Table: Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
+Çizelge 18. Sonuçlar görüldükten sonra alınan kararlar (tarihler proje kaydındandır)
 
 | Adım | Tarih | Karardan önce görülen sonuç | Sonuç |
 |:---|:---|:---|:---|
-| Ön tasarım protokolü ve kapsama eşiği (10'da en az 9; marj -2/+3) | 2026-11-02 | hayır | kutu 2026-11-03'te testi geçmedi (10'da 0); ÖT-kutu kolu kontrol kolu olarak raporlandı |
-| İlk aşama, 1 000 FE, R, A, C, ÖT-kutu kolları | 2026-11-03 ile 2026-11-05 | hayır (protokol önce donduruldu) | A ve C kolları sürdürüldü |
-| BTO ve ATO için tek boyutlu hamle (k = 1), ikinci aşama, 10 000 FE'de 540 koşu | 2026-11-05 ile 2026-11-09 | evet (ilk aşama sonuçları) | ana seri için sonradan geri alındı (aşağıda) |
+| Ön tasarım protokolü ve kapsama eşiği (10'da en az 9; marj -2/+3) | 2026-11-02 | evet (360 koşuluk önceki kampanya ve kutunun kapsama ölçümü, 2026-11-01) | kutu 2026-11-03'te testi geçmedi (10'da 0); ÖT-kutu kolu kontrol kolu olarak raporlandı |
+| İlk aşama, 1 000 FE, R, A, C, ÖT-kutu kolları | 2026-11-03 ile 2026-11-04 | kısmen (2 tohumluk pilotun ve başarısız kapsama testinin sonuçları görüldü; ablasyon protokolü koşulardan önce donduruldu) | A ve C kolları sürdürüldü |
+| BTO ve ATO için tek boyutlu hamle (k = 1), ikinci aşama, 10 000 FE'de 540 koşu | 2026-11-04 ile 2026-11-09 | evet (ilk aşama sonuçları) | ana seri için sonradan geri alındı (aşağıda) |
 | Lifli kapasiteli ön tasarım (lif tipi ve doz ızgarası) | 2026-11-09 | evet (ikinci aşama sonuçları) | ön tasarım protokolü §9'da kayıtlı |
-| 20 000 ve 30 000 FE kontrol noktaları (YAKO, ATO; n = 10) | 2026-11-09 ile 2026-11-13 | evet | bütçe üst sınır olarak belirtildi |
-| BTO ve ATO için tüm-boyut hamleye ana seri olarak dönüş (üçüncü aşama, 10 000 FE'de 240 koşu) | karar 2026-11-13; bitiş 2026-11-15 | evet (tek boyutlu sonuçlar) | tek boyutlu seri sonradan seçilmiş varyanttır (Ek Materyal) |
+| 20 000 ve 30 000 FE kontrol noktaları (YAKO, ATO; n = 10) | yaklaşık 2026-11-09 ile 2026-11-13 (tarihler bir gün belirsiz) | evet | bütçe üst sınır olarak belirtildi |
+| BTO ve ATO için tüm-boyut hamleye ana seri olarak dönüş (üçüncü aşama, 10 000 FE'de 240 koşu) | koşular 2026-11-13'te kararlaştırıldı; ana seri statüsü 2026-11-16'da; bitiş 2026-11-15 | evet (tek boyutlu sonuçlar) | tek boyutlu seri sonradan seçilmiş varyanttır (Ek Materyal) |
 | Örnek 1'de sehim kısıtının bağlayıcı yapılması; kampanyalar 1-4 | kampanya 3 2026-11-18'de, kampanya 4 2026-11-19'da bitti | evet (önceki kampanyalar ve dış değerlendirme) | kampanyalar 1-4 birlikte raporlanır |
-| ETABS'te yeniden analiz edilen tasarımların seçim kuralı | Kasım 2026, optimizasyon sonuçlarından sonra | evet | küme seçilmiş bir kümedir |
+| ETABS'te yeniden analiz edilen tasarımların seçim kuralı | Örnek 1: 2026-11-20; Örnek 3: 2026-11-21 (ikisi de optimizasyon sonuçlarından sonra) | evet | küme seçilmiş bir kümedir |
 | Örnek 2 kampanya kuralları (ön kayıt) | dondurulmadı; dondurma tarihi açık | kampanya koşulmadı | kampanya koşulmadı |
 
 Lif verisi ve fiyatı. Artık eğilme dayanımları $f_{R1}$ ve $f_{R3}$, lif üreticisinin sağladığı karakteristik değerlerdir; istatistiksel dayanakları belgelenmemiştir. Değerler ticari olarak gizlidir ve yeniden üretilmemiştir; sonuçlar bu nedenle $f_R \times 0{,}8$ ve $\times 0{,}6$ duyarlılığıyla raporlanır [SONUÇ BEKLİYOR: örnekler için duyarlılık sonuçları; Critic, IA]. Sağlanan değerler karakteristik değil ortalama ise lif katkısı olduğundan fazla hesaplanır. Lif birim fiyatı 90 TL/kg ÇŞİDB 2026 pozundandır; tedarikçi teklif vermemiştir ve lif fiyatına duyarlılık analizleri (sıfır fiyat ve başabaş fiyatı dahil) Ek Materyaldedir. Tezdeki lif fiyatları (3,50 ve 4,75 $/kg) kaynağa bağlanamadığından ana senaryoda kullanılmaz. Lifli senaryolarda lif dozunun pozitif olduğu koşu oranı raporlanır [SONUÇ BEKLİYOR: örnek ve yöntem başına lif dozu > 0 olan koşu oranı; koşu dosyalarından yeniden sayım; Critic, IA]. Lifli arama uzayı lifsiz tasarımı içerir; bu nedenle senaryolar arasındaki fark lif etkisini arama verimliliğiyle karıştırır ve pozitif doz payı bilgidir, ekonomiye ilişkin bir bulgu değildir. Sonuçlar kesit modeline, birim fiyatlara ve arama uzayına bağlıdır ve lifin ekonomik olup olmadığı konusunda genel bir hüküm verilmez.

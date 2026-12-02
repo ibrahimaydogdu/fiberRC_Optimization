@@ -1,0 +1,5 @@
+﻿design;session;tag;combo;element;group;etabs_top_req;etabs_bot_req;etabs_av_s;prov_top;prov_bot;prog_top_nt;prog_bot_nt;prog_top_nt0;prog_bot_nt0;prog_av_s_etabsform;nt_max_N;vu_max_N;vc_N;prov_av_s;etabs_tlng;etabs_ttrn;prog_tu_kNm;prog_phiTth_kNm;prog_t_req;prog_al;prog_atps_req;prog_atps;prog_top_t1;prog_bot_t1;prog_top_t1_nt0;prog_bot_t1_nt0;prog_tors_tot_t1;prog_vreb_t1
+N2-A1;G;N2-A1_P75;SYN-C1;E1;BG1;400.0;300.0;0.25;408.0;306.0;400.0;300.0;0;0;0.25;0;100000;80000;0.3;0;0;2.0;10.0;0;0;0;0;400.0;300.0;0;0;0;0.25
+N2-A1;G;N2-A1_P75;SYN-C1;E2;BG1;500.0;350.0;0.3;510.0;357.0;500.0;350.0;0;0;0.3;0;100000;80000;0.3;0;0;2.0;10.0;0;0;0;0;500.0;350.0;0;0;0;0.3
+N2-A1;G;N2-A1_P75;SYN-C1;E3;BG2;600.0;400.0;0.35;612.0;408.0;600.0;400.0;0;0;0.35;0;100000;80000;0.3;0;0;2.0;10.0;0;0;0;0;600.0;400.0;0;0;0;0.35
+N2-A1;G;N2-A1_P75;SYN-C1;E4;BG2;700.0;450.0;0.4;714.0;459.0;700.0;450.0;0;0;0.4;0;100000;80000;0.3;0;0;2.0;10.0;0;0;0;0;700.0;450.0;0;0;0;0.4

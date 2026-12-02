@@ -1,0 +1,14 @@
+PASS AX0 fy = 420 MPa (BeamDesignGravity.Fy)
+PASS AX1a +X yuku (+100 kN, serbest uca, uzaga dogru) -> istasyon N = +100 (cekme +)  [100.000;100.000;100.000;100.000;100.000;100.000;100.000;100.000;100.000]
+PASS AX1b -X yuku (-60 kN, basinc) -> istasyon N = -60 (basinc -)  [-60.000;-60.000;-60.000;-60.000;-60.000;-60.000;-60.000;-60.000;-60.000]
+PASS AX2a GroupTension 100 kN cekme (basinc -80 yok sayilir) -> 100 000 N  [actual 100000, expected 100000]
+PASS AX2b oran = NtMax/(0,9 fy (AsTop+AsBot)), elle 100000/567000  [actual 0.17636684303350969, expected 0.17636684303350969]
+PASS AX2c elle sayi tutarli (0,9 x 420 x 1500 = 567000)  [actual 0.17636684303350969, expected 0.176366843033509]
+PASS AX2d yalniz basinc -> NtMax 0 -> oran 0  [actual 0, expected 0]
+PASS AX2e As sonsuz (kesit yetersiz) -> NaN; As = 0 -> NaN
+PASS AX3a oran = 0,02 tam: over sayilmaz (> 0,02 kurali); BG1 max 0,02
+PASS AX3b uygun olmayan FE: MaxAll 0,05; MaxFeas hala 0,02; OverFeas 0
+PASS AX3c uygun FE 0,05 > 0,02: OverFeas 1; NtMax kN = 0,05 x 0,9 x 420
+PASS AX4 Ex3Problem.Evaluate(xMid): oran fonksiyonu = elle formul (her grup)  [BG1: NtMax 0.000 kN, AsTop 1461.5, AsBot 873.5, oran 0.0000E+000; BG2: NtMax 0.000 kN, AsTop 1193.1, AsBot 824.4, oran 0.0000E+000; ]
+
+PCR-AX testleri: 12 gecti, 0 basarisiz

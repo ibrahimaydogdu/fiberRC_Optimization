@@ -1,5 +1,7 @@
 # 📍 PROJECT_STATE.md
 
+**Oturum 174 (2026-12-02, Claude Code):** K1–K7, IA-2/3/4/5/7 IA onaylı; PCR-Ö3-T3 ve PCR-Ö3-AX uygulandı (`Ex3RunnerT3AX`, regresyon 18/18); N2 kampanyadan önce; resmî WP-8 betiği hazır, Gemini dondurma commit'i bekliyor; Tablo 18/S2 kronolojisi düzeltildi. Kampanya başlamadı; dondurma/doğrulama iddiası yok (HANDOFF 174).
+
 **Oturum 171 (2026-12-01, Claude Code):** pilot WP-8 --dop 2 tekrarı eski koşuyla 98/98 bit-bit aynı (ön-dondurma teknik pilot); T3-kapalı ↔ T0 bit-bit DEĞİL (0/18, J/T1 burulma kaynaklı); PCR-Ö3-AX, prereg v0.3 ve GATES_V5 dondurma kaydı TASLAK; Ek S7, Maliyet_Metraj.xlsx (7 tasarım, geri çözülmüş miktarlar) yazıldı. Dondurma/doğrulama iddiası yok; IA kararları ve ETABS N2 bekliyor (`04_Results/ex3/IA_ACTION_LIST.md`, HANDOFF 171).
 
 **Ö3 güncelleme (2026-11-23, V2e; İÇ+DIŞ HAKEM, otomatik mod; IA'ya raporlanır, geri alınabilir):** V2d hakem turu sonrası ucuz ETABS teşhisleri (n1, mid): PatLLF eşiği 0,4–0,5 (alt yüz, adı konmuş kombinasyon yok, mekanizma AÇIK); B2 nedeni d değil, ETABS sabitleri (fyt = min(fy; 413,685), Vc 0,1661√f'c; ACI sabitli program/ETABS 0,926–0,966); PCR-Ö3-T2 TASLAK (d bağlanmadı; ph/8 bayrağı ayrı kopyada 175/175, bit-bit); desen ACI 6.4.2/6.4.3.3 FEM karşılaştırması; `V2D_ERRATA.md`, `N2_PLAN.md`; N2 ETABS koşusu YAPILMADI; hiçbir sayı makale bulgusu değildir. Rapor: `04_Results/ex3/v2e/V2E_REPORT.md`.
