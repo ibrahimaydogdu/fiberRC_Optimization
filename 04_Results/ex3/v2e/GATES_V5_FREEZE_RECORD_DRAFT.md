@@ -100,3 +100,21 @@ GATES_V5_DRAFT §7 listesi aynen; ek: "T-1…T-5 çözüldü" (IA onaylamadan), 
 **Dondurma kaydında `v5_gate_table.py` adayı = `v5_gate_table_v2.py` v2.1 (`2c8181a4…7362`)**; önceki v2 (`5cddd468…1d63`) SUPERSEDED; eski `v5_gate_table.py` (`e7ff2e71…c378`) geri dönüş.
 
 **IA kararları 1-4 (gerçek kullanıcı onayı, 2026-12-02), ONAYLANDI:** (1) FEM uç Vu + ETABS `etabs_av_s` yolu yeterli (ETABS uç V2 ek turu yok); (2) N2 ETABS çıktıları `04_Results/ex3/v2d/etabs/N2-X_P00/` (ve `_P75`) altında; (3) **ETABS kurucusu `EtabsEx3Dh` T1 DLL'li (`8ddbb862…`); yalnız not, T3 DLL'li kurucu YAPILMAZ.** Not: dondurma kaydındaki "ETABS yazan araç" T1 DLL, program/kampanya T3 DLL'dir; N2-B, N2-D, N2-F üç tasarımda donatı bayraktan (NoNonSwayExemption) bağımsız aynıdır (`prog_dcr_noexempt` bayrak KAPALI ↔ AÇIK: 0/414 satır fark), dolayısıyla T1'li kurucunun ürettiği model T3'lü olanla aynıdır; bu, `GATES_V5` ETABS-oturum sütununa not olarak yazılır; (4) eksik-girdi stderr uyarısı EKLENDİ (v2.1). **Kalan:** gerçek ETABS verisiyle sınanmadı; Gemini commit (v2.1 + yeni kayıtlar) ve IA'nın `GATES_V5.md` yazım kaydı; **`GATES_V5.md` OLUŞTURULMADI, DONDURULMADI.**
+
+## 7. Gemini commit hash'i işlendi (2026-12-02; DONDURULMADI, `GATES_V5.md` OLUŞTURULMADI)
+
+Hash kullanıcı mesajında yazılı gelmedi; `git log` (salt-okunur) ile okundu, çalışma ağacı temiz (`git status` boş).
+
+| Öğe | Değer |
+|---|---|
+| v2.1 + T-5 kayıtları commit'i | `f1d0a0f11039fb92ef53e57990024f532f481521` (2026-12-02 18:48:32 +03:00) |
+| HANDOFF (54) commit'i | `2c73a5bff9a5390689d832041d24479655d4a5b5` (18:49:00 +03:00) |
+| Önceki commit'ler | WP-8 dondurma `bcff70a4004540f146dc5392a8da6f6f279772b0`; N2 kodu/T5 `83fe9d54c0885d22291a641c6b068a77ad083aa5` |
+| `v5_gate_table_v2.py` SHA-256 (commit sonrası ölçüldü) | `2c8181a45caba8d740a069474c0a41510e09b87bfa16a64388c7b3fcc3447362` (önceki kayıtla aynı) |
+| `v5_gate_table.py` SHA-256 | `e7ff2e712138080503bf2636f0bc56e80742479dd4df07b1cc7acf19dae7c378` (değişmedi) |
+
+K1–K7 IA kararları (K1 ph/8 AÇIK; K2 NoNonSwayExemption AÇIK; K3 ShearAtFace kodlanmaz; K4 IncludeDD KAPALI; K5 MAX_RULE aynen; K6 2^8 desen eklenmez; K7 DLL `0828f28f…3477`) §4 tablosuna `GATES_V5.md` yazılırken işlenecek. Kalan: IA'nın `GATES_V5.md` yazım kaydı onayı ve IA açık onayı (AGENTS kural 10).
+
+## 8. `GATES_V5.md` yazıldı (2026-12-02, IA kayıt onayı sonrası)
+`04_Results/ex3/v2e/GATES_V5.md` oluşturuldu (SHA-256 ve bayt: bu bölümün altındaki satır). Dondurma = Gemini commit hash'i; ETABS P00 öncesi commit zorunlu. Dosya P00 sonrası düzenlenmez.
+GATES_V5.md SHA-256 c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258, 8294 bayt
