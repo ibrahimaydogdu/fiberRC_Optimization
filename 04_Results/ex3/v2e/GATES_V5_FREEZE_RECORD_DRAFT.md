@@ -118,3 +118,6 @@ K1–K7 IA kararları (K1 ph/8 AÇIK; K2 NoNonSwayExemption AÇIK; K3 ShearAtFac
 ## 8. `GATES_V5.md` yazıldı (2026-12-02, IA kayıt onayı sonrası)
 `04_Results/ex3/v2e/GATES_V5.md` oluşturuldu (SHA-256 ve bayt: bu bölümün altındaki satır). Dondurma = Gemini commit hash'i; ETABS P00 öncesi commit zorunlu. Dosya P00 sonrası düzenlenmez.
 GATES_V5.md SHA-256 c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258, 8294 bayt
+
+## 9. DONDURMA KAYDI (2026-12-02)
+`GATES_V5.md` commit hash'i: `834989e7ad310001f87422bd69682481d3e3897e` (2026-12-02 19:46:55 +03:00); HANDOFF (56) commit'i `5799d372a72522acae0712f0b7407f1341d80485`. Depodaki bayt (`git show`) ile çalışma kopyası SHA-256 eşit: `c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258`. Çalışma ağacı temiz. Dondurma zaman damgası = bu commit hash'i; ETABS P00 öncesi koşul sağlandı. `GATES_V5.md` bundan sonra düzenlenmez.

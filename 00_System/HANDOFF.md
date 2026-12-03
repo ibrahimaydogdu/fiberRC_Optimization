@@ -451,3 +451,13 @@ Dondurma commit bcff70a…, `Ex3RunnerT3AX` 8bcc277f…; 80 koşu × 100 FE, 13:
 Kim: Claude Code. Ne: `04_Results/ex3/v2e/GATES_V5.md` oluşturuldu (SHA-256 `c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258`, 8 294 bayt; içerik READY_TO_FREEZE §0–§9 + kayıt tablosu; IA kayıt onayı verildi). `GATES_V5_FREEZE_RECORD_DRAFT.md` §7 (commit hash'leri f1d0a0f…, 2c73a5b…) ve §8 eklendi. Gemini'ye: GATES_V5.md + FREEZE_RECORD_DRAFT + HANDOFF commit et, hash'i bildir; hash = dondurma zaman damgası. ETABS P00'dan ÖNCE commit şart. Dosya sonra düzenlenmez.
 
 | 2026-12-02 (56) | Gemini | GATES_V5.md dondurma kaydi commit edildi (834989e, 1 dosya); push tamam | 04_Results/ex3/v2e/GATES_V5.md, HANDOFF.md | ETABS P00 oturumu |
+
+## (181) Claude Code, 2026-12-02: GATES_V5 dondurma kaydı
+`GATES_V5.md` commit `834989e7ad310001f87422bd69682481d3e3897e`; SHA doğrulandı (depo = çalışma kopyası). `GATES_V5_FREEZE_RECORD_DRAFT.md` §9 eklendi (Gemini commit eder). Sıradaki: N2 ETABS oturumu (IA), ≥1000 FE ölçümü, kampanya (açık onayla).
+
+## (182) Claude Code, 2026-12-02: kampanya öncesi ≥1000 FE süre ölçümü
+Kim: Claude Code. Ne: `04_Results/ex3/timing_1000fe/` (run_timing.sh, bin/ = dondurulmuş `v3c_ax/bin_ax` kopyası, out/, logs/). Koşu 16:54:15Z–16:57:10Z, YAKO/ATO/BTO/RAND × lifsiz/lifli, 1 koşu × 1000 FE, tohum 9001 (kampanya/WP-8 tohumlarından ayrı), `--dop 2 --noex 1 --dd 0`, ETABS yok, 8/8 `errors=0`, stderr boş. DLL SHA'ları `EXPECTED_SHA256.txt` ile aynı.
+Sonuç (s/FE; lifsiz YAKO/ATO/BTO/RAND): 0,0431 / 0,0441 / 0,0409 / 0,0394; lifli: 0,0449 / 0,0439 / 0,0446 / 0,0435. Aralık 0,039–0,045; ortalama lifsiz 0,0420, lifli 0,0445, genel 0,0432.
+Tahmin (`--dop 2`, ETABS kapalı): 1 M FE ≈ 6,0 saat; kampanya 1,8 M FE ≈ 10,8 saat. RAND'in kampanyadaki koşu/FE sayısı ön kayıttan DOĞRULANMADI; önceki varsayım 2,4 M FE ise ek ≈ 14 saat (toplam ≈ 25 saat). Önceki 12,5–19 saat tahmininden alt uca yakın.
+Sınırlar: hücre başına tek tohum/tek koşu; 10 000 FE'de süre değişebilir; ETABS açıkken yavaşlar; pilot makinesine uygulanmaz. Makale bulgusu değildir.
+Gemini'ye: `timing_1000fe/` ve bu girişi commit et. Sıradaki: N2 ETABS oturumu (IA; B, D, F; her biri P00 sonra P75), sonra kampanya kararı (açık onayla; RAND sayısı ön kayıttan teyit edilecek).
