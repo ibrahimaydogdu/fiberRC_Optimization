@@ -1,0 +1,20 @@
+yazýldý 04_Results/ex3/n2_plan/gates_real\V5_GATE_TABLE.md satýr 367
+('V5-B1', 'GEÇTÝ') 86
+('V5-B1', 'KALDI') 18
+('V5-B1b', 'GEÇTÝ') 13
+('V5-B1b', 'KALDI') 13
+('V5-CD1', 'BOÞ-GEÇÝÞ') 48
+('V5-CD1', 'GEÇTÝ') 4
+('V5-CD3', 'BÝLGÝ') 52
+('V5-CD3', 'GEÇTÝ') 10
+('V5-CD3', 'KALDI') 4
+('V5-KESME', 'BOÞ-GEÇÝÞ') 2
+('V5-KESME', 'BÝLGÝ') 1
+('V5-KESME', 'BÝLGÝ(BOÞ-GEÇÝÞ)') 3
+('V5-KESME', 'BÝLGÝ(GEÇTÝ)') 2
+('V5-KESME', 'BÝLGÝ(KALDI)') 24
+('V5-KESME', 'GEÇTÝ') 2
+('V5-P75', 'BÝLGÝ') 13
+('V5-T-AL', 'GEÇTÝ') 20
+('V5-T-ENV', 'BOÞ-GEÇÝÞ') 32
+('V5-T-ENV', 'GEÇTÝ') 20
