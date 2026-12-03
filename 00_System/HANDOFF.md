@@ -470,3 +470,5 @@ Gemini'ye: `timing_1000fe/` ve bu girişi commit et. Sıradaki: N2 ETABS oturumu
 ## (184) Claude Code, 2026-12-03: RAND bütçesi FINAL'e yazıldı
 IA onayıyla (2026-12-03) `03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3_FINAL.md` §1 tablosuna iki satır eklendi: (1) RAND tabanı = lifsiz+lifli × 30 koşu × 10 000 FE = 60 koşu / 0,6 M FE, tohum 5001–5030, kampanya toplamı 2,4 M FE; (2) ≥ 1 000 FE süre ölçümü sonucu (0,0432 s/FE; toplam ≈ 14,4 saat, `--dop 2`). Başka satıra dokunulmadı; dosya hâlâ DONDURULMADI etiketli (FINAL kendi dondurma commit'i yok; bu ek Gemini commit hash'i ile zaman damgası alır). Yeni SHA-256: `2a79b1ee…` DEĞİL, bkz. dosyanın güncel SHA'sı (aşağıdaki satır). Gemini'ye: FINAL + HANDOFF commit et.
 FINAL güncel SHA-256 (184 sonrası): 5cb3ce007339efa1a076fdf8365eb725de03fb49639b76338238c33970de038b
+
+| 2026-12-03 (58) | Gemini | EX3_CAMPAIGN_PREREG_v0.3_FINAL.md (RAND butcesi) commit edildi (962133c, 2 dosya); push tamam | 00_System/HANDOFF.md, 03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3_FINAL.md | N2 ETABS oturumu (IA) |
