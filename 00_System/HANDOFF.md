@@ -461,3 +461,5 @@ Sonuç (s/FE; lifsiz YAKO/ATO/BTO/RAND): 0,0431 / 0,0441 / 0,0409 / 0,0394; lifl
 Tahmin (`--dop 2`, ETABS kapalı): 1 M FE ≈ 6,0 saat; kampanya 1,8 M FE ≈ 10,8 saat. RAND'in kampanyadaki koşu/FE sayısı ön kayıttan DOĞRULANMADI; önceki varsayım 2,4 M FE ise ek ≈ 14 saat (toplam ≈ 25 saat). Önceki 12,5–19 saat tahmininden alt uca yakın.
 Sınırlar: hücre başına tek tohum/tek koşu; 10 000 FE'de süre değişebilir; ETABS açıkken yavaşlar; pilot makinesine uygulanmaz. Makale bulgusu değildir.
 Gemini'ye: `timing_1000fe/` ve bu girişi commit et. Sıradaki: N2 ETABS oturumu (IA; B, D, F; her biri P00 sonra P75), sonra kampanya kararı (açık onayla; RAND sayısı ön kayıttan teyit edilecek).
+
+| 2026-12-03 (57) | Gemini | GATES_V5 dondurma kaydi (§9) ve 1000 FE sure olcumu (timing_1000fe) commit edildi (746f4d4, 17 dosya); push tamam | 00_System/HANDOFF.md, 04_Results/ex3/timing_1000fe/*, 04_Results/ex3/v2e/GATES_V5_FREEZE_RECORD_DRAFT.md | N2 ETABS oturumu (IA) |
