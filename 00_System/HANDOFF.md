@@ -493,3 +493,6 @@ Commit e9325ac (bat + `v2d/etabs/N2-B_0/`), 579ac43 (HANDOFF 60). Diğer PC'de E
 
 ## (188) Claude Code, 2026-12-03: N2 ETABS analizi (kapı tablosu gerçek modda)
 6/6 N2 ETABS koşusu tamam (`v2d/etabs/N2-{B,D,F}_{P00,P75}/`, çıkış 0, DONE, dörtlü SHA günlükte). `v5_gate_table_v2.py` v2.1 gerçek modda çalıştırıldı (stderr boş; 6 hücre üretildi): `04_Results/ex3/n2_plan/gates_real/` (V5_GATE_TABLE.md, v5_gate_summary.csv, N2_RESULT_REPORT.md, *_SHA256SUMS.txt). **KESME-B/B-P00:** N2-B GEÇTİ, N2-D BOŞ-GEÇİŞ (4 dolu < 6, post-hoc eşik), N2-F GEÇTİ. **CD3-A/A-P00:** N2-B KALDI (kritik satır program/ETABS 1,113 > 1,10), N2-D GEÇTİ (1,073), N2-F KALDI (1,228); alt bant hepsinde sağlandı (program ETABS'ten yüksek, muhafazakâr yön). V5-CD1 3'ünde BOŞ-GEÇİŞ; B1/B1b 3'ünde GEÇTİ. Açık: ETABS stderr "Cannot open file .Y_" (6 koşuda aynı 132 bayt, etkisi doğrulanmadı); CD3 üst bant nedeni açıklanmadı; çekme 0/tanımsız teyidi. "Doğrulandı/6 hücre geçti" DENMEZ. Dosyalar Gemini'ye commit için (N2-*_0 hatalı deneme klasörleri hariç).
+
+| 2026-12-03 (62) | Gemini | N2 ETABS 6/6 ciktilari (P00/P75) ve gates_real kapi tablosu commit edildi (b87a7cc, 86 dosya); push tamam | 00_System/HANDOFF.md, 04_Results/ex3/n2_plan/gates_real/*, 04_Results/ex3/v2d/etabs/N2-{B,D,F}_{P00,P75}/* | N2 bulgulari (CD3 ust bant, .Y_ uyarisi) ve kampanya karari |
+
