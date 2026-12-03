@@ -472,3 +472,6 @@ IA onayıyla (2026-12-03) `03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3_FINAL.md` 
 FINAL güncel SHA-256 (184 sonrası): 5cb3ce007339efa1a076fdf8365eb725de03fb49639b76338238c33970de038b
 
 | 2026-12-03 (58) | Gemini | EX3_CAMPAIGN_PREREG_v0.3_FINAL.md (RAND butcesi) commit edildi (962133c, 2 dosya); push tamam | 00_System/HANDOFF.md, 03_Code_Execution/EX3_CAMPAIGN_PREREG_v0.3_FINAL.md | N2 ETABS oturumu (IA) |
+
+## (185) Claude Code, 2026-12-03: commit 962133c doğrulandı; N2 ETABS komut listesi
+FINAL RAND/süre eki commit `962133c06a6662e127825ea5112e6f8f665fa3eb` (2026-12-03 08:23:43 +03:00); depodaki FINAL SHA `5cb3ce00…038b` = çalışma kopyası. HANDOFF (58) `3f360067…`. Yeni dosya: `04_Results/ex3/n2_plan/ETABS_SESSION_COMMANDS.md` (kaynaktan çıkarıldı, ETABS'te DENENMEDİ; `--work` zorunlu). Gemini'ye: bu dosya + HANDOFF commit et.
