@@ -2,7 +2,7 @@
 setlocal EnableExtensions
 rem ===================================================================
 rem N2 ETABS oturumu (N2-B, N2-D, N2-F; her biri P00 sonra P75; seri)
-rem Hazirlayan: Claude Code, 2026-12-03. v3 (certutil SHA; acik ETABS durdurmaz).
+rem Hazirlayan: Claude Code, 2026-12-03. v4 (x vektoru tirnakli: virgul arguman ayiriciydi; v3 N2-*_0 hatali klasorler uretti).
 rem Bu dosya 04_Results\ex3\n2_plan\ klasorunde calisir; proje kokunu
 rem kendi konumundan bulur (n2_plan -> ex3 -> 04_Results -> kok).
 rem Gereken: ETABS 22.6.0.4035 (bu bilgisayarda), proje klasorunun tamami.
@@ -51,12 +51,12 @@ tasklist /FI "IMAGENAME eq ETABS.exe" /NH
 
 echo.
 echo === N2 kosusu basliyor (6 tur; toplam yaklasik 25-30 dk) ===
-call :run N2-B 3,0,2,2,2,2,4,0,1,3,0,0 P00 0
-call :run N2-B 3,0,2,2,2,2,4,0,1,3,0,0 P75 0.75
-call :run N2-D 4,0,3,0,2,1,1,1,2,1,1,2 P00 0
-call :run N2-D 4,0,3,0,2,1,1,1,2,1,1,2 P75 0.75
-call :run N2-F 5,0,3,0,3,3,1,0,1,0,0,1 P00 0
-call :run N2-F 5,0,3,0,3,3,1,0,1,0,0,1 P75 0.75
+call :run N2-B "3,0,2,2,2,2,4,0,1,3,0,0" P00 0
+call :run N2-B "3,0,2,2,2,2,4,0,1,3,0,0" P75 0.75
+call :run N2-D "4,0,3,0,2,1,1,1,2,1,1,2" P00 0
+call :run N2-D "4,0,3,0,2,1,1,1,2,1,1,2" P75 0.75
+call :run N2-F "5,0,3,0,3,3,1,0,1,0,0,1" P00 0
+call :run N2-F "5,0,3,0,3,3,1,0,1,0,0,1" P75 0.75
 
 echo.
 echo === Bitti. Ozet ===
