@@ -1,0 +1,4 @@
+
+òülenmeyen ôzel Durum: System.ArgumentException: design vector length 1 <> 12
+   konum: Ex3Model.Ex3Problem.Decode(Int32[] x)
+   konum: EtabsEx3Dh.Program.Main(String[] args) F:\My Drive\MyProjects\Makale Äalçümalarç\2027\SedaDoktora3\03_Code_Execution\program_work\EtabsEx3Dh\Program.vb iáinde: satçr 218
