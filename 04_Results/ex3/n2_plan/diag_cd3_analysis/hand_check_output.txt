@@ -1,0 +1,6 @@
+N2-B_C2_E13_G20    250x450 nb=4 As=1257 P=140.5 Mmaj=73.2 Mmin=3.4 | ETABS 0.593 prog 0.643 prog/E 1.09 | hand lin 0.727/1.367 SRSS 0.668/1.337
+N2-B_C3_E10_G02    400x300 nb=4 As=1257 P=79.5 Mmaj=-33.0 Mmin=-25.8 | ETABS 0.548 prog 0.774 prog/E 1.41 | hand lin 0.818/0.785 SRSS 0.601/0.556
+N2-D_C2_E15_G11    300x300 nb=4 As=1257 P=141.1 Mmaj=50.2 Mmin=-3.6 | ETABS 0.673 prog 0.683 prog/E 1.02 | hand lin 0.817/0.817 SRSS 0.765/0.765
+N2-D_C3_E12_G03    300x350 nb=4 As=1257 P=75.7 Mmaj=33.4 Mmin=-21.4 | ETABS 0.492 prog 0.721 prog/E 1.47 | hand lin 0.805/0.838 SRSS 0.574/0.619
+N2-F_C2_E13_G10    250x300 nb=4 As=1257 P=140.4 Mmaj=-40.8 Mmin=-3.5 | ETABS 0.594 prog 0.578 prog/E 0.97 | hand lin 0.707/0.865 SRSS 0.642/0.813
+N2-F_C3_E18_G07    250x300 nb=4 As=1257 P=69.6 Mmaj=23.8 Mmin=17.3 | ETABS 0.603 prog 0.713 prog/E 1.18 | hand lin 0.793/0.823 SRSS 0.561/0.603

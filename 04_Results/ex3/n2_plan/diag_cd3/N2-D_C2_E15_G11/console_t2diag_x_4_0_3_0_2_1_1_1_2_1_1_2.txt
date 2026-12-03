@@ -1,0 +1,81 @@
+﻿EtabsEx3Dg t2diag 2026-12-03T14:14:25Z; tasarım x:4,0,3,0,2,1,1,1,2,1,1,2 x=4,0,3,0,2,1,1,1,2,1,1,2
+Ex3Model.dll SHA-256 8ddbb86216b210d6129d5bef18ce81b9fa97f0b6febc70656de1df42dc52dfd9
+EtabsEx3Dg.exe SHA-256 c5e651cc2533d29c93b37412fe206911dc5b989529e425f0b61fb64f81791757
+TASARIM x SHA-256 0a2c48b59fe26c4dbf5f72de807e23551839434cb3daa03044d38996027e09eb (4,0,3,0,2,1,1,1,2,1,1,2)
+GATES SHA-256 c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258 (8294 bayt) GATES_V5.md
+ETABS-DOSYA SHA-256 e672b6a1d375c5053dc840f73cd0894bcd1ead48e8bbe541225353aef51ebe3a ETABS.exe 22.6.0.4035
+ETABS-DOSYA SHA-256 1c7ade5ffef67267265c4f582e4698137761fb9c3094cec2d3c60b97302d1e63 ETABSv1.dll 2.8.0.0
+PatLLF argumani: 0
+PROGRAM: maliyet 498895 TL; DIAG kiriş örtüsü 60.0 mm
+=== OTURUM N2-D_C2_E15_G11 G: 23 kombinasyon; SDC atama 1; çerçeve tipi atanıyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0015360864265497271 FEM J 0.001536082633556587 FEM/ETABS-1 = -0.0002 %
+JPROBE C2 ETABS J 0.0011411716385428291 FEM J 0.0011410422628173173 FEM/ETABS-1 = -0.0113 %
+JPROBE C3 ETABS J 0.0015360864265497271 FEM J 0.001536082633556587 FEM/ETABS-1 = -0.0002 %
+JPROBE BG1 ETABS J 0.000999178476845665 FEM J 0.000999535016280512 FEM/ETABS-1 = 0.0357 %
+JPROBE BG2 ETABS J 0.00073307274549113505 FEM J 0.00073330347205172869 FEM/ETABS-1 = 0.0315 %
+KOLON C1: 300 x 350 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 300 x 300 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 300 x 350 (b = Y, h = X) fc 35 rho 0.0100 NBars 4 (b tarafı 2, h tarafı 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adları kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayıt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0|1
+V2b-PREF atama sayısı 114, geri okuma farkı 0; SDC atanan 1 okunan 1
+GATE|V2b-PREF|G|SDC, çerçeve tipi, K, lu oranı, Ds geri okuma|114 overwrite, fark 0; SDC 1|atanan = okunan|GEÇTİ|tag N2-D_C2_E15_G11
+DIAG-B1 kombinasyon sayısı (StartDesign ÖNCE) 23
+AVAILABLE-TABLE Load Combination Definitions | Load Combination Definitions
+DIAG-B2 StartDesign sonrası kombinasyon sayısı 23; kullanıcı dışı (ETABS tarafından eklenen) 0: 
+DIAG-B3 state 0 seçili G11 StartDesign ret 0 kiriş satırı 216
+DIAG-B3 state 1 seçili G11 StartDesign ret 0 kiriş satırı 216
+DIAG-D kolon E15 (ETABS E15) grup C2 kat 2 kombinasyon G11 = U1 1.2D+1.6L fl1 pairY2
+DIAG-D ETABS etiket C6 kat Story2
+PROG-COL-DBG elem E15 ucu 0 pu_N 141075.3 m3_Nmm 48038085 m2_Nmm 0 beta_dns 0.8765 lu_mm 3000 nsX True nsY True d3 1.0000 d2 1.0448 m3use 48038085 m2use 0 dcr 0.6834
+PROG-COL-DBG elem E15 ucu 1 pu_N 131625.3 m3_Nmm 42844261 m2_Nmm 0 beta_dns 0.9394 lu_mm 3000 nsX True nsY True d3 1.0000 d2 1.0431 m3use 42844261 m2use 0 dcr 0.6022
+DIAG-D program D/C (iki uçtan büyük) 0.6834
+DIAG-D ETABS kuvvet istasyon 0 pos 0.0000 P -141.075 V2 25.967 V3 0.000 T 0.000 M2 0.000 M3 48.038 (kN, kN.m)
+DIAG-D ETABS kuvvet istasyon 1 pos 0.8750 P -138.713 V2 25.967 V3 0.000 T 0.000 M2 0.000 M3 25.318 (kN, kN.m)
+DIAG-D ETABS kuvvet istasyon 2 pos 1.7500 P -136.350 V2 25.967 V3 0.000 T 0.000 M2 0.000 M3 2.597 (kN, kN.m)
+DIAG-D ETABS kuvvet istasyon 3 pos 2.6250 P -133.988 V2 25.967 V3 0.000 T 0.000 M2 0.000 M3 -20.124 (kN, kN.m)
+DIAG-D ETABS kuvvet istasyon 4 pos 3.5000 P -131.625 V2 25.967 V3 0.000 T 0.000 M2 0.000 M3 -42.845 (kN, kN.m)
+DIAG-D FEM yüz kuvvetleri (kN,kN.m; a.Face) 141.075 -25.966 0.000 0.000 0.000 -48.038 -131.625 25.966 0.000 0.000 0.000 -42.844
+DIAG-D ETABS-ÖZET opt 1 loc 0.0000 PMMcombo G11 PMMarea 1256.8 ratio 0.67257 VMajor G11/0.00000 VMinor G11/0.00000
+DIAG-D ETABS-ÖZET opt 1 loc 0.8750 PMMcombo G11 PMMarea 1256.8 ratio 0.31343 VMajor G11/0.00000 VMinor G11/0.00000
+DIAG-D ETABS-ÖZET opt 1 loc 1.7500 PMMcombo G11 PMMarea 1256.8 ratio 0.08868 VMajor G11/0.00000 VMinor G11/0.00000
+DIAG-D ETABS-ÖZET opt 1 loc 2.6250 PMMcombo G11 PMMarea 1256.8 ratio 0.25762 VMajor G11/0.00000 VMinor G11/0.00000
+DIAG-D ETABS-ÖZET opt 1 loc 3.5000 PMMcombo G11 PMMarea 1256.8 ratio 0.58756 VMajor G11/0.00000 VMinor G11/0.00000
+DIAG-D TABLO Concrete Column PMM Envelope - ACI 318-14 kayıt 36 alanlar=Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status
+   Story2|C6|E15|C2|Top|131.6251|-44.621|-3.3229|G11|0.588|
+   Story2|C6|E15|C2|Bottom|141.0751|50.1902|-3.5728|G11|0.673|
+DIAG-D TABLO Concrete Column Shear Envelope - ACI 318-14 kayıt 36 alanlar=Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status
+   Story2|C6|E15|C2|Top|25.9666||0|0||0|
+   Story2|C6|E15|C2|Bottom|25.9666||0|0||0|
+DIAG-D TABLO Concrete Column Design Summary - ACI 318-14 kayıt 90 alanlar=Story|Label|UniqueName|DesignSect|Station|DesignOpt|Status|PMMRatio|PMMCombo|AsMin|As|BarAs|CornerBarAs|VMajCombo|VMajRebar|VMinCombo|VMinRebar|WarnMsg|ErrMsg
+   Story2|C6|E15|C2|0|Check|No Message|0.673|G11|0.0009|0.001257|0.000314|0.000314|G11|0|G11|0|No Message|No Message
+   Story2|C6|E15|C2|0.875|Check|No Message|0.313|G11|0.0009|0.001257|0.000314|0.000314|G11|0|G11|0|No Message|No Message
+   Story2|C6|E15|C2|1.75|Check|No Message|0.089|G11|0.0009|0.001257|0.000314|0.000314|G11|0|G11|0|No Message|No Message
+   Story2|C6|E15|C2|2.625|Check|No Message|0.258|G11|0.0009|0.001257|0.000314|0.000314|G11|0|G11|0|No Message|No Message
+   Story2|C6|E15|C2|3.5|Check|No Message|0.588|G11|0.0009|0.001257|0.000314|0.000314|G11|0|G11|0|No Message|No Message
+DIAG-D TABLO Concrete Column Overwrites - ACI 318-14 kayıt 18 alanlar=Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc
+   Story2|C6|E15|Column|Program Determined|Non Sway|0|0.857143|0.857143|1|1|0|0|0|0|0|0|Program Determined
+DIAG-D TABLO Concrete Column Summary - ACI 318-14: okunamadı/boş
+DIAG-D TABLO Concrete Column Design Information - ACI 318-14: okunamadı/boş
