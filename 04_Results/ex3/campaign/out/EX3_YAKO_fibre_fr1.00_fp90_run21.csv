@@ -1,0 +1,43 @@
+# Ex3Model.dll sha256=0828f28fe8f91e9227ea211b805605fb2530d25c5554ff40fd02a3e181a23477; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3RunnerT3AX.exe sha256=8bcc277ff906fab3dc1666d74f9f407553f648af8898e9238a6f76fa1b8362e1; Ex3Model built=2026-12-02T11:52:40Z; ETABS=not used (FEM only)
+# NoNonSwayExemption=True; IncludeDD=False; OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True; axRatioLog=PCR-AX
+method,YAKO,run,21,seed,5021,FEs,10000,scenario,fibre,fRscale,1,fibreprice,90,wallSeconds,549.25,secPerFE,0.05492,etabs,not used
+Fpen,459293.25670592219,cost,459293.25670592219,T,0,feasible,True,fibreZero,True,windBinding,True,windBindingBeam,False,windBindingCol,True,governing,g2 col rho >= 1 % (ACI 10.6.1.1)
+x,5,0,3,0,1,1,1,3,0,0,0,1,1,0,1,0
+maxG,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=-0.104992,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=-0.050257,g7 storey Q <= 1/3 (x and y)=-0.871835,g2 col rho >= 1 % (ACI 10.6.1.1)=-0.045070,g2 col rho <= 4 % (grid bound)=-0.497345,col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=-1.000000,col tie spacing >= 50=-0.800000,g10 col bar net spacing (ACI 25.2.3)=-0.636364,g3 beam section capacity (As finite)=-1.000000,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=-1.000000,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns)=-0.000001,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=-0.786487,g4 beam stirrup spacing >= 50=-0.705882,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=-0.501936,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=-0.169994
+bestFeasible_x,5,0,3,0,1,1,1,3,0,0,0,1,1,0,1,0
+bestFeasible,cost,459293.25670592219,T,0,fibreZero,True,windBindingBeam,False,windBindingCol,True,governing,g2 col rho >= 1 % (ACI 10.6.1.1),QMax,0.04272,swayStoreyDirs,0,driftRatio,5.5331E-004
+bestFeasible_maxG,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=-0.104992,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=-0.050257,g7 storey Q <= 1/3 (x and y)=-0.871835,g2 col rho >= 1 % (ACI 10.6.1.1)=-0.045070,g2 col rho <= 4 % (grid bound)=-0.497345,col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=-1.000000,col tie spacing >= 50=-0.800000,g10 col bar net spacing (ACI 25.2.3)=-0.636364,g3 beam section capacity (As finite)=-1.000000,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=-1.000000,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns)=-0.000001,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=-0.786487,g4 beam stirrup spacing >= 50=-0.705882,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=-0.501936,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=-0.169994
+bestFeasible_axRatio,BG1=0.0000E+000(NtMaxKN=0),BG2=0.0000E+000(NtMaxKN=0)
+feas_summary,evals,10000,feasibleEvals,6485,firstFeasibleFE,2,feasibleInFirst100,28,bestFeasible,459293.25670592219,windBindingEvals,10000,windBindingBeamEvals,0,windBindingColEvals,10000,windBindingFeasibleEvals,6485
+sway_summary,swayEvals,1662,QnearThresholdEvals,2498,QmaxSeen,0.09655,driftFeasibleMaxRatio,8.2818E-004,driftFeasibleOverH500,0
+beamAxial_summary,phi,0.9,fy,420,threshold,0.02,axMaxFeasible,BG1=0.0000E+000,BG2=0.0000E+000,max=0.0000E+000,axMaxAll,BG1=0.0000E+000,BG2=0.0000E+000,max=0.0000E+000,NtMaxKN_all,BG1=0,BG2=0,max=0,feasibleOver2pct,0,undefinedGroupFE,975,axLogFail,0
+errors,count,0,last,
+violation_counts,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=8,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=119,g2 col rho <= 4 % (grid bound)=9,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=1010,g3 beam section capacity (As finite)=882,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=653,g4 beam stirrup spacing >= 50=255,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=1935,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=950
+governing_counts(g8 excluded),g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=791,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=22,g2 col rho >= 1 % (ACI 10.6.1.1)=2573,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=108,g3 beam section capacity (As finite)=880,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=3267,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=2359
+governing_counts_feasible,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=791,g2 col rho >= 1 % (ACI 10.6.1.1)=2573,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=1383,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=1738
+feasible_history,2:631650.81055294676;3:580554.11299101124;25:573658.86916556058;39:548142.45421087462;213:526284.58469139959;341:515626.16872301779;693:506158.42062954814;872:490796.32898929238;1141:486357.880873078;1268:486149.1871154476;1873:485626.57101588813;2283:481263.3197314078;2822:480480.53370741475;3035:476834.97438582045;3159:476775.31469772721;3271:474424.9530502751;4294:472981.83021758479;4409:470113.668946513;4586:465793.30411313847;5087:465623.99710938265;7179:461979.15795520996;7759:459706.35738224629;8632:459293.25670592219
+history_FE,best
+1,724052.38079501037
+2,631650.81055294676
+3,580554.11299101124
+25,573658.86916556058
+39,548142.45421087462
+213,526284.58469139959
+341,515626.16872301779
+693,506158.42062954814
+872,490796.32898929238
+1141,486357.880873078
+1268,486149.1871154476
+1873,485626.57101588813
+2283,481263.3197314078
+2822,480480.53370741475
+3035,476834.97438582045
+3159,476775.31469772721
+3271,474424.9530502751
+4294,472981.83021758479
+4409,470113.668946513
+4586,465793.30411313847
+5087,465623.99710938265
+7179,461979.15795520996
+7759,459706.35738224629
+8632,459293.25670592219

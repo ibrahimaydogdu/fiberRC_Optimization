@@ -1,0 +1,39 @@
+# Ex3Model.dll sha256=0828f28fe8f91e9227ea211b805605fb2530d25c5554ff40fd02a3e181a23477; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3RunnerT3AX.exe sha256=8bcc277ff906fab3dc1666d74f9f407553f648af8898e9238a6f76fa1b8362e1; Ex3Model built=2026-12-02T11:52:40Z; ETABS=not used (FEM only)
+# NoNonSwayExemption=True; IncludeDD=False; OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True; axRatioLog=PCR-AX
+method,YAKO,run,2,seed,5002,FEs,10000,scenario,fibre,fRscale,1,fibreprice,90,wallSeconds,547.15,secPerFE,0.05471,etabs,not used
+Fpen,456561.77190306445,cost,456561.77190306445,T,0,feasible,True,fibreZero,True,windBinding,True,windBindingBeam,False,windBindingCol,True,governing,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)
+x,5,0,3,0,1,1,2,1,0,0,0,2,0,0,1,0
+maxG,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=-0.132714,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=-0.064877,g7 storey Q <= 1/3 (x and y)=-0.842092,g2 col rho >= 1 % (ACI 10.6.1.1)=-0.164437,g2 col rho <= 4 % (grid bound)=-0.497345,col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=-1.000000,col tie spacing >= 50=-0.800000,g10 col bar net spacing (ACI 25.2.3)=-0.636364,g3 beam section capacity (As finite)=-1.000000,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=-1.000000,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns)=-0.000001,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=-0.793618,g4 beam stirrup spacing >= 50=-0.705882,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=-0.512937,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=-0.142065
+bestFeasible_x,5,0,3,0,1,1,2,1,0,0,0,2,0,0,1,0
+bestFeasible,cost,456561.77190306445,T,0,fibreZero,True,windBindingBeam,False,windBindingCol,True,governing,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6),QMax,0.05264,swayStoreyDirs,1,driftRatio,6.5911E-004
+bestFeasible_maxG,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=-0.132714,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=-0.064877,g7 storey Q <= 1/3 (x and y)=-0.842092,g2 col rho >= 1 % (ACI 10.6.1.1)=-0.164437,g2 col rho <= 4 % (grid bound)=-0.497345,col shear Vs <= 0.66 sqrt(fc) b d (ACI 22.5.1.2)=-1.000000,col tie spacing >= 50=-0.800000,g10 col bar net spacing (ACI 25.2.3)=-0.636364,g3 beam section capacity (As finite)=-1.000000,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=-1.000000,g8 beam flexure D/C <= 1 (ACI 9.5.1; envelope incl. patterns)=-0.000001,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=-0.793618,g4 beam stirrup spacing >= 50=-0.705882,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=-0.512937,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=-0.142065
+bestFeasible_axRatio,BG1=0.0000E+000(NtMaxKN=0),BG2=0.0000E+000(NtMaxKN=0)
+feas_summary,evals,10000,feasibleEvals,6207,firstFeasibleFE,4,feasibleInFirst100,32,bestFeasible,456561.77190306445,windBindingEvals,10000,windBindingBeamEvals,0,windBindingColEvals,10000,windBindingFeasibleEvals,6207
+sway_summary,swayEvals,1821,QnearThresholdEvals,2557,QmaxSeen,0.09522,driftFeasibleMaxRatio,8.1161E-004,driftFeasibleOverH500,0
+beamAxial_summary,phi,0.9,fy,420,threshold,0.02,axMaxFeasible,BG1=0.0000E+000,BG2=0.0000E+000,max=0.0000E+000,axMaxAll,BG1=0.0000E+000,BG2=0.0000E+000,max=0.0000E+000,NtMaxKN_all,BG1=0,BG2=0,max=0,feasibleOver2pct,0,undefinedGroupFE,1041,axLogFail,0
+errors,count,0,last,
+violation_counts,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=1,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=169,g2 col rho <= 4 % (grid bound)=2,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=1164,g3 beam section capacity (As finite)=960,g4 beam shear Vs <= 0.66 sqrt(fc) bw d (ACI 22.5.1.2)=572,g4 beam stirrup spacing >= 50=131,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=2155,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=834
+governing_counts(g8 excluded),g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=863,g10 beam bar fit (ACI 25.2.1; 25.2.2; <= 2 rows; d from row centroid)=55,g2 col rho >= 1 % (ACI 10.6.1.1)=2588,g3 beam eps_t >= 0.004 (ACI 9.3.3.1)=156,g3 beam section capacity (As finite)=953,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=3318,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=2067
+governing_counts_feasible,g1 col biaxial P-M D/C (ACI 22.4; 6.6.4.5)=863,g2 col rho >= 1 % (ACI 10.6.1.1)=2588,g5 beam deflection after attachment <= l/480 (ACI 24.2; panel live-load patterns; group Ie envelope)=1232,g6 col 2nd-order M <= 1.4 x 1st-order M (ACI 6.2.6)=1524
+feasible_history,4:545929.40656999452;95:510323.8355768472;273:506975.09687335324;297:503638.55720659718;693:500300.55241897586;858:498241.179841576;995:489637.83192318352;1610:480725.30764011567;2176:477041.00240894279;3495:476187.48715174373;3504:473768.60016844026;4284:469917.34509887191;4504:467128.80118294148;6225:465835.58903201448;7209:463315.28639953;7394:462140.761624353;7843:457877.62008516665;8691:456561.77190306445
+history_FE,best
+2,5464110.3594539072
+3,1043705.1515676664
+4,545929.40656999452
+95,510323.8355768472
+273,506975.09687335324
+297,503638.55720659718
+693,500300.55241897586
+858,498241.179841576
+995,489637.83192318352
+1610,480725.30764011567
+2176,477041.00240894279
+3495,476187.48715174373
+3504,473768.60016844026
+4284,469917.34509887191
+4504,467128.80118294148
+6225,465835.58903201448
+7209,463315.28639953
+7394,462140.761624353
+7843,457877.62008516665
+8691,456561.77190306445

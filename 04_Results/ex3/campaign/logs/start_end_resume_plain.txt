@@ -1,0 +1,2 @@
+[Cum 04.12.2026 11:52:13.62] baslangic dop=2 islemci=12 bilgisayar=AYDOGDUWS 
+[Cum 04.12.2026 13:11:42.24] bitis 

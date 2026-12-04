@@ -1,0 +1,9 @@
+System.IO.IOException: Var olmayan bir aygıt belirtildi.
+
+   konum: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   konum: System.IO.__ConsoleStream.Write(Byte[] buffer, Int32 offset, Int32 count)
+   konum: System.IO.StreamWriter.Flush(Boolean flushStream, Boolean flushEncoder)
+   konum: System.IO.StreamWriter.Write(Char[] buffer, Int32 index, Int32 count)
+   konum: System.IO.TextWriter.SyncTextWriter.WriteLine(String value)
+   konum: System.Console.WriteLine(String value)
+   konum: Ex3RunnerT3AX.Program._Closure$__6-0._Lambda$__1(Tuple`2 t) G:\Drive'ım\MyProjects\Makale Çalışmaları\2027\SedaDoktora3\03_Code_Execution\program_work\Ex3RunnerT3AX\Program.vb içinde: satır 232
