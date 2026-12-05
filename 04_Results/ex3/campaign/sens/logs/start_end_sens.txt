@@ -1,0 +1,2 @@
+[Cmt 05.12.2026  8:52:40.11] baslangic dop=2 islemci=12 bilgisayar=WIN-MLOVO5VM1VC 
+[Cmt 05.12.2026 14:10:03.95] bitis 

@@ -1,0 +1,13 @@
+Ex3Runner fibre nvars 16 fR x1 fibre price 0 TL/kg, 10 runs, 10000 FEs, dop 2
+Ex3Model.dll sha256=0828f28fe8f91e9227ea211b805605fb2530d25c5554ff40fd02a3e181a23477; Ex2Model.dll sha256=f7207d660edbf8f1542d2671bc0b9b33ee72d2ba83bc9f21cb122fcf23c666bb; FemRcModel.dll sha256=c1a95951560715777d137be63ebf313102f69dd6e772265eb42ff850b228f5a9; RcCore.dll sha256=14f84b7552de4020dd653cde19a5e7ccf258b0afa491f6f0be476751a6bdbeef; FemCore.dll sha256=8da9dfd2e9d6f74e992c0ccbf4dbc5b742500ba1876725623db4503a11c9c0c8; MathNet.Numerics.dll sha256=85cbaa2c0a37b8d5517c33930027be26c53df056abc89bf6e7718693720ba254; Ex3RunnerT3AX.exe sha256=8bcc277ff906fab3dc1666d74f9f407553f648af8898e9238a6f76fa1b8362e1; Ex3Model built=2026-12-02T11:52:40Z; ETABS=not used (FEM only)
+NoNonSwayExemption=True; IncludeDD=False; OneDimMove=False; swayRule=0; qClassOverride=0; regime=0; bothSigns=False; g9Constraint=False; beamAxial=True; defl=True; axRatioLog=PCR-AX
+[1/10] EX3_ATO_fibre_fr1.00_fp0_run06 Fpen=449588 T=0.000 errors=0 472.23 s
+[2/10] EX3_ATO_fibre_fr1.00_fp0_run01 Fpen=449588 T=0.000 errors=0 476.36 s
+[3/10] EX3_ATO_fibre_fr1.00_fp0_run07 Fpen=449588 T=0.000 errors=0 475.01 s
+[4/10] EX3_ATO_fibre_fr1.00_fp0_run02 Fpen=449588 T=0.000 errors=0 475.14 s
+[5/10] EX3_ATO_fibre_fr1.00_fp0_run08 Fpen=449588 T=0.000 errors=0 466.98 s
+[6/10] EX3_ATO_fibre_fr1.00_fp0_run03 Fpen=449588 T=0.000 errors=0 465.66 s
+[7/10] EX3_ATO_fibre_fr1.00_fp0_run09 Fpen=449588 T=0.000 errors=0 466.29 s
+[8/10] EX3_ATO_fibre_fr1.00_fp0_run04 Fpen=449588 T=0.000 errors=0 464.44 s
+[9/10] EX3_ATO_fibre_fr1.00_fp0_run10 Fpen=449588 T=0.000 errors=0 467.43 s
+[10/10] EX3_ATO_fibre_fr1.00_fp0_run05 Fpen=449588 T=0.000 errors=0 466.66 s

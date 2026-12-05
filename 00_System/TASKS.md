@@ -1,5 +1,7 @@
 # ✅ TASKS.md (Görev ve Karar Listesi)
 
+**GÜNCEL İŞ LİSTESİ: `CLOSURE_CHECKLIST.md` (2026-12-05). Bu dosya 27 Ekim durumunu yansıtır.**
+
 *Son güncelleme: 2026-10-27. Durum: ⬜ açık · 🔄 sürüyor · ✅ bitti · ⛔ engelli*
 
 ## A. IA'nın düzeltme listesi (`Sources/Makale_Metni/Yapılacaklar.docx`) → görevler

@@ -1,0 +1,127 @@
+EtabsEx3Dg dc 2026-12-05T06:52:57Z; tasarçm x:5,0,3,0,1,1,2,1,0,0,0,1 x=5,0,3,0,1,1,2,1,0,0,0,1
+Ex3Model.dll SHA-256 8ddbb86216b210d6129d5bef18ce81b9fa97f0b6febc70656de1df42dc52dfd9
+EtabsEx3Dg.exe SHA-256 c5e651cc2533d29c93b37412fe206911dc5b989529e425f0b61fb64f81791757
+TASARIM x SHA-256 2f6a891b1aff5e6acfdc7752ea9bf3916cca6f3cda1a11ef023370bf2e46236e (5,0,3,0,1,1,2,1,0,0,0,1)
+GATES SHA-256 c7ee72df603861fcb3903b5505acbbe30e348c578ed86a858914b571c33cd258 (8294 bayt) GATES_V5.md
+ETABS-DOSYA SHA-256 e672b6a1d375c5053dc840f73cd0894bcd1ead48e8bbe541225353aef51ebe3a ETABS.exe 22.6.0.4035
+ETABS-DOSYA SHA-256 1c7ade5ffef67267265c4f582e4698137761fb9c3094cec2d3c60b97302d1e63 ETABSv1.dll 2.8.0.0
+PatLLF argumani: 0
+PROGRAM: maliyet 456329 TL, T = 0, kombinasyon 29 (gravite 23, rÅzgÉr 6), QMax 0.0555, sway (kat,yîn) 1
+PROGRAM-Q kat 1: QX 0.03943 QY 0.05548 non-sway X True Y False dsX 1.00000 dsY 1.05874
+PROGRAM-Q kat 2: QX 0.02609 QY 0.04195 non-sway X True Y True dsX 1.00000 dsY 1.00000
+PROGRAM-KOLON C3: DcrMax 0.8263 (G 0.6199 W 0.8263) rho 0.0100 NBars 4 lu 2950-3225
+PROGRAM-KOLON C2: DcrMax 0.8183 (G 0.6658 W 0.8183) rho 0.0100 NBars 4 lu 2950-3225
+PROGRAM-KOLON C1: DcrMax 0.6524 (G 0.5555 W 0.6524) rho 0.0100 NBars 4 lu 2950-3225
+PROGRAM-KòRòû BG1: 200 x 550 fc 30 AsTop 961.7 AsBot 612.9 NtMax 0 N; Av/s 0.64114 Vu(d) 123806 N
+PROGRAM-KòRòû BG2: 200 x 400 fc 30 AsTop 801.0 AsBot 498.3 NtMax 0 N; Av/s 0.92400 Vu(d) 85122 N
+=== OTURUM V3-1_P00 G: 23 kombinasyon; SDC atama 1; áeráeve tipi atançyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0011411716385428291 FEM J 0.0011410422628173173 FEM/ETABS-1 = -0.0113 %
+JPROBE C2 ETABS J 0.0015360864265497262 FEM J 0.001536082633556587 FEM/ETABS-1 = -0.0002 %
+JPROBE C3 ETABS J 0.00055033354482196637 FEM J 0.00055027115297903045 FEM/ETABS-1 = -0.0113 %
+JPROBE BG1 ETABS J 0.001132438764214544 FEM J 0.0011330041215087045 FEM/ETABS-1 = 0.0499 %
+JPROBE BG2 ETABS J 0.000733072745491135 FEM J 0.00073330347205172869 FEM/ETABS-1 = 0.0315 %
+KOLON C1: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 300 x 350 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 250 x 250 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adlarç kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayçt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0|1
+V2b-PREF atama sayçsç 132, geri okuma farkç 0; SDC atanan 1 okunan 1
+GATE|V4-PREF|G|SDC, áeráeve tipi, K, lu oranç, Ds geri okuma|132 overwrite, fark 0; SDC 1|atanan = okunan|GEÄTò|tag V3-1_P00
+OVERWRITE-TABLO kolon FrameType daßçlçmç: Non Sway x9, Sway Ordinary x9
+OVERWRITE-TABLO kiriü FrameType daßçlçmç: Sway Ordinary x24
+GATE|V4-COMBO-DEF|G|kombinasyon tançmç geri okuma|ETABS kombinasyon 23, FEM oturum 23, terim 197|FEM ile eüit|GEÄTò|tag V3-1_P00
+GATE|V4-COMBO-FZ|G|kombinasyon taban ?Fz (ve rÅzgÉrda ?Fx/?Fy) ETABS  ? áarpan Ë FEM|?Fz maks baßçl fark %0.00000 (G23 ETABS 2167.920 FEM 2167.920); ?Fh %0.00000 |? %0,1|GEÄTò|tag V3-1_P00; ETABS kombinasyon satçrç 23
+GATE|V4-COMBO-FE4|G|kombinasyon uá kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS  FEM|maks baßçl fark %0.00030 (G02)|? %0,1|GEÄTò|tag V3-1_P00; FEM = ? áarpan Ë FemCore istasyon kuvveti; ara istasyonlar BòLGò: maks %0.00049 (G02) ? %0,1
+=== tasarçm G01 (U1 1.2D+1.6L fl1 all) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G02 (U1 1.2D+1.6L fl1 damaA) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G03 (U1 1.2D+1.6L fl1 damaB) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G04 (U1 1.2D+1.6L fl1 single0) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G05 (U1 1.2D+1.6L fl1 single1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G06 (U1 1.2D+1.6L fl1 single2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G07 (U1 1.2D+1.6L fl1 single3) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G08 (U1 1.2D+1.6L fl1 pairX1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G09 (U1 1.2D+1.6L fl1 pairX2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G10 (U1 1.2D+1.6L fl1 pairY1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G11 (U1 1.2D+1.6L fl1 pairY2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G12 (U1 1.2D+1.6L fl2 damaA) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G13 (U1 1.2D+1.6L fl2 damaB) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G14 (U1 1.2D+1.6L fl2 single0) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G15 (U1 1.2D+1.6L fl2 single1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G16 (U1 1.2D+1.6L fl2 single2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G17 (U1 1.2D+1.6L fl2 single3) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G18 (U1 1.2D+1.6L fl2 pairX1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G19 (U1 1.2D+1.6L fl2 pairX2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G20 (U1 1.2D+1.6L fl2 pairY1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G21 (U1 1.2D+1.6L fl2 pairY2) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G22 (U1 1.2D+1.6L only fl1) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm G23 (U1 1.2D+1.6L only fl2) StartDesign ret=0 kolon satçrç 90 ret 0
+DC-ôZET V3-1_P00 G: kolon satçrç 414
+=== OTURUM V3-1_P00 W: 6 kombinasyon; SDC atama 1; áeráeve tipi atançyor mu True
+ETABS version 22.6.0 (0)
+ETABS ERROR ret=1 in SetDiaphragm D1
+tables applied: fatal=0 errors=0 warnings=0
+JPROBE C1 ETABS J 0.0011411716385428291 FEM J 0.0011410422628173173 FEM/ETABS-1 = -0.0113 %
+JPROBE C2 ETABS J 0.0015360864265497277 FEM J 0.001536082633556587 FEM/ETABS-1 = -0.0002 %
+JPROBE C3 ETABS J 0.00055033354482196637 FEM J 0.00055027115297903045 FEM/ETABS-1 = -0.0113 %
+JPROBE BG1 ETABS J 0.0011324387642145447 FEM J 0.0011330041215087045 FEM/ETABS-1 = 0.0499 %
+JPROBE BG2 ETABS J 0.00073307274549113505 FEM J 0.00073330347205172869 FEM/ETABS-1 = 0.0315 %
+KOLON C1: 300 x 300 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+KOLON C2: 300 x 350 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+KOLON C3: 250 x 250 (b = Y, h = X) fc 30 rho 0.0100 NBars 4 (b tarafç 2, h tarafç 2) ETABS NR3 = 2 NR2 = 2
+boyuna/etriye adlarç kabul: 20/10
+PREF 1 = 24
+PREF 2 = 11
+PREF 3 = 1
+PREF 4 = 2
+PREF 5 = 1
+PREF 6 = 2
+PREF 7 = 1
+PREF 8 = 0.5
+PREF 9 = 1
+PREF 10 = 0.9
+PREF 11 = 0.65
+PREF 12 = 0.75
+PREF 13 = 0.75
+PREF 14 = 0.6
+PREF 15 = 0.85
+PREF 16 = 0
+PREF 17 = 1
+PREF 18 = 5
+TABLE Concrete Frame Design Preferences - ACI 318-14 kayçt=1 alanlar=MultiMethod|NumCurves|NumPoints|MinEcc|Design4BCCR|IgnorePu|SDC|Omega0|Rho|Sds|ConsiderICCESR2017|PhiTen|PhiCompTied|PhiCompSpir|PhiShrTor|PhiShrSeis|PhiShrJnt|PatLLF|DCLimit
+   Step-by-Step - All|24|11|Yes|Yes|Yes|A|2|1|0.5|No|0.9|0.65|0.75|0.75|0.6|0.85|0|1
+V2b-PREF atama sayçsç 132, geri okuma farkç 0; SDC atanan 1 okunan 1
+GATE|V4-PREF|W|SDC, áeráeve tipi, K, lu oranç, Ds geri okuma|132 overwrite, fark 0; SDC 1|atanan = okunan|GEÄTò|tag V3-1_P00
+OVERWRITE-TABLO kolon FrameType daßçlçmç: Non Sway x9, Sway Ordinary x9
+OVERWRITE-TABLO kiriü FrameType daßçlçmç: Sway Ordinary x24
+GATE|V4-COMBO-DEF|W|kombinasyon tançmç geri okuma|ETABS kombinasyon 6, FEM oturum 6, terim 40|FEM ile eüit|GEÄTò|tag V3-1_P00
+GATE|V4-COMBO-FZ|W|kombinasyon taban ?Fz (ve rÅzgÉrda ?Fx/?Fy) ETABS  ? áarpan Ë FEM|?Fz maks baßçl fark %0.00000 (W01 ETABS 2014.320 FEM 2014.320); ?Fh %0.00000 W01|? %0,1|GEÄTò|tag V3-1_P00; ETABS kombinasyon satçrç 6
+GATE|V4-COMBO-FE4|W|kombinasyon uá kuvvetleri (P V2 V3 T M2 M3; ilk/son istasyon; 42 eleman) ETABS  FEM|maks baßçl fark %0.00050 (W06)|? %0,1|GEÄTò|tag V3-1_P00; FEM = ? áarpan Ë FemCore istasyon kuvveti; ara istasyonlar BòLGò: maks %0.00086 (W06) ? %0,1
+=== tasarçm W01 (U2 1.2D+0.8WX+) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm W02 (U3 1.2D+1.4WX++0.5L) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm W03 (U4 0.9D+1.4WX+) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm W04 (U2 1.2D+0.8WY+) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm W05 (U3 1.2D+1.4WY++0.5L) StartDesign ret=0 kolon satçrç 90 ret 0
+=== tasarçm W06 (U4 0.9D+1.4WY+) StartDesign ret=0 kolon satçrç 90 ret 0
+DC-ôZET V3-1_P00 W: kolon satçrç 108

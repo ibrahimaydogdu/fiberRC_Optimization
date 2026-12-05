@@ -68,3 +68,6 @@ PCR-28e E412 çevrimdışı ölçümü: `04_Results/ex1_v3/open4/pcr28e/REPORT.m
 
 ## Makale 1 ek materyali: S7 donati turetme sozde-kodu (2026-12-01, Claude Code)
 `05_Drafts/Paper1/05_Supplementary_EN.md` ve `_TR.md` Bolum S7: Ornek 3 icin Algoritma S7-1 (kodu birebir izler: Ex1Evaluator, BeamDesign, ColumnDesign, AciBeam, Cost, Penalty) ve Ornek 1-2 farklari (Ex2Model, Ex3Model). Lif tipi etiketi genel; fR degeri/marka yok.
+
+## J. Ö3 (makalede Örnek 2) kampanya, As/MinAs ve fiyat/fR duyarlılığı (2026-12-05; ek materyal adayı, ana metne giriş yok; Critic + IA bekler)
+`04_Results/ex3/campaign/analysis/`: `campaign_stats.md` (240/240 kampanya), `ASDUMP_REPORT.md` + `asdump_*.csv` (kiriş As/MinAs dökümü), `price_fr_fixedsection.md` (sabit kesit, kg × fiyat doğrusal), `sens_stats.md` (arama temelli: ATO lifli, fR ×1,0/×2,0 × lif fiyatı 40/20/10/0 TL/kg, 10 koşu/hücre, 80 CSV; betik `03_Code_Execution/tools/ex3_sens_stats.py`). V3 hold-out ETABS kapı tablosu: `04_Results/ex3/v3_plan/gate/` (BULGU DEĞİL; seçim kaydı ve sapma notu HANDOFF 204–206). Okuma sınırı: yalnız bu fiyat/fR noktaları; "lif pahalı/ekonomik" ve "lifli ≥ lifsiz" hükmü çıkarılmaz.
