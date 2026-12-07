@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- V3 kolon el hesabi Adim 0 ETABS turu (2026-12-06): TEK kolon, ucta P/M3/M2; ETABS ACI 318-14 PMM D/C okur. Program kodu DEGISMEZ; yalniz FemRcModel.ColumnDesign.PerimeterCounts kullanilir (V3 ETABS modelleriyle ayni bar deseni). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>EtabsColSingle</RootNamespace>
+    <AssemblyName>EtabsColSingle</AssemblyName>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <DllDir>..\EtabsEx3De_dll\t</DllDir>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ETABSv1" Condition="Exists('C:\Program Files\Computers and Structures\ETABS 22\ETABSv1.dll')"><HintPath>C:\Program Files\Computers and Structures\ETABS 22\ETABSv1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="ETABSv1" Condition="!Exists('C:\Program Files\Computers and Structures\ETABS 22\ETABSv1.dll')"><HintPath>..\EtabsEx3Dh\bin\Release\net472\ETABSv1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="RcCore"><HintPath>$(DllDir)\RcCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemCore"><HintPath>$(DllDir)\FemCore.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="FemRcModel"><HintPath>$(DllDir)\FemRcModel.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="MathNet.Numerics"><HintPath>$(DllDir)\MathNet.Numerics.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>$(DllDir)\System.ValueTuple.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+</Project>

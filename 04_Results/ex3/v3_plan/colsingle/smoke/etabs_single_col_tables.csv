@@ -1,0 +1,5 @@
+﻿4;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL4|Top|368.686|46.5096|8.9928|U1|0.541|
+4;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL4|Bottom|368.686|46.5096|8.9928|U1|0.541|
+4;Concrete Column Overwrites - ACI 318-14;Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc;Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+4;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL4|Top|0||0|0||0|
+4;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL4|Bottom|0||0|0||0|

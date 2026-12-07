@@ -37,15 +37,19 @@ Yontem: donmus `Ex3RunnerT3AX.exe --evalonly` (SHA listesi bat'lardakiyle ayni),
 
 ## Özet (fiyat basina; koşu medyani/aralık)
 
-| Fiyat | n | Lif kg (min–medyan–maks) | Baglanma p* (min–medyan–maks) TL/kg | Lif dışı eşit | max |yeniden - CSV| TL |
-|---|---|---|---|---|---|
-| 40 | 10 | 168–384–384 | 44.5–45.5–47.6 | 10/10 | 0.0000 |
-| 20 | 10 | 420–420–444 | 43.3–44.7–44.7 | 10/10 | 0.0000 |
-| 10 | 10 | 456–480–480 | 41.1–41.1–42.3 | 10/10 | 0.0000 |
+| Fiyat | n | Lif kg (min–medyan–maks) | Baglanma p* (min–medyan–maks) TL/kg | Lif dışı eşit | maks fark yeniden-CSV TL | x = bestFeasible_x ve feasible |
+|---|---|---|---|---|---|---|
+| 40 | 10 | 168–384–384 | 44.5–45.5–47.6 | 10/10 | 0.0000 | 10/10 |
+| 20 | 10 | 420–420–444 | 43.3–44.7–44.7 | 10/10 | 0.0000 | 10/10 |
+| 10 | 10 | 456–480–480 | 41.1–41.1–42.3 | 10/10 | 0.0000 | 10/10 |
+
+Anlamli buyukluk zarftir, medyan degil: **maks p* = 47.64 TL/kg** (30 tasarim). Bu, en az bir arama sonucu tasarimin o fiyatta lifsizden ucuz kaldigini gosteren VARLIK kaniti/alt sinirdir; ustten sinir bilgisi vermez. Ayni fiyat ve tohumlarda tasarim cesitliligi var (ornegin fp40'ta bir kosu 168 kg'lik, digerlerinden pahali bir tasarimda kalmis); ATO 10 000 FE sonunda ayni tasarima yakinsamamistir, bu 'optimum' dilini yasak tutar.
 
 ## Okuma siniri
 
 - Bu tablo YENI ARAMA degildir; yalniz arama sonucu sabit tasarimlarin yeniden maliyetidir. p*, o tasarim kesit/sinif sabitken lifsiz referansla maliyet-esitlik fiyatidir; aramanin esik fiyati, optimum veya 'lif ekonomik/pahali' hukmu degildir.
-- Lif maliyeti dogrusal (kg x fiyat) ve lif disi maliyet fiyattan bagimsiz varsayimi, 'Lif dışı eşit' sutunuyla (fiyatta ve 0 TL/kg'da) denetlenir; HAYIR cikarsa p* kullanilmaz.
+- 'Lif dışı eşit' sutunu YALNIZ lif disi maliyetin ve T'nin fiyattan bagimsizligini sinar (fiyatta ve 0 TL/kg'da). kg = fibre/fiyat tanimi geregi kg x fiyat dogrusalligini AYRICA sinamaz; HAYIR cikarsa p* kullanilmaz.
+- fp0 hucreleri haric: fiyat 0'da kg = fibre/fiyat tanimsiz (p* hesaplanamaz). CPLAIN (456328,855) sabit kodludur (kampanya lifsiz ATO 30/30 ayni deger; asdump_opt.csv 456328,86).
+- fR x2 kaynaksiz bir duyarlilik olcegidir; maliyet yalniz program maliyetidir (ETABS dogrulamasi yok); n=10/hucre; fR x1 hesaba alinmadi.
 - 'Yeniden maliyet = CSV maliyet' kontrolu donmus ikilinin ayni tasarimi yeniden urettigini gosterir (farklilik varsa DLL/ayar uyumsuzlugu).
 - fR x2.00 ve bu fiyatlar disina genelleme yok; lifsiz referans 456328,855 TL kampanya degeridir.

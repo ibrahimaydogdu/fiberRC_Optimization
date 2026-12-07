@@ -56,18 +56,26 @@ for pr in prices:
         P("| x%s | %d | %s | %.4f | %.4f | %+.4f | %g | %.1f | %.2f | %.2f | %s | %s | %+.2f |" % (
             fr, pr, h["run"], csvc, a["cost"], a["cost"] - csvc, a["T"], kg, a["other"], z["other"], "evet" if eq else "HAYIR",
             ("%.2f" % pstar) if kg > 0 else "lif yok", (a["cost"] - CPLAIN) / CPLAIN * 100))
-        summ.setdefault(pr, []).append((kg, pstar, eq, abs(a["cost"] - csvc)))
+        bfl = next((l for l in L if l.startswith("bestFeasible_x,")), None)
+        xeq = bfl is not None and [int(v) for v in bfl.split(",")[1:]] == x
+        feas = kv(next(l for l in L if l.startswith("Fpen,"))).get("feasible") == "True"
+        summ.setdefault(pr, []).append((kg, pstar, eq, abs(a["cost"] - csvc), xeq and feas))
 P("\n## Özet (fiyat basina; koşu medyani/aralık)\n")
-P("| Fiyat | n | Lif kg (min–medyan–maks) | Baglanma p* (min–medyan–maks) TL/kg | Lif dışı eşit | max |yeniden - CSV| TL |")
-P("|---|---|---|---|---|---|")
+P("| Fiyat | n | Lif kg (min–medyan–maks) | Baglanma p* (min–medyan–maks) TL/kg | Lif dışı eşit | maks fark yeniden-CSV TL | x = bestFeasible_x ve feasible |")
+P("|---|---|---|---|---|---|---|")
 for pr, v in summ.items():
     kgs = [q[0] for q in v if q[0] > 0]
     ps = [q[1] for q in v if q[0] > 0]
-    P("| %d | %d | %s | %s | %d/%d | %.4f |" % (pr, len(v), ("%.0f–%.0f–%.0f" % (min(kgs), statistics.median(kgs), max(kgs))) if kgs else "lif yok",
-                                              ("%.1f–%.1f–%.1f" % (min(ps), statistics.median(ps), max(ps))) if ps else "-", sum(q[2] for q in v), len(v), max(q[3] for q in v)))
-P("\n## Okuma siniri\n")
+    P("| %d | %d | %s | %s | %d/%d | %.4f | %d/%d |" % (pr, len(v), ("%.0f–%.0f–%.0f" % (min(kgs), statistics.median(kgs), max(kgs))) if kgs else "lif yok",
+                                                  ("%.1f–%.1f–%.1f" % (min(ps), statistics.median(ps), max(ps))) if ps else "-", sum(q[2] for q in v), len(v), max(q[3] for q in v),
+                                                  sum(q[4] for q in v), len(v)))
+allp = [q[1] for v in summ.values() for q in v if q[0] > 0]
+P("\nAnlamli buyukluk zarftir, medyan degil: **maks p* = %.2f TL/kg** (%d tasarim). Bu, en az bir arama sonucu tasarimin o fiyatta lifsizden ucuz kaldigini gosteren VARLIK kaniti/alt sinirdir; ustten sinir bilgisi vermez. Ayni fiyat ve tohumlarda tasarim cesitliligi var (ornegin fp40'ta bir kosu 168 kg'lik, digerlerinden pahali bir tasarimda kalmis); ATO 10 000 FE sonunda ayni tasarima yakinsamamistir, bu 'optimum' dilini yasak tutar.\n" % (max(allp), len(allp)))
+P("## Okuma siniri\n")
 P("- Bu tablo YENI ARAMA degildir; yalniz arama sonucu sabit tasarimlarin yeniden maliyetidir. p*, o tasarim kesit/sinif sabitken lifsiz referansla maliyet-esitlik fiyatidir; aramanin esik fiyati, optimum veya 'lif ekonomik/pahali' hukmu degildir.")
-P("- Lif maliyeti dogrusal (kg x fiyat) ve lif disi maliyet fiyattan bagimsiz varsayimi, 'Lif dışı eşit' sutunuyla (fiyatta ve 0 TL/kg'da) denetlenir; HAYIR cikarsa p* kullanilmaz.")
+P("- 'Lif dışı eşit' sutunu YALNIZ lif disi maliyetin ve T'nin fiyattan bagimsizligini sinar (fiyatta ve 0 TL/kg'da). kg = fibre/fiyat tanimi geregi kg x fiyat dogrusalligini AYRICA sinamaz; HAYIR cikarsa p* kullanilmaz.")
+P("- fp0 hucreleri haric: fiyat 0'da kg = fibre/fiyat tanimsiz (p* hesaplanamaz). CPLAIN (456328,855) sabit kodludur (kampanya lifsiz ATO 30/30 ayni deger; asdump_opt.csv 456328,86).")
+P("- fR x2 kaynaksiz bir duyarlilik olcegidir; maliyet yalniz program maliyetidir (ETABS dogrulamasi yok); n=10/hucre; fR x1 hesaba alinmadi.")
 P("- 'Yeniden maliyet = CSV maliyet' kontrolu donmus ikilinin ayni tasarimi yeniden urettigini gosterir (farklilik varsa DLL/ayar uyumsuzlugu).")
 P("- fR x%s ve bu fiyatlar disina genelleme yok; lifsiz referans 456328,855 TL kampanya degeridir." % fr)
 txt = "\n".join(o)

@@ -1,0 +1,241 @@
+0 6,0,3,0,1,1,1,2,0,1,1,3 C1 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+1 6,0,3,0,1,1,1,2,0,1,1,3 C1 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+2 6,0,3,0,1,1,1,2,0,1,1,3 C1 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+3 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+4 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+5 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2a tek eks M3 prog 0.5686 el-tanim 0.5685 el-yuzey 0.5307
+6 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2b tek eks M2 prog 0.5686 el-tanim 0.5685 el-yuzey 0.5307
+7 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2a tek eks M3 prog 0.7679 el-tanim 0.7675 el-yuzey 0.6635
+8 6,0,3,0,1,1,1,2,0,1,1,3 C1 T2b tek eks M2 prog 0.7679 el-tanim 0.7675 el-yuzey 0.6635
+9 6,0,3,0,1,1,1,2,0,1,1,3 C1 T3 cift eks prog 0.6429 el-tanim 0.6428 el-yuzey 0.5757
+10 6,0,3,0,1,1,1,2,0,1,1,3 C1 T3 cift eks prog 0.7417 el-tanim 0.7416 el-yuzey 0.6315
+11 6,0,3,0,1,1,1,2,0,1,1,3 C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9233 el-tanim 0.9232 el-yuzey 0.8842
+12 6,0,3,0,1,1,1,2,0,1,1,3 C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9564 el-tanim 0.9564 el-yuzey 0.8647
+13 6,0,3,0,1,1,1,2,0,1,1,3 C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0280 el-tanim 1.0279 el-yuzey 1.0161
+14 6,0,3,0,1,1,1,2,0,1,1,3 C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0829 el-tanim 1.0876 el-yuzey 0.9898
+15 6,0,3,0,1,1,1,2,0,1,1,3 C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8760 el-tanim 0.8755 el-yuzey 0.7648
+16 6,0,3,0,1,1,1,2,0,1,1,3 C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9731 el-tanim 0.9729 el-yuzey 0.8640
+17 6,0,3,0,1,1,1,2,0,1,1,3 C1 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4383
+18 6,0,3,0,1,1,1,2,0,1,1,3 C1 T3b cift eks 1:1 prog 0.6429 el-tanim 0.6428 el-yuzey 0.5732
+19 6,0,3,0,1,1,1,2,0,1,1,3 C1 T4 kucuk M (0,05 kap.) prog 0.3114 el-tanim 0.3112 el-yuzey 0.3000
+20 6,0,3,0,1,1,1,2,0,1,1,3 C2 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+21 6,0,3,0,1,1,1,2,0,1,1,3 C2 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+22 6,0,3,0,1,1,1,2,0,1,1,3 C2 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+23 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+24 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+25 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2a tek eks M3 prog 0.5423 el-tanim 0.5423 el-yuzey 0.5032
+26 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2b tek eks M2 prog 0.5345 el-tanim 0.5349 el-yuzey 0.5033
+27 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2a tek eks M3 prog 0.7462 el-tanim 0.7460 el-yuzey 0.6496
+28 6,0,3,0,1,1,1,2,0,1,1,3 C2 T2b tek eks M2 prog 0.7733 el-tanim 0.7730 el-yuzey 0.6659
+29 6,0,3,0,1,1,1,2,0,1,1,3 C2 T3 cift eks prog 0.6075 el-tanim 0.6075 el-yuzey 0.5433
+30 6,0,3,0,1,1,1,2,0,1,1,3 C2 T3 cift eks prog 0.7419 el-tanim 0.7417 el-yuzey 0.6290
+31 6,0,3,0,1,1,1,2,0,1,1,3 C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9211 el-tanim 0.9210 el-yuzey 0.8818
+32 6,0,3,0,1,1,1,2,0,1,1,3 C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9507 el-tanim 0.9505 el-yuzey 0.8580
+33 6,0,3,0,1,1,1,2,0,1,1,3 C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0139 el-tanim 1.0139 el-yuzey 1.0019
+34 6,0,3,0,1,1,1,2,0,1,1,3 C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0577 el-tanim 1.0621 el-yuzey 0.9719
+35 6,0,3,0,1,1,1,2,0,1,1,3 C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8536 el-tanim 0.8533 el-yuzey 0.7507
+36 6,0,3,0,1,1,1,2,0,1,1,3 C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9508 el-tanim 0.9502 el-yuzey 0.8482
+37 6,0,3,0,1,1,1,2,0,1,1,3 C2 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4229
+38 6,0,3,0,1,1,1,2,0,1,1,3 C2 T3b cift eks 1:1 prog 0.6055 el-tanim 0.6054 el-yuzey 0.5400
+39 6,0,3,0,1,1,1,2,0,1,1,3 C2 T4 kucuk M (0,05 kap.) prog 0.3048 el-tanim 0.3042 el-yuzey 0.3000
+40 6,0,3,0,1,1,1,2,0,1,1,3 C3 T1 saf eksenel (e_min) prog 0.2019 el-tanim 0.2000 el-yuzey 0.2000
+41 6,0,3,0,1,1,1,2,0,1,1,3 C3 T1 saf eksenel (e_min) prog 0.5046 el-tanim 0.5000 el-yuzey 0.5000
+42 6,0,3,0,1,1,1,2,0,1,1,3 C3 T1 saf eksenel (e_min) prog 0.8074 el-tanim 0.8000 el-yuzey 0.8000
+43 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+44 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+45 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2a tek eks M3 prog 0.6146 el-tanim 0.6156 el-yuzey 0.5713
+46 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2b tek eks M2 prog 0.6050 el-tanim 0.6052 el-yuzey 0.5679
+47 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2a tek eks M3 prog 0.7635 el-tanim 0.7631 el-yuzey 0.6584
+48 6,0,3,0,1,1,1,2,0,1,1,3 C3 T2b tek eks M2 prog 0.8040 el-tanim 0.8036 el-yuzey 0.6851
+49 6,0,3,0,1,1,1,2,0,1,1,3 C3 T3 cift eks prog 0.7001 el-tanim 0.7000 el-yuzey 0.6211
+50 6,0,3,0,1,1,1,2,0,1,1,3 C3 T3 cift eks prog 0.7408 el-tanim 0.7406 el-yuzey 0.6305
+51 6,0,3,0,1,1,1,2,0,1,1,3 C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9215 el-tanim 0.9214 el-yuzey 0.8868
+52 6,0,3,0,1,1,1,2,0,1,1,3 C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9512 el-tanim 0.9512 el-yuzey 0.8707
+53 6,0,3,0,1,1,1,2,0,1,1,3 C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0251 el-tanim 1.0250 el-yuzey 0.9832
+54 6,0,3,0,1,1,1,2,0,1,1,3 C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0836 el-tanim 1.0835 el-yuzey 0.9798
+55 6,0,3,0,1,1,1,2,0,1,1,3 C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8713 el-tanim 0.8704 el-yuzey 0.7636
+56 6,0,3,0,1,1,1,2,0,1,1,3 C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9730 el-tanim 0.9728 el-yuzey 0.8672
+57 6,0,3,0,1,1,1,2,0,1,1,3 C3 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4930
+58 6,0,3,0,1,1,1,2,0,1,1,3 C3 T3b cift eks 1:1 prog 0.6965 el-tanim 0.6964 el-yuzey 0.6171
+59 6,0,3,0,1,1,1,2,0,1,1,3 C3 T4 kucuk M (0,05 kap.) prog 0.3099 el-tanim 0.3098 el-yuzey 0.3000
+60 mid C1 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+61 mid C1 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+62 mid C1 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+63 mid C1 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+64 mid C1 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+65 mid C1 T2a tek eks M3 prog 0.5713 el-tanim 0.5712 el-yuzey 0.5502
+66 mid C1 T2b tek eks M2 prog 0.5713 el-tanim 0.5712 el-yuzey 0.5502
+67 mid C1 T2a tek eks M3 prog 0.7694 el-tanim 0.7681 el-yuzey 0.6769
+68 mid C1 T2b tek eks M2 prog 0.7694 el-tanim 0.7681 el-yuzey 0.6769
+69 mid C1 T3 cift eks prog 0.6555 el-tanim 0.6553 el-yuzey 0.6050
+70 mid C1 T3 cift eks prog 0.7517 el-tanim 0.7511 el-yuzey 0.6485
+71 mid C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9197 el-tanim 0.9196 el-yuzey 0.8872
+72 mid C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9478 el-tanim 0.9478 el-yuzey 0.8719
+73 mid C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0184 el-tanim 1.0182 el-yuzey 1.0079
+74 mid C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0641 el-tanim 1.0686 el-yuzey 0.9908
+75 mid C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8761 el-tanim 0.8756 el-yuzey 0.7755
+76 mid C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9715 el-tanim 0.9715 el-yuzey 0.8728
+77 mid C1 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4557
+78 mid C1 T3b cift eks 1:1 prog 0.6555 el-tanim 0.6553 el-yuzey 0.6032
+79 mid C1 T4 kucuk M (0,05 kap.) prog 0.3143 el-tanim 0.3140 el-yuzey 0.3000
+80 mid C2 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+81 mid C2 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+82 mid C2 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+83 mid C2 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+84 mid C2 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+85 mid C2 T2a tek eks M3 prog 0.5713 el-tanim 0.5712 el-yuzey 0.5502
+86 mid C2 T2b tek eks M2 prog 0.5713 el-tanim 0.5712 el-yuzey 0.5502
+87 mid C2 T2a tek eks M3 prog 0.7694 el-tanim 0.7681 el-yuzey 0.6769
+88 mid C2 T2b tek eks M2 prog 0.7694 el-tanim 0.7681 el-yuzey 0.6769
+89 mid C2 T3 cift eks prog 0.6555 el-tanim 0.6553 el-yuzey 0.6050
+90 mid C2 T3 cift eks prog 0.7517 el-tanim 0.7511 el-yuzey 0.6485
+91 mid C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9197 el-tanim 0.9196 el-yuzey 0.8872
+92 mid C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9478 el-tanim 0.9478 el-yuzey 0.8719
+93 mid C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0184 el-tanim 1.0182 el-yuzey 1.0079
+94 mid C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0641 el-tanim 1.0686 el-yuzey 0.9908
+95 mid C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8761 el-tanim 0.8756 el-yuzey 0.7755
+96 mid C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9715 el-tanim 0.9715 el-yuzey 0.8728
+97 mid C2 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4557
+98 mid C2 T3b cift eks 1:1 prog 0.6555 el-tanim 0.6553 el-yuzey 0.6032
+99 mid C2 T4 kucuk M (0,05 kap.) prog 0.3143 el-tanim 0.3140 el-yuzey 0.3000
+100 mid C3 T1 saf eksenel (e_min) prog 0.2018 el-tanim 0.2000 el-yuzey 0.2000
+101 mid C3 T1 saf eksenel (e_min) prog 0.5046 el-tanim 0.5000 el-yuzey 0.5000
+102 mid C3 T1 saf eksenel (e_min) prog 0.8073 el-tanim 0.8000 el-yuzey 0.8000
+103 mid C3 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+104 mid C3 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+105 mid C3 T2a tek eks M3 prog 0.6324 el-tanim 0.6323 el-yuzey 0.6100
+106 mid C3 T2b tek eks M2 prog 0.6132 el-tanim 0.6137 el-yuzey 0.5802
+107 mid C3 T2a tek eks M3 prog 0.7932 el-tanim 0.7917 el-yuzey 0.7027
+108 mid C3 T2b tek eks M2 prog 0.7682 el-tanim 0.7677 el-yuzey 0.6802
+109 mid C3 T3 cift eks prog 0.7245 el-tanim 0.7245 el-yuzey 0.6662
+110 mid C3 T3 cift eks prog 0.7589 el-tanim 0.7589 el-yuzey 0.6626
+111 mid C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9157 el-tanim 0.9157 el-yuzey 0.8905
+112 mid C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9428 el-tanim 0.9426 el-yuzey 0.8802
+113 mid C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0308 el-tanim 1.0307 el-yuzey 1.0101
+114 mid C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0828 el-tanim 1.0827 el-yuzey 1.0125
+115 mid C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8992 el-tanim 0.8988 el-yuzey 0.7975
+116 mid C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9946 el-tanim 0.9943 el-yuzey 0.8955
+117 mid C3 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.5597
+118 mid C3 T3b cift eks 1:1 prog 0.7243 el-tanim 0.7242 el-yuzey 0.6603
+119 mid C3 T4 kucuk M (0,05 kap.) prog 0.3229 el-tanim 0.3227 el-yuzey 0.3058
+120 big C1 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+121 big C1 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+122 big C1 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+123 big C1 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+124 big C1 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+125 big C1 T2a tek eks M3 prog 0.5058 el-tanim 0.5058 el-yuzey 0.4984
+126 big C1 T2b tek eks M2 prog 0.5413 el-tanim 0.5412 el-yuzey 0.5284
+127 big C1 T2a tek eks M3 prog 0.7592 el-tanim 0.7588 el-yuzey 0.6712
+128 big C1 T2b tek eks M2 prog 0.7387 el-tanim 0.7384 el-yuzey 0.6543
+129 big C1 T3 cift eks prog 0.6118 el-tanim 0.6116 el-yuzey 0.5758
+130 big C1 T3 cift eks prog 0.7597 el-tanim 0.7593 el-yuzey 0.6496
+131 big C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9139 el-tanim 0.9139 el-yuzey 0.8843
+132 big C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9352 el-tanim 0.9351 el-yuzey 0.8655
+133 big C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0053 el-tanim 1.0050 el-yuzey 0.9505
+134 big C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0303 el-tanim 1.0302 el-yuzey 1.0186
+135 big C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8541 el-tanim 0.8535 el-yuzey 0.7571
+136 big C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9462 el-tanim 0.9461 el-yuzey 0.8492
+137 big C1 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4505
+138 big C1 T3b cift eks 1:1 prog 0.6172 el-tanim 0.6171 el-yuzey 0.5782
+139 big C1 T4 kucuk M (0,05 kap.) prog 0.3086 el-tanim 0.3069 el-yuzey 0.3000
+140 big C2 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+141 big C2 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+142 big C2 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+143 big C2 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+144 big C2 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+145 big C2 T2a tek eks M3 prog 0.5058 el-tanim 0.5058 el-yuzey 0.4984
+146 big C2 T2b tek eks M2 prog 0.5413 el-tanim 0.5412 el-yuzey 0.5284
+147 big C2 T2a tek eks M3 prog 0.7592 el-tanim 0.7588 el-yuzey 0.6712
+148 big C2 T2b tek eks M2 prog 0.7387 el-tanim 0.7384 el-yuzey 0.6543
+149 big C2 T3 cift eks prog 0.6118 el-tanim 0.6116 el-yuzey 0.5758
+150 big C2 T3 cift eks prog 0.7597 el-tanim 0.7593 el-yuzey 0.6496
+151 big C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9139 el-tanim 0.9139 el-yuzey 0.8843
+152 big C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9352 el-tanim 0.9351 el-yuzey 0.8655
+153 big C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0053 el-tanim 1.0050 el-yuzey 0.9505
+154 big C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0303 el-tanim 1.0302 el-yuzey 1.0186
+155 big C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8541 el-tanim 0.8535 el-yuzey 0.7571
+156 big C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9462 el-tanim 0.9461 el-yuzey 0.8492
+157 big C2 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4505
+158 big C2 T3b cift eks 1:1 prog 0.6172 el-tanim 0.6171 el-yuzey 0.5782
+159 big C2 T4 kucuk M (0,05 kap.) prog 0.3086 el-tanim 0.3069 el-yuzey 0.3000
+160 big C3 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+161 big C3 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+162 big C3 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+163 big C3 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+164 big C3 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+165 big C3 T2a tek eks M3 prog 0.5058 el-tanim 0.5058 el-yuzey 0.4984
+166 big C3 T2b tek eks M2 prog 0.5413 el-tanim 0.5412 el-yuzey 0.5284
+167 big C3 T2a tek eks M3 prog 0.7592 el-tanim 0.7588 el-yuzey 0.6712
+168 big C3 T2b tek eks M2 prog 0.7387 el-tanim 0.7384 el-yuzey 0.6543
+169 big C3 T3 cift eks prog 0.6118 el-tanim 0.6116 el-yuzey 0.5758
+170 big C3 T3 cift eks prog 0.7597 el-tanim 0.7593 el-yuzey 0.6496
+171 big C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9139 el-tanim 0.9139 el-yuzey 0.8843
+172 big C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9352 el-tanim 0.9351 el-yuzey 0.8655
+173 big C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0053 el-tanim 1.0050 el-yuzey 0.9505
+174 big C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0303 el-tanim 1.0302 el-yuzey 1.0186
+175 big C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8541 el-tanim 0.8535 el-yuzey 0.7571
+176 big C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9462 el-tanim 0.9461 el-yuzey 0.8492
+177 big C3 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4505
+178 big C3 T3b cift eks 1:1 prog 0.6172 el-tanim 0.6171 el-yuzey 0.5782
+179 big C3 T4 kucuk M (0,05 kap.) prog 0.3086 el-tanim 0.3069 el-yuzey 0.3000
+180 ort C1 T1 saf eksenel (e_min) prog 0.2005 el-tanim 0.2000 el-yuzey 0.2000
+181 ort C1 T1 saf eksenel (e_min) prog 0.5012 el-tanim 0.5000 el-yuzey 0.5000
+182 ort C1 T1 saf eksenel (e_min) prog 0.8019 el-tanim 0.8000 el-yuzey 0.8000
+183 ort C1 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+184 ort C1 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+185 ort C1 T2a tek eks M3 prog 0.5868 el-tanim 0.5882 el-yuzey 0.5504
+186 ort C1 T2b tek eks M2 prog 0.5649 el-tanim 0.5649 el-yuzey 0.5454
+187 ort C1 T2a tek eks M3 prog 0.7430 el-tanim 0.7427 el-yuzey 0.6502
+188 ort C1 T2b tek eks M2 prog 0.8112 el-tanim 0.8110 el-yuzey 0.6948
+189 ort C1 T3 cift eks prog 0.6646 el-tanim 0.6636 el-yuzey 0.5984
+190 ort C1 T3 cift eks prog 0.7480 el-tanim 0.7478 el-yuzey 0.6364
+191 ort C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9178 el-tanim 0.9178 el-yuzey 0.8868
+192 ort C1 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9425 el-tanim 0.9424 el-yuzey 0.8695
+193 ort C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0042 el-tanim 1.0035 el-yuzey 0.9750
+194 ort C1 T9 phi rampasi ici (M=0,9 kap.) prog 1.0517 el-tanim 1.0516 el-yuzey 0.9637
+195 ort C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8481 el-tanim 0.8475 el-yuzey 0.7528
+196 ort C1 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9494 el-tanim 0.9490 el-yuzey 0.8545
+197 ort C1 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4588
+198 ort C1 T3b cift eks 1:1 prog 0.6577 el-tanim 0.6576 el-yuzey 0.5942
+199 ort C1 T4 kucuk M (0,05 kap.) prog 0.3056 el-tanim 0.3039 el-yuzey 0.3000
+200 ort C2 T1 saf eksenel (e_min) prog 0.2000 el-tanim 0.2000 el-yuzey 0.2000
+201 ort C2 T1 saf eksenel (e_min) prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+202 ort C2 T1 saf eksenel (e_min) prog 0.8000 el-tanim 0.8000 el-yuzey 0.8000
+203 ort C2 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+204 ort C2 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+205 ort C2 T2a tek eks M3 prog 0.5207 el-tanim 0.5207 el-yuzey 0.4907
+206 ort C2 T2b tek eks M2 prog 0.5065 el-tanim 0.5069 el-yuzey 0.4907
+207 ort C2 T2a tek eks M3 prog 0.7320 el-tanim 0.7316 el-yuzey 0.6452
+208 ort C2 T2b tek eks M2 prog 0.7758 el-tanim 0.7753 el-yuzey 0.6711
+209 ort C2 T3 cift eks prog 0.5858 el-tanim 0.5857 el-yuzey 0.5317
+210 ort C2 T3 cift eks prog 0.7450 el-tanim 0.7448 el-yuzey 0.6330
+211 ort C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9177 el-tanim 0.9177 el-yuzey 0.8819
+212 ort C2 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9423 el-tanim 0.9422 el-yuzey 0.8584
+213 ort C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0060 el-tanim 1.0038 el-yuzey 0.9895
+214 ort C2 T9 phi rampasi ici (M=0,9 kap.) prog 1.0279 el-tanim 1.0290 el-yuzey 0.9609
+215 ort C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.8384 el-tanim 0.8379 el-yuzey 0.7451
+216 ort C2 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9340 el-tanim 0.9337 el-yuzey 0.8405
+217 ort C2 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4214
+218 ort C2 T3b cift eks 1:1 prog 0.5819 el-tanim 0.5817 el-yuzey 0.5274
+219 ort C2 T4 kucuk M (0,05 kap.) prog 0.3033 el-tanim 0.3004 el-yuzey 0.3000
+220 ort C3 T1 saf eksenel (e_min) prog 0.2005 el-tanim 0.2000 el-yuzey 0.2000
+221 ort C3 T1 saf eksenel (e_min) prog 0.5012 el-tanim 0.5000 el-yuzey 0.5000
+222 ort C3 T1 saf eksenel (e_min) prog 0.8019 el-tanim 0.8000 el-yuzey 0.8000
+223 ort C3 T2a tek eks M3 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+224 ort C3 T2b tek eks M2 prog 0.5000 el-tanim 0.5000 el-yuzey 0.5000
+225 ort C3 T2a tek eks M3 prog 0.5649 el-tanim 0.5649 el-yuzey 0.5454
+226 ort C3 T2b tek eks M2 prog 0.5868 el-tanim 0.5882 el-yuzey 0.5504
+227 ort C3 T2a tek eks M3 prog 0.8112 el-tanim 0.8110 el-yuzey 0.6948
+228 ort C3 T2b tek eks M2 prog 0.7430 el-tanim 0.7427 el-yuzey 0.6502
+229 ort C3 T3 cift eks prog 0.6518 el-tanim 0.6517 el-yuzey 0.5945
+230 ort C3 T3 cift eks prog 0.7510 el-tanim 0.7508 el-yuzey 0.6415
+231 ort C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9263 el-tanim 0.9263 el-yuzey 0.8860
+232 ort C3 T6 gerilme-kontrollu yuksek M (phi=0,90 plato) prog 0.9651 el-tanim 0.9650 el-yuzey 0.8691
+233 ort C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0853 el-tanim 1.0851 el-yuzey 1.0575
+234 ort C3 T9 phi rampasi ici (M=0,9 kap.) prog 1.0839 el-tanim 1.0838 el-yuzey 1.0229
+235 ort C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 0.9121 el-tanim 0.9118 el-yuzey 0.7893
+236 ort C3 T8 yuksek eksenel + moment (M=0,5 kap.) prog 1.0075 el-tanim 1.0070 el-yuzey 0.8911
+237 ort C3 T3b cift eks 1:1 prog 0.7000 el-tanim 0.7000 el-yuzey 0.4588
+238 ort C3 T3b cift eks 1:1 prog 0.6577 el-tanim 0.6576 el-yuzey 0.5942
+239 ort C3 T4 kucuk M (0,05 kap.) prog 0.3250 el-tanim 0.3248 el-yuzey 0.3054
+TAMAM 240
