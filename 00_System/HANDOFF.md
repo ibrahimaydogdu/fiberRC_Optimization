@@ -647,3 +647,9 @@ Araçlar: `03_Code_Execution/tools/v3_handcalc_col.py` (SHA-256 0bf159bd97d27170
 
 | 2026-12-08 (70) | Gemini | V3 tek-kolon n=71, H1-H3 PMM okumasi (pmm_h) ve Critic incelemeleri commit edildi (235e4ca, 35 dosya); push tamam | 00_System/HANDOFF.md, 03_Code_Execution/tools/*, 04_Results/ex3/v3_plan/*, 05_Drafts/SUPPLEMENTARY_INDEX.md, 06_Review_Audit/* | Makale bulgulari ve ek materyal yazimi |
 
+
+**(231) Claude Code, 2026-12-08 — IA kararları:** K1.1 T5 δns salt-okuma aracı (DeltaNs) ONAYLANDI (araç + bat henüz yazılmadı; ETABS 22 diğer PC). K1.2 yüzey tabanlı kapasite/PCR: IA iş yükü ve önem sordu, karar açık. K2.1: IA el çözümüne gerek görmüyor, Claude yapacak (bağımsız temiz-oda kontrol, henüz yapılmadı). Git: Gemini 235e4ca + 594e436 push etti (etabs_v3_work*, N2-D_0, N2-F_0 hariç).
+
+**(232) Claude Code, 2026-12-08 — IA kararları işlendi; T5 bat hazır (KOŞULMADI).** K1.1 T5: `04_Results/ex3/v3_plan/RUN_V3_COLSINGLE_T5_ETABS.bat` (vaka 3,4,6,8,20,21 × lu 3/4/5 m; ETABS 22; DONE yalnız çıkış kodu 0 + EXCEPTION yok + "BITTI: 6 vaka"), ön kayıt `V3_HANDCALC_REPORT.md` §6b. Program tarafı DeltaNs aracı henüz yazılmadı. K1.2 PCR AÇILMAYACAK (IA onayı): yüzey tabanlı kapasite yerine sınırlama beyanı (doğrusal toplam; ETABS/PROGRAM 0,63–1,03). K2.2: IA_ONAY_BEKLEYENLER maddelerinin tümü ONAYLANDI. K3: onay kapıları önerim (ek materyal evet, ana metin sonra) ONAYLANDI. Karar listesi güncellendi. Gemini commit: bat, rapor, IA_ONAY_BEKLEYENLER, HANDOFF.
+
+**(233) Claude Code, 2026-12-08 — temiz-oda fiber kontrolü yapıldı (IA K 2.1).** `tools/v3_cleanroom_fiber.py` (farklı sayısal yöntem), `handcalc/cleanroom_fiber_52vaka.csv`: N = 4 olan 52 vakada oran 1,0000–1,0005; H1/H2/H3 satırlarında ≤ 1,0001. N = 6 vakaları (53–71) kapsanmadı; ortak şartname girdileri (φ, β1, e_min, bar merkezi) bağımsız sayılmaz. Rapora §6a sonu eklendi; Critic'e gönderilmedi. Gemini commit: betik, csv, rapor, HANDOFF.
