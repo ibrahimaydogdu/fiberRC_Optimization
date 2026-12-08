@@ -1,5 +1,5 @@
-1 E 0.5049 PMM-oran 0.505 | prog 0.5942 def 0.5938 yuzey 0.5304
-2 E 0.8090 PMM-oran 0.809 | prog 0.9528 def 0.9521 yuzey 0.8499
+1 E 0.5049 PMM-oran 0.505 | prog 0.5000 def 0.5000 yuzey 0.5000
+2 E 0.8090 PMM-oran 0.809 | prog 0.8000 def 0.8000 yuzey 0.8000
 3 E 0.5043 PMM-oran 0.504 | prog 0.5000 def 0.5000 yuzey 0.5000
 4 E 0.5406 PMM-oran 0.541 | prog 0.5711 def 0.5710 yuzey 0.5343
 5 E 0.6836 PMM-oran 0.684 | prog 0.7767 def 0.7764 yuzey 0.6700
@@ -12,9 +12,9 @@
 12 E 0.8933 PMM-oran 0.893 | prog 0.9849 def 0.9847 yuzey 0.8719
 13 E 0.4598 PMM-oran 0.460 | prog 0.7000 def 0.7000 yuzey 0.4383
 14 E 0.5926 PMM-oran 0.593 | prog 0.6462 def 0.6462 yuzey 0.5775
-15 E 0.3027 PMM-oran 0.303 | prog 0.3560 def 0.3558 yuzey 0.3179
-16 E 0.5054 PMM-oran 0.505 | prog 0.5804 def 0.5801 yuzey 0.5203
-17 E 0.8097 PMM-oran 0.810 | prog 0.9306 def 0.9301 yuzey 0.8339
+15 E 0.3027 PMM-oran 0.303 | prog 0.3121 def 0.3121 yuzey 0.3000
+16 E 0.5054 PMM-oran 0.505 | prog 0.5000 def 0.5000 yuzey 0.5000
+17 E 0.8097 PMM-oran 0.810 | prog 0.8000 def 0.8000 yuzey 0.8000
 18 E 0.5062 PMM-oran 0.506 | prog 0.5000 def 0.5000 yuzey 0.5000
 19 E 0.5027 PMM-oran 0.503 | prog 0.5000 def 0.5000 yuzey 0.5000
 20 E 0.5149 PMM-oran 0.515 | prog 0.5445 def 0.5445 yuzey 0.5066
@@ -30,9 +30,9 @@
 30 E 0.8794 PMM-oran 0.879 | prog 0.9601 def 0.9596 yuzey 0.8545
 31 E 0.4379 PMM-oran 0.438 | prog 0.7000 def 0.7000 yuzey 0.4229
 32 E 0.5613 PMM-oran 0.561 | prog 0.6080 def 0.6080 yuzey 0.5435
-33 E 0.3030 PMM-oran 0.303 | prog 0.3477 def 0.3476 yuzey 0.3119
-34 E 0.5166 PMM-oran 0.517 | prog 0.6169 def 0.6167 yuzey 0.5481
-35 E 0.8284 PMM-oran 0.828 | prog 0.9909 def 0.9905 yuzey 0.8797
+33 E 0.3030 PMM-oran 0.303 | prog 0.3000 def 0.3000 yuzey 0.3000
+34 E 0.5166 PMM-oran 0.517 | prog 0.5000 def 0.5000 yuzey 0.5000
+35 E 0.8284 PMM-oran 0.828 | prog 0.8024 def 0.8024 yuzey 0.8024
 36 E 0.5010 PMM-oran 0.501 | prog 0.5000 def 0.5000 yuzey 0.5000
 37 E 0.5023 PMM-oran 0.502 | prog 0.5000 def 0.5000 yuzey 0.5000
 38 E 0.5859 PMM-oran 0.586 | prog 0.6197 def 0.6209 yuzey 0.5769
@@ -49,9 +49,9 @@
 49 E 0.8992 PMM-oran 0.899 | prog 0.9883 def 0.9879 yuzey 0.8773
 50 E 0.5065 PMM-oran 0.507 | prog 0.7000 def 0.7000 yuzey 0.4930
 51 E 0.6411 PMM-oran 0.641 | prog 0.7013 def 0.7012 yuzey 0.6229
-52 E 0.3095 PMM-oran 0.309 | prog 0.3692 def 0.3691 yuzey 0.3282
-53 E 0.5110 PMM-oran 0.511 | prog 0.6064 def 0.6061 yuzey 0.5494
-54 E 0.8190 PMM-oran 0.819 | prog 0.9724 def 0.9719 yuzey 0.8807
+52 E 0.3095 PMM-oran 0.309 | prog 0.3000 def 0.3000 yuzey 0.3000
+53 E 0.5110 PMM-oran 0.511 | prog 0.5000 def 0.5000 yuzey 0.5000
+54 E 0.8190 PMM-oran 0.819 | prog 0.8000 def 0.8000 yuzey 0.8000
 55 E 0.5016 PMM-oran 0.502 | prog 0.5000 def 0.5000 yuzey 0.5000
 56 E 0.5028 PMM-oran 0.503 | prog 0.5000 def 0.5000 yuzey 0.5000
 57 E 0.6163 PMM-oran 0.616 | prog 0.6353 def 0.6352 yuzey 0.6136
@@ -67,4 +67,4 @@
 67 E 0.8125 PMM-oran 0.812 | prog 0.9095 def 0.9093 yuzey 0.8054
 69 E 0.5761 PMM-oran 0.576 | prog 0.7000 def 0.7000 yuzey 0.5597
 70 E 0.6731 PMM-oran 0.673 | prog 0.7281 def 0.7280 yuzey 0.6646
-TAMAM 69 emin-idempotans ihlali (M < P*emin): 3
+TAMAM 69 ColCap e_min varyantindan etkilenen (PROGRAM yerine EL-TANIM vekil): 11

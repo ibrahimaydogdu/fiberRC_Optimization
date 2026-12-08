@@ -7,7 +7,7 @@ Gecersiz/eksik vaka: 68, 71 (69 gecerli). Oran = ETABS/X. dar: <=%0,8; literal: 
 |esik|dagilim|
 |---|---|
 |dar|ayristirilamadi: 50; sinirda: 11; uc yontem ortusur: 5; ETABS~program: 3|
-|lit|ayristirilamadi: 50; uc yontem ortusur: 7; sinirda: 7; ETABS~program: 4; ETABS~yuzey; program farkli: 1|
+|lit|ayristirilamadi: 50; uc yontem ortusur: 7; sinirda: 7; ETABS~program: 4; ETABS~yuzey, program farkli: 1|
 
 ### (A) - Vaka turu
 
@@ -35,19 +35,19 @@ Gecersiz/eksik vaka: 68, 71 (69 gecerli). Oran = ETABS/X. dar: <=%0,8; literal: 
 
 |esik|dagilim|
 |---|---|
-|dar|ayristirilamadi: 46; sinirda: 11; uc yontem ortusur: 5; ETABS~yuzey; program farkli: 4; ETABS~program: 3|
-|lit|ayristirilamadi: 46; ETABS~yuzey; program farkli: 8; uc yontem ortusur: 7; sinirda: 5; ETABS~program: 3|
+|dar|ayristirilamadi: 41; sinirda: 16; uc yontem ortusur: 5; ETABS~yuzey, program farkli: 4; ETABS~program: 3|
+|lit|ayristirilamadi: 41; ETABS~yuzey, program farkli: 9; uc yontem ortusur: 8; sinirda: 8; ETABS~program: 3|
 
 ### (B) - Vaka turu
 
 |tur|n|ETABS/PROGRAM min-med-maks|ETABS/EL-TANIM min-med-maks|ETABS/YUZEY min-med-maks|
 |---|---|---|---|---|
-|T1|8|0.836-0.846-0.871|0.836-0.846-0.871|0.930-0.947-0.971|
+|T1|8|1.010-1.017-1.033|1.010-1.017-1.033|1.010-1.017-1.033|
 |T2a|12|0.880-0.946-1.012|0.880-0.946-1.012|1.002-1.014-1.025|
 |T2b|9|0.875-0.954-1.006|0.876-0.954-1.006|1.004-1.011-1.030|
 |T3|8|0.865-0.902-0.933|0.866-0.903-0.933|1.013-1.022-1.031|
 |T3b|8|0.625-0.869-0.924|0.625-0.869-0.924|1.013-1.029-1.049|
-|T4|3|0.838-0.850-0.871|0.838-0.851-0.872|0.943-0.952-0.972|
+|T4|3|0.970-1.010-1.032|0.970-1.010-1.032|1.009-1.010-1.032|
 |T6|8|0.924-0.961-0.982|0.925-0.961-0.982|1.010-1.019-1.030|
 |T8|7|0.877-0.893-0.916|0.877-0.893-0.916|1.007-1.009-1.029|
 |T9|6|0.973-0.999-1.006|0.973-0.999-1.006|1.008-1.012-1.020|
@@ -56,8 +56,10 @@ Gecersiz/eksik vaka: 68, 71 (69 gecerli). Oran = ETABS/X. dar: <=%0,8; literal: 
 
 |rol|n|ETABS/PROGRAM min-med-maks|ETABS/EL-TANIM min-med-maks|ETABS/YUZEY min-med-maks|
 |---|---|---|---|---|
-|emin-baskin|12|0.836-0.849-0.910|0.836-0.850-0.910|0.930-0.952-1.025|
+|emin-baskin|12|0.910-1.012-1.033|0.910-1.012-1.033|1.009-1.017-1.033|
 |emin-yan|46|0.865-0.924-1.006|0.866-0.924-1.006|1.004-1.019-1.033|
 |emin-yok|11|0.625-1.003-1.012|0.625-1.003-1.012|1.002-1.009-1.049|
+
+(B) PROGRAM sutunu: ColCap 58 vaka; EL-TANIM VEKIL 11 vaka (ColCap e_min varyanti ETABS PMM kuvvetine ikinci e_min ekler; Critic tur 2 K1). Vekil siniflandirmada PROGRAM yerine kullanilir.
 
 R biçimi - PMM tablosu farki: maks 0.00050 (n=69)

@@ -1,0 +1,56 @@
+﻿EtabsColSingle 2026-12-08T05:01:55Z; lu 1.000 m; SDC 1; yeniden baslatma False
+EtabsColSingle.exe SHA-256 daf461051b61fb300e12eea71340decaed6d701811304df8a60e1f7b3a89d3c4
+Vaka dosyasi SHA-256 fd75cb1dfd042dac3c61b18e9f955e287635951920c5f4d541f5d47b0a51e929 (9283 bayt)
+ETABS-DOSYA SHA-256 e672b6a1d375c5053dc840f73cd0894bcd1ead48e8bbe541225353aef51ebe3a ETABS.exe 22.6.0.4035
+ETABS-DOSYA SHA-256 1c7ade5ffef67267265c4f582e4698137761fb9c3094cec2d3c60b97302d1e63 ETABSv1.dll 2.8.0.0
+vaka sayisi 2
+ETABS version 22.6.0 (0)
+=== VAKA 68 mid C3 300x300 n=6 d=20 fc=30 | T8 yuksek eksenel + moment (M=0,5 kap.) | P 1264.064 M3 34.885 M2 0.000 lu 1.000 m
+   bar deseni: N=6 nW(NR3)=3 nD(NR2)=2 Ø20
+   boyuna/etriye adi kabul: 20/10; ortu (etriye dis yuzu) 40 mm
+   [adim] model kaydedildi; analiz basliyor
+   [adim] analiz bitti
+   FEM-KUVVET pos 0.000 P -1264.0640 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 34.8850
+   FEM-KUVVET pos 0.250 P -1264.0640 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 34.8850
+   FEM-KUVVET pos 0.500 P -1264.0640 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 34.8850
+   FEM-KUVVET pos 0.750 P -1264.0640 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 34.8850
+   FEM-KUVVET pos 1.000 P -1264.0640 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 34.8850
+   [adim] SetCode
+   [adim] StartDesign basliyor
+   StartDesign ret 0; kombinasyonlar: U1
+   ETABS-OZET ratio 0.91349926742499266 (F5 0.91350) combo U1 loc 0.7500 PMMarea mm2 1885.20 err[] warn[]
+   TABLO Concrete Column PMM Envelope - ACI 318-14 kayit 2 alanlar=Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status
+      Story1|C1|COL|COL68|Top|1264.064|35.7637|31.4127|U1|0.913|
+      Story1|C1|COL|COL68|Bottom|1264.064|35.7637|-31.4127|U1|0.913|
+   TABLO Concrete Column Design Information - ACI 318-14: okunamadi/bos
+   TABLO Concrete Column Overwrites - ACI 318-14 kayit 1 alanlar=Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc
+      Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+   TABLO Concrete Column Summary - ACI 318-14: okunamadi/bos
+   TABLO Concrete Column Shear Envelope - ACI 318-14 kayit 2 alanlar=Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status
+      Story1|C1|COL|COL68|Top|0||0|0||0|
+      Story1|C1|COL|COL68|Bottom|0||0|0||0|
+=== VAKA 71 mid C3 300x300 n=6 d=20 fc=30 | T4 kucuk M (0,05 kap.) | P 474.024 M3 4.886 M2 0.000 lu 1.000 m
+   bar deseni: N=6 nW(NR3)=3 nD(NR2)=2 Ø20
+   boyuna/etriye adi kabul: 20/10; ortu (etriye dis yuzu) 40 mm
+   [adim] model kaydedildi; analiz basliyor
+   [adim] analiz bitti
+   FEM-KUVVET pos 0.000 P -474.0240 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 4.8860
+   FEM-KUVVET pos 0.250 P -474.0240 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 4.8860
+   FEM-KUVVET pos 0.500 P -474.0240 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 4.8860
+   FEM-KUVVET pos 0.750 P -474.0240 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 4.8860
+   FEM-KUVVET pos 1.000 P -474.0240 V2 0.0000 V3 0.0000 T 0.0000 M2 0.0000 M3 4.8860
+   [adim] SetCode
+   [adim] StartDesign basliyor
+   StartDesign ret 0; kombinasyonlar: U1
+   ETABS-OZET ratio 0.3078137866161097 (F5 0.30781) combo U1 loc 0.0000 PMMarea mm2 1885.20 err[] warn[]
+   TABLO Concrete Column PMM Envelope - ACI 318-14 kayit 2 alanlar=Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status
+      Story1|C1|COL|COL71|Top|474.024|4.9314|11.5972|U1|0.308|
+      Story1|C1|COL|COL71|Bottom|474.024|4.9314|-11.5972|U1|0.308|
+   TABLO Concrete Column Design Information - ACI 318-14: okunamadi/bos
+   TABLO Concrete Column Overwrites - ACI 318-14 kayit 1 alanlar=Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc
+      Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+   TABLO Concrete Column Summary - ACI 318-14: okunamadi/bos
+   TABLO Concrete Column Shear Envelope - ACI 318-14 kayit 2 alanlar=Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status
+      Story1|C1|COL|COL71|Top|0||0|0||0|
+      Story1|C1|COL|COL71|Bottom|0||0|0||0|
+BITTI: 2 vaka

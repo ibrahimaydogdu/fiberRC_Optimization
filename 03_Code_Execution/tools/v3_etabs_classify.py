@@ -1,5 +1,6 @@
 # ETABS tek-kolon turu: on kayit (V3_HANDCALC_REPORT §6) kural siniflandirmasi. Salt okur; p-degeri yok.
 # Iki esik: "dar" = |oran-1| <= %0,8 (muhafazakar okuma), "literal" = <= %1,0 (on kayit metni). Sinir bandi: (esik, %1,2). Oran = ETABS/X.
+# SURUM 2 (2026-12-08): (B) e_min sarmasiz (Critic tur 2 K1); vekil PROGRAM sutunu isaretli.
 # Iki girdi: (A) program/el-hesabinin KENDI vaka kuvvetleriyle (cases.csv; delta_ns=1) ve (B) ETABS PMM kuvvetleriyle (v3_etabs_pmm_recompute.csv; talep ayrilmis).
 import csv,sys,statistics as st,collections,os
 base=sys.argv[1]
@@ -13,7 +14,7 @@ def cls(rp,rs,t):
     sp,ss=b(rp),b(rs)
     if 's' in (sp,ss) and 'n' not in (sp,ss): return 'sinirda'
     if sp=='y' and ss=='y': return 'uc yontem ortusur'
-    if ss=='y' and sp=='n': return 'ETABS~yuzey; program farkli'
+    if ss=='y' and sp=='n': return 'ETABS~yuzey, program farkli'
     if sp=='y' and ss=='n': return 'ETABS~program'
     if 's' in (sp,ss): return 'sinirda'
     return 'ayristirilamadi'
@@ -27,7 +28,7 @@ for i,c in cases.items():
     d=dict(id=i,tur=c['case'].split()[0],rol=c['rol'],kesit=c['section'][:4],etabs=e,E_P=e/P,E_D=e/D,E_S=e/S)
     for t,n in((0.008,'dar'),(0.010,'lit')): d['A_'+n]=cls(e/P,e/S,t)
     if i in rec:
-        r=rec[i]; d.update(B_P=float(r['ETABS/PROGRAM']),B_D=float(r['ETABS/ELTANIM']),B_S=float(r['ETABS/YUZEY']),pmmR=abs(float(r['etabs_dcr_R'])-float(r['etabs_dcr_PMMtablo'])))
+        r=rec[i]; d.update(B_P=float(r['ETABS/PROGRAM']),B_D=float(r['ETABS/ELTANIM']),B_S=float(r['ETABS/YUZEY']),pmmR=abs(float(r['etabs_dcr_R'])-float(r['etabs_dcr_PMMtablo'])),B_kay=r['prog_kaynak'])
         for t,n in((0.008,'dar'),(0.010,'lit')): d['B_'+n]=cls(d['B_P'],d['B_S'],t)
     rows.append(d)
 fk=lambda r:('%.4f'%r if isinstance(r,float) else str(r))
@@ -55,5 +56,6 @@ tablo('E_P','E_S','E_D','(A)')
 if rec:
     ozet('B','(B) ETABS PMM kuvvetlerinde yeniden hesap (talep tarafi ayrildi; V2f yontemi)')
     tablo('B_P','B_S','B_D','(B)')
+    out.append('(B) PROGRAM sutunu: ColCap %d vaka; EL-TANIM VEKIL %d vaka (ColCap e_min varyanti ETABS PMM kuvvetine ikinci e_min ekler; Critic tur 2 K1). Vekil siniflandirmada PROGRAM yerine kullanilir.\n\n'%(sum(r.get('B_kay')=='ColCap' for r in rows),sum(r.get('B_kay')=='EL-TANIM vekil' for r in rows)))
     out.append('R biçimi - PMM tablosu farki: maks %.5f (n=%d)\n'%(max(r['pmmR'] for r in rows if 'pmmR' in r),sum('pmmR' in r for r in rows)))
 open(base+'/colsingle/full/v3_etabs_classify.md','w',encoding='utf-8').write(''.join(out)); print(''.join(out))

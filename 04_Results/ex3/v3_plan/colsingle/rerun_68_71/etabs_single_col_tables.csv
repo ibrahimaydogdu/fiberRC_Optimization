@@ -1,0 +1,10 @@
+﻿68;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL68|Top|1264.064|35.7637|31.4127|U1|0.913|
+68;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL68|Bottom|1264.064|35.7637|-31.4127|U1|0.913|
+68;Concrete Column Overwrites - ACI 318-14;Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc;Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+68;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL68|Top|0||0|0||0|
+68;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL68|Bottom|0||0|0||0|
+71;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL71|Top|474.024|4.9314|11.5972|U1|0.308|
+71;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL71|Bottom|474.024|4.9314|-11.5972|U1|0.308|
+71;Concrete Column Overwrites - ACI 318-14;Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc;Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+71;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL71|Top|0||0|0||0|
+71;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL71|Bottom|0||0|0||0|
