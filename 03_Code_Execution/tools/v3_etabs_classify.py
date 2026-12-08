@@ -7,6 +7,9 @@ base=sys.argv[1]
 f=lambda t:float(t.replace(',','.'))
 cases={r['id']:r for r in csv.DictReader(open(base+'/handcalc/etabs_single_column_cases.csv',encoding='utf-8-sig'),delimiter=';')}
 res={r['id']:r for r in csv.DictReader(open(base+'/colsingle/full/etabs_single_col_results.csv',encoding='utf-8-sig'),delimiter=';')}
+rr=base+'/colsingle/rerun_68_71/etabs_single_col_results.csv'   # SURUM 3: vaka 68/71 yeniden kosusu gecersiz satirlarin yerine gecer
+if os.path.exists(rr):
+    for x in csv.DictReader(open(rr,encoding='utf-8-sig'),delimiter=';'): res[x['id']]=x
 pmmf=base+'/colsingle/full/v3_etabs_pmm_recompute.csv'
 rec={r['id']:r for r in csv.DictReader(open(pmmf,encoding='utf-8'),delimiter=';')} if os.path.exists(pmmf) else {}
 def cls(rp,rs,t):

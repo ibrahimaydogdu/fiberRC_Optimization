@@ -13,12 +13,18 @@ exec(compile(src, HC, "exec"), ns)
 f = lambda t: float(t.replace(",", "."))
 cases = {r["id"]: r for r in csv.DictReader(open(BASE + "/handcalc/etabs_single_column_cases.csv", encoding="utf-8-sig"), delimiter=";")}
 res = {r["id"]: r for r in csv.DictReader(open(BASE + "/colsingle/full/etabs_single_col_results.csv", encoding="utf-8-sig"), delimiter=";")}
+# SURUM 3 (2026-12-09): gecersiz vaka 68 ve 71 yeniden kosusu (colsingle/rerun_68_71) ayni kayit kurallarıyla eklenir; rerun sonucu full'daki gecersiz satirin yerine gecer.
+RERUN = BASE + "/colsingle/rerun_68_71"
+if os.path.exists(RERUN + "/etabs_single_col_results.csv"):
+    for r_ in csv.DictReader(open(RERUN + "/etabs_single_col_results.csv", encoding="utf-8-sig"), delimiter=";"): res[r_["id"]] = r_
 pmm = {}
-for line in open(BASE + "/colsingle/full/etabs_single_col_tables.csv", encoding="utf-8-sig"):
-    p = line.rstrip("\n").split(";")
-    if len(p) >= 4 and p[1].startswith("Concrete Column PMM Envelope"):
-        v = p[3].split("|")
-        if v[4] == "Top": pmm[p[0]] = (float(v[5]), abs(float(v[6])), abs(float(v[7])), float(v[9]))
+for tf in [BASE + "/colsingle/full/etabs_single_col_tables.csv", RERUN + "/etabs_single_col_tables.csv"]:
+    if not os.path.exists(tf): continue
+    for line in open(tf, encoding="utf-8-sig"):
+        p = line.rstrip("\n").split(";")
+        if len(p) >= 4 and p[1].startswith("Concrete Column PMM Envelope"):
+            v = p[3].split("|")
+            if v[4] == "Top": pmm[p[0]] = (float(v[5]), abs(float(v[6])), abs(float(v[7])), float(v[9]))
 ids = []
 for i in cases:
     x = res.get(i)

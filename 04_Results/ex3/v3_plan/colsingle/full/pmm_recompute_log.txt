@@ -65,6 +65,8 @@
 65 E 1.0192 PMM-oran 1.019 | prog 1.0183 def 1.0181 yuzey 1.0099
 66 E 1.0265 PMM-oran 1.027 | prog 1.0386 def 1.0384 yuzey 1.0179
 67 E 0.8125 PMM-oran 0.812 | prog 0.9095 def 0.9093 yuzey 0.8054
+68 E 0.9135 PMM-oran 0.913 | prog 1.0065 def 1.0060 yuzey 0.9036
 69 E 0.5761 PMM-oran 0.576 | prog 0.7000 def 0.7000 yuzey 0.5597
 70 E 0.6731 PMM-oran 0.673 | prog 0.7281 def 0.7280 yuzey 0.6646
-TAMAM 69 ColCap e_min varyantindan etkilenen (PROGRAM yerine EL-TANIM vekil): 11
+71 E 0.3078 PMM-oran 0.308 | prog 0.3236 def 0.3236 yuzey 0.3064
+TAMAM 71 ColCap e_min varyantindan etkilenen (PROGRAM yerine EL-TANIM vekil): 12

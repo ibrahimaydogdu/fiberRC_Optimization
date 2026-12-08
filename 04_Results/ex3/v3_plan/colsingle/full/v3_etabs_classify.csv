@@ -66,5 +66,7 @@ id;tur;rol;kesit;etabs;E_P;E_D;E_S;A_dar;A_lit;B_P;B_D;B_S;pmmR;B_kay;B_dar;B_li
 65;T9;emin-yan;300x;1.0192;1.0077;1.0079;1.0164;ETABS~program;ETABS~program;1.0009;1.0011;1.0092;0.0002;ColCap;sinirda;uc yontem ortusur
 66;T9;emin-yan;300x;1.0265;0.9959;0.9960;1.0162;ETABS~program;ETABS~program;0.9884;0.9886;1.0085;0.0004;ColCap;sinirda;sinirda
 67;T8;emin-yan;300x;0.8125;0.9035;0.9039;1.0188;ayristirilamadi;ayristirilamadi;0.8933;0.8935;1.0088;0.0005;ColCap;sinirda;ETABS~yuzey, program farkli
+68;T8;emin-yan;300x;0.9135;0.9185;0.9187;1.0201;ayristirilamadi;ayristirilamadi;0.9076;0.9080;1.0109;0.0005;ColCap;sinirda;sinirda
 69;T3b;emin-yok;300x;0.5761;0.8229;0.8229;1.0292;ayristirilamadi;ayristirilamadi;0.8229;0.8229;1.0292;0.0001;ColCap;ayristirilamadi;ayristirilamadi
 70;T3b;emin-yan;300x;0.6731;0.9293;0.9294;1.0194;ayristirilamadi;ayristirilamadi;0.9245;0.9245;1.0127;0.0001;ColCap;ayristirilamadi;ayristirilamadi
+71;T4;emin-baskin;300x;0.3078;0.9534;0.9538;1.0067;ETABS~yuzey, program farkli;ETABS~yuzey, program farkli;0.9511;0.9511;1.0045;0.0002;EL-TANIM vekil;ETABS~yuzey, program farkli;ETABS~yuzey, program farkli
