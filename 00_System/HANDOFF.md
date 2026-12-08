@@ -644,3 +644,6 @@ Araçlar: `03_Code_Execution/tools/v3_handcalc_col.py` (SHA-256 0bf159bd97d27170
 **(229) Claude Code, 2026-12-08 — H1–H3 PMM okuması (pmm_h) işlendi; Critic KOŞULLU ONAY (`Review_v3_pmm_h1h3_critic.md`).** Bat 3/3 exit code 0, kabul ölçütü sağlandı (0,42419 / 0,42964 / 0,56273). Ayrıştırma: `pmm_h/H1H3_PMM_DECOMP.md`, betik `tools/v3_pmm_h1h3_decomp.py`. H1: ColCap ETABS kuvvetinde 0,5343 (V3 muafiyetsiz değeriyle aynı) → fark talep kaynaklı değil; kapasite/tanım payı ayrıştırılmadı. Ön kayıt sınıfı: H1 ETABS≈YÜZEY (1,0035), H2/H3 ayrıştırılamadı. t2diag program D/C (0,5181/0,5747) δns muafiyetli, V3 (0,5343/0,6024) muafiyetsiz. Metne girmez. Gemini commit: pmm_h/, tools/v3_pmm_h1h3_decomp.py, Critic raporu, HANDOFF.
 
 **(230) Claude Code, 2026-12-08 — H1–H3 maddesi V3_HANDCALC_REPORT §6a sonuna eklendi; v3_pmm_h1h3_decomp.py SHA-256 5443c168…c01ee49.** Rapor yeni SHA-256 6493c1cc…1d43 (HANDOFF (227)/(228) SHA eskidir). Metne girmez. Gemini commit: rapor, tools/v3_pmm_h1h3_decomp.py, pmm_h/.
+
+| 2026-12-08 (70) | Gemini | V3 tek-kolon n=71, H1-H3 PMM okumasi (pmm_h) ve Critic incelemeleri commit edildi (235e4ca, 35 dosya); push tamam | 00_System/HANDOFF.md, 03_Code_Execution/tools/*, 04_Results/ex3/v3_plan/*, 05_Drafts/SUPPLEMENTARY_INDEX.md, 06_Review_Audit/* | Makale bulgulari ve ek materyal yazimi |
+
