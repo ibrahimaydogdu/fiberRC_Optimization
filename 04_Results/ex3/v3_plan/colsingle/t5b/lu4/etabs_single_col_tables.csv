@@ -1,0 +1,10 @@
+﻿10;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL10|Top|553.03|107.183|15.7515|U1|1.201|
+10;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL10|Bottom|553.03|107.183|15.7515|U1|1.201|
+10;Concrete Column Overwrites - ACI 318-14;Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc;Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+10;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL10|Top|0||0|0||0|
+10;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL10|Bottom|0||0|0||0|
+11;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL11|Top|1198.231|67.3608|42.8841|U1||O/S
+11;Concrete Column PMM Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|P|MMajor|MMinor|PMMCombo|RatioRebar|Status;Story1|C1|COL|COL11|Bottom|1198.231|67.3608|42.8841|U1||O/S
+11;Concrete Column Overwrites - ACI 318-14;Story|Label|UniqueName|Type|DesignSect|FrameType|LLRF|LMajor|LMinor|KMajor|KMinor|CmMajor|CmMinor|DnsMajor|DnsMinor|DsMajor|DsMinor|MinEcc;Story1|C1|COL|Column|Program Determined|Non Sway|0|1|1|1|1|0|0|0|0|0|0|Program Determined
+11;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL11|Top|0||0|0||0|
+11;Concrete Column Shear Envelope - ACI 318-14;Story|Label|UniqueName|DesignSect|Location|VMajor|VMajCombo|VMajRebar|VMinor|VMinCombo|VMinRebar|Status;Story1|C1|COL|COL11|Bottom|0||0|0||0|
