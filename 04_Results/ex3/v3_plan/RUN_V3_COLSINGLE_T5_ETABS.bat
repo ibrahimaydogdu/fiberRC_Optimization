@@ -7,13 +7,14 @@ set "EXE=%ROOT%\03_Code_Execution\program_work\EtabsColSingle\bin\Release\net472
 set "CASES=%ROOT%\04_Results\ex3\v3_plan\handcalc\etabs_single_column_cases.csv"
 set "OUT=%ROOT%\04_Results\ex3\v3_plan\colsingle\t5"
 set "ETABSEXE=C:\Program Files\Computers and Structures\ETABS 22\ETABS.exe"
-if not exist "%EXE%" ( echo HATA: EtabsColSingle.exe yok: %EXE% & goto :fail )
+if not exist "%EXE%" ( echo HATA: EtabsColSingle.exe yok & goto :fail )
 if not exist "%CASES%" ( echo HATA: vaka dosyasi yok & goto :fail )
 if not exist "%ETABSEXE%" ( echo HATA: ETABS 22 kurulu degil & goto :fail )
 set "H="
 for /f "usebackq skip=1 delims=" %%H in (`certutil -hashfile "%EXE%" SHA256`) do if not defined H set "H=%%H"
 echo EtabsColSingle.exe SHA-256: %H%
 echo Beklenen: daf461051b61fb300e12eea71340decaed6d701811304df8a60e1f7b3a89d3c4
+if /I not "%H%"=="daf461051b61fb300e12eea71340decaed6d701811304df8a60e1f7b3a89d3c4" goto :shabad
 tasklist /FI "IMAGENAME eq ETABS.exe" /NH
 echo Baska projenin ETABS ornegini KAPATMAYIN. Devam icin bir tusa basin.
 pause
@@ -31,7 +32,9 @@ echo === %1: lu %2 m
 set "RC=%ERRORLEVEL%"
 echo exit code %RC% > "%OUT%\%1\exitcode.txt"
 if not "%RC%"=="0" goto :bad
-findstr /C:"EXCEPTION" /C:"ANALIZ" "%OUT%\%1\console_colsingle.txt" > nul 2>&1
+findstr /C:"EXCEPTION" "%OUT%\%1\console_colsingle.txt" > nul 2>&1
+if not errorlevel 1 goto :bad
+findstr /C:"ANAL" "%OUT%\%1\etabs_single_col_results.csv" > nul 2>&1
 if not errorlevel 1 goto :bad
 findstr /C:"BITTI: 6 vaka" "%OUT%\%1\console_colsingle.txt" > nul 2>&1
 if errorlevel 1 goto :bad
@@ -40,6 +43,8 @@ goto :eof
 :bad
 echo HATA: %1 basarisiz veya eksik; DONE yazilmadi. Yeniden calistirinca tekrar denenir.
 goto :eof
+:shabad
+echo HATA: EtabsColSingle.exe SHA-256 beklenenle ayni degil; durduruldu.
 :fail
 echo DURDURULDU.
 :end
