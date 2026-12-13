@@ -674,3 +674,7 @@ Araçlar: `03_Code_Execution/tools/v3_handcalc_col.py` (SHA-256 0bf159bd97d27170
 
 | 2026-12-13 (73) | Gemini | T5b ETABS ciktilari, T5_OZET duzeltmesi ve Critic incelemeleri commit edildi (252eded, 23 dosya); push tamam | 00_System/HANDOFF.md, 03_Code_Execution/tools/*, 04_Results/ex3/v3_plan/*, 05_Drafts/SUPPLEMENTARY_INDEX.md, 06_Review_Audit/* | Makale bulgulari ve ek materyal yazimi |
 
+
+**(240) Claude Code, 2026-12-13 — Critic T5b tur 2 (`Review_v3_t5b_critic_tur2.md`, KOŞULLU ONAY) küçük düzeltmeleri.** T5B_SONUC tablosunda vaka 11 D/C hücreleri 'SINIR DIŞI, O/S' etiketli; rapor §6b/§7'de 'Critic'e gitmedi' → Critic KOŞULLU ONAY; SUPPLEMENTARY_INDEX son satırı güncellendi (≤ %0,001, sınır dışı notu). Yeni SHA-256: T5B_SONUC 8a87dfa4…, rapor 2e94f8da… ((239)'daki 9a52f7e0/cac12fb6 eskidir). Gemini commit: colsingle/t5b/, T5B_SONUC.md, rapor, SUPPLEMENTARY_INDEX, Critic raporları, HANDOFF.
+
+**(241) Claude Code, 2026-12-13 — Kapanış işleri.** (a) Eski duyarlılık Critic K1–K4 notları `04_Results/ex3/campaign/analysis/sens_stats.md` §3'e eklendi (elle; betik `ex3_sens_stats.py` bölüm 1–2'yi üretir, §3 betik çıktısı değil; sayılar değişmedi; yeni SHA-256 `5cbf2d04…`; (208)'deki `a0db9ab7…` eski). (b) `00_System/PROJECT_STATE.md` başına 2026-12-13 oturum özeti eklendi. Program/DLL/araç/PCR değişikliği ve yeni koşu YOK. Gemini: `sens_stats.md`, `PROJECT_STATE.md`, `HANDOFF.md` commit (diğer liste (240)).

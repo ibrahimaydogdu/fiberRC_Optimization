@@ -26,3 +26,17 @@ Fiyat 0 TL/kg satirlari: lif maliyetsiz oldugundan lifli uzay lifsiz uzayi kapsa
 - Hucre basina 10 kosu; Holm ailesi 8 test; yontemler arasi p verilmez (yalniz ATO).
 - Sabit-kesit break-even (`price_fr_fixedsection.md`) lif maliyetinin dogrusal oldugunu varsayar; burada arama kesiti degistirebilir. Iki sonuc ayri tutulur.
 - 'Lif pahali/ekonomik' veya 'lifli >= lifsiz' hukmu bu tablodan cikarilmaz; yalniz bu fiyat/fR noktalarinda ATO'nun buldugu sonuclar raporlanir.
+
+## 3. Critic notlari (elle eklendi, betik ciktisi DEGIL; 2026-12-13)
+
+Kaynak: `06_Review_Audit/Review_sens_critic.md` K1-K4 (KOSULLU ONAY). Bu bolum `ex3_sens_stats.py` tarafindan uretilmedi; betik yeniden calistirilirsa bolum 1-2 yeniden uretilir, bu bolum elle korunmalidir. Yukaridaki sayilar degismedi.
+
+- (K1) fR x2 icin okuma: 40 TL/kg ve altinda lif secildi (40'ta 10/10 lif>0); daha yuksek fiyat test edilmedi. "x2 icin esik 40 ustunde" bir ongoru, olcum degildir. Sabit-kesit break-even ile ayni mertebe yalniz fR x1 icin gecerlidir (x2: sabit kesit 23,6-26,4 TL/kg, aramada 40'ta lif secildi).
+- (K2) p-degerleri betimseldir; lifsiz referans 30/30 sifir varyanslidir, bu yuzden Mann-Whitney p'leri (1e-5 mertebesi) anlam tasimaz. Raporlanacak olcu: "n/10 kosu lifsiz referansin altinda; medyan fark %". p'ler yalniz ek tabloda, "betimsel, aile disi" etiketiyle.
+- (K3) fR x2 yalniz "duyarlilik noktasi, kaynaga baglanmamis" olarak anilir (`FibreTable.vb:55-62`: fR1 ve fR3 birlikte carpilir, fR3/fR1 orani sabit kalir; fR2/fR4, fc, doz, fiyat, tip carpilmaz). Fiziksel/ongorulen bir malzeme degildir.
+- (K4a) Holm ailesi (8 test) on kayitta tanimli degildir (PREREG: ek materyal duyarlilik aile disi betimsel); bu betigin post-hoc ekidir, daha muhafazakar olsa da on kayitli degildir.
+- (K4b) On kayit 5-6 fiyat noktasi ongorur; burada 4 fiyat (40/20/10/0) + kampanya 90 TL/kg. fR x2 icin 90 ve 60 TL/kg noktalari yoktur; CSIDB 90 TL/kg + x2 sonucu bilinmiyor.
+- (K4c) fp20/fR x1'de lif secen 2 kosunun maliyeti (456 403) lifsizden (456 329) +74 TL pahalidir: bu "lif>0" gecisi maliyet avantaji degil arama gurultusudur; avantaj 10 TL/kg'da baslar. "Lif secimi 20 TL/kg'da basliyor" yazilmaz.
+- (K4d) fR x2/fp40'ta sabit-kesit (lifli pahali, +%0,91...+%1,73) ile arama (-%0,46) celismez: arama kesiti degistirir (en iyi x vektoru kampanya ortak noktasindan farkli; ilk ve yedinci degisken). Maliyetin hangi bilesenden (kalip, beton, donati, kolon) geldigi olculmedi; ayristirma yapilmadi (DOGRULANAMADI).
+- Ek: fp0 satirlari fiziksel senaryo degil "lif bedava" sinir durumudur; makalede kullanilirsa "kazanc tavani" etiketi sart. `price_fr_fixedsection.md` UTF-8 degil (Windows-1252 baytlari); ekine konmadan once kodlamasi duzeltilmeli (dusuk oncelik).
+- Yasak (Critic): "lif pahali/ekonomik degil", "lifli >= lifsiz", tek esik fiyat, "optimum", 0 TL/kg'i kazanc diye sunmak, mekanizma iddiasi, fR x2 icin 90/60 TL/kg yorumu.
