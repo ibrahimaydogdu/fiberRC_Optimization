@@ -43,7 +43,7 @@ Sonuç: fy ve d olmadan akma-sınırlı kesit modeli sınanamaz; yazar verisi ve
 5. **Göreli lifli/lifsiz kıyas** (Pająk Tab.7, Dancygier lifli/lifsiz serileri): mutlak kapasite değil, lif artışı mertebesi (ör. +%21...) → modelin yönsel doğrulaması.
 6. Hiçbiri tamamlanmazsa sınırlama beyanı (§5).
 
-## 5. Sınırlama cümlesi taslağı (İngilizce; makale metnine YAZILMADI)
+## 5. Sınırlama cümlesi (İngilizce taslak; IA kararı 2026-12-15: sonuç bölümüne EKLENDİ → `05_Drafts/Paper1/05_Conclusions_EN.md`/`_TR.md`; yazar teyidi istendi, yanıt gelmedi; S2 bu cümleyle kapatıldı, 'S2 doğrulandı' denmez)
 "The contribution of steel fibres to the flexural capacity of the beams was computed with the fib Model Code 2010 rigid-plastic stress block using residual strengths (fR1, fR3) from notched-prism tests reported in the literature; it was not validated against a flexural test of a reinforced beam in which the EN 14651 residual strengths and the cylinder compressive strength were reported for the same concrete in the target strength range (C30–C40). The fibre-related cost savings should therefore be regarded as model-based estimates, and experimental confirmation on reinforced SFRC beams is recommended before practical application."
 (Kısa alternatif: "Fibre contribution was not experimentally verified for the strength range considered here.")
 
