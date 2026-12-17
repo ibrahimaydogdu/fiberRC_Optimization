@@ -1,0 +1,96 @@
+
+
+ ETABS Ultimate 64-bit 22.6.0 Build 4035 (Analysis Build 9991/64)
+ File: C:/etabs_v3_work/ex3_fe4iso_mid\iso_BG2.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/11/22  23:54:41
+
+
+ RUNNING ANALYSIS AS A SEPARATE PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =           2
+    WITH RESTRAINTS                        =           2
+    WITH MASS                              =           2
+ NUMBER OF FRAME/TENDON ELEMENTS           =           1
+ NUMBER OF LOAD PATTERNS                   =           6
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =           7
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = N, mm, °C, sec
+ GRAVITATIONAL ACCELERATION                =    9806.650
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      31.930 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           8
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =           8
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =           8
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           8
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =           8
+
+
+ E L E M E N T   F O R M A T I O N                                      23:54:41
+
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        23:54:41
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =           0
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =           0
+
+
+ L I N E A R   S T A T I C   C A S E S                                  23:54:41
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =           6
+ NUMBER OF CASES TO SOLVE PER BLOCK        =           6
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: DEAD
+ CASE: LIVE
+ CASE: G1
+ CASE: QP0_1
+ CASE: UNI
+ CASE: ~LLRF
+
+
+ E I G E N   M O D A L   A N A L Y S I S                                23:54:41
+
+ CASE: MODAL
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ NUMBER OF STIFFNESS DEGREES OF FREEDOM    =           0
+ NUMBER OF MASS DEGREES OF FREEDOM         =           0
+ MAXIMUM NUMBER OF EIGEN MODES SOUGHT      =          12
+ MINIMUM NUMBER OF EIGEN MODES SOUGHT      =           1
+ NUMBER OF RESIDUAL-MASS MODES SOUGHT      =           0
+ NUMBER OF SUBSPACE VECTORS USED           =           1
+ RELATIVE CONVERGENCE TOLERANCE            =    1.00E-09
+
+ FREQUENCY SHIFT  (CENTER) (CYC/TIME)      =     .000000
+ FREQUENCY CUTOFF (RADIUS) (CYC/TIME)      =  -INFINITY-
+ ALLOW AUTOMATIC FREQUENCY SHIFTING        =         YES
+
+ * * * W A R N I N G * * *
+ THE STRUCTURE HAS NO (UNRESTRAINED) MASS; NO EIGEN MODES CAN BE FOUND
+
+
+ * * * W A R N I N G * * *
+ NO EIGEN MODES WERE FOUND
+
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/11/22  23:54:41

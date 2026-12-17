@@ -1,0 +1,238 @@
+
+
+ ETABS Ultimate 64-bit 22.6.0 Build 4035 (Analysis Build 9991/64)
+ File: C:/etabs_v3_work/ex1fu_P2_A\ex1_v2_cracked.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/11/22  02:10:51
+
+
+ RUNNING ANALYSIS AS A SEPARATE PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =          64
+    WITH RESTRAINTS                        =          16
+    WITH MASS                              =          16
+ NUMBER OF FRAME/TENDON ELEMENTS           =         116
+ NUMBER OF CONSTRAINTS/WELDS               =           4
+ NUMBER OF LOAD PATTERNS                   =           6
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =           9
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = N, mm, °C, sec
+ GRAVITATIONAL ACCELERATION                =    9806.650
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      31.930 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           8
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =           8
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =           8
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           8
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =           8
+
+
+ E L E M E N T   F O R M A T I O N                                      02:10:51
+
+
+ NUMBER OF COUPLED CONSTRAINT EQUATIONS    =           0
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        02:10:51
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =         156
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =        2355
+
+ ---------------------------------
+ BASIC STABILITY CHECK FOR LINEAR LOAD CASES:
+    NUMBER OF NEGATIVE STIFFNESS EIGENVALUES SHOULD BE ZERO FOR STABILITY.
+    (NOTE: FURTHER CHECKS SHOULD BE CONSIDERED AS DEEMED NECESSARY,
+     SUCH AS REVIEWING EIGEN MODES FOR MECHANISMS AND RIGID-BODY MOTION)
+
+    NUMBER OF NEGATIVE EIGENVALUES         =           0,  OK.
+ ---------------------------------
+
+
+ L I N E A R   S T A T I C   C A S E S                                  02:10:51
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =           6
+ NUMBER OF CASES TO SOLVE PER BLOCK        =           6
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: DEAD
+ CASE: LIVE
+ CASE: G
+ CASE: Q
+ CASE: S
+ CASE: ~LLRF
+
+
+ E I G E N   M O D A L   A N A L Y S I S                                02:10:51
+
+ CASE: MODAL
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ NUMBER OF STIFFNESS DEGREES OF FREEDOM    =         156
+ NUMBER OF MASS DEGREES OF FREEDOM         =          12
+ MAXIMUM NUMBER OF EIGEN MODES SOUGHT      =          12
+ MINIMUM NUMBER OF EIGEN MODES SOUGHT      =           1
+ NUMBER OF RESIDUAL-MASS MODES SOUGHT      =           0
+ NUMBER OF SUBSPACE VECTORS USED           =          12
+ RELATIVE CONVERGENCE TOLERANCE            =    1.00E-09
+
+ FREQUENCY SHIFT  (CENTER) (CYC/TIME)      =     .000000
+ FREQUENCY CUTOFF (RADIUS) (CYC/TIME)      =  -INFINITY-
+ ALLOW AUTOMATIC FREQUENCY SHIFTING        =         YES
+
+
+ Original stiffness at shift : EV= 0.0000000E+00, f=     .000000, T=  -INFINITY-
+ Number of eigenvalues below shift =      0
+
+ Found mode      1 of     12:  EV= 8.0610348E+01, f=    1.428945, T=    0.699817
+ Found mode      2 of     12:  EV= 8.9039758E+01, f=    1.501800, T=    0.665868
+ Found mode      3 of     12:  EV= 1.1358066E+02, f=    1.696181, T=    0.589560
+ Found mode      4 of     12:  EV= 5.5706057E+02, f=    3.756396, T=    0.266213
+ Found mode      5 of     12:  EV= 6.5921422E+02, f=    4.086330, T=    0.244718
+ Found mode      6 of     12:  EV= 8.0453526E+02, f=    4.514323, T=    0.221517
+ Found mode      7 of     12:  EV= 2.8187473E+03, f=    8.449834, T=    0.118346
+ Found mode      8 of     12:  EV= 3.2040570E+03, f=    9.008868, T=    0.111002
+ Found mode      9 of     12:  EV= 3.7579108E+03, f=    9.756485, T=    0.102496
+ Found mode     10 of     12:  EV= 7.3698140E+03, f=   13.663073, T=    0.073190
+ Found mode     11 of     12:  EV= 8.6469325E+03, f=   14.799640, T=    0.067569
+ Found mode     12 of     12:  EV= 9.4458590E+03, f=   15.468239, T=    0.064649
+
+ NUMBER OF EIGEN MODES FOUND               =          12
+ NUMBER OF ITERATIONS PERFORMED            =           1
+ NUMBER OF STIFFNESS SHIFTS                =           0
+
+
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    02:10:51
+
+ CASE: EX
+
+ TYPE OF EXCITATION                        = STANDARD GROUND ACCELERATION
+
+ USING MODES FROM CASE: MODAL
+ NUMBER OF DYNAMIC MODES TO BE USED        =          12
+
+
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    02:10:51
+
+ CASE: EY
+
+ TYPE OF EXCITATION                        = STANDARD GROUND ACCELERATION
+
+ USING MODES FROM CASE: MODAL
+ NUMBER OF DYNAMIC MODES TO BE USED        =          12
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/11/22  02:10:51
+
+
+ ETABS Ultimate 64-bit 22.6.0 Build 4035 (Analysis Build 9991/64)
+ File: C:/etabs_v3_work/ex1fu_P2_A\ex1_v2_cracked.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/11/22  02:10:56
+
+
+ RUNNING ANALYSIS AS A SEPARATE PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =          64
+    WITH RESTRAINTS                        =          16
+    WITH MASS                              =          16
+ NUMBER OF FRAME/TENDON ELEMENTS           =         116
+ NUMBER OF CONSTRAINTS/WELDS               =           4
+ NUMBER OF LOAD PATTERNS                   =           8
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =          11
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = N, mm, °C, sec
+ GRAVITATIONAL ACCELERATION                =    9806.650
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      31.930 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           8
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =           8
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =           8
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           8
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =           8
+
+
+ E L E M E N T   F O R M A T I O N                                      02:10:56
+
+
+ NUMBER OF COUPLED CONSTRAINT EQUATIONS    =           0
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        02:10:56
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =         156
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =        2355
+
+ ---------------------------------
+ BASIC STABILITY CHECK FOR LINEAR LOAD CASES:
+    NUMBER OF NEGATIVE STIFFNESS EIGENVALUES SHOULD BE ZERO FOR STABILITY.
+    (NOTE: FURTHER CHECKS SHOULD BE CONSIDERED AS DEEMED NECESSARY,
+     SUCH AS REVIEWING EIGEN MODES FOR MECHANISMS AND RIGID-BODY MOTION)
+
+    NUMBER OF NEGATIVE EIGENVALUES         =           0,  OK.
+ ---------------------------------
+
+
+ L I N E A R   S T A T I C   C A S E S                                  02:10:56
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =           2
+ NUMBER OF CASES TO SOLVE PER BLOCK        =           2
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: ~TORSIONEX
+ CASE: ~TORSIONEY
+
+
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    02:10:56
+
+ CASE: EX
+
+ TYPE OF EXCITATION                        = STANDARD GROUND ACCELERATION
+
+ USING MODES FROM CASE: MODAL
+ NUMBER OF DYNAMIC MODES TO BE USED        =          12
+
+
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    02:10:56
+
+ CASE: EY
+
+ TYPE OF EXCITATION                        = STANDARD GROUND ACCELERATION
+
+ USING MODES FROM CASE: MODAL
+ NUMBER OF DYNAMIC MODES TO BE USED        =          12
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/11/22  02:10:56

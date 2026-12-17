@@ -1,0 +1,32 @@
+
+    'V3 diagnostic: why does Diaphragm.SetDiaphragm return 1? Lists the diaphragm names before/after, semi-rigid flags, point assignments and the mass table.
+    Sub DiagDiaph(fa As FrameAnalysis)
+        Dim helper As cHelper = New Helper()
+        Dim obj As cOAPI = helper.CreateObjectProgID("CSI.ETABS.API.ETABSObject")
+        Chk(obj.ApplicationStart(), "ApplicationStart")
+        Dim m As cSapModel = obj.SapModel
+        Try
+            Chk(m.InitializeNewModel(eUnits.kN_m_C), "InitializeNewModel")
+            Chk(m.File.NewGridOnly(4, 3.0, 3.0, 4, 3, 5.0, 5.0), "NewGridOnly")
+            Dim n0 As Integer, nm0() As String = Nothing
+            P("DIAG before: GetNameList ret=" & m.Diaphragm.GetNameList(n0, nm0) & " n=" & n0 & " names=" & If(nm0 Is Nothing, "-", String.Join(",", nm0)))
+            For d As Integer = 0 To 3
+                Dim r As Integer = m.Diaphragm.SetDiaphragm("D" & (d + 1), False)
+                P("DIAG SetDiaphragm(D" & (d + 1) & ", False) ret=" & r)
+            Next
+            Dim n1 As Integer, nm1() As String = Nothing
+            P("DIAG after: GetNameList ret=" & m.Diaphragm.GetNameList(n1, nm1) & " n=" & n1 & " names=" & If(nm1 Is Nothing, "-", String.Join(",", nm1)))
+            If nm1 IsNot Nothing Then
+                For Each nm In nm1
+                    Dim semi As Boolean = False
+                    P("DIAG GetDiaphragm " & nm & " ret=" & m.Diaphragm.GetDiaphragm(nm, semi) & " semiRigid=" & semi)
+                Next
+            End If
+            Dim r2 As Integer = m.Diaphragm.SetDiaphragm("D1", False)
+            P("DIAG repeat SetDiaphragm(D1) ret=" & r2)
+        Catch ex As Exception
+            P("EXCEPTION " & ex.GetType().Name & ": " & ex.Message)
+        Finally
+            Try : obj.ApplicationExit(False) : Catch : End Try
+        End Try
+    End Sub

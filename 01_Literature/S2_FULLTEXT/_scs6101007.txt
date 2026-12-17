@@ -1,0 +1,1014 @@
+Steel and Composite Structures, Vol. 61, No. 1 (2026) 153-180
+https://doi.org/10.12989/scs.2026.61.1.07
+
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior
+            of high strength reinforced concrete beams
+
+       Serkan Simsek1a, Serkan Tokgoz1, Sedat Karaahmetli1b, Cengiz Dundar2c
+
+          1Department of Civil Engineering, Adana Alparslan Turkes Science and Technology University,
+                                                       Adana 01250, Türkiye
+
+                       2Department of Civil Engineering, Toros University, Mersin 33140, Türkiye
+
+                    (Received March 11, 2026, Revised April 23, 2026, Accepted May 1, 2026)
+
+Abstract. The effects of single hooked-end (3D) and multiple hooked-end (4D, 5D) steel fibers on the flexural
+behavior of high strength reinforced concrete beams have been examined in this study. A total of seven plain and steel
+fiber reinforced concrete (SFRC) beams were prepared and tested under four-point loading. One reference beam was
+manufactured without steel fiber and the other six beams were constructed with 40 and 60 kg/m3 dosages of 3D, 4D
+and 5D types of steel fibers. In the tests, load bearing capacities, deflections and failure modes of the beams were
+observed. The experimental load and deflection responses of the beams were attained in the study. In addition, the
+influences of 3D, 4D and 5D types of steel fibers on ductility, crack propagation and crack development of the beams
+were investigated. It was concluded that multiple hooked-end (4D, 5D) steel fibers significantly improved the
+ductility and prohibited the advance of crack widths of beams. In the study, the tested plain and steel fiber reinforced
+concrete beams were analyzed for the theoretical load capacities and load-deflection curves. In the analysis, the
+nonlinear stress-strain relationships of plain and steel fiber reinforced concrete were considered. The residual flexural
+tensile strength of steel fiber reinforced concrete was included in the analysis of the beams. The analysis results were
+compared with the test results and a good degree of prediction was obtained. In addition, a parametric study was
+performed to evaluate the effects of concrete compressive strength, reinforcement ratio, shear span to depth ratio
+(a/d), volume fraction of steel fibers and steel fiber type on the behavior of the beams. It was determined that
+increasing concrete compressive strength led to an increase in load carrying capacity. The ultimate load capacity
+increased when the reinforcement ratio increased. The ultimate strength of beam reduced with increasing a/d ratio.
+An increase in steel fiber volume fraction and the number of hooked-end resulted an increase in strength of the
+beams.
+
+Keywords: concrete beam; four-point bending; multiple hooked-end steel fiber; single hooked-end steel
+fiber; ultimate load
+
+1. Introduction
+   Steel fiber reinforced concrete (SFRC) has been increasingly used in the construction of
+
+Corresponding author, Professor, E-mail: stokgoz@atu.edu.tr
+a M.Sc., E-mail: serkansimsek0207@gmail.com
+b Ph.D., E-mail: skaraahmetli@atu.edu.tr
+c Professor, E-mail: cengiz.dundar@toros.edu.tr
+
+Copyright © 2026 Techno-Press, Ltd.                          ISSN: 1229-9367 (Print), 1598-6233 (Online)
+http://www.techno-press.org/scs/5
+154  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+concrete members [1-3]. It is known that high strength concrete exhibits brittle behavior under
+static and dynamic loads [4-9]. Adding steel fibers into concrete is an efficient way to decrease the
+brittleness and to improve the ductility and deformability of reinforced concrete members [1,
+10-13]. Hooked-end steel fibers have been commonly used in reinforced concrete structures due
+to providing considerable enhancement on strength, ductility and post-cracking behavior owing to
+the residual flexural tensile strength of steel fiber reinforced concrete. Increasing concrete strength,
+fiber dosage, aspect ratio and the number of hooked-end contribute to improved residual flexural
+tensile strength of SFRC [2, 11, 14]. Single hooked-end (3D) steel fibers are widely used in
+reinforced concrete structures [15, 16]. In addition to single hooked-end steel fibers, multiple
+hooked-end steel fibers, called as 4D and 5D steel fibers, have been produced in construction
+technology recently. The use of multiple hooked-end steel fibers in reinforced concrete structures
+can provide a significant improvement in flexural strength, ductility and anchorage capacity
+[17-21]. Moreover, the addition of multiple hooked-end (4D or 5D) steel fibers into concrete
+matrix can limit the crack width and crack length of the reinforced concrete members under
+loading effect [22].
+
+   Several studies were conducted to describe the behavior of single hooked-end steel fiber
+reinforced concrete beams [23-27]. In addition, some studies were performed to examine the
+influences of multiple hooked-end steel fibers on the behavior of reinforced concrete beams.
+Venkateshwaran and Tan [2] performed experimental and analytical studies on 3D, 4D and 5D
+types of steel fiber reinforced concrete beams without traditional reinforcement. The effects of the
+steel fibers on complete displacement characteristics of the beams were investigated. A stress-
+crack width model for steel fiber reinforced concrete in tension was suggested in the study. It was
+determined that the model provided accurate prediction in load carrying capacity of beams at large
+deflections. Hemstapat et al. [28] researched the material properties of steel fiber reinforced
+concrete, such as concrete compressive strength, steel fiber shapes (3D, 4D and 5D) and volume
+fractions of steel fibers. It was concluded that 5D steel fiber reinforced concrete exhibited higher
+tensile stress in the post-cracking region and 5D steel fibers provided better anchorage between
+concrete and steel fiber. A shear model considering residual tensile stress was proposed and the
+shear behavior of 5D steel fiber reinforced concrete beams was presented in the study. Chen et al.
+[11] conducted experimental and analytical studies to describe the flexural behavior of single or
+multiple hooked-end steel fiber reinforced normal and high strength concrete notched beams. It
+was noted that increasing fiber dosage, fiber length, aspect ratio and the number of hooked-ends
+are significant to develop residual flexural tensile strength of steel fiber reinforced concrete. The
+results indicated that multiple hooked-end steel fibers provided better residual flexural tensile
+strength than single hooked-end steel fibers. Li et al. [22] examined the effects of 3D, 4D and 5D
+types of steel fibers on the cracking, ductility, deflection, and flexural strength of basalt fiber
+reinforced concrete beams. It was determined that the reinforced concrete beams having multiple
+hooked-end (4D or 5D) steel fibers exhibited higher flexural strength capacity than similar beams
+containing single hooked-end (3D) steel fibers. In the study, new theoretical models based on the
+tensile stress-strain relationships of steel fiber reinforced concrete were suggested for cracking
+moment, crack spacing and crack width of steel fiber reinforced concrete beams having basalt fiber
+reinforced polymer bars. Zhu et al. [29] investigated the effects of single and multiple hooked-end
+types of steel fibers on the moment capacity and deformation of basalt fiber reinforced concrete
+beams. It was concluded that the beams having 5D type of steel fibers provided higher moment
+capacity and stiffness when compared to the beams containing 3D and 4D steel fibers.
+Kumanavallal and Nambiappan [30] researched the compressive and split tensile strength
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  155
+
+                    Figure 1. Reinforcement arrangement and cross section details of the beams
+
+characteristics of 5D steel fiber reinforced normal and rubber concrete. In addition, the flexural
+responses of 5D steel fiber reinforced concrete beams were examined in the study. The literature
+review indicates that very limited studies have been performed to describe the behavior of high
+strength reinforced concrete beams particularly containing multiple hooked-end steel fibers.
+Therefore, additional studies should be carried out to better describe the behavior of reinforced
+concrete beams incorporating multiple hooked-end steel fibers. The presented experimental and
+analytical researches on high strength reinforced concrete beams containing 3D, 4D and 5D steel
+fibers could provide significant contribution to literature.
+
+   In this study, the flexural behavior of high strength reinforced concrete beams incorporating
+single and multiple hooked-end steel fibers was investigated. A total of seven plain and 3D, 4D
+and 5D types of steel fiber reinforced concrete beams were prepared and tested under four-point
+bending. The crack propagation, crack development, ultimate loads, load-deflection responses of
+plain and 3D, 4D and 5D steel fiber reinforced concrete beams were examined in the study. In
+addition, the tested beams were analyzed for the ultimate load capacities and load-deflection
+curves taking into account residual flexural tensile strength of SFRC. The test results have been
+compared with the analytical results.
+
+2. Experimental research
+
+   2.1 Test specimens
+
+   In the experimental study, seven plain and steel fiber reinforced concrete beams were prepared.
+One beam was plain concrete beam, and the other six beams were steel fiber reinforced concrete
+beams. The cross-section sizes of the beams were 150 mm in width and 200 mm in height. The
+overall length of the beams was 1750 mm, and the effective depth of the beams was 175 mm. In
+the tests, the shear span (a) was considered as 600 mm. The section details and reinforcement
+configuration of the beams are presented in Fig. 1. The simply supported clear span was 1500 mm
+and the extension length from the supports was 125 mm at each end (Fig. 1).
+
+   The beams were prepared with 214 (308 mm2) steel bars placed at bottom and 210 steel bars
+applied at top of the section as hanger reinforcement. In addition, all the beams were manufactured
+with 8 mm in diameter lateral ties spaced at 90 mm. The yield strength and the modulus of the
+elasticity of steel were 550 MPa and 200 GPa, respectively.
+
+   In the experimental study, the concrete mix was prepared with Portland CEM I 42.5 R type
+156                    S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+                            3D                       4D           5D
+
+          Figure 2. Single hooked-end (3D) and multiple hooked-end (4D, 5D) steel fibers
+
+Table 1. Properties of hooked-end steel fibers
+
+     Steel fiber type       lf (mm)                      df (mm)         Tensile strength (MPa)
+            3D                60                           0.9                     1160
+            4D                60                           0.9                     1500
+            5D                60                           0.9                     2300
+
+Table 2. The concrete compositions of beams
+
+Beam ID.   Coarse         Fine    Cement                 Water    Superplastici Steel fiber  Steel fiber
+   B-0    aggregate    aggregate  (kg/m3)                (kg/m3)   zer (kg/m3) (kg/m3)          type
+           (kg/m3)      (kg/m3)
+                                    400                    140        5  0                        -
+            1120          760                              140                                   3D
+                                                           140                                   4D
+BSF-40-3D 1120         760                      400        140        5  40                      5D
+                                                           140                                   3D
+BSF-40-4D 1120         760                      400        140        5  40                      4D
+                                                           140                                   5D
+BSF-40-5D 1120         760                      400                   5  40
+
+BSF-60-3D 1120         750                      400                   5  60
+
+BSF-60-4D 1120         750                      400                   5  60
+
+BSF-60-5D 1120         750                      400                   5  60
+
+cement, well-graded fine aggregate with a diameter less than 5 mm, local natural coarse aggregate
+with a diameter in the range between 5 mm and 20 mm, tap water, and superplasticizer to provide
+adequate workability. In addition, Dramix 3D, 4D and 5D types of hooked-end steel fibers were
+used to prepare steel fiber reinforced concrete beams. The aspect ratio (lf/df) of the steel fibers was
+65. The single hooked-end and multiple hooked-end steel fibers are depicted in Fig. 2. The length
+(lf), the diameter (df) and the tensile strength of steel fibers are presented in Table 1. The concrete
+mix proportions of the beams are given in Table 2.
+
+   The designation of beams was constituted as: B-0 represents the plain concrete beam, for the
+other beams (e.g., BSF-60-5D), "BSF" refers to steel fiber beam, the following number (60)
+indicates the dosage of steel fiber, and the last term denotes the type of hooked-end steel fiber (5D).
+
+   In the production of concrete, at first coarse aggregate, fine aggregate and cement were mixed
+in a pan mixer during five minutes. The water and superplasticizer were mixed in a cup and the
+obtained liquid was added into the mixture. Then, the mixing was continued about five minutes to
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  157
+
+Table 3. The concrete compressive strength of beams  Compressive strength (MPa)
+                                                                   63.76
+                           Beam ID.                                61.09
+                              B-0                                  69.29
+                                                                   68.92
+                          BSF-40-3D                                65.16
+                          BSF-40-4D                                69.30
+                          BSF-40-5D                                64.04
+                          BSF-60-3D
+                          BSF-60-4D
+                          BSF-60-5D
+
+                                                                (a)
+
+                                                                (b)
+                                                  Figure 3. Beam test setup
+
+provide fresh concrete. For the manufacturing of steel fiber concrete, steel fibers were gradually
+added to the fresh concrete and mixing was continued about another five minutes. The prepared
+concrete mix was poured into a steel formwork to manufacture beam specimens. The beams were
+compacted with a poker vibrator. In the tests, three control concrete cylinder specimens (150 × 300
+158             S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+Table 4. Experimental cracking and ultimate loads, and deflections of tested beams
+
+      Beam ID.  Pcr (kN)  cr (mm)  Pu,test (kN)                                     u,test (mm)
+         B-0     35.26      2.80     100.94                                            16.63
+                 27.10      2.64     95.48                                             16.10
+     BSF-40-3D   32.40      2.54     114.58                                            13.68
+     BSF-40-4D   26.30      2.19     106.56                                            12.57
+     BSF-40-5D   41.39      2.67     116.28                                            12.06
+     BSF-60-3D   42.57      3.03     117.30                                            11.26
+     BSF-60-4D   33.17      2.54     116.45                                            12.77
+     BSF-60-5D
+
+mm) were cast from each concrete batches to determine the concrete compressive strength (fc) of
+beams.
+
+   The cylinder specimens were uniaxially tested to determine the concrete compressive strengths
+of plain and steel fiber concrete. The average concrete compressive strengths of the beams are
+given in Table 3.
+
+   2.2 Test procedure
+
+   All the beams were tested using a steel frame machine having a hydraulic actuator. The
+experimental work was conducted at Adana Alparslan Turkes Science and Technology University.
+The beams were tested under four-point bending to determine the load and deflection responses,
+crack propagation, flexural behavior and failure modes. In addition, the influences of 3D, 4D and
+5D types of steel fibers on the structural behavior of beams were examined in the study. In the
+tests, linear variable displacement transducers were installed to acquire the mid-span deflections of
+the beams. The applied load was measured using a 500 kN capacity load cell. A strain gauge was
+attached on the concrete surface at mid-span of the beam to record the compression fiber strains of
+concrete (Fig. 3(a)). In the experiments, the load was introduced monotonically to the beam
+specimens and the load was transferred to the beams at two points using a steel beam (Fig. 3).
+During testing, the applied load and the corresponding deflections and concrete strains were
+recorded by an electronic data acquisition system. The arrangement of test setup is illustrated in
+Fig. 3.
+
+   The specimens were tested from zero load to failure. In the tests, the load-deflection behavior,
+crack development, flexural behavior and failure modes of the beams were observed. The test was
+terminated when the concrete reached crushing.
+
+   2.3 Test results
+
+   In the experimental study, initial crack, crack pattern, the effects of steel fibers on crack
+development and the load and deflection responses were observed during testing. It was seen that
+the initial crack occurred in the pure bending moment region, and it was perpendicular to the steel
+bars (Figs. 4 and 5). Generally, the inclusion of 60 kg/m3 dosage of steel fibers in concrete resulted
+in higher cracking loads in the beams (Table 4). Therefore, cracking moment improved with
+increasing steel fiber volume fraction (Vf). After first cracking, new flexural cracks appeared in the
+maximum moment region owing to increasing applied load. It was observed that steel fibers
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  159
+
+                            (a) B-0
+
+                       (b) BSF-40-3D
+
+                       (c) BSF-40-4D
+Figure 4. Failure modes for all the beams (Continued)
+160  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+                            (d) BSF-40-5D
+
+                            (e) BSF-60-3D
+
+                            (f) BSF-60-4D
+     Figure 4. Failure modes for all the beams (Continued)
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  161
+
+               (g) BSF-60-5D
+Figure 4. Failure modes for all the beams
+
+                               (a) B-0
+
+                           (b) BSF-40-3D
+Figure 5. The crack pattern of the tested beams (Continued)
+162  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+     (c) BSF-40-4D
+
+     (d) BSF-40-5D
+
+                                (e) BSF-60-3D
+     Figure 5. The crack pattern of the tested beams (Continued)
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  163
+
+                                                         (f) BSF-60-4D
+
+                                                         (g) BSF-60-5D
+                                     Figure 5. The crack pattern of the tested beams
+
+reduced crack width and crack development of beams due to the bridging and anchorage effects of
+hooked-end steel fibers. These features provided significant residual flexural strength in tension
+zone [11, 22, 28]. In the tests, when the load further increased, the new cracks observed at shear
+span regions and the cracks started to propagate diagonally towards to the loading point (Figs. 4
+and Fig. 5). These cracks occurred due to the combination of flexural and shear stresses. The
+presence of stirrups and steel fibers in the beams highly limited the width of diagonal cracks, thus
+these diagonal shear cracks remained as hair crack (Fig. 5). Multiple cracks were observed in the
+beam without steel fiber (B-0). However, the inclusion of 40 and 60 kg/m3 dosages of steel fibers
+diminished the crack width of beams (Fig. 4). It was seen that the addition of 60 kg/m3 dosage of
+steel fibers was very effective on the flexural behavior of reinforced concrete beams.
+
+   For the tested beams having the same steel fiber dosage, it was observed that more reduction in
+crack width provided in the beams containing multiple hooked-end steel fibers than that of beams
+included single hooked-end steel fibers (Figs. 5(c)-5(g)). This is because multiple hooked-end steel
+fibers (4D or 5D) possess significant anchorage resistance capacity [17, 20]. It was revealed that
+particularly 5D type of steel fibers were significantly effective on deflections, flexural behavior
+and limiting the crack width of beams. Increasing steel fiber volume fraction resulted in an
+164       S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+     (a)                                                   (b)
+
+     (c)                                                   (d)
+
+     (e)                                                   (f)
+
+          Figure 6. Experimental load-deflection curves
+
+increase in load carrying capacity of the tested beams and reduced multiple cracks and crack width
+owing to the residual tensile strength of SFRC [31] (Fig. 5). The experimental initial cracking
+loads (Pcr) and corresponding deflections (cr), and the ultimate load (Pu,test) and deflections (u,test)
+are presented in Table 4.
+
+   Ductile flexural failure was observed for all the tested beams. The use of steel fibers enhanced
+the cracking resistance and beam stiffness after cracking. Shear failure was prevented due to
+presence of lateral ties and steel fibers contained in the beams. The failure modes of the beams are
+illustrated in Fig. 4. The crack pattern of the tested beams are shown in Fig. 5.
+
+   The load versus mid-span deflection diagrams of the tested beams are depicted in Fig. 6. It is
+seen in Fig. 6 that the load-deflection curves were linear until the first crack. Then, a slight
+       Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  165
+
+reduction in stiffness was seen due to the flexural cracks for the plain and steel fiber reinforced
+concrete beams until yielding stage (Fig. 6). Thereafter, a considerable reduction in beam stiffness
+occurred after yielding at post-cracking stage. It was shown in the diagrams that the tested beams
+exhibited significant deflection capacity.
+
+   It is seen in the diagrams that the inclusion of steel fibers enhanced the load bearing capacity of
+tested beams (Fig. 6). Generally, for the beams having steel fibers provided higher flexural
+strength capacity than that of beam without steel fibers owing to the residual flexural tensile
+strength of SFRC (Fig. 6(f)). Beams containing multiple hooked-end steel fibers exhibited higher
+strength capacity than that of the beam having single hooked-end steel fibers (Fig. 6(d)). It is seen
+in Fig. 6(a)-6c) that higher dosages of steel fibers improved the strength capacity of the tested
+beams. These results indicate that increasing the number of hooked-end and volume fraction of
+steel fibers leads to higher residual flexural tensile strength in the SFRC beams [2, 11].
+
+3. Theoretical study
+
+   The tested beams were analyzed based on a theoretical model considering nonlinear behavior
+of the materials. The fundamental assumptions of the method are (i) plane section remains plain
+before and after loading, (ii) nonlinear compressive stress-strain relationship of concrete is
+adopted, (iii) the residual flexural tensile strength of steel fiber reinforced concrete is taken into
+account (iv) an elastic perfectly plastic relationship is assumed for steel, (v) creep and shrinkage
+effects are neglected (vi) the tensile strength of plain concrete is ignored.
+
+3.1 Compressive stress-strain model for plain and steel fiber concrete
+
+   A nonlinear stress-strain relationship proposed by Hsu [32] and Hsu and Hsu [33] to represent
+the complete compressive behavior of plain and steel fiber concrete was used in the analysis. The
+mathematical formulations of the model is presented as follows:
+
+                           =    [ ] 1()        ,  (0        xd)                            (1)
+                                                        
+                                 1-1+()1
+
+and
+
+                        =  1    [-      (   -   )1 ]      (xd    )                         (2)
+
+                                                                 
+
+where
+
+                           =         1         for   1.0                                   (3)
+                              [1-()]
+
+   here, n1 and  are the material parameters, n1 depends on material strengths and  depends on
+the shape of the stress-strain curve defined in [32, 33], c and c denote the concrete stress and
+concrete strain, respectively. Eq. (1) and Eq. (2) represent both ascending and descending parts of
+the stress-strain diagram. In the model, the expressions for co and Eic, and the parameters of c1, kd
+and a1 for plain and steel fiber concrete are presented in Table 5 [32, 33].
+166                       S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+Table 5. The stress-strain model parameters (fc in MPa) [32, 33]
+
+Volume fraction of steel              co                                  Eic     c1     kd  a1
+     fibers (Vf) (%)
+              0           1.2908fc×10-5+0.002114                  124.31fc+22637  0.3 0.8 0.5
+            0.5           2.0595fc×10-5+0.001837                  43.66fc+25023   0.6 0.7 0.8
+            0.75          1.7114fc×10-5+0.002172                  35.51fc+26152   0.6 0.7 0.8
+            1.0           2.5816fc×10-5+0.001645                  33.77fc+26150   0.6 0.7 0.8
+
+     Figure 7. Idealized stress-strain model of steel fiber concrete in tension [2, 34]
+
+3.2 Stress-strain relation of steel fiber concrete in tension
+
+   The stress versus strain relationship of steel fiber reinforced concrete in tension proposed by
+RILEM TC 162 [34] is given in Fig. 7.
+
+   The residual flexural strengths of fft,R1 and fft,R3 shown in Fig. 7 depend on steel fiber concrete
+material properties. The expressions of residual flexural strengths are given as follows [2]:
+
+                          ,1 = 0.451                                                         (4)
+
+                          ,3 = 0.373                                                         (5)
+
+                          1 = [0.320()0.5 + 6.214 + 0.0342]                                  (6)
+
+                          3 = [0.300()0.5 + 7.629 + 0.3732]                                  (7)
+
+here,  is an expression for the effect of fiber size, RI represents the steel fiber reinforcing index,
+Nsf denotes the number of hooked-end in steel fibers. The values of Nsf for 3D, 4D and 5D steel
+fibers are 1.0, 1.5, and 2.0, respectively.
+
+                           = (1 + 100)0.5                                                    (8)
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...     167
+
+                          =                                                            (9)
+                             
+
+   In Fig.7, the tensile strain (ct) corresponding to the tensile strength of SFRC at first crack (fct)
+and ultimate tensile strain (ftu) are expressed as follows:
+
+                          =                                                            (10)
+                             
+
+                             2.5                                                       (11)
+                         =  + 
+
+                         = 0.3()2/3 (fc  50 MPa) [35]                                  (12)
+
+ = 2.12 (1 + (/10)) (fc > 50 MPa) [35]                                                 (13)
+
+                         =  + 8 (MPa)                                                  (14)
+
+The value of ESFRC is obtained using the following expression [2]:
+
+ = 4.58()0.5 + 0.42()0.5 + 0.39                                                        (15)
+
+in which, fcu is the cube compressive strength of concrete (MPa) and ESFRC is in GPa.
+
+3.3 Analysis procedure
+
+   A finite strip method was considered for the analysis of beams. The compression and the
+tension zones of the beam section were discretized into segments to implement the nonlinear
+compressive and tensile stress-strain relationships of concrete [36]. The cross-sectional details, as
+well as the strain and stress distributions in the compression and tension zones, are presented in
+Fig. 8.
+
+Figure 8. Cross section, strain and stress distribution of beam
+168         S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+            Figure 9. Deflected shape of pin-ended beam
+
+   The expressions of concrete strains in compression and in tension (ck and cj, respectively), and
+the strain in steel reinforcement (s) are given as follows;
+
+       =    -                ,    =    -        =            -   ,  (16)
+                                                               
+
+   In Fig. 8, b is the width of the section, h is the height of the section, d denotes the effective
+depth, do represents cover, As is the tension reinforcement area, c is the assumed extreme
+compressive fiber strain, c is the neutral axis depth, s denotes the steel stress, xck is the distance
+between centroid of k-th concrete segment in compression zone and the extreme compressive fiber
+strain, ck and ck denote strain and stress of k-th concrete segment in compression zone,
+respectively. xcj represents the distance between centroid of j-th concrete segment in tension zone
+and the extreme compressive fiber strain, cj and cj stand for strain and stress of j-th concrete
+segment in tension zone, respectively. The stress resultants of concrete segments (ck,cj) were
+calculated using compressive and tensile stress-strain relationships of concrete. In addition, the
+stress resultant in steel reinforcement was determined from assumed elastic perfectly plastic stress-
+strain relationship of steel material [37].
+
+3.4 Equilibrium equations
+
+   The force and moment equilibrium equations are constituted using stress resultants and
+presented as follows:
+
+                                     
+
+             =   -   -  = 0                                         (17)
+
+                           =1        =1
+
+here, n and m are the number of segments in compression and in tension, respectively, Ack and Acj
+denote the area of k-th and j-th concrete segments, respectively. The exact neutral axis parameter
+(c) which satisfies the force equilibrium is determined by implementing an iterative procedure.
+Then, the moment capacity of the beam is obtained using the following equation:
+
+                                                             
+
+      =   (2 - ) -   (2 - ) +  (2 - )                               (18)
+
+     =1                           =1
+
+   Consequently, the load capacity of beam under four-point loading is determined by the
+following expression:
+
+                                       2                            (19)
+                                   = 
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...            169
+
+3.5 Deflection analysis
+
+The mid-span deflection of a beam was determined considering the deflection analysis
+
+procedure. The deflected shape of a pin-ended beam is illustrated in Fig. 9.
+
+The deflected shape of a pin-ended beam can be described as a sine curve [38-41]. Therefore,
+
+the deflection diagram of the beam can be represented with the following sine wave function:
+
+                                   
+                         () =  (  )                                                           (20)
+
+here,  is the deflection at mid-span, L denotes the effective length of simply supported beam.
+Differentiation of Eq. (20) gives the curvature () which is expressed as follows:
+
+                         2 2                                                                  (21)
+                          = 2 = 2 (  )
+
+The curvature can also be obtained from the strain distribution (Fig. 8) by dividing the extreme
+
+concrete compressive fiber strain (c) to the neutral axis depth (c):
+
+                          =                                                                   (22)
+
+                                 
+
+   The deflection at mid-span of the beam is obtained by substituting x=L/2 in Eq. (21). The
+expression for mid-span deflection is determined as follows:
+
+                                2                                                             (23)
+                         =  2
+
+   In conclusion, deflections at mid-span corresponding to each load level can be obtained in the
+analysis of beams
+
+3.6 Computation algorithm for the analysis of beams
+
+   The algorithm for the analysis of reinforced concrete beam is presented as follows.
+   (i) The cross-section sizes, material properties and the length of beam are defined.
+   (ii) The compressive and tensile stress-strain relationships of concrete are determined.
+   (iii) The extreme concrete compressive fiber strain is chosen.
+   (iv) A starting value (0.0001h) for the neutral axis depth (c) is assumed. Accordingly, the
+compression area of concrete is discretized into segments. Then, the area and the center
+coordinates of the segments are computed.
+   (v) The strain values of concrete segments in compression and tension, and reinforcing bars
+are obtained using Eq. (16). Thereafter, the stress resultants of concrete segments and reinforcing
+bars are calculated using the stress-strain relationships of the materials.
+   (vi) The internal forces of concrete segments and reinforcing bars are computed using the
+stress resultants and section properties. The summation of the concrete segment forces is
+generated, and equilibrium is established.
+   Then, an iteration is performed between steps (iv) and (vi) with the small increments (0.0001h)
+assumed for neutral axis to determine the proper neutral axis depth that provides the force
+equilibrium. The iterative algorithm is repeated until the convergence factor,  0.001, is
+satisfied. The convergence factor is determined by  = (N(i) - N(i-1))/N(i). Here, N(i) denotes the
+170                      S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+resultant value of Eq. (17) for i-th iteration.
+   (vii) After calculation of exact neutral axis depth, the moment and the load capacity of beam
+
+are computed using Eq. (18) and Eq. (19), and the corresponding mid-span deflection is
+determined.
+
+4. Analysis and comparative results of beams
+
+   The tested plain and steel fiber reinforced high strength concrete beams were analyzed for the
+ultimate strength capacities and load-deflection curves. In the analysis, nonlinear concrete
+compressive stress-strain relationship proposed by [32, 33] and tensile stress-strain laws suggested
+by Venkateshwaran and Tan [2] and RILEM TC 162 [34] were used. In addition, the tested steel
+fiber beams were also analyzed using concrete compressive stress-strain model recommended by
+[2]. The experimental and the theoretical load bearing capacities, flexural moments and the ratios
+of the theoretical ultimate load (Pu,theo) [32, 33] to experimental load (Pu,test) are presented in Table
+6.
+
+   Generally, the obtained theoretical results agree well with the experimental results for the tested
+beams (Table 6). The mean value of the beams has been obtained as 1.038. Standard deviation is
+determined as 0.0741. The coefficient of variation (COV) and root mean squared error (RMSE)
+have been attained as 0.0714 and 8.3137, respectively. The procedure for the analysis of beams
+provided reasonable results in the study. A good agreement was obtained between experimental
+and analysis results on account of incorporating the residual flexural tensile strength of steel fiber
+reinforced concrete. The results indicated that steel fibers provided enhancement in load carrying
+capacity of beams owing to features of anchorage capacity, bridging effect and post-cracking
+behavior [2, 11, 22, 28]. However, the experimental strength of specimen BSF-40-3D was
+obtained lower than expected level.
+
+Table 6. Experimental and theoretical strength results
+
+                         Experimental                      Theoretical                     Ratio
+
+Beam ID.   Pu.test (kN) Mu,test (kN.m)  Pu,theo (kN) Pu,theo (kN)       Mu,theo (kN.m)  Pu,theo/ Pu.test
+   B-0                                                                      [32,33]
+                                        [2]                [32,33]           27.94         0.923
+                                                                             33.73         1.177
+           100.94        30.28                          -  93.12             34.56         1.005
+                                                                             35.15         1.099
+BSF-40-3D 95.48          28.64          112.74             112.42            35.25         1.010
+                                                                             35.94         1.021
+BSF-40-4D 114.58         34.37          116.37             115.21            36.09         1.033
+                                                                                           1.038
+BSF-40-5D 106.56         31.97          119.01             117.17                         0.0741
+                                                                                          0.0714
+BSF-60-3D 116.28         34.88          118.31             117.49                         8.3137
+
+BSF-60-4D 117.30         35.19          121.06             119.81
+
+BSF-60-5D 116.45         34.94          122.16             120.32
+
+     Mean
+
+     Standard Deviation
+
+     COV
+
+     RMSE
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...          171
+
+                                                     (a) B-0
+
+                                                (b) BSF-40-3D
+
+                                                (c) BSF-40-4D
+Figure 10. Experimental and theoretical load-deflection curves of tested beams (Continued)
+172  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+                                                     (d) BSF-40-5D
+
+                                                     (e) BSF-60-3D
+
+                                                     (f) BSF-60-4D
+     Figure 10. Experimental and theoretical load-deflection curves of tested beams (Continued)
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  173
+
+                                                           (g)BSF-60-5D
+                  Figure 10. Experimental and theoretical load-deflection curves of tested beams
+
+   The tested beams were analyzed for the load versus mid-span deflection diagrams. The
+comparative experimental and theoretical load-deflection curves are illustrated in Figs. 10(a)-
+10(g).
+
+   It is shown in the diagrams that a good degree of correlation has been obtained between
+experimental and theoretical curves. The diagrams change linearly from zero load to the yielding
+load stage (Fig. 10). Generally, the theoretical and experimental curves compare well at initial
+stage, yielding and post-peak stages, except for specimen BSF-40-3D. The residual flexural
+strength of steel fiber reinforced concrete provided considerable effect to achieve the strength of
+beams (Fig. 10). This is because hooked-end steel fibers possess high anchorage capacity and
+exhibit prominent effect at post-cracking due to bridging feature [11, 22, 28]. It is known that
+concrete stress-strain model is very effective in the analysis of beams. The nonlinear concrete
+compressive and tensile stress-strain models used in the analysis have ensured good accuracy in
+predicting the structural behavior of plain and steel fiber high strength reinforced concrete beams.
+The analysis procedure to determine the complete load-deflection curves of beams provided
+reasonable results in the study.
+
+5. Parametric study
+
+   A parametric study was carried out to determine the influences of concrete compressive
+strength, reinforcing steel ratio, shear span to depth ratio, volume fraction of steel fibers and steel
+fiber type on the flexural behavior of beams. In the analysis, the cross-section sizes, beam length
+and the mechanical properties of steel were taken same as the features of tested beam specimen
+presented in the experimental work. In the parametric study, steel fiber reinforced concrete
+compressive stress-strain curve proposed by Hsu [32] and Hsu and Hsu [33] and tensile stress-
+strain relation [2] were considered to perform the analysis.
+174  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+                          Figure 11. Load-deflection curves for different concrete strengths
+
+                       Figure 12. Load-deflection curves for different tension reinforcements
+
+   5.1 The influences of the concrete compressive strength
+   The effects of concrete compressive strength on the behavior of steel fiber reinforced concrete
+beams were examined. The analysis was performed for different concrete compressive strengths
+varying from 50 MPa to 100 MPa. In the analysis, tension reinforcement was taken as 414, the
+volume fraction of steel fibers was assumed as 0.75% and the steel fiber type was considered as
+5D. The obtained load-deflection curves are presented in Fig. 11.
+   As can be seen from the load-deflection curves that an increase in concrete strength results a
+slight influence on initial stiffness, but provides an increase in beam strength (Fig. 11). It is seen in
+the diagrams that increasing concrete compressive strength leads to an increase in load carrying
+capacity of steel fiber reinforced concrete beams (Fig. 11). For the chosen section properties, the
+analysis results indicate that when the concrete compressive strength increases from 50 MPa to 70
+MPa and 100 MPa the beam strength capacity increases by 5.75% and 10.6%, respectively.
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  175
+
+                               Figure 13. Load-deflection curves for different a/d ratios
+
+   5.2 The influences of reinforcement ratio
+
+   The influences of tension reinforcement on the load-deflection behavior of steel fiber
+reinforced concrete beams were investigated. The tension reinforcements were considered as 214
+(I), 314 (II) and 414 (III) (the reinforcement ratios, As/bd, were 1.17%, 1.76% and 2.35%,
+respectively). The concrete compressive strength was taken constantly as 70 MPa. The steel fiber
+volume fraction was taken as 0.75% and the steel fiber type was assumed as 5D. The load versus
+mid-span deflection curves are illustrated in Fig. 12.
+
+   It is shown in Fig. 12 that when the reinforcement ratio increases, the load carrying capacity of
+the reinforced concrete beams increases considerably. It is seen in the diagrams that increasing
+reinforcement ratio results an enhancement in beam stiffness. The analysis results indicate that
+increasing reinforcement ratio provides significant increase in the ultimate load capacity and
+reduces the mid-span deflections. Increasing reinforcement ratio from 1.17% to 1.76% and 2.35%
+causes an increase in load carrying capacity by 32.26% and 62.68%, respectively.
+
+   5.3 The influences of shear span to depth ratio (a/d)
+
+   The effects of a/d ratio on the load-deflection curves of beams were examined. The analysis
+was conducted on a/d ratios of 3, 3.5 and 4. In the analysis, the tension reinforcement was
+considered as 314 and the concrete compressive strength was constantly taken as 70 MPa. In the
+analysis, the volume fraction of steel fibers was considered as 0.75% and the type of steel fibers
+was taken as 5D. The obtained load- deflection curves are depicted in Fig. 13.
+
+   It seen in Fig. 13 that increasing a/d ratio causes a reduction in the load carrying capacity of
+beams. The analysis results indicate that when the a/d ratio changes from 3 to 3.5 and 4, the load
+carrying capacity of beams decreases by 14.28% and 25%, respectively. In addition, Fig. 13
+illustrates that stiffness of beams reduces owing to the increase in a/d ratio.
+
+   5.4 The influences of volume fraction of steel fibers
+
+   The effects of volume fraction (Vf) of steel fibers on the load-deflection behavior of the beams
+176  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+                   Figure 14. Load-deflection curves for different volume fraction of steel fibers
+
+                         Figure 15. Load-deflection curves for different types of steel fibers
+
+were investigated. In the analysis, the tension reinforcement was taken as 314 and the concrete
+compressive strength was kept constant at 70 MPa. The steel fiber type was 5D. The obtained
+load-deflection curves are illustrated in Fig. 14.
+
+   It is shown in Fig. 14 that increasing the steel fiber volume fraction results in an increase in
+load carrying capacity. This is because the residual flexural tensile strength improves with
+increasing steel fiber volume fraction [2,11,22,28]. A higher volume fraction of steel fiber can
+enhance the ductility and stiffness of beams [29,31]. Increasing volume fraction from 0% to 0.5%,
+0.75% and 1.0% leads to an increase in load carrying capacity by 15.14%, 18.13% and 20.91%,
+respectively.
+
+   5.5 The influences of 3D/4D/5D types of steel fibers
+   The effects of steel fiber types (3D/4D/5D) on the load-deflection behavior of beams were
+examined. In the analysis, the tension reinforcement was taken as 314 and the concrete
+compressive strength was constantly considered as 70 MPa. The volume fraction of steel fiber was
+considered as 0.75 %. The obtained load-deflection curves are illustrated in Fig. 15.
+Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  177
+
+   It is seen in Fig. 15 that increasing the number of hooked-end leads to a slight increase in load
+carrying capacity. In this analysis, when steel fiber type changes from 3D to 4D and 5D results an
+increase in load carrying capacity by 0.59% and 1.4%, respectively.
+
+   The parametric study revealed that increasing both steel fiber volume fraction and the number
+of hooked-end together significantly enhanced the load carrying capacity of steel fiber reinforced
+concrete beams.
+
+6. Conclusions
+
+   In this study, the influences of 3D, 4D and 5D types of steel fibers on the behavior of high
+strength reinforced concrete beams subject to four-point loading have been presented. The effects
+of 3D, 4D and 5D types of steel fibers on crack propagation, ductility, load carrying capacity and
+deflections of beams were examined. The tested beams were analyzed for the ultimate strengths
+and load-deflection responses. The analytical results have been compared with the test results.
+Based on the experimental and theoretical results, the following conclusions can be drawn:
+
+   · The tested beams exhibited significant ductility behavior. The addition of steel fibers into
+concrete improved the ductility and deformability of the high strength concrete beams. It was
+concluded that multiple hooked-end (4D and 5D) steel fibers diminished the crack width, and they
+provided significant anchorage resistance between steel fibers and concrete matrix.
+
+   · The increase in concrete strength, steel fiber volume fraction and the number of hooked-end
+provided higher residual flexural tensile strength.
+
+   · The presence of steel fibers limited to crack propagation and enhanced the load carrying
+capacity of the tested beams. The inclusion of multiple hooked-end (4D and 5D) steel fibers
+provided higher strength resistance and reduced the deflections of beams.
+
+   · Flexural failure was observed for the tested beams. Shear failure was prevented due to the
+presence of stirrups and steel fibers.
+
+   · The tested beams were analyzed and a good agreement was achieved between the test and the
+analytical results. The use of nonlinear compressive stress-strain diagrams for plain and steel fiber
+concrete and the tensile stress-strain model for steel fiber concrete ensured reasonable analytical
+predictions in this study. It was concluded that the stress-strain relationships of plain and steel
+fiber concrete considerably effect on the determination of the behavior of beams.
+
+   · Parametric study indicated that increasing concrete compressive strength resulted in an
+increase in ultimate strength of beams. In addition, increasing tension reinforcement ratio caused
+an increase in ultimate load capacity and reduced the mid-span deflections. An increase in shear
+span to depth ratio resulted in a decrease in load carrying capacity of the beams. Increasing steel
+fiber volume fraction and the number of hooked-end resulted in an increase in load carrying
+capacity.
+
+Acknowledgements
+
+   The authors are grateful to Adana Alparslan Turkes Science and Technology University
+Scientific Research Projects Directorate (Project No. 21303011) for support. The authors would
+like to thank to the laboratory staff.
+178                  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+References
+
+1.   Caratelli, A., Meda, A., Rinaldi, Z. (2016). Monotonic and cyclic behaviour of lightweight concrete
+
+beams with and without steel fiber reinforcement. Construction and Building Materials,122, 23-35.
+
+https://doi.org/10.1016/j.conbuildmat.2016.06.045
+
+2.   Venkateshwaran, A., Tan, K.H. (2018). Load-carrying capacity of steel fiber reinforced concrete
+
+beams at large deflections. Structural Concrete, 19(3), 670-683. https://doi.org/10.1002/suco.201700129
+
+3.   Li, L, Wang, H., Wu, J., Du, X., Zhang, X., Yao, Y. (2022). Experimental and numerical
+
+investigation on impact dynamic performance of steel fiber reinforced concrete beams at elevated
+
+temperatures. Journal of Building Engineering, 47, 103841. https://doi.org/10.1016/j.jobe.2021.103841
+
+4.   Hsu, C.T.T, Hsu, L.S.M., Tsao, W.H. (1995). Biaxially loaded slender high-strength reinforced
+
+concrete columns with and without steel fibres. Magazine of Concrete Research, 47(173), 299-310.
+
+https://doi.org/10.1680/macr.1995.47.173.299
+
+5.   Foster, S.J., Attard. M.M. (2001). Strength and ductility of fiber-reinforced high-strength concrete
+
+columns. Journal of Structural Engineering, 127(1), 28-34. https://doi.org/10.1061/(ASCE)0733-
+
+9445(2001)127:1(28)
+
+6.   Tokgoz, S. (2009). Effects of steel fiber addition on the behaviour of biaxially loaded high strength
+
+concrete columns. Materials and Structures, 42, 1125-1138. https://doi.org/10.1617/s11527-008-9448-9
+
+7.   Xiong, M., Xiong, D., Liew, J.Y.R. (2017). Behaviour of steel tubular members infilled with ultra
+
+high strength concrete. Journal of Constructinal Steel Research, 138, 168-183.
+
+https://doi.org/10.1016/j.jcsr.2017.07.001
+
+8.   Li, C., Aoude, H. (2023). Effect of UHPC jacketing on the shear and flexural behaviour of high-
+
+strength concrete beams. Structures, 51, 1972-1996. https://doi.org/10.1016/j.istruc.2023.03.104
+
+9.   Cai, H., Lu, D., Cheng, T., Xu, L. (2024). Circular steel tube-confined ultra-high performance
+
+concrete beam-column: Database, modeling, and design. Engineering Structures, 302, 117376.
+
+https://doi.org/10.1016/j.engstruct.2023.117376
+
+10. Ibraheem, O.F., Abu Bakar, B.H., Johari, I. (2015). Behavior and crack development of fiber-
+
+reinforced concrete spandrel beams under combined loading: an experimental study. Structural Engineering
+
+and Mechanics, 54(1), 1-17. https://doi.org/10.12989/sem.2015.54.1.001
+
+11. Chen, G., Gao, D., Zhu, H., Yuan, J.S., Xiao, X., Wang, W. (2021). Effects of novel multiple
+
+hooked-end steel fibres on flexural tensile behaviour of notched concrete beams with various strength grades.
+
+Structures, 33, 3644-3654. https://doi.org/10.1016/j.istruc.2021.06.016
+
+12. Xiao, Z., Wei, H., Wu, T., Ren, W., Li, X. (2024). Flexural behavior and serviceability of steel
+
+fiber-reinforced lightweight aggregate concrete beams reinforced with high-strength steel bars. Construction
+
+and Building Materials, 437, 136977. https://doi.org/10.1016/j.conbuildmat.2024.136977
+
+13. Karaahmetli, S., Cagatay, I. H., Tokgoz, S., Dundar, C. (2026). Test and analysis of GFRP
+
+reinforced plain and steel fiber concrete deep beams without shear reinforcement. Computers and Concrete,
+
+37(1), 105-125. https://doi.org/10.12989/cac.2026.37.1.105
+
+14. Ding, C., Gao, D., Guo, A. (2022). Analytical methods for stress-crack width relationship and
+
+residual flexural strengths of 3D/4D/5D steel fiber reinforced concrete. Construction and Building Materials,
+
+346, 128438. https://doi.org/10.1016/j.conbuildmat.2022.128438
+
+15. Won, J., Lee, J., Lee, S. (2015). Flexural behaviour of arch-type steel fibre reinforced cementitious
+
+composites. Composite Structures, 134, 565-571. https://doi.org/10.1016/j.compstruct.2015.08.092
+
+16. Mansour, W., Fayed, S. (2021). Flexural rigidity and ductility of RC beams reinforced with steel
+
+and recycled plastic fibers. Steel and Composite Structures, 41(3), 317-334.
+
+https://doi.org/10.12989/scs.2021.41.3.317
+
+17. Abdallah, S., Fan, M., Rees, D.W.A. (2018). Predicting pull-out behaviour of 4D/5D hooked end
+
+fibres embedded in normal-high strength concrete. Engineering Structures, 172, 967-980.
+
+https://doi.org/10.1016/j.engstruct.2018.06.066
+                Effects of 3D, 4D and 5D steel fibers on the flexural behavior of high strength...  179
+
+18. Gao, D., Ding, C., Pang, Y., Yang, L., Huang, Y., Tang, J. (2021). Diverse angle-length-width
+
+model for 3D/4D/5D steel fiber reinforced concrete under tension. Construction and Building Materials, 266,
+
+121149. https://doi.org/10.1016/j.conbuildmat.2020.121149
+
+19. Chen, G., Zhao, L., Gao, D., Yuan, J., Bai, J., Wang, W. (2022). Flexural tensile behavior of single
+
+and novel multiple hooked-end steel fiber­reinforced notched concrete beams. Journal of Materials Civil
+
+Engineering, 34(6), 04022077. https://doi.org/10.1061/(ASCE)MT.1943-5533.0004214
+
+20. Ozalp, F. (2022). Effects of fibers geometry and strength on the mechanical behavior and
+
+permeability properties of slurry infiltrated fiber concrete. Challenge Journal of Concrete Research Letters,
+
+13(4), 127-136. https://doi.org/10.20528/cjcrl.2022.04.003
+
+21. Guler, S., Akbulut, Z.F. (2022). Residual strength and toughness properties of 3D, 4D and 5D steel
+
+fiber-reinforced concrete exposed to high temperatures. Construction and Building Materials, 327, 126945.
+
+https://doi.org/10.1016/j.conbuildmat.2022.126945
+
+22. Li, Z., Zhu, H., Du, C., Gao, D., Yuan, J., Wen, C. (2021). Experimental study on cracking
+
+behavior of steel fiber-reinforced concrete beams with BFRP bars under repeated loading. Composite
+
+Structures, 267, 113878. https://doi.org/10.1016/j.compstruct.2021.113878
+
+23. Lim, T., Paramasivam, P., Lee, S. (1987). Behavior of reinforced steel-fiber-concrete beams in
+
+flexure. Journal of Structural Engineering, 113(12), 2439-2458. https://doi.org/10.1061/(ASCE)0733-
+
+9445(1987)113:12(2439)
+
+24. Alsayed, S.H. (1993). Flexural deflection of reinforced fibrous concrete beams. ACI Structural
+
+Journal, 90(1), 72-76. https://doi.org/10.14359/4199
+
+25. Meda, A., Minelli, F., Plizzari, G.A. (2012). Flexural behaviour of RC beams in fibre reinforced
+
+concrete.       Composites             Part           B-Engineering,               43(8),           2930-2937.
+
+https://doi.org/10.1016/j.compositesb.2012.06.003
+
+26. Bouziadi, F., Boulekbache, B., Haddi, A., Djelal, C. (2018). Experimental and finite element
+
+analysis of creep behaviour of steel fibre reinforced high strength concrete beams. Construction and
+
+Building Materials, 173, 101-110. https://doi.org/10.1016/j.conbuildmat.2018.04.013
+
+27. Tahenni, T., Bouziadi, F., Boubeklache, B., Amziane, S. (2021). Experimental and numerical
+
+investigation of the effect of steel fibres on the deflection behaviour of reinforced concrete beams without
+
+stirrups. Structures, 33, 1603-1619. https://doi.org/10.1016/j.istruc.2021.05.005
+
+28. Hemstapat, N., Okubo, K., Niwa, J. (2020). Prediction of shear capacity of slender reinforced
+
+concrete beams with steel fiber. Journal of Advanced Concrete Technology, 18, 179-191.
+
+https://doi.org/10.3151/jact.18.179
+
+29. Zhu, H., Li, Z., Chen, Q., Cheng, S., Li, C., Zhou, X. (2022). A new Analytical model for deflection
+
+of concrete beams reinforced by BFRP bars and steel fibres under cyclic loading. Polymers, 14(9), 1797.
+
+https://doi.org/10.3390/polym14091797
+
+30. Kumanavallal, T., Nambiappan, U. (2024). Sustainability development using fiber-reinforced
+
+concrete beams with partial replacement of fine aggregate with recycled waste tire rubber powder. Journal of.
+
+Ceramic. Processing. Research, 25(5), 717-726. https://doi.org/10.36410/jcpr.2024.25.5.717
+
+31. Zhu, H., Li, Z., Wen, C., Cheng, S., Wei, Y. (2020). Prediction model for the flexural strength of
+
+steel fiber reinforced concrete beams with fiber-reinforced polymer bars under repeated loading. Composite
+
+Structures, 250, 112609. https://doi.org/10.1016/j.compstruct.2020.112609
+
+32. Hsu, L.S.M. (1992). Behavior of high strength concrete and slender reinforced concrete columns
+
+with and without steel fibers. PhD dissertation, New Jersey Institute of Technology, Newark.
+
+33. Hsu, L.S.M., Hsu, C.T.T. (1992). Stress-strain behavior of plain and fibrous high strength concrete
+
+under compression. Technical report 92-1, Structural Concrete Series, Department of Civil and
+
+Environmental Engineering, NJIT, Newark.
+
+34. RILEM TC 162-TDF. RILEM (2003). Final recommendations on test and design methods for steel
+
+fiber reinforced concrete: ­ design method. Materials and Structures, 36, 560­567.
+
+35. EN 1992-1-1 (2004). Eurocode 2: Design of concrete structures - Part 1-1: General rules and rules
+
+for buildings.
+180  S. Simsek, S. Tokgoz, S. Karaahmetli, C. Dundar
+
+36. Adakli, S.A., Tokgoz, S., Karaahmetli, S., Dundar, C. (2024). Experimental and analytical research
+on geopolymer concrete beams reinforced with GFRP bars. Structural Engineering and Mechanics, 91(4),
+335-347. https://doi.org/10.12989/sem.2024.91.4.335
+37. Lin, J., Cai, Y., Yang, Z., Xiao, S., Chen, Z., Li, L., Guo, Y., Wei, F. (2022). Experimental and
+analytical study on RC beam reinforced with SFCB of different fiber volume ratios under flexural loading.
+Steel and Composite Structures, 45(1), 133-145. https://doi.org/10.12989/scs.2022.45.1.133
+38. Rangan, B.V. (1990). Strength of reinforced concrete slender columns. ACI Structural Journal,
+87(1), 32­38. https://doi.org/10.14359/3203
+39. Lloyd, N.A., Rangan, B.V. (1996). Studies on high-strength concrete columns under eccentric
+compression. ACI Structural Journal, 93(6), 631-638. https://doi.org/10.14359/509
+40. Ahmed, M., Liang, Q.Q., Patel, V.I., Hadi, M.N.S. (2020). Behavior of circular concrete-filled
+double steel tubular slender beam-columns including preload effects. Engineering Structures, 220, 111010.
+https://doi.org/10.1016/j.engstruct.2020.111010
+41. Phan, D.H.H., Patel, V.I., Liang, Q.Q., Al Abadi, H., Thai, H.T. (2022). Numerical investigations of
+circular double-skin steel tubular slender beam-columns filled with ultra-high-strength concrete. Engineering
+Structures, 254, 113814. https://doi.org/10.1016/j.engstruct.2021.113814
+

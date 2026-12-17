@@ -1,0 +1,1 @@
+Bu klasör git HEAD (Gemini commit'i) sürümleridir: sınırlama taşımasından önceki hâl. Conclusions dosyalarında 2026-12-15 IA sınırlama paragrafı (S2) yoktur (commit sonrası eklenmişti).

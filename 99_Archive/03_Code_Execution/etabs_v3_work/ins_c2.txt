@@ -1,0 +1,26 @@
+  # --- C2: hakem/Critic kök neden testi: ETABS kapasite kesmesi hangi donatı tabanıyla ve hangi Vc kuralıyla eşleşiyor? (ELLE varyantları) ---
+  $bgp = @{}
+  foreach ($l in $lines) { if ($l -match '^BEAMGROUP (\S+) B=(\S+) H=(\S+) fc=(\S+) AsTop=(\S+) AsBot=(\S+)') { $bgp[$Matches[1]] = @{ t = [double]::Parse($Matches[5], $ci); bo = [double]::Parse($Matches[6], $ci) } } }
+  W ""; W "## C2. ETABS Av/s ↔ ELLE varyantları (ETABS-DOĞRUDAN = VareaE). Varyantlar: H1 = ETABS TopArea/BotArea (gerekli alan zarfı) ile Mpr, Vc = 0 (araçtaki PROGRAM); H2 = SAĞLANAN grup As (SetRebarBeam girdisi) ile Mpr, Vc = 0; H3 = SAĞLANAN As, ACI 18.6.5.2 kuralı: Vp ≥ 0,5·Ve ise Vc = 0, değilse Vc = 0,17√f'c·b·d; fyt = 420 (a) ve 413,69 MPa = 60 ksi (b). Oran = ELLE / ETABS."
+  W "| birleşim | n | H1 med (min–max) | H2a med (min–max) | H3a med (min–max) | H3b med (min–max) | H3a, |oran−1| ≤ %1 olan kiriş | H3b, ≤ %1 |"; W "|---|---|---|---|---|---|---|---|"
+  $c2 = @()
+  foreach ($r in $seis) {
+    $pg = $bgp[$r.group]; if ($pg -eq $null -or $r.VareaE -le 1e-9) { continue }
+    $mT = Mpr $pg.t $r.b $r.dd $r.fc (1.25 * $fy); $mB = Mpr $pg.bo $r.b $r.dd $r.fc (1.25 * $fy)
+    $vp = ($mT + $mB) / $r.ln_mm; $ve = $vp + $r.vg_N; $vc = 0.17 * [Math]::Sqrt($r.fc) * $r.b * $r.dd
+    $am = [Math]::Max(0.062 * [Math]::Sqrt($r.fc) * $r.b / $fy, 0.35 * $r.b / $fy)
+    $h1 = [Math]::Max(((Mpr $r.AsTopE $r.b $r.dd $r.fc (1.25 * $fy)) + (Mpr $r.AsBotE $r.b $r.dd $r.fc (1.25 * $fy))) / $r.ln_mm + $r.vg_N, 0) / 0.75 / ($fy * $r.dd); $h1 = [Math]::Max($h1, $am)
+    $h2a = [Math]::Max($ve / 0.75 / ($fy * $r.dd), $am)
+    $vcu = if ($vp -ge 0.5 * $ve) { 0.0 } else { $vc }
+    $h3a = [Math]::Max([Math]::Max($ve / 0.75 - $vcu, 0) / ($fy * $r.dd), $am)
+    $h3b = [Math]::Max([Math]::Max($ve / 0.75 - $vcu, 0) / (413.69 * $r.dd), $am)
+    $c2 += [pscustomobject]@{ combo = $r.combo; beam = $r.beam; group = $r.group; etabs = $r.VareaE; h1 = $h1 / $r.VareaE; h2a = $h2a / $r.VareaE; h3a = $h3a / $r.VareaE; h3b = $h3b / $r.VareaE; vpOverVe = $vp / $ve }
+  }
+  foreach ($cb in ($c2 | Group-Object combo)) {
+    $f = { param($p) $v = @($cb.Group | ForEach-Object { $_.$p } | Sort-Object); ("{0:F3} ({1:F3}–{2:F3})" -f $v[[int][Math]::Floor($v.Count / 2)], $v[0], $v[-1]) }
+    $n3a = @($cb.Group | Where-Object { [Math]::Abs($_.h3a - 1) -le 0.01 }).Count; $n3b = @($cb.Group | Where-Object { [Math]::Abs($_.h3b - 1) -le 0.01 }).Count
+    W ("| {0} | {1} | {2} | {3} | {4} | {5} | {6} | {7} |" -f $cb.Name, $cb.Count, (& $f 'h1'), (& $f 'h2a'), (& $f 'h3a'), (& $f 'h3b'), $n3a, $n3b)
+  }
+  $c2 | Export-Csv -LiteralPath ([IO.Path]::ChangeExtension($Out, "c2.csv")) -NoTypeInformation -Encoding UTF8
+  W ""; W "En sapan 8 kiriş×birleşim (H3b ↔ ETABS): "; W "| birleşim | kiriş | grup | ETABS Av/s | H3b/ETABS | H3a/ETABS | Vp/Ve |"; W "|---|---|---|---|---|---|---|"
+  foreach ($x in ($c2 | Sort-Object { [Math]::Abs($_.h3b - 1) } -Descending | Select-Object -First 8)) { W ("| {0} | {1} | {2} | {3:F4} | {4:F3} | {5:F3} | {6:F3} |" -f $x.combo, $x.beam, $x.group, $x.etabs, $x.h3b, $x.h3a, $x.vpOverVe) }

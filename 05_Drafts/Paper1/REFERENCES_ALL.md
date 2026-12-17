@@ -65,6 +65,8 @@ Meda, A., Minelli, F., & Plizzari, G. A. (2012). Flexural behaviour of RC beams 
 
 Mendiburu Alván, J. O., Pizán García, S. M., Noriega Vidal, E. M., Martell Ortiz, J. C., Herrera Viloche, A. A., & Rodriguez Beltran, E. J. (2024). Optimization of the design of a steel fiber reinforced concrete portal frame using the metaheuristic Simulated Annealing algorithm. *Proceedings of the 22nd LACCEI International Multi-Conference for Engineering, Education, and Technology (LEIRD 2024)*, Paper 724. https://dx.doi.org/10.18687/LEIRD2024.1.1.724
 
+Meskenas, A., Ramanauskas, R., Sokolov, A., Bacinskas, D., & Kaklauskas, G. (2021). Residual stress-strain relations inversely derived from experimental moment-curvature response of RC beams with fibres compared to the recommendations of design codes. *Structures, 34*, 3363-3375. https://doi.org/10.1016/j.istruc.2021.09.070
+
 Mergos, P. E. (2017). Optimum seismic design of reinforced concrete frames according to Eurocode 8 and fib Model Code 2010. *Earthquake Engineering & Structural Dynamics, 46*(7), 1181-1201. https://doi.org/10.1002/eqe.2851
 
 Negrin, I. A., & Chagoyén, E. L. (2022). Economic and environmental design optimisation of reinforced concrete frame buildings: A comparative study. *Structures, 38*, 64-75. https://doi.org/10.1016/j.istruc.2022.01.090

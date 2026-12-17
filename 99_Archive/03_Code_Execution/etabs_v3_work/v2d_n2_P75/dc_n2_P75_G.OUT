@@ -1,0 +1,75 @@
+
+
+ ETABS Ultimate 64-bit 22.6.0 Build 4035 (Analysis Build 9991/64)               
+ File: C:/etabs_v3_work/v2d_n2_P75\dc_n2_P75_G.OUT                              
+                                                                     
+                                                                       
+
+ 2, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           84.595656   84.595656     .000000     .000000     .000000  2.6769E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      6000.000    6000.000    6000.000
+     Y      5000.000    5000.000    5000.000
+     Z      7000.000    7000.000    7000.000
+
+ 3, CONSTR = RIGID, DOF = U1 U2 R3
+
+                     LOCAL COORDINATE SYSTEM FOR CONSTRAINT MASTER
+  GLOBAL          U1          U2          U3          R1          R2          R3
+     X      1.000000     .000000     .000000    1.000000     .000000     .000000
+     Y       .000000    1.000000     .000000     .000000    1.000000     .000000
+     Z       .000000     .000000    1.000000     .000000     .000000    1.000000
+
+                     TRANSLATIONAL MASS AND MASS MOMENTS OF INERTIA
+                  U1          U2          U3          R1          R2          R3
+           79.741807   79.741807     .000000     .000000     .000000  2.5506E+09
+
+                     CENTER OF MASS
+  GLOBAL          U1          U2          U3
+     X      6000.000    6000.000    6000.000
+     Y      5000.000    5000.000    5000.000
+     Z      3500.000    3500.000    3500.000
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       1               -   -   -   -   -   -
+       2               +   +   A   A   A   +
+       3               -   -   -   -   -   -
+       4               +   +   A   A   A   +
+       5               -   -   -   -   -   -
+       6               +   +   A   A   A   +
+       7               -   -   -   -   -   -
+       8               +   +   A   A   A   +
+       9               -   -   -   -   -   -
+      10               +   +   A   A   A   +
+      11               -   -   -   -   -   -
+      12               +   +   A   A   A   +
+      13               -   -   -   -   -   -
+      14               +   +   A   A   A   +
+      15               -   -   -   -   -   -
+      16               +   +   A   A   A   +
+      17               -   -   -   -   -   -
+      18 TO      27    +   +   A   A   A   +
+      28 TO      29    +   +   -   -   -   +
+    NULL                                    
+
+  CONSTRAINTS         U1  U2  U3  R1  R2  R3
+ 2       TO 3          A   A               A

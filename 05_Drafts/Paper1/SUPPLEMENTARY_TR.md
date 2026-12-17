@@ -6,7 +6,7 @@ Program çıktıları ETABS (sürüm 22.6.0) ile OAPI üzerinden karşılaştır
 
 V0 ortam kapısı ETABS ve OAPI sürümünü, derleme ortamını ve kaynak koddan derlemenin başarısını, ayrıca kullanılan ikililerin SHA-256 özetlerini kayda alır. V1 model kapısı geometri, yük, kombinasyon, malzeme ve grup tanımlarının kaynak belgeye ve makale tanıtımına karşı kontrolüdür. V2 kapısı program ile ETABS'in aynı model ve yükle ürettiği sonuçların (periyot, taban kesmesi, yer değiştirme, çubuk kuvvetleri, kolon talep/kapasite oranı, kiriş donatısı) eşikler içinde örtüşmesini sınar. V3 kapısı, makalede raporlanan tasarımların ETABS'e yazılıp düzeltmesiz yeniden analiz edilerek tasarım kapasite oranlarının okunmasını kapsar. V4 kapısı ötelenme birim zincirinin elle kontrolüdür. V5 kapısı maliyet tablosunun formüllü Excel ile ve programın amaç değeriyle uyumunu sınar (≤ %0,5).
 
-Örnek 3 için V3 kapıları Çizelge S1'de özetlenmiştir. ETABS lifin kesit dayanımına ve kapasite kesmesine katkısını içermez; bu nedenle lifli tasarımlarda ETABS'in sonucu lifsiz donatıyla çalışır ve "ETABS lif katkısız" olarak etiketlenir. Lifli kesitlerin doğrudan ETABS testi, aynı kesitlerin lif sıfır alınmış varyantıyla yapılır. Lif katkısı ve kapasite zinciri, programdan bağımsız yazılmış formüllü bir Excel hesabıyla ayrıca denetlenir; her hücre bir formüldür ve girdiler ETABS'ten alınmış dondurulmuş değerlerdir.
+Örnek 3 için V3 kapıları Çizelge S1'de özetlenmiştir. ETABS lifin kesit dayanımına ve kapasite kesmesine katkısını içermez; bu nedenle lifli tasarımlarda ETABS'in sonucu lifsiz donatıyla çalışır ve "ETABS lif katkısız" olarak etiketlenir. Lifli kesitlerin doğrudan ETABS testi, aynı kesitlerin lif sıfır alınmış varyantıyla yapılır. Lif katkısı ve kapasite zinciri, yazarlarca yazılmış, formüllü ikinci uygulama Excel hesabıyla ayrıca denetlenir; her hücre bir formüldür ve girdiler ETABS'ten alınmış dondurulmuş değerlerdir.
 
 Table: Çizelge S1. Örnek 3 ETABS karşılaştırma kapıları (eşikler ETABS okumalarından önce yazılmış)
 
@@ -36,7 +36,7 @@ Table: Çizelge S1. Örnek 3 ETABS karşılaştırma kapıları (eşikler ETABS 
 
 ## Ek materyal öğeleri
 
-S-1 ile S-19 arasındaki öğeler Ek Materyal için hazır test, karşılaştırma ve duyarlılık sonuçlarını listeler. Tüm öğeler taslaktır; hiçbiri Critic ve IA kapıları geçilmeden ana metne alınmaz. (S-n öğe etiketleri, lifli kesit modelinin deneylerle karşılaştırılması olan S2 kapısından farklıdır.)
+S-1 ile S-20 arasındaki öğeler Ek Materyal için hazır test, karşılaştırma ve duyarlılık sonuçlarını listeler. Tüm öğeler taslaktır; hiçbiri Critic ve IA kapıları geçilmeden ana metne alınmaz. (S-n öğe etiketleri, lifli kesit modelinin deneylerle karşılaştırılması olan S2 kapısından farklıdır.)
 
 | No. | Öğe | Kaynak (proje köküne göre) | Durum |
 |:---|:---|:---|:---|
@@ -58,7 +58,8 @@ S-1 ile S-19 arasındaki öğeler Ek Materyal için hazır test, karşılaştır
 | S-16 | Örnek 2 ETABS yeniden analiz kayıtları | `04_Results/ex3/v3a/; 04_Results/ex3/v2a/ ve v2b_dc/` | TASLAK, Critic bekler |
 | S-17 | Örnek 3 ek yük varsayımları (Çizelge S3) | `03_Code_Execution/EX1_SPEC.md` (yük çizelgesi) | TASLAK, Critic bekler |
 | S-18 | Conforti vd. (2013) $f_R$ çarpanı duyarlılığı (sonradan yapılmış) | `04_Results/s2_conforti/addendum_fr_sensitivity/` | TASLAK, Critic bekler |
-| S-19 | Literatür tarama protokolü (Bölüm S5) | `01_Literature/LITERATURE_REVIEW_NOTES.md` | TASLAK, Critic bekler |
+| S-19 | Literatür tarama protokolü (Bölüm S5) | `01_Literature/LITERATURE_REVIEW_NOTES.md; SCOPUS_SEARCH_PROTOCOL.md; SCOPUS_CANDIDATES.md` | TASLAK, Critic bekler |
+| S-20 | Meskenas vd. (2021) kiriş karşılaştırması (Bölüm S8; ön kayıtlı; lifsiz kiriş kapısı geçilmedi) | `04_Results/s2_meskenas/` | TASLAK, Critic bekler |
 
 ## S2. Örnek numaralarının proje kodlarıyla eşleşmesi
 
@@ -117,7 +118,7 @@ Koşu kolları. Eski düzen kolu (kod adı R), değişken türetmesi ve ön tasa
 
 Lif içeren betonla çerçeve optimize eden çalışmaların taraması (Giriş) 2026-12-01'de aşağıdaki kaynaklarla yapılmıştır. Crossref bibliyografik sorguları (`query.bibliographic`): "steel fibre reinforced concrete frame structure optimum design cost fibre volume fraction metaheuristic"; "optimization of fiber reinforced concrete beam cross-section and fiber content minimum cost design code"; "celik lifli betonarme cerceve optimizasyon meta sezgisel maliyet"; "multi-objective optimization steel fibre reinforced concrete structural elements cost carbon fibre dosage"; "structural optimization fibre reinforced concrete frames seismic steel fibers reduced reinforcement cost comparison"; "life cycle cost steel fibre reinforced concrete beams replacing stirrups cost saving optimisation"; "optimum design steel fiber reinforced concrete beams genetic algorithm cost"; "cost optimization of steel fibre reinforced concrete beams flexure shear metaheuristic"; "steel fiber reinforced concrete beams optimum design harmony search"; "reinforced concrete frame optimization ETABS OAPI metaheuristic"; "ETABS API integration optimization reinforced concrete building metaheuristic". Web aramaları: "steel fiber OR steel fibre reinforced concrete frame structure cost optimization metaheuristic fiber content design variable ETABS"; "optimum design of steel fiber reinforced concrete frame structures metaheuristic cost optimization fibre dosage beams"; "optimization of reinforced concrete beams with steel fibers minimum cost fibre dosage genetic algorithm OR harmony search OR particle swarm fib Model Code".
 
-Kullanılan veri tabanları Crossref ve açık web'dir. Scopus, Web of Science, Google Scholar ve yayıncı platformlarında tam metin araması kullanılmamıştır. Türkçe literatür (DergiPark, ulusal tez veri tabanı) yalnız bir Crossref sorgusuyla taranmıştır ve yeterli değildir. Tarih aralığı belirlenmemiştir. Tek elemanlı SFRC kiriş veya döşeme maliyet optimizasyonu çalışmaları (çerçeve olmayan) ayrıca taranmamıştır. Aramanın yazarlarca yukarıdaki dizelerle Scopus ve Web of Science'ta tekrarlanması gönderimden önce önerilir.
+Kullanılan veri tabanları Crossref, açık web ve 2026-12-15'te Scopus'tur. Scopus taraması (lifli betonla çerçeve optimizasyonu, meta-sezgisel betonarme çerçeve optimizasyonu, SFRC kesit modelleri ve SFRC kiriş deneyleri üzerine 16 sorgu; başlık, özet ve anahtar sözcük alanları, 2000-2026, İngilizce, sorgu başına en çok atıf alan 50 kayıt) 46 aday kayıt vermiştir; bunlar yalnız başlık ve bibliyografik veriyle değerlendirilmiştir; 11 kiriş deneyi adayının tam metni eleme sonrası okunmuştur (Bölüm S8'deki karşılaştırma bunlardan birini kullanır) (`01_Literature/SCOPUS_SEARCH_PROTOCOL.md`; `SCOPUS_CANDIDATES.md`). Web of Science, Google Scholar ve yayıncı platformlarında tam metin araması kullanılmamıştır. Türkçe literatür (DergiPark, ulusal tez veri tabanı) yalnız bir Crossref sorgusuyla taranmıştır ve yeterli değildir. Crossref ve açık web aramalarında tarih filtresi uygulanmamıştır; Scopus araması 2000-2026 ve sorgu başına en çok atıf alan 50 kayıtla sınırlandırılmıştır. Tek elemanlı SFRC kiriş veya döşeme maliyet optimizasyonu çalışmaları (çerçeve olmayan) Crossref ve açık web'de ayrıca taranmamıştır. Scopus kayıtları atıf sayısına göre sıralandığından, az atıf almış yeni çalışmalar eksik olabilir. Aramanın Web of Science'ta tekrarlanması gönderimden önce önerilir.
 
 ## S6. Conforti vd. (2013) kiriş deneyleriyle karşılaştırmaya ilişkin notlar
 
@@ -175,3 +176,27 @@ Girdi: tasarım vektörü x (grup kesitleri, kiriş beton sınıfı, kiriş grub
 Örnek 1 ve 2'de farklar (düşey yük rejimi, Bölüm 18 olmadan ACI 318M-14; `Ex2Evaluator.vb`, `Ex3Evaluator.vb`): 6c, 7 ve 8. adımlar şöyle değişir. Kolon rho: 6b adımındaki aynı ızgara ve ikiye bölme, güçlü kolon geçişi olmadan. Kiriş donatısı: As_alt = max(As_ger_alt, As_min) (%50 kuralı ve %2 sınırı yok); grupta eksenel çekme varsa eklenir; lifli kirişte kapasite karakteristik uzunluğun sabit noktasıdır. Kiriş etriyesi: grup başına tek aralık, Av/s = max((Vu/phi - Vc,f)/(f_yt d), Vu > 0,5 phi Vc ise Av,min/s), S = min(Av/(Av/s), s_maks); s_maks = d/2 (600 mm), Vs > 0,33 sqrt(f'c) bw d ise d/4 (300 mm) (ACI Tablo 9.7.6.2.2); Vu mesnet yüzünden d uzaklıkta. Kolon etriyesi: tek aralık, s <= min(16 db, 48 d_etr, en küçük boyut) (ACI 25.7.2.1(b)), Av,min ve kesme kirişteki gibi, Vc ACI 22.5.6.1 veya 22.5.7.1'den. Örnek 1'de kolon sınıfı C30 sabittir; Örnek 2'de tasarım değişkenidir.
 
 Kodun miktarları etkileyen varsayımları (kodda varsayım olarak işaretlidir): çubuk ağırlık merkezine pas payı 60 mm (pas payı 40 mm, etriye 10 mm, 20 mm çubuğun yarısı); etriye ekseni 45 mm; boyuna çubuklar bindirme ve kenetlenme boyu olmadan eksenden eksene boyda uzanır; kanca boyu 12 d_etr; 6 db aralık sınırında ve birleşim genişliği koşulunda kiriş çubuk çapı 20 mm; birleşimde etriye miktarında azaltma yok. Maliyet bu nedenle bu detaylandırma varsayımları altında bir malzeme ve kalıp miktar maliyetidir; ayrıntılı bir donatı listesi değildir.
+
+## S8. Meskenas vd. (2021) kiriş deneyleriyle karşılaştırmaya ilişkin notlar
+
+Seri, dört noktalı eğilmede (açıklık 3000 mm) denenmiş, üç donatı oranında 280 × 300 mm boyutunda 11 kirişten (üç lifsiz, sekiz lifli) oluşur. EN 14651 artık dayanımları ve silindir dayanımı aynı beton partileri için ölçülmüştür. Ölçülen moment kapasitesinin sayısal değerleri yayında tablo hâlinde verilmez; moment-eğrilik grafiklerinden okunmuştur (Şekil 8, 300 ppi görüntü, çizgi kalınlığından varsayılan ±1 kN·m okuma belirsizliği). Moment değerleri ön kayıt mühürlenmeden önce okunmuş, bantlar model koşturulmadan önce, Bölüm S6'daki karşılaştırmayla aynı sınırlarla ön kaydedilmiştir; yayındaki $f_R$ değerleri bildirildiği gibi ve deney ortalaması olarak kullanılmıştır (`04_Results/s2_meskenas/S2_MESKENAS_PREREG.md`).
+
+Momentler, Şekil 8'den okunan eğrilerin son noktalarıdır. Üç lifsiz kirişte ölçülen momentin hesaplanan momente oranı 0,682, 0,995 ve 1,024'tür (bant 0,93-1,07); lifli kirişlerin ölçütleri yalnız bu bant sağlanırsa yorumlanacaktı ve sağlanmamıştır. Duyarlılık varyantları ($l_{cs}$ 100 ve 200 mm, rijit-plastik yasa, $f_R$ çarpanları 0,8 ve 0,6, ölçülen moment ±1 kN·m ve öz ağırlık momenti eklenmiş hâli) bu sonucu değiştirmemiştir. En yüksek donatı oranlı seride ölçülen momentler hesaplanan eğilme kapasitesinin %21-32 altındadır ve yayın göçme biçimini bildirmez. Denklem 20 kuralı ayrıca koşturulmamıştır. Ayrıntı: `04_Results/s2_meskenas/REPORT.md` (öğe S-20).
+
+Çizelge S8-1. Meskenas vd. (2021), ana konfigürasyon ($f_R \times 1{,}0$, $l_{cs} = 0{,}7h = 210$ mm): ölçülen moment (Şekil 8'den okunmuş, varsayılan ±1 kN·m), hesaplanan moment ve ölçülen/hesaplanan moment oranı; PC = lifsiz kiriş, SFRC = lifli kiriş. Kaynak: `04_Results/s2_meskenas/s2_results.md`.
+
+| Kiriş | Ölçülen moment (kN·m) | Hesaplanan moment (kN·m) | Oran (ölçülen/hesaplanan) |
+|---|---|---|---|
+| S1-PC1 | 83,4 | 122,29 | 0,682 |
+| S1-SFRC1_0,5 | 98,5 | 125,99 | 0,782 |
+| S1-SFRC1_1,0 | 100,5 | 131,67 | 0,763 |
+| S1-SFRC1_1,5 | 105,6 | 133,78 | 0,789 |
+| S2-PC1 | 70,0 | 70,34 | 0,995 |
+| S2-SFRC1_0,5 | 81,7 | 74,51 | 1,097 |
+| S2-SFRC1_1,0 | 81,6 | 79,68 | 1,024 |
+| S2-SFRC1_1,5 | 86,2 | 79,80 | 1,080 |
+| S3-PC2 | 50,2 | 49,02 | 1,024 |
+| S3-SFRC2_0,3 | 59,2 | 49,61 | 1,193 |
+| S3-SFRC2_0,6 | 59,9 | 51,62 | 1,161 |
+
+Duyarlılık varyantlarının hiçbirinde lifsiz kiriş ölçütü karşılanmamıştır.

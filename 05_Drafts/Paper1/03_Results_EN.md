@@ -4,13 +4,13 @@
 
 ## 3.1 Statistical treatment
 
-Comparisons between groups are made with the Mann-Whitney U test (Mann and Whitney, 1947); multiple comparisons are corrected with the Holm method (Holm, 1979), and the Vargha-Delaney A12 (Vargha and Delaney, 2000) is given as the effect size. Different algorithms and different search spaces do not share random streams, so no test paired by seed is used. A test family is the set of comparisons made within one example for one contrast (for instance the plain-fibre comparison of one method in one arm); the Holm correction is applied within each family, and the family is named in each table. The median difference in percent is given with each p-value. The results are not interpreted as a ranking of the methods.
+Comparisons between groups are made with the Mann-Whitney U test (Mann and Whitney, 1947); multiple comparisons are corrected with the Holm method (Holm, 1979), and the Vargha-Delaney A12 (Vargha and Delaney, 2000) is given as the effect size. Different algorithms and different search spaces do not share random streams, so no test paired by seed is used. A test family is the set of comparisons made within one example for one contrast (for instance the plain-fibre comparison of one method in one arm); the Holm correction is applied within each family, and the family is named in each table. The median difference in percent is given with each p-value.
 
 Each run series is described by the best, mean, worst and standard deviation of the final cost over feasible runs, with the number of runs (Section 2.3.4).
 
-The searches are independent: the range of the results of the three methods is reported, and no settling, convergence or optimality is claimed. As a common reference, the lowest feasible cost found for an example over all arms, methods and budgets of this study is given as the best-known reference (label: post hoc; not an optimum), and each series is also expressed as a percentage above it. [RESULT PENDING: best-known cost per example; source: run files under `04_Results/`; gates V5, Critic, IA.]
+The searches are independent: the range of the results of the three methods is reported, and the budget of each search was set as an upper limit of 10,000 FE. As a common reference, the lowest feasible cost found for an example over all arms, methods and budgets of this study is given as the best-known reference (label: post hoc), and each series is also expressed as a percentage above it. [RESULT PENDING: best-known cost per example; source: run files under `04_Results/`; gates V5, Critic, IA.]
 
-Reading the fibre results. The fibre search space contains the plain design (zero dose), so a fibre-scenario run can reach every plain design. A difference between the scenarios therefore mixes the effect of the fibre with the search efficiency in a larger space (for Example 3, 32 instead of 24 variables), and these runs cannot separate the two. The share of fibre-scenario runs that select a positive dose is reported as information; it is not read as a statement that fibre is or is not economical. The question of the paper is under which price and design conditions a fibre is selected.
+Reading the fibre results. The fibre search space contains the plain design (zero dose), so a fibre-scenario run can reach every plain design. A difference between the scenarios therefore mixes the effect of the fibre with the search efficiency in a larger space (for Example 3, 32 instead of 24 variables). The share of fibre-scenario runs that select a positive dose is reported as information. The question of the paper is under which price and design conditions a fibre is selected.
 
 ## 3.2 Example 1: two-dimensional, three-storey frame
 
@@ -28,7 +28,7 @@ Reading the fibre results. The fibre search space contains the plain design (zer
 
 - Source: `04_Results/ex2_stats_campaign4.md`, `04_Results/ex2_analysis_campaign4.md` (§12 for the deflection-assumption sensitivity).
 - The zero-price fibre result and the F0 design appear only in the Supplementary Material, together with the deflection-assumption table (IA decision 2026-11-19; `05_Drafts/SUPPLEMENTARY_INDEX.md` §D).
-- Gates: S2 (the fibre section model is compared with one dataset only, Section 4.2), independent Excel check of the fibre contribution (`04_Results/ex2/v3_etabs/V3_fibre_independent.xlsx`), Critic, IA.
+- Gates: S2 (fibre section model comparison, Section 4.2), second-implementation Excel check of the fibre contribution (`04_Results/ex2/v3_etabs/V3_fibre_independent.xlsx`), Critic, IA.
 
 ### 3.2.3 Fibre effect with the section fixed and fibre price threshold
 
@@ -64,7 +64,7 @@ Coverage test of the PD-box. The box built by the pre-design was tested against 
 [RESULT PENDING: Figure 7: median best cost against function evaluations (including the pre-design FEs) for the arms; control points of 10 runs at 20,000 and 30,000 FE for ABC and TSA, reported separately from the 30-run 10,000 FE series.]
 
 - Source: `04_Results/phase3/maxfe_decision_20k.txt`, `04_Results/phase3_stats.md` (Part 1), `04_Results/phase2_stats.md`.
-- The 10,000 FE budget is stated as an upper limit; the paper does not state a convergence or sufficiency point. Control points (n = 10) and the 10,000 FE series (n = 30) do not share a panel.
+- The budget was set as an upper limit of 10,000 FE. Control points (n = 10) and the 10,000 FE series (n = 30) are reported in separate panels.
 - Gates: Critic, IA.
 
 ![Median best cost against the number of function evaluations, Example 3. (a) 30 runs up to 10,000 FE, pre-design FEs included; (b) control points of 10 runs at 10,000, 20,000 and 30,000 FE, shown separately from the 30-run series. *Template only; no data are plotted.*](figures/Fig07_cost_vs_FE_TEMPLATE_EN.png)
@@ -74,13 +74,13 @@ Coverage test of the PD-box. The box built by the pre-design was tested against 
 [RESULT PENDING: Table 14: all-variable (main series) and one-variable (post hoc variant) moves of BBO and TSA per arm and scenario, with the median difference and the Holm-adjusted p.]
 
 - Source: `04_Results/phase3_stats.md` Part 2; the one-variable series is placed in the Supplementary Material (`05_Drafts/SUPPLEMENTARY_INDEX.md` §G).
-- Gates: Critic, IA. The bit-level comparison of the two campaign binaries (`04_Results/regression_dll/`, `04_Results/regression_phase2_phase3/`) covers specific seeds only (Section 4.3).
+- Gates: Critic, IA. The bit-level comparison of the two campaign binaries (`04_Results/regression_dll/`, `04_Results/regression_phase2_phase3/`) is reported in Section 5.
 
 ### 3.4.4 Plain and fibre scenarios
 
 [RESULT PENDING: Table 15: final cost statistics of the plain and fibre scenarios per method and arm (n = 30), with Mann-Whitney U, Holm-adjusted p and A12, and the number of runs with a positive fibre dose in the fibre scenario.]
 
-- Source: `04_Results/phase3_stats.md`, `04_Results/phase2_stats.md`. The fibre-dose count was recounted from the run CSV files on 2026-12-02 (all-variable BBO and TSA runs in arms A, C and PD-box: 7 of 180 with a positive dose, which matches the earlier record; the counts per cell are in `05_Drafts/Paper1/DUZELTME_KAYDI.md`); the values enter the text only after the gates. The count is information, not a finding on economy. Sensitivity: `04_Results/phase3/fibre_price0/` and `04_Results/fibrex0_fullbudget/REPORT.md` (Supplementary Material only).
+- Source: `04_Results/phase3_stats.md`, `04_Results/phase2_stats.md`. The fibre-dose count was recounted from the run CSV files on 2026-12-02 (all-variable BBO and TSA runs in arms A, C and PD-box: 7 of 180 with a positive dose, which matches the earlier record; the counts per cell are in `05_Drafts/Paper1/DUZELTME_KAYDI.md`); the values enter the text only after the gates. Sensitivity: `04_Results/phase3/fibre_price0/` and `04_Results/fibrex0_fullbudget/REPORT.md` (Supplementary Material only).
 - Gates: S2, Critic, IA. No sentence on the economy of the fibre is written.
 
 ## 3.5 Plain and fibre scenarios across the examples
@@ -92,12 +92,12 @@ Coverage test of the PD-box. The box built by the pre-design was tested against 
 
 ## 3.6 Re-analysis in ETABS
 
-[RESULT PENDING: Table 17: for each re-analysed design, the ETABS demand/capacity ratios and the gate states against the frozen thresholds, with the label of each row (PROGRAM, ETABS direct, ETABS without fibre contribution, ETABS mapped, implementation-independent). The full gate tables are in the Supplementary Material (Table S1 and the design list).]
+[RESULT PENDING: Table 17: for each re-analysed design, the ETABS demand/capacity ratios and the gate states against the frozen thresholds, with the label of each row (PROGRAM, ETABS direct, ETABS without fibre contribution, ETABS mapped, second implementation). The full gate tables are in the Supplementary Material (Table S1 and the design list).]
 
 - Source, Example 3: `04_Results/ex1_v3/O1-*/gate_table.md`, `04_Results/ex1_v3/pcr28/V3_REP_summary.md`, `04_Results/ex1_v3/active_constraints.md`.
 - Source, Example 1: `04_Results/ex2/v3_etabs/` (strength and deflection legs), `03_Code_Execution/EX2_VALIDATION_REPORT.md` §8-§11.
 - Source, Example 2: `04_Results/ex3/v3a/V3A_REPORT.md`.
-- Designs are described as "re-analysed in ETABS". Failed gate entries (Example 3: V3-B3 and V3-SCWB in all re-analysed designs) stay in the table with their state and are explained in Section 4.1.
+- Designs are described as "re-analysed in ETABS". Failed gate entries (Example 3: V3-B3 and V3-SCWB in all re-analysed designs, V3-B2(i) in four of five) stay in the table with their state and are reported in Section 4.1 and explained in Section 5.
 - Gates: V3 ETABS, Critic, IA.
 
 ## 3.7 Gate table of this section

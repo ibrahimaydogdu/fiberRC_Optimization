@@ -4,13 +4,13 @@
 
 ## 3.1 İstatistiksel işlemler
 
-Gruplar arası karşılaştırma Mann-Whitney U testi (Mann ve Whitney, 1947) ile yapılır; çoklu karşılaştırma Holm yöntemiyle (Holm, 1979) düzeltilir ve etki büyüklüğü olarak Vargha-Delaney A12 (Vargha ve Delaney, 2000) verilir. Farklı algoritmalar ve farklı arama uzayları rastgele sayı akışlarını paylaşmadığından tohuma göre eşleştirilmiş test kullanılmaz. Test ailesi, bir örnekte tek bir karşılaştırma için yapılan karşılaştırmalar kümesidir (örneğin bir yöntemin bir koldaki lifsiz-lifli karşılaştırması); Holm düzeltmesi her aile içinde uygulanır ve aile her çizelgede adlandırılır. Her p değeriyle birlikte yüzde olarak medyan fark verilir. Sonuçlar algoritmaların sıralaması olarak yorumlanmaz.
+Gruplar arası karşılaştırma Mann-Whitney U testi (Mann ve Whitney, 1947) ile yapılır; çoklu karşılaştırma Holm yöntemiyle (Holm, 1979) düzeltilir ve etki büyüklüğü olarak Vargha-Delaney A12 (Vargha ve Delaney, 2000) verilir. Farklı algoritmalar ve farklı arama uzayları rastgele sayı akışlarını paylaşmadığından tohuma göre eşleştirilmiş test kullanılmaz. Test ailesi, bir örnekte tek bir karşılaştırma için yapılan karşılaştırmalar kümesidir (örneğin bir yöntemin bir koldaki lifsiz-lifli karşılaştırması); Holm düzeltmesi her aile içinde uygulanır ve aile her çizelgede adlandırılır. Her p değeriyle birlikte yüzde olarak medyan fark verilir.
 
 Her koşu serisi, uygun koşular üzerinden nihai maliyetin en iyi, ortalama, en kötü ve standart sapma değerleriyle ve koşu sayısıyla tanımlanır (Bölüm 2.3.4).
 
-Aramalar bağımsızdır: üç yöntemin sonuçlarının aralığı raporlanır; oturma, yakınsama veya optimumluk iddia edilmez. Ortak başvuru olarak, bir örnek için bu çalışmanın tüm kolları, yöntemleri ve bütçelerinde bulunan en düşük uygun maliyet en iyi bilinen başvuru değeri olarak verilir (etiket: sonradan belirlenmiş; optimum değildir) ve her seri ayrıca bu değerin üzerindeki yüzde olarak ifade edilir. [SONUÇ BEKLİYOR: örnek başına en iyi bilinen maliyet; kaynak: `04_Results/` altındaki koşu dosyaları; V5, Critic, IA kapıları.]
+Aramalar bağımsızdır: üç yöntemin sonuçlarının aralığı raporlanır ve her aramanın bütçesi 10 000 FE üst sınırı olarak belirlenmiştir. Ortak başvuru olarak, bir örnek için bu çalışmanın tüm kolları, yöntemleri ve bütçelerinde bulunan en düşük uygun maliyet en iyi bilinen başvuru değeri olarak verilir (etiket: sonradan belirlenmiş) ve her seri ayrıca bu değerin üzerindeki yüzde olarak ifade edilir. [SONUÇ BEKLİYOR: örnek başına en iyi bilinen maliyet; kaynak: `04_Results/` altındaki koşu dosyaları; V5, Critic, IA kapıları.]
 
-Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz) içerir; bu nedenle lifli senaryodaki bir koşu her lifsiz tasarıma ulaşabilir. İki senaryo arasındaki fark bu yüzden lifin etkisini daha büyük bir uzaydaki arama verimliliğiyle karıştırır (Örnek 3 için 24 yerine 32 değişken) ve bu koşular ikisini ayıramaz. Lifli senaryo koşularında pozitif doz seçen koşu oranı bilgi olarak raporlanır; lifin ekonomik olduğu veya olmadığı yargısı olarak okunmaz. Makalenin sorusu, lifin hangi fiyat ve tasarım koşullarında seçildiğidir.
+Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz) içerir; bu nedenle lifli senaryodaki bir koşu her lifsiz tasarıma ulaşabilir. İki senaryo arasındaki fark bu yüzden lifin etkisini daha büyük bir uzaydaki arama verimliliğiyle karıştırır (Örnek 3 için 24 yerine 32 değişken). Lifli senaryo koşularında pozitif doz seçen koşu oranı bilgi olarak raporlanır. Makalenin sorusu, lifin hangi fiyat ve tasarım koşullarında seçildiğidir.
 
 ## 3.2 Örnek 1: iki boyutlu, üç katlı çerçeve
 
@@ -28,7 +28,7 @@ Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz)
 
 - Kaynak: `04_Results/ex2_stats_campaign4.md`, `04_Results/ex2_analysis_campaign4.md` (sehim varsayımı duyarlılığı için §12).
 - Lif fiyatı sıfır sonucu ve F0 tasarımı yalnız Ek Materyalde, sehim varsayımı çizelgesiyle birlikte yer alır (IA kararı 2026-11-19; `05_Drafts/SUPPLEMENTARY_INDEX.md` §D).
-- Kapılar: S2 (lifli kesit modeli yalnız tek veri kümesiyle karşılaştırıldı, Bölüm 4.2), lif katkısının bağımsız Excel kontrolü (`04_Results/ex2/v3_etabs/V3_fibre_independent.xlsx`), Critic, IA.
+- Kapılar: S2 (lifli kesit modeli karşılaştırması, Bölüm 4.2), lif katkısının ikinci uygulama Excel kontrolü (`04_Results/ex2/v3_etabs/V3_fibre_independent.xlsx`), Critic, IA.
 
 ### 3.2.3 Kesit sabitken lif etkisi ve lif fiyatı eşiği
 
@@ -64,7 +64,7 @@ Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz)
 [SONUÇ BEKLİYOR: Şekil 7: kollar için fonksiyon değerlendirme sayısına (ön tasarım FE'si dahil) karşı medyan en iyi maliyet; YAKO ve ATO için 20 000 ve 30 000 FE'de 10 koşuluk kontrol noktaları, 30 koşuluk 10 000 FE serisinden ayrı verilir.]
 
 - Kaynak: `04_Results/phase3/maxfe_decision_20k.txt`, `04_Results/phase3_stats.md` (Bölüm 1), `04_Results/phase2_stats.md`.
-- 10 000 FE bütçesi üst sınır olarak belirtilir; makale yakınsama veya yeterlilik noktası belirtmez. Kontrol noktaları (n = 10) ve 10 000 FE serisi (n = 30) aynı panelde yer almaz.
+- Bütçe 10 000 FE üst sınırı olarak belirlenmiştir. Kontrol noktaları (n = 10) ve 10 000 FE serisi (n = 30) ayrı panellerde raporlanır.
 - Kapılar: Critic, IA.
 
 ![Örnek 3'te ortanca en iyi maliyetin fonksiyon değerlendirmesi sayısına göre değişimi. (a) 10 000 FD'ye kadar 30 koşu, ön tasarım FD'leri dahil; (b) 10 000, 20 000 ve 30 000 FD'deki 10 koşuluk kontrol noktaları, 30 koşuluk seriden ayrı gösterilir. *Yalnız şablon; veri çizilmemiştir.*](figures/Fig07_cost_vs_FE_TEMPLATE_TR.png)
@@ -74,13 +74,13 @@ Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz)
 [SONUÇ BEKLİYOR: Çizelge 14: kol ve senaryo başına BTO ve ATO'nun tüm-boyut (ana seri) ve tek-boyut (sonradan seçilmiş varyant) hamleleri, medyan fark ve Holm düzeltmeli p ile.]
 
 - Kaynak: `04_Results/phase3_stats.md` Bölüm 2; tek-boyut serisi Ek Materyale konur (`05_Drafts/SUPPLEMENTARY_INDEX.md` §G).
-- Kapılar: Critic, IA. İki kampanya ikilisinin bit-bit karşılaştırması (`04_Results/regression_dll/`, `04_Results/regression_phase2_phase3/`) yalnız belirli tohumları kapsar (Bölüm 4.3).
+- Kapılar: Critic, IA. İki kampanya ikilisinin bit-bit karşılaştırması (`04_Results/regression_dll/`, `04_Results/regression_phase2_phase3/`) Bölüm 5'te verilir.
 
 ### 3.4.4 Lifsiz ve lifli senaryolar
 
 [SONUÇ BEKLİYOR: Çizelge 15: yöntem ve kol başına lifsiz ve lifli senaryoların nihai maliyet istatistikleri (n = 30), Mann-Whitney U, Holm düzeltmeli p ve A12; lifli senaryoda pozitif lif dozlu koşu sayısı.]
 
-- Kaynak: `04_Results/phase3_stats.md`, `04_Results/phase2_stats.md`. Lif dozu sayısı 2026-12-02'de koşu CSV dosyalarından yeniden sayılmıştır (A, C ve ÖT-kutu kollarında tüm-boyut BTO ve ATO koşuları: 180 koşunun 7'sinde pozitif doz; önceki kayıtla uyumludur; hücre başına sayılar `05_Drafts/Paper1/DUZELTME_KAYDI.md` içindedir); değerler yalnız kapılardan sonra metne girer. Sayı bilgidir, ekonomiye ilişkin bir bulgu değildir. Duyarlılık: `04_Results/phase3/fibre_price0/` ve `04_Results/fibrex0_fullbudget/REPORT.md` (yalnız Ek Materyal).
+- Kaynak: `04_Results/phase3_stats.md`, `04_Results/phase2_stats.md`. Lif dozu sayısı 2026-12-02'de koşu CSV dosyalarından yeniden sayılmıştır (A, C ve ÖT-kutu kollarında tüm-boyut BTO ve ATO koşuları: 180 koşunun 7'sinde pozitif doz; önceki kayıtla uyumludur; hücre başına sayılar `05_Drafts/Paper1/DUZELTME_KAYDI.md` içindedir); değerler yalnız kapılardan sonra metne girer. Duyarlılık: `04_Results/phase3/fibre_price0/` ve `04_Results/fibrex0_fullbudget/REPORT.md` (yalnız Ek Materyal).
 - Kapılar: S2, Critic, IA. Lifin ekonomikliğine ilişkin cümle yazılmaz.
 
 ## 3.5 Örnekler arası lifsiz ve lifli senaryolar
@@ -92,12 +92,12 @@ Lif bulgularının okunması. Lifli arama uzayı lifsiz tasarımı (sıfır doz)
 
 ## 3.6 ETABS'te yeniden analiz
 
-[SONUÇ BEKLİYOR: Çizelge 17: yeniden analiz edilen her tasarım için ETABS talep/kapasite oranları ve donmuş eşiklere göre kapı durumları; her satırın etiketi (PROGRAM, ETABS doğrudan, ETABS lif katkısız, ETABS eşlenmiş, uygulamadan bağımsız). Tam kapı çizelgeleri Ek Materyaldedir (Çizelge S1 ve tasarım listesi).]
+[SONUÇ BEKLİYOR: Çizelge 17: yeniden analiz edilen her tasarım için ETABS talep/kapasite oranları ve donmuş eşiklere göre kapı durumları; her satırın etiketi (PROGRAM, ETABS doğrudan, ETABS lif katkısız, ETABS eşlenmiş, ikinci uygulama). Tam kapı çizelgeleri Ek Materyaldedir (Çizelge S1 ve tasarım listesi).]
 
 - Kaynak, Örnek 3: `04_Results/ex1_v3/O1-*/gate_table.md`, `04_Results/ex1_v3/pcr28/V3_REP_summary.md`, `04_Results/ex1_v3/active_constraints.md`.
 - Kaynak, Örnek 1: `04_Results/ex2/v3_etabs/` (dayanım ve sehim bacakları), `03_Code_Execution/EX2_VALIDATION_REPORT.md` §8-§11.
 - Kaynak, Örnek 2: `04_Results/ex3/v3a/V3A_REPORT.md`.
-- Tasarımlar "ETABS'te yeniden analiz edildi" diye tanımlanır. Başarısız kapı girdileri (Örnek 3: yeniden analiz edilen tüm tasarımlarda V3-B3 ve V3-SCWB) durumlarıyla çizelgede kalır ve Bölüm 4.1'de açıklanır.
+- Tasarımlar "ETABS'te yeniden analiz edildi" diye tanımlanır. Başarısız kapı girdileri (Örnek 3: yeniden analiz edilen tüm tasarımlarda V3-B3 ve V3-SCWB, beşin dördünde V3-B2(i)) durumlarıyla çizelgede kalır ve Bölüm 4.1'de raporlanır ve Bölüm 5'te açıklanır.
 - Kapılar: V3 ETABS, Critic, IA.
 
 ## 3.7 Bu bölümün kapı çizelgesi

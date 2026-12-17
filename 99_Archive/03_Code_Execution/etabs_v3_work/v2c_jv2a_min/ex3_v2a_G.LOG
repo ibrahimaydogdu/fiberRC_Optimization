@@ -1,0 +1,127 @@
+
+
+ ETABS Ultimate 64-bit 22.6.0 Build 4035 (Analysis Build 9991/64)
+ File: C:/etabs_v3_work/v2c_jv2a_min\ex3_v2a_G.LOG
+
+
+
+
+ B E G I N   A N A L Y S I S                                2026/11/23  08:56:19
+
+
+ RUNNING ANALYSIS AS A SEPARATE PROCESS
+ USING THE ADVANCED SOLVER (PROVIDES LIMITED INSTABILITY INFORMATION)
+
+ NUMBER OF JOINTS                          =          29
+    WITH RESTRAINTS                        =          11
+    WITH MASS                              =          11
+ NUMBER OF FRAME/TENDON ELEMENTS           =          42
+ NUMBER OF CONSTRAINTS/WELDS               =           2
+ NUMBER OF LOAD PATTERNS                   =          18
+ NUMBER OF ACCELERATION LOADS              =          12
+ NUMBER OF LOAD CASES                      =          19
+ NUMBER OF MASS SOURCES                    =           1
+
+ UNITS (FORCE, LENGTH, TEMPERATURE, TIME)  = N, mm, °C, sec
+ GRAVITATIONAL ACCELERATION                =    9806.650
+
+ ADDRESSABLE PHYSICAL MEMORY (RAM)         =      31.930 GB
+
+ PARALLELIZATION OF ANALYSIS OPERATIONS:
+  (Env. variable SAPFIRE_NUM_THREADS not set)
+ NUMBER OF THREADS: STATE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: STIFFNESS (AUTOMATIC)  =           8
+ NUMBER OF THREADS: EVENT (AUTOMATIC)      =           8
+ NUMBER OF THREADS: MOVE (AUTOMATIC)       =           8
+ NUMBER OF THREADS: RESPONSE (AUTOMATIC)   =           8
+ NUMBER OF THREADS: SOLVE (AUTOMATIC)      =           8
+ NUMBER OF THREADS: FORM (AUTOMATIC)       =           8
+
+
+ E L E M E N T   F O R M A T I O N                                      08:56:19
+
+
+ NUMBER OF COUPLED CONSTRAINT EQUATIONS    =           0
+
+
+ L I N E A R   E Q U A T I O N   S O L U T I O N                        08:56:19
+
+ FORMING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =          60
+ NUMBER OF NON-ZERO STIFFNESS TERMS        =         750
+
+ ---------------------------------
+ BASIC STABILITY CHECK FOR LINEAR LOAD CASES:
+    NUMBER OF NEGATIVE STIFFNESS EIGENVALUES SHOULD BE ZERO FOR STABILITY.
+    (NOTE: FURTHER CHECKS SHOULD BE CONSIDERED AS DEEMED NECESSARY,
+     SUCH AS REVIEWING EIGEN MODES FOR MECHANISMS AND RIGID-BODY MOTION)
+
+    NUMBER OF NEGATIVE EIGENVALUES         =           0,  OK.
+ ---------------------------------
+
+
+ L I N E A R   S T A T I C   C A S E S                                  08:56:19
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ TOTAL NUMBER OF CASES TO SOLVE            =          18
+ NUMBER OF CASES TO SOLVE PER BLOCK        =          18
+
+ LINEAR STATIC CASES TO BE SOLVED:
+
+ CASE: DEAD
+ CASE: LIVE
+ CASE: SW
+ CASE: G1
+ CASE: G2
+ CASE: QP0_1
+ CASE: QP1_1
+ CASE: QP2_1
+ CASE: QP3_1
+ CASE: QP0_2
+ CASE: QP1_2
+ CASE: QP2_2
+ CASE: QP3_2
+ CASE: WX
+ CASE: WY
+ CASE: HX
+ CASE: HY
+ CASE: ~LLRF
+
+
+ E I G E N   M O D A L   A N A L Y S I S                                08:56:19
+
+ CASE: MODAL
+
+ USING STIFFNESS AT ZERO (UNSTRESSED) INITIAL CONDITIONS
+
+ NUMBER OF STIFFNESS DEGREES OF FREEDOM    =          60
+ NUMBER OF MASS DEGREES OF FREEDOM         =           6
+ MAXIMUM NUMBER OF EIGEN MODES SOUGHT      =           6
+ MINIMUM NUMBER OF EIGEN MODES SOUGHT      =           1
+ NUMBER OF RESIDUAL-MASS MODES SOUGHT      =           0
+ NUMBER OF SUBSPACE VECTORS USED           =           6
+ RELATIVE CONVERGENCE TOLERANCE            =    1.00E-09
+
+ FREQUENCY SHIFT  (CENTER) (CYC/TIME)      =     .000000
+ FREQUENCY CUTOFF (RADIUS) (CYC/TIME)      =  -INFINITY-
+ ALLOW AUTOMATIC FREQUENCY SHIFTING        =         YES
+
+
+ Original stiffness at shift : EV= 0.0000000E+00, f=     .000000, T=  -INFINITY-
+ Number of eigenvalues below shift =      0
+
+ Found mode      1 of      6:  EV= 4.8235200E+01, f=    1.105356, T=    0.904686
+ Found mode      2 of      6:  EV= 5.4923008E+01, f=    1.179498, T=    0.847818
+ Found mode      3 of      6:  EV= 7.0423321E+01, f=    1.335606, T=    0.748724
+ Found mode      4 of      6:  EV= 5.0127846E+02, f=    3.563360, T=    0.280634
+ Found mode      5 of      6:  EV= 5.2524315E+02, f=    3.647542, T=    0.274157
+ Found mode      6 of      6:  EV= 6.7625230E+02, f=    4.138801, T=    0.241616
+
+ NUMBER OF EIGEN MODES FOUND               =           6
+ NUMBER OF ITERATIONS PERFORMED            =           1
+ NUMBER OF STIFFNESS SHIFTS                =           0
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/11/23  08:56:19

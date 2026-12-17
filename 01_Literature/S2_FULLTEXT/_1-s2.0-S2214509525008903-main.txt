@@ -1,0 +1,952 @@
+                                Case Studies in Construction Materials 23 (2025) e05092
+                                       Contents lists available at ScienceDirect
+
+                     Case Studies in Construction Materials
+
+                              journal homepage: www.elsevier.com/locate/cscm
+
+Moment-curvature response of concrete beams reinforced with
+steel bars and dual hooked-end fibers: Tests versus predictions by
+Model Code 2020 and Rilem TC 162-TDF
+
+Amarjeet Kumar a, Aleksandr Sokolov b, Alinda Dey c,d, Karolis Sakalauskas a,
+Darius Bacinskas a, Juozas Valivonis a, Gintaris Kaklauskas a,*
+
+a Department of Reinforced Concrete Structures and Geotechnical Engineering, Vilnius Tech, Sauletekio al. 11, Vilnius LT-10223, Lithuania
+b Laboratory of Innovative Building Structures, Vilnius Tech, Sauletekio al. 11, Vilnius LT-10223, Lithuania
+c Civil Engineering Research Centre, Vilnius Tech, Sauletekio al. 11, Vilnius LT-10223, Lithuania
+d Department of Civil Engineering, Calcutta Institute of Technology (CIT), Uluberia, Howrah, West Bengal 711316, India
+
+ARTICLE INFO         ABSTRACT
+
+Keywords:            The moment-curvature behavior of steel fiber-reinforced concrete (R/SFRC) elements plays a
+Reinforced concrete  crucial role in deformation analysis and design. While the stress-strain response of conventional
+Steel fibers         concrete structures is relatively straightforward for compressive concrete and tensile reinforce
+Residual strength    ment, the tensile behavior of steel fiber-reinforced concrete is complex and challenging to
+Experimental study   characterize due to its residual stress-strain relationship. This study investigates the flexural
+R/SFRC               behavior of R/SFRC beams, including longitudinal reinforcement and 0.6 % dual-hooked-end
+                     steel fibers from the DRAMIX 4D series. Residual flexural tensile strength was determined in
+                     accordance with RILEM TC 162-TDF and Model Code 2020 guidelines by standard three-point
+                     bending tests on notched prismatic specimens. The residual flexural tensile strength was deter
+                     mined according to RILEM TC 162-TDF and Model Code 2020 guidelines through standard three-
+                     point bending tests on notched prismatic specimens. Further, the beams with varied reinforce
+                     ment ratio and bar diameter were tested under four-point bending, and the experimental
+                     moment-curvature relationships were obtained using both Digital Image Correlation (DIC) and
+                     Linear Variable Differential Transformer (LVDT) methods. The study reveals that the DIC-based
+                     approach is equally consistent to the LVDT-based method. The predicted moment-curvature re
+                     sponses were calculated using the residual strength parameters and compared with the experi
+                     mental results. A comprehensive statistical analysis was performed to evaluate the accuracy of the
+                     moment-curvature predictions by the codes, revealing that RILEM TC 162-TDF tended to produce
+                     stiffer predictions, whereas Model Code 2020 demonstrated better performance with 75 % and
+                     82 % accuracy for R/SFRC beams reinforced with 10 mm and 12 mm diameter steel bars
+                     respectively. Notably, both models exhibited improved predictive capabilities at higher rein
+                     forcement ratios compared to lower ones. Furthermore, an inverse technique was employed to
+                     derive the residual stress-strain relationship of RC structures directly from the experimental
+                     moment-curvature diagram. A comparative analysis was then conducted between the code-
+                     predicted and experimentally-derived residual stress-strain relationships, which also revealed
+                     that Model Code 2020 predictions closely matched the experimental data, especially at higher
+
+  * Corresponding author.
+     E-mail address: Gintaris.Kaklauskas@vilniustech.lt (G. Kaklauskas).
+
+https://doi.org/10.1016/j.cscm.2025.e05092
+Received 3 May 2025; Received in revised form 12 July 2025; Accepted 19 July 2025
+Available online 21 July 2025
+2214-5095/© 2025 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/by/4.0/).
+A. Kumar et al.                                                                           Case Studies in Construction Materials 23 (2025) e05092
+
+                 reinforcement ratios. The study emphasizes the need for careful selection of prediction models
+                 and measurement approaches to accurately predict the flexural behavior of R/SFRC members.
+
+Notations
+
+CMOD             Crack mouth opening displacement
+DIC              Digital Image Correlation
+FRC              Fiber reinforced concrete
+LVDT             Linear Variable Differential Transformer
+RH               relative humidity
+R/SFRC           Steel fiber-reinforced concrete
+SLS              Serviceability limit state
+ULS              Ultimate limit state
+As               area of reinforcement
+Atr              area of the transformed cross-section
+Ec               modulus of elasticity of concrete
+Es               the modulus of elasticity of steel bars
+Fj               applied load
+Ix,tr            the moment of inertia of transformed section with respect to the x-axis
+L                the length of span
+M                bending moment
+Sx1,tr           first moment of area of transformed section
+Vfb              fiber volume
+b                width of the specimen
+bi               width of ith layers
+c                clear cover
+d                effective depth of the beam
+df               diameter of fiber
+fcyl             the compressive strength in cylinders
+fR               residual flexural strength
+fu               ultimate strength
+fy               yield strength
+h                height of the beam
+hsp              notches distance from tip to top of the specimen
+lf               length of fiber
+ti               thicknesses i-th layer
+yc               centroid of the transformed section along with the x-axis
+yi               coordinate of i-th layer
+i                strain of i-th layers
+                 curvature
+                 reinforcement ratio
+                 stress at i-th layer
+                 bars diameter
+i
+
+
+1. Introduction
+
+    Concrete, although the most used construction material, exhibits inherent weaknesses such as poor tensile strength and brittleness,
+resulting in cracking and sudden loss of tensile capacity. However, incorporation of steel fibers shows an excellent method to enhance
+the toughness [1] and crack resistance [2,3], hence enhancing ductility [4,5], residual load-carrying capacity [6], and overall me
+chanical performance [7­10]. In recent past few years, developments in steel fiber-reinforced concrete (SFRC) evident extensive
+application in structural contexts such as tunnel linings, industrial floors, and precast components, exhibiting excellent improvement
+in fracture toughness, fatigue resistance, and longevity [11]. The increase in toughness of the concrete is mainly attributed to the
+crack-bridging ability resulting in the requirement of additional energy to put out the figure leading to the toughness of the material
+[12]. In addition, incorporation of fibers increases the residual strength, improve the post cracking behavior, modify the softening
+point response of concrete and limits the unrestrained deformation, leading to an increase in service life. Researches have consistently
+shown that the incorporation of steel fibers in reinforced concrete sections can lead to improved shear capacity, even when some
+
+                                                                                                             2
+A. Kumar et al.              Case Studies in Construction Materials 23 (2025) e05092
+
+stirrups are substituted [13,14]. The modified section exhibits improved tensile stress and ductility, as well as better control over initial
+cracking, which is in line with the recommendations of the [15]. Furthermore, SFRC has been found to demonstrate improved torsional
+strength and ductility, even at low fiber volume percentages [16]. However, it is worth noting that some studies have reported
+contrasting findings, where increasing the steel fiber ratio led to an increase in torsional moment capacity but a decrease in shear
+strength capacity [17]. In contrast, experimental investigations on wide-shallow beams with steel fibers have demonstrated that even a
+small amount of fiber can significantly enhance the shear capacity and ductility of the beam section [18]. Due to the above-mentioned
+performance improvements, SFRC is gaining popularity and is widely used in various applications.
+
+    The bond strength between the fiber and matrix is a crucial parameter in determining the overall performance and durability of
+composite members, as it directly influences the transfer of stresses and loads between the constituent materials [19]. The fracture
+mechanism of bond strength between the fiber and the concrete can be effectively examined through pull-out tests, which provide
+valuable insights into the interfacial behavior between the two materials. In modern days, with the increasing popularity of steel fibers,
+it is essential to enhance the bond strength performance of the SFRC without altering the properties of the concrete mix by exploring
+sophisticated fiber forms, such as those with end hooks. The incorporation of hooked ends into straight steel fibers introduces an
+additional mechanical interlocking mechanism, thereby enhancing the bonding between the fiber and the surrounding concrete.
+Notably, pull-out tests have revealed that fibers with hooked ends exhibit significantly higher peak loads and corresponding slips
+compared to their straight counterparts [20], ultimately resulting in improved bond strength [21]. Furthermore, research has shown
+that the aspect ratio of hooked-end fibers has a more pronounced effect on their tensile behavior, ductility ratio, and characteristic
+stress compared to straight fibers [22].
+
+    The performance improvement of R/SFRC including ductility, load capacity, and crack resistance, depends on several aspects of
+fibers, such as size, shape, aspect ratio, volume content, and bond strength [23,24]. In recent years, several building codes came up
+with guidelines on the fibers and steel fiber-reinforced concrete [25­28]. It is well known that the key characteristics of conventional
+concrete, such as tensile strength, elastic and shear moduli, creep, and shrinkage, can be reasonably established from compressive
+strength. However, the post-cracking tensile behavior of R/SFRC requires additional testing due to the complex interaction of fiber and
+concrete and the wide variability of types of fibers, sizes, shapes, and concrete mixtures. The measurement of residual tensile stress is
+the key parameter to determine the post-cracking behavior of R/SFRC as outlined in the [29]. This allows the estimation of residual
+stress at specific crack openings and the determination of mode I fracture energy.
+
+    Many design methods address the role of fibers play in the post-cracking phase using a residual strength method. Commonly, three-
+point bending or four-point bending tests [30,31] are considered to estimate tensile characteristics. The Model Code 2020 [29] and
+RILEM TC 162-TDF [30] recommend a three-point bending test on notched beams to determine the residual flexural tensile strength
+based on load deflection response, which defines the post-cracking behavior of materials. Both codes also suggest the calculation of
+crack mouth opening displacement (CMOD) based on the deflection response of the tested FRC prismatic beam; the response can also
+be recorded by a sensor. It is seen that, Model Code 2020 [29] and RILEM TC 162-TDF [30] provide very similar results of residual
+flexural strength (fRi, i = 1, 2, 3, 4) to describe the strength of SFRC members. These residual strength parameters are also used to
+ensure the requirements of design serviceability (SLS) and ultimate limit state (ULS). The tensile - relationship established in the [30]
+test defined deflection on closed loop controlled bending tests on notched beams and calibrated using fRi or feq. The Model Code 2020
+[29] and RILEM TC 162-TDF [30] defined the residual tensile strength as fres = 0.37 ft,eq (ft,eq the average bending strength between 0.5
+and 2.5 mm deflection). The 0.37 factor denotes the ratio of tensile stress in the uncracked section and equivalent tensile stress
+assuming plane sections remain plane and the compressive zone depth in the cracked stage is 10 % of the original depth. Empirical
+approaches are inapplicable to back-calculation or hybrid reinforcement, resulting in the development of the equivalent residual
+strength method not being possible.
+
+    The use of reinforcement bars in combination with fiber materials is a common practice, resulting in what this study refers to as
+Steel Fiber Reinforced Concrete (R/SFRC) structures. However, analyzing the performance of SFRC members poses a challenge due to
+the complex behavior exhibited in the tensile zone [32]. When concrete cracks, it experiences two different stresses in the tensile zone.
+The first type is known as residual stress, which develops in cracked sections due to the fibers holding the crack together. Others are
+tension-stiffening stresses, which occur between cracks due to the interaction between concrete and reinforcing bars. Many approaches
+have been used to study the tension stiffening, including reinforcement-related models accounting for the additional stresses from
+tension stiffening [33­35], concrete-related stress-strain models for numerical analysis [36­38], semi-empirical models based on
+material strength and cross-sectional characteristics [39], crack mechanism models predicting the cracking behavior of RC members
+[40,41], and stress-strain models based on bond-slip mechanisms [42,43]. In regards to Model Code 2020 [29] and RILEM TC 162-TDF
+[30], there is a lack of comprehensive study on SFRC members with dual-hooked end fibers.
+
+    In the present article, moment-curvature responses were investigated experimentally for R/SFRC beams. Dual hooked-end steel
+fibers were used in R/SFRC beams to improve their performance. The reinforcing bars of 10 mm and 12 mm were used as tensile
+reinforcement. Three-point bending tests were conducted on notched prismatic specimens to calculate the residual flexural tensile
+strength parameter following Model Code 2020 [29] and RILEM TC 162-TDF [30]. Using this parameter, moment-curvature responses
+were obtained through four-point bending tests on full-scale SFRC beams following the standard Model Code 2020 [29] and RILEM TC
+162-TDF [30]. The experimental curvature findings were subsequently compared with the predictions from the Model Code 2020 [29]
+and RILEM TC 162-TDF [30] guidelines.
+
+2. Experimental campaign
+
+The experimental program consisted of three-point bending tests on prisms and four-point bending tests on full-scale R/SFRC
+
+                          3
+A. Kumar et al.  Case Studies in Construction Materials 23 (2025) e05092
+
+beams, conducted in accordance with Model Code 2020 [29] and RILEM TC 162-TDF [30]. The primary focus of these tests was to
+investigate the mechanical properties of the concrete, including its compressive and tensile strength, and to evaluate the impact of
+fibers and steel reinforcement on its overall performance.
+
+2.1. Materials
+
+    In the experimental study, concrete mixture was prepared using Ordinary Portland cement, fine aggregate (0/4 mm), crushed
+coarse aggregate (4/16 mm), and the water cement ratio was maintained at 0.43. To address the rise in fiber content, a polycarboxylate
+superplasticizer along with a set retarder was utilized as a chemical admixture. Two steel bars were used, with diameters of 10 mm and
+12 mm. It is noteworthy that three bare bar samples of each diameter (10 mm and 12 mm) were subjected to testing to characterize the
+stress-strain behavior of the steel reinforcement. The results presented in Fig. 1 demonstrate a high degree of consistency among the
+three identical samples, with the 12 mm diameter bar exhibiting a higher maximum tensile stress compared to the 10 mm diameter bar.
+The mechanical properties of the steel bars, including the modulus of elasticity (Es), ultimate strength (fu), and yield strength (fy), are
+summarized in Table 1. A uniaxial test, shown in Fig. 1.b, was conducted to determine the modulus of elasticity and yielding strength of
+the steel.
+
+    The dual-hooked-end steel fiber from the DRAMIX 4D family was used in this study. The aspect ratio (lf/df) of this fiber was 80, with
+a diameter of 0.75 mm and a length (lf). The mechanical properties of the steel fiber include Young's modulus of 200 GPa, a nominal
+tensile strength of 1800 MPa, and an ultimate strain of 0.8 %. The physical and mechanical properties of the steel fiber are presented in
+Table 2. As illustrated in Fig. 2, the steel fiber features hooked end portion measures 5.32 mm from both ends of the fiber. Fig. 3
+demonstrates the stress-strain behavior of the steel reinforcements.
+
+    Concrete sample for strength measurement and all the R/SFRC beams were constructed on the same day using following concrete
+mix design as presented in Table 3. After preparing samples for the strength measurement was casted 150 × 150 × 150 mm cubes, and
+150 × 300 mm cylinders. Timber frameworks were used for casting the beams, which were demolded after 3 days. The beam spec
+imens were placed for curing after 107 days of casting. The average relative humidity (RH) and temperature throughout the curing
+period were recorded at 57.4 % and 22C, respectively. The compressive strength values of cylinder and cubes at different ages, as
+determined by the Model Code 2020 [29], are shown in Table 4.
+
+2.2. Residual strength from Standard three-point bending test
+
+    The three-point bending tests were conducted on all six SFRC prismatic beam specimens in accordance with [29]. Each prismatic
+beam had cross-sectional dimensions of (150 ×150) mm, a length of 630 mm, and included a mid-span notch that was 25 ± 1 mm deep
+and 3 mm wide, with a clear span of 500 mm. In all specimens, a volume of 0.6 % steel fiber was utilized. In order to eliminate the size
+and fiber orientation effects, the beams reinforced with bars were taken of the same cross section and length as the standard beams that
+were used to define the residual strength. The testing procedures were conducted using a displacement-controlled apparatus, which
+maintained a consistent loading rate of 0.2 mm/min. The control of crack mouth opening displacement (CMOD) was employed
+throughout the testing process.
+
+    The specimen has a linear variable displacement transducer (LVDT) glued at the bottom of the induced notch. The LVDTs were also
+used to quantify deflections on the specimen's sides. In Fig. 4, the arrangement for the test procedure is displayed.
+
+    The six scaled beam tests were used to determine the load-crack mouth opening displacement (CMOD) and load-deflection curves.
+The analysis of the results presented in Fig. 5 reveals that the deformation responses differed substantially among the tested samples,
+namely SFRC-P1, SFRC-P2, SFRC-P3, SFRC-P4, SFRC-P5, and SFRC-P6 beams. The quantity and orientation of the steel fibers at the
+crack section are two of the main reasons for this difference.
+
+    The post-cracking behavior of steel fiber reinforced concrete is characterized by the residual flexural tensile strength fR, a key
+parameter that is determined through the CMOD measurement [44]. Now, the residual flexural tensile strength fR can be calculated
+through the Eq. (1) [30], also mentioned in Model Code 2020 [29].
+
+                 Fig. 1. Reinforcement bars testing: a) original in shape; b) test view.
+                                                                    4
+A. Kumar et al.                                                                                  Case Studies in Construction Materials 23 (2025) e05092
+
+Table 1                               Yield stress, MPa  Ultimate stress, MPa                    Modulus of elasticity of reinforcement, MPa
+Mechanical properties of steel bars.
+                                      551                642                                     195742
+  Diameter of steel bar, mm           528                750                                     180867
+
+        10
+        12
+
+Table 2
+Characteristics and physical properties of fiber.
+
+Fiber family     Type                                                      Diameter                        Length  Aspect ratio
+                                                                           0.75                            60      80
+DRAMIX- 4D       Dual hooked-end steel fiber
+
+                                                   Fig. 2. Illustration of the DRAMIX-4D fiber.
+
+                 Fig. 3. Stress-Strain diagrams of a) 10 mm diameter; b) 12 mm diameter reinforcement bars.
+
+                                      Table 3                                                    Quantity
+                                      Components of concrete mix [kg/m3].
+                                                                                                  390
+                                        Chemical composition                                      170
+                                                                                                  810
+                                        Ordinary Portland Cement                                 1050
+                                        Water-cement ratio 0.43
+                                        Fine aggregate 0/4 mm                                         4.8
+                                        Crushed coarse aggregate 4/16 mm                              2
+                                        Superplasticizer                                            47
+                                        Set retarder
+                                        Steel fiber (Dramix 4D 80/60BGP)
+
+                                                         5
+A. Kumar et al.                                                         Case Studies in Construction Materials 23 (2025) e05092
+
+                               Table 4
+                               Mechanical properties of concrete.
+
+                               Age                      Compressive cylindrical strength (MPa)
+
+                               28                       61.4
+
+                               85                       61.9
+
+                               136                      66.3
+
+                         Fig. 4. a) Test-setup (all dimension in mm); b) failure in notched specimen.
+
+                                    Fig. 5. Tested load-CMOD and load-deflection diagram.
+
+fRj      =       3FjL                                                                                  (1)
+                 2bh2sp
+
+Where L is the length of span in mm, b is width of the specimen in mm and hsp is the notches distance from tip to top of the specimen, F is
+the applied load. Here, index j = 1.....4 denotes the calculation considered at four distinct stages, corresponding to CMOD values of
+0.5 mm, 1.5 mm, 2.5 mm, and 3.5 mm, respectively (as presented in Table 5), and the associated deflection stages of 0.46 mm,
+1.32 mm, 2.2 mm, and 3.0 mm, respectively (as detailed in Table 6). For example, as indicated in Table 5, fR,1 value for specimen
+SFRC-P1 is 8.3, which corresponds to a residual tensile strength of 8.3 MPa at a CMOD of 0.5 mm for the said beam specimen.
+
+2.2.1. Residual stress-strain diagram by Model Code 2020 and RILEM TC 162-TDF
+    The Model Code 2020 [29] and RILEM TC 162-TDF [30] recommended the residual stress-strain (-) approach to characterize
+
+R/SFRC post-cracking behavior. The design parameters for the - relationship were obtained through a displacement-controlled
+bending test conducted on a notched prism specimen, as outlined in Section 2.2.
+
+Table 5
+Residual flexural strength based on load-CMOD diagram.
+
+Specimens                fR,1 (CMOD0.5)                 fR,2 (CMOD1.5)  fR,3 (CMOD2.5)                 fR,4 (CMOD3.5)
+                         MPa
+                                                        13.0            11.2                           10.3
+SFRC-P1                   8.3                           10.5            11.5                            8.8
+SFRC-P2                   7.8                           14.6            16.8
+SFRC-P3                  11.9                           11.9            12.9                           15.4
+SFRC-P4                   8.9                           10.7                                           12.0
+SFRC-P5                   9.3                           13.1             8.8
+SFRC-P6                   9.5                                           11.4                            7.8
+                                                                    6                                  11.7
+A. Kumar et al.                                                               Case Studies in Construction Materials 23 (2025) e05092
+
+Table 6
+Residual flexural strength based on load-deflection diagram.
+
+Specimens             fR,1 (Def0.46)                          fR,2 (Def1.32)  fR,3 (Def2.2)     fR,4 (Def3.0)
+
+                      MPa                                     11.8            12.1              11.0
+                                                               9.7            11.4               9.4
+SFRC-P1                7.6                                                    16.8
+SFRC-P2                7.4                                    13.5            12.3              15.4
+SFRC-P3               11.2                                    11.3            10.9              12.8
+SFRC-P4                8.4                                    10.3            11.6
+SFRC-P5                9.0                                    13.0                               8.3
+SFRC-P6                9.8                                                                      11.9
+
+2.2.1.1. RILEM TC 162-TDF. The post cracking parameter of SFRC behaviour in tension is expressed in term of residual flexural tensile
+strength fR,i(i = 1, 2, 3, 4 ) corresponding to CMODi (CMOD1=0.5 mm, CMOD2 = 1.5 mm, CMOD3 = 2.5 mm, and CMOD4 =
+3.5 mm) or deflection R,i(i = 0.46, 1.31, 2.15, 3.0mm), determined by using the Eq. 1.
+
+    The crack mouth opening displacement (CMOD) of 0.5 and 3.5 mm of the three-point bending notched beam tests correspond to the
+residual flexural tensile stresses fR,1and fR,4, which are defined in terms of the stresses 2 and 3 in the stress-strain diagram adopted by
+RILEM TC 162-TDF, which are shown in Fig. 6.
+
+    The stress and strain illustrated in Fig. 6 can be evaluated using the following equation:
+
+1 = 0.7 ffctm, f1 (1.6 - d)                                                                     (2)
+
+2 = 0.45 fR,1 kh                                                                                (3)
+
+3 = 0.37 fR,4 kh                                                                                (4)
+
+1        =  1                                                                                   (5)
+            EC
+
+2 = 1 + 0.1%0                                                                                   (6)
+
+where ffctm,f1 is the mean characteristic flexural strength of tensile concrete and, size factor kh can be determined by the above diagram
+(refer to Fig. 6b). The RILEM TC 162-TDF committee has suggested a value of 25  for ultimate strain u. This is the outcome of
+assuming a characteristic length equal to the height of the neutral axis, which is 140 mm above the CMOD measurement point. Thus, a
+strain value of (3.5/140) = 25 % is found for a CMOD of 3.5 mm.
+
+2.2.1.2. Model Code 2020. In accordance with Model Code 2020 [29], the accurate assessment and definition of the mechanical
+properties of R/SFRC, including its post-peak tensile response, are fundamental for structural design. The code proposes two models to
+describe this behavior: plastic-rigid and linear post-cracking.
+
+    The ultimate residual strength is determined as follows in the rigid plastic model:
+
+fFtu     =       fR3                                                                            (7)
+                 3
+
+The residual flexural tensile strength, fR3 is determined by applying Eq. (1) to the data obtained at CMOD at 3 equal to 2.5 mm.
+
+                      Fig. 6. Stress-strain behaviour for RILEM TC 162-TDF and size factor kh.
+                                                                            7
+A. Kumar et al.                                              Case Studies in Construction Materials 23 (2025) e05092
+
+    Two reference values are required to identify in the linear model: the ultimate residual strength (fFtu) and the serviceability residual
+strength (fFts)By using the following equation, these values can be derived from the residual flexural strength:
+
+fFtu = fFts -            wu    (fFts  -  0.57fR3 + 0.26fR1)                                                          (8)
+                      CMOD3
+
+fFts = 0.37fR1                                                                                                       (9)
+
+    The crack mouth opening displacement at a central displacement of 2.5 mm is indicated here by the symbol CMOD3. The maximum
+deformation wu in the linear elastic model will not exceed 2.5 mm, depending on the required ductility, whereas it is fixed at 2.5 in the
+rigid-plastic model.
+
+    It is essential to differentiate between the strain-hardening and strain-softening materials, which are shown in Fig. 7, in order to
+define the stress-strain diagram. Eqs. (8) and (9) are used to compute the stress levels fFts and fFtu. According to Eqs. (10) and (11), the
+relevant strain at serviceability and ultimate limit states are found.
+
+SLS  =           CMOD1                                                                                               (10)
+                    lcs
+
+ULS  =           wu   =  min(  Fu        ,  2.5  )                                                                   (11)
+                 lcs                        lcs
+
+    The strain in the SLS is represented by ULS, the strain in the ULS by ULS, the crack spacing length by lcs, and the ultimate strain,
+represented by Fu, which is 2 % for bending and 1 % for uniaxial tension. The value of lcs is the smallest value that can be found
+between the neutral axis and the tensile side of the cross section (y) and the average crack spacing (srm).
+
+    The residual stress-strain diagrams were obtained experimentally by applying both RILEM TC 162-TDF and Model Code 2020
+technique. The diagrams are illustrated in Figs. 8 and 9. In certain instances, the values that Model Code 2020 and RILEM TC 162-TDF
+
+produce are nearly identical.
+
+2.3. Detailed description of R/SFRC beams
+
+    In this study, six R/SFRC beams with dual hooked-end fibers were constructed, divided into two sets of three identical specimens.
+The first set, denoted as SFRC-150­2D10­1, SFRC-150­2D10­2, and SFRC-150­2D10­3, utilized 10 mm diameter reinforcement bars,
+while the second set, designated as SFRC-150­2D12­1, SFRC-150­2D12­2, and SFRC-150­2D12­3, employed 12 mm diameter
+reinforcement bars, as indicated by the respective notations.
+
+    The beams were constructed with a square cross-section of 150 × 150 mm and subjected to a four-point bending test to evaluate
+their material characteristics. A consistent fiber volume of 0.6 % was integrated into the concrete mix for all specimens. Furthermore,
+each beam was reinforced with steel bars to enhance tensile strength, with reinforcement ratios ranging from 0.87 % to 1.31 %. The
+cylindrical compressive strength of concrete was found as 61.83 MPa. The beam was initially configured with a total length of 630 mm,
+which included a span of 580 mm and a pure bending zone measuring 300 mm, along with two shear zones of 140 mm each. To avoid
+the influence of stirrups on crack formation, the pure bending zone was free from shear reinforcements. Each beam contained only
+tensile reinforcements, with no reinforcement present in the compressive zone. The deflection of the tested beams were determined
+using LVDT readings, with a total of six Linear Variable Differential Transformers (LVDTs) positioned vertically within the pure
+bending zone. Important parameters, such as geometry and material properties, are summarized in Table 7, while additional details
+regarding the span, pure bending zone, loading pattern and LVDT locations are illustrated in Fig. 10.
+
+                                            Fig. 7. Stress-strain relation at ULS and SLS for Model Code 2020 [29].
+                                                                                                  8
+A. Kumar et al.                                                   Case Studies in Construction Materials 23 (2025) e05092
+
+                  Fig. 8. Stress-strain diagram by RILEM TC 162-TDF [20]: a) diameter 10 (D10); b) diameter 12 (D12).
+
+                  Fig. 9. Stress-strain diagram by Model Code 2020 [29]: a) diameter 10 (D10); b) diameter 12 (D12).
+
+Table 7
+Structural properties of R/SFRC beams.
+
+Beam              L                     h    b    d       c       As                                                   Vfb  fcyl
+
+                  mm                                              mm2  %
+
+SFRC- 150­2D10­1  629                   152  152  119     28  10  157  0.88                                            0.6  61.8
+
+SFRC- 150­2D10­2  625                   152  151  119     28  10  157  0.88
+
+SFRC- 150­2D10­3  628                   148  150  115     28  10  157  0.92
+
+SFRC- 150­2D12­1  630                   152  151  121     25  12  226  1.25
+
+SFRC- 150­2D12­2  625                   153  149  121     26  12  226  1.25
+
+SFRC- 150­2D12­3  625                   152  150  119     27  12  226  1.27
+
+2.4. Test setup
+
+    A displacement-controlled servo-hydraulic testing equipment, with a maximum load capacity of 5000 kN and a loading rate of
+0.2 mm/min, was employed. This load was positioned at two designated points on the R/SFRC beams, serving as line loads, and was
+distributed through a supporting steel beam that spanned 1200 mm. To minimize the load concentration on the concrete at these
+points, steel plates were adhered to the surface. The loading was performed in 1 kN increments, with intervals of 1­2 min to allow for
+manual measurements of crack width and the assessment of any resulting cracks. A total of eight LVDTs, designated L-1 to L-8 were
+vertically positioned at the bottom surface of the beam specimen to evaluate beam deflection at three significant locations: the mid-
+span and the points of load application. Canon digital cameras were also used to analysis the deflection through the Digital Image
+Correlation (DIC). The layout of the LVDTs is shown in Fig. 10 (bottom view). The loading configuration, along with the instru
+mentation setup, is depicted in Fig. 11. Throughout the testing process, the patterns of cracks were documented, and their widths were
+analyzed using an electronic microscope.
+
+3. Experimental moment-curvature response
+
+    This study acquired moment-curvature by two distinct techniques: Displacement LVDT and Displacement DIC. In both
+
+                                                       9
+A. Kumar et al.  Case Studies in Construction Materials 23 (2025) e05092
+
+                                              Fig. 10. Experimental setup: four-point bending test and LVDT arrangement.
+
+                Fig. 11. Test configuration overview: a) strain and deflection measurement using LVDT; b) beam view with DIC system.
+methodologies, the investigation exclusively focused on the pure bending region.
+
+    The tested R/SFRC beam was equipped with eight LVDTs arranged vertically on its bottom face in the displacement LVDT tech
+nique, as shown in Fig. 11a. Out of the eight LVDTs, six were positioned in a pure bending zone, organized into three lines, from L-2 to
+L-7. The moment-curvature calculation was performed using Eq. (17) which was derived by the simple geometry of radius of curvature
+concept as presented in Fig. 12.
+
+    Consider a segment of the curve denoted as BEC and a radius of curvature as R. The geometrical parameters are defined as follows:
+AE = fm, FE = f, BG = f1, CH = f2, and BF = d. Applying the Pythagorean Theorem to triangle ABF yields Eq. (12). Through a series of
+
+                                                      Fig. 12. Concept of experimental Moment-Curvature calculation.
+                                                                                                             10
+A. Kumar et al.                                                                    Case Studies in Construction Materials 23 (2025) e05092
+
+algebraic simplifications, Eqs. (13) to (16) are derived. Subsequently, by substituting (fm ­ fL) for f, the curvature () can be expressed
+as Eq. (17), where fL represents the sum of f1 and f2. From an experimental perspective, the value of fm is determined as the average
+displacement measured by the LVDTs at positions L-4 and L-5. Similarly, fL is calculated as the average displacement obtained from the
+LVDT readings at positions L-2, L-3, L-6, and L-7. The pa
+
+    rameter d is defined as half the length of the pure bending zone, which in this case is equal to 150 mm.
+
+R2 = (R - f )2 + d2                                                                (12)
+
+R2 = R2 - 2Rf + f 2 + d2                                                           (13)
+
+2Rf = f 2 + d2                                                                     (14)
+
+R  =  f2         +   d2                                                            (15)
+                 2f
+
+   =  1          =  f2  2f  d2                                                     (16)
+      R                 +
+
+   =   2         -  (fm -   fL)                                                    (17)
+      (fm            fL )2  + d2
+
+    The calculation of moment-curvature diagram was obtained by DIC technique, based on deflection. CANON digital single lens
+cameras were used in DIC setup, resolution capacity of camera were considered 6000 × 4000 in pixel. Other features of camera were
+also set and fixed as follows: light sensitivity = ISO 100, aperture = f/4.5, focal length = 24 mm and exposure time 1/2000 s. Using
+this setup, pictures were captured at certain time interval and they were processed through GOM Correlate 2018 software to analysis of
+deflection on tested R/SFRC members. In software, 3 points were considered within the pure bending zone (see in Fig. 13). In this case,
+deflection were obtain by the differences of point 1 and average of point 2 and point 3. Based on these deflections, curvature was
+obtained using the application of radius of curvature concept.
+
+    The maximum load is applied, and a similar crack pattern appears in Figs. 14 and 15. In Fig. 14, the crack pattern is observed using
+an electron microscope during the test, while in Fig. 15, it is identified through the DIC technique with GOM 2018 software.
+
+    The moment-curvature diagrams were obtained using the Displacement DIC and Displacement LVDT techniques and compared
+with each other. Fig. 16 presents the moment-curvature response for both techniques. The comparison reveals that the moment
+curvature diagrams derived from these two methodologies demonstrate strong agreement. Consequently, it is challenging to ascertain
+which approach is more precise. Displacement LVDT-based experimental moment-curvature response exhibits more scatter compared
+to the moment-curvature response obtained from the Displacement DIC approach (see in Fig. 16).
+
+3.1. Layer Model Approach
+
+    In order to derive the moment-curvature response of R/SFRC beams, a layer model can be employed, utilizing the residual stress-
+strain relationships as per RILEM TC 162-TDF [30] and Model Code 2020 [29]. This approach [45] assumes a rectangular reinforced
+concrete section, as illustrated in Fig. 17. The beam cross-section is discretized into multiple horizontal layers, each assigned to either
+reinforcement or concrete. While the material properties can vary between layers to layers, they are assumed to remain constant
+throughout the thickness of each individual layer. The concept of equivalent area is employed to determine the thickness of the
+reinforcement layers. The compressive concrete behavior is modeled as linear elastic, based on the modulus of elasticity, whereas a
+bilinear stress-strain relationship is adopted for the reinforcement.
+
+    A computational program [45] was developed to calculate the average stress and strain at any point in R/SFRC beams, excluding
+shear effects, as well as to determine the deflection and curvature of these beams (see Fig. 17). The program employs an iterative
+approach, which involves the following steps to perform calculations for a specified external moment:
+
+    a. Initially, elastic properties are assumed for all layers in the first iteration.
+    b. Subsequently, the geometrical properties of the transformed cross-section are calculated through the Eqs. (18) and (19), as
+
+                                  Fig. 13. Selection of point GOM Correlate 2018.
+                                                                     11
+A. Kumar et al.                                                                                                            Case Studies in Construction Materials 23 (2025) e05092
+
+                                                                           Fig. 14. Crack pattern on tested R/SFRC beams.
+
+                                                          Fig. 15. Cracking pattern of a tested beam based on DIC technique.
+
+illustrated in Fig. 17.
+
+Atr  =           n    bi ti  Ei  ,  Sx1,tr  =  n      bi  ti  Ei                                                              (18)
+                             Ec                               Ec
+                 i=1                           i=1
+
+        Sx1,tr                      n       (     t3i                   )  Ei
+         Atr                                  bi                           Ec
+yc   =                ,  Ix,tr  =                         +   bi ti y2                                                        (19)
+                                                  12
+                                    i=1
+
+    In the above expressions, Sx1,tr and Atr signify the first moment of area and area of the transformed cross-section, respectively,
+referenced to the x1 -axis. The parameters ti and bi represent the thickness and width of the i-th layer (i = 1, 2, 3, ..., n), while yi denotes
+the coordinate of the i-th layer relative to the centroidal axis of the transformed section. The coordinate yc represents the location of the
+centroid of the transformed section along the x-axis. Furthermore, Ix,tr represents the moment of inertia of the transformed section
+about the x-axis.
+
+    c. The curvature of the section was calculated using the following expressions:
+
+                                                                               12
+A. Kumar et al.  Case Studies in Construction Materials 23 (2025) e05092
+
+                 Fig. 16. Experimental moment-curvature diagram based on displacement LVDT and displacement DIC technique.
+
+                                      Fig. 17. Cross-section of doubly reinforced concrete member in layered approach.
+                                                                                                     13
+A. Kumar et al.                                                 Case Studies in Construction Materials 23 (2025) e05092
+
+= M                                                                                                                       (20)
+     Ec Ix,tr
+
+d. At each layer of the i, the longitudinal strain is taken as
+
+i = yi                                                                                                                    (21)
+
+e. Calculating the strain i associated with stress i based on the material response, and determining the secant deformation modulus Ei
+= i / i.
+
+    f. Verifying the consistency of the estimated secant modulus Ei with the previously assumed or calculated value, and repeating the
+iteration from step (b) if the difference exceeds the acceptable error limit for any layer.
+
+    g. Once the deformation modulus Ei stabilizes for all layers, the final values of stress, strain, and curvature are determined. This
+technique is then applied to other sections of the beam, and the deflection is calculated using Mohr's integral method.
+
+Fig. 18. Comparison between experimental moment-curvature with predicted Model Code 2020 [29] and RILEM TC 162-TDF [30].
+                                                                                                  14
+A. Kumar et al.                                                                   Case Studies in Construction Materials 23 (2025) e05092
+
+4. Comparison between code prediction and test results
+
+    The experimental results shown in Fig. 16 are compared with the moment-curvature relations predicted by Model Code 2020 [29]
+and RILEM TC 162-TDF [30]. Layer model as described in [45] was employed to calculate curvatures. Elastic stress-strain relationships
+were assumed for compressive concrete and elastic-plastic relationships were taken for steel reinforcement. Figs. 8 and 9 represent the
+stress-strain behavior of R/SFRC in tension for the cases of Model Code 2020 [29] and RILEM TC 162-TDF [30], respectively. The
+comparative results are shown in Fig. 18 following [29] (in red line), [30] (in green line), Displacement LVDT (blue line) and
+Displacement DIC (in yellow line).
+
+4.1. Statistical analysis
+
+    A statistical analysis was conducted to compare experimental (DIC produced) and code-predicted moment-curvature data. In order
+to assess the discrepancy in moment-curvature profiles, five equidistant curvature points were chosen and corresponding moments
+from the moment-curvature curve were taken. The ratio of experimental moment to code-predicted moment was determined at each
+point for a specified curvature. The mean of these ratios was then calculated by averaging the five values, as presented in Table 8. For
+instance, the mean value of 0.723 for the Model Code 2020 [29] prediction of specimen SFRC-150­2D10­1 indicates that the Model
+Code 2020 [29] prediction is in good agreement with the experimental data, with an accuracy of 72.3 %. Followed by the common
+practice, standard deviation and the co-efficient of variation were determined. The former quantifies the amount of variation or
+dispersion of a set of data values from the mean value, whereas, the latter denotes the average of the squared differences from the
+Mean. A low standard deviation indicates that the data points tend to be close to the mean. Subsequently, Mean Absolute Error, Mean
+Squared Error, Root Mean Squared Error and Mean Absolute Percentage Error were (MAPE) computed for all six specimens, assessing
+the performance of Model Code 2020 [29] and RILEM TC 162-TDF [30] predictions. MAPE is a measure of the average magnitude of
+the errors in a set of predictions, expressed as a percentage. For example, the MAPE value of 31.3 for the RILEM TC 162-TDF [30]
+prediction of specimen SFRC-150­2D12­3 suggests that the prediction is subject to a significant error, with an average deviation of
+31.3 % from the experimental data, in case of the mentioned specimen (See Table 8).
+
+    The average mean values were calculated separately for the beams with 10 mm and 12 mm diameter bars to assess the performance
+of Model Code 2020 and RILEM TC 162-TDF [30] predictions. Both models underestimate experimental curvatures. At loads above the
+
+Table 8
+Statistical matrix to assess the prediction performance of RILEM TC 162- TDF [30] and Model Code 2020 [29].
+
+Specimens           Codes       Mean STD      COV    Mean Absolute  Mean Squared  Root Mean                  Mean Absolute
+                                                     Error (MAE)    Error (MSE)   Squared Error              Percentage Error
+                                                                                  (RMSE)                     (MAPE)
+                                                                                                             27,7
+SFRC- 150­2D10­1    Model Code  0.723  0.077  0.106  6.13E- 03      5,82E- 05     7,63E- 03                  43.6
+                    2020        0.564  0.116  0.205  9.61E- 03      1.30E- 04     1.14E- 02                  18.3
+SFRC- 150­2D10­2    RILEM TC    0.817  0.095  0.116  2.65E- 03      9.17E- 06     3.03E- 03                  35.2
+                    162-TDF     0.648  0.100  0.155  5.93E- 03      4.64E- 05     6.81E- 03                  25.9
+SFRC- 150­2D10­3    Model Code  0.741  0.129  0.174  4.76E- 03      2.52E- 05     5.02E- 03                  42.2
+                    2020        0.578  0.107  0.185  8.70E- 03      8.55E- 05     9.25E- 03                  27.3
+SFRC- 150­2D12­1    RILEM TC    0.727  0.131  0.181  3.81E- 03      1.62E- 05     4.02E- 03                  42.4
+                    162-TDF     0.576  0.082  0.142  6.73E- 03      5.25E- 05     7.24E- 03                  9.2
+SFRC- 150­2D12­2    Model Code  0.916  0.135  0.147  5.00E- 04      5.28E- 07     7.27E- 04                  23.7
+                    2020        0.763  0.098  0.128  3.14E- 03      1.17E- 05     3.43E- 03                  18.4
+SFRC- 150­2D12­3    RILEM TC    0.826  0.128  0.155  2.84E- 03      1.10E- 05     3.31E- 03                  31.3
+                    162-TDF     0.695  0.139  0.200  5.59E- 03      4.14E- 05     6.43E- 03                  
+Total for diameter  Model Code  0.751  0.104  0.139                               
+     10 mm          2020        0.588  0.114  0.194                                                          
+                    RILEM TC    0.824  0.150  0.182                               
+Total for diameter  162-TDF     0.680  0.133  0.195                                                          
+     12 mm          Model Code
+                    2020                                                                                     
+                    RILEM TC
+                    162-TDF
+                    Model Code
+                    2020
+                    RILEM TC
+                    162-TDF
+                    Model Code
+                    2020
+                    RILEM TC
+                    162-TDF
+                    Model Code
+                    2020
+                    RILEM TC
+                    162-TDF
+
+                                                        15
+A. Kumar et al.  Case Studies in Construction Materials 23 (2025) e05092
+
+cracking point, Model Code 2020 [29] predicts normalized curvatures (Predicted/Test) with an average accuracy of 75 % and 82 % for
+the beams with 10 mm and 12 mm diameter bars, respectively. In contrast, RILEM TC 162-TDF [30] predictions show lower average
+accuracies of 59 % and 68 % for the respective R/SFRC beams. This statistical analysis reveals that the accuracy of both standards
+improves with larger diameter bars or higher reinforcement ratios, and that Model Code 2020 [29] predictions are generally closer to
+experimental results than those of RILEM TC 162-TDF [30]. This can be explained by the decreased share of the resultant force of
+tensile SFRC in regard to the internal force of reinforcement, with the SFRC component being more difficult to predict.
+
+4.2. Inverse technique: deriving stress-strain relations from moment-curvature diagrams of R/SFRC beams
+
+    The inverse technique was proposed by Kaklauskas and Ghaboussi [38]. It aims to determine the stress-strain relationship of
+cracked tensile concrete of a RC structure by analyzing the moment-curvature diagram obtained from experimental testing. The
+illustration of the fundamental idea of inverse technic is represented in Fig. 19. By assuming a plane section, the layer-section approach
+is employed to compute the internal forces of a section. The technique involves solving two equilibrium equations, of the bending
+moments and internal forces, in order to determine the concrete stress at the extreme tensile layers. As the extreme layer experiences
+the highest strain, all other layers, which exhibit lower strains, lie within the previously established identified area of stress-strain
+curve.
+
+    The analysis is carried out in a stepwise manner, with the load increasing incrementally. At the first step, the tensile stress is
+determined based on the strain in the extreme layers. The stresses obtained from the previous step are then incorporated into the
+equilibrium equation in the subsequent load step, allowing for the determination of new stresses corresponding to larger extreme layer
+strains. Through this iterative process, the stress-strain response of the tensile concrete is progressively established, with each step
+providing input for the next loading increment (see Fig. 19). For a comprehensive understanding of the layered approach, readers are
+referred to the original paper [45].
+
+    Following the completion of the inverse analysis, residual stress graphs were generated for the R/SFRC beams, as depicted in
+Fig. 20. This figure presents a comparative analysis of the results with the predictions from the Model Code [29] and RILEM 162 TDF
+[30], enabling a thorough assessment of the established standards.
+
+    As compared to the predictions of the inverse technique, both techniques under consideration significantly overestimated the
+residual strength. While the overestimation for Model Code 2020 [29] ranged between 1.2 and 1.8 times, for RILEM 162 TDF [30] it
+reached 2­3 times. For both techniques, smaller errors were obtained for the beams with higher reinforcement ratio. The black dashed
+lines in Fig. 20 indicate the average stress-strain result of three identical beams.
+
+5. Discussion
+
+    The accurate determination of residual strength is a crucial and challenging task in the analysis of R/SFRC member deflection
+behavior. This study pursued two main research directions:
+
+1. An assessment of the capability of Model Code 2020 [29] and RILEM-TC 162-TDF [30] models to predict the moment-curvature
+   response of R/SFRC members. The test R/SFRC beams were designed to match the size of standard notched SFRC beams,
+   thereby minimizing the impact of size effects on residual strength.
+
+2. A critical evaluation of the residual strength characteristics suggested by code-based methods. An inverse technique was utilized to
+   predict the tensile stress-strain relationships for SFRC, based on the moment-curvature diagrams of the test R/SFRC beams. This
+   methodology provides a potential alternative to standard code approaches for defining residual strength characteristics, and
+   specific details of the inverse approach are discussed below.
+
+· The inverse technique differs from the standard method, which uses three-point bending tests on 150 × 150 × 600 mm SFRC
+  notched specimens. Instead, the inverse approach employs a four-point bending scheme with a pure bending zone, which can
+  provide more accurate results. This study shows that R/SFRC specimens of the same size can be used for inverse analysis, although
+  larger specimens would yield more reliable results.
+
+                 Fig. 19. Inverse method: deriving stress­strain from moment­curvature.
+                                                                      16
+A. Kumar et al.  Case Studies in Construction Materials 23 (2025) e05092
+
+ Fig. 20. Stress-strain diagrams derived using inverse technique for: a) beams with 10 mm diameter bars; b) beams with 12 mm diameter bars.
+
+ · The moment-curvature diagrams of the test R/SFRC members were determined by averaging deflections within the pure bending
+    zone, using the digital image correlation (DIC) technique to record deflections at critical points.
+
+ · A key distinction between the standard technique and the inverse approach lies in the definition of residual stress. While the
+    standard technique considers residual stress as a material property of SFRC, the inverse approach also accounts for the contribution
+    of tension stiffening. As such, the latter method is more applicable to situations where stress-strain relationships are utilized.
+
+ · Standard tests on softening materials often result in a single crack at the notch, leading to considerable variability in the results,
+    especially for low fiber volumes. In contrast, the alternative approach benefits from multiple cracking within the pure bending
+    zone, providing a more reliable average residual stress value.
+
+ · This investigation considered two reinforcement ratios, both of which yielded suitable results for defining residual stress-strain
+    diagrams. To ensure accurate representation, it is recommended that the reinforcement ratios of laboratory specimens match
+    those of the R/SFRC elements under design. Given the promising findings, further research is warranted to explore the potential of
+    the inverse technique in determining residual stress for R/SFRC members subjected to bending.
+
+    The findings suggest that the inverse technique holds promise for defining residual stress in bending R/SFRC members, and further
+research is necessary to fully explore its potential.
+
+6. Conclusions
+
+    This research aims to investigate the predictive capability of code-based models, Model Code 2020 [29] and RILEM TC 162-TDF
+[30] in predicting the moment-curvature behavior of R/SFRC beams with tensile reinforcement and dual hooked-end steel fibers. An
+experimental campaign was undertaken, involving four-point bending tests on six R/SFRC beams with varying reinforcement di
+ameters i.e. 10 mm and 12 mm. Additionally, three-point bending tests were performed on prism specimens to determine the residual
+stress. Two different techniques were employed to obtain the experimental moment-curvature relationship: displacement DIC mea
+surement and displacement LVDT measurement. The experimentally obtained moment-curvature behavior was then compared with
+the predicted behavior based on Model Code 2020 [29] and RILEM TC 162-TDF [30] guidelines. A thorough statistical analysis was
+subsequently conducted to assess the accuracy of the moment-curvature relationship predictions by the Model Code 2020 [29] and
+RILEM TC 162-TDF [30]. Furthermore, an inverse technique was introduced, which enables the determination of the residual
+stress-strain relationship of an RC structure by analyzing the moment-curvature diagram obtained from experimental testing. Based on
+the results, the following conclusions can be drawn:
+
+1. Test R/SFRC beams were designed with minimal dimensions (150 ×150 ×600 mm) matching standard SFRC notched specimens to
+    minimize size effect in residual strength estimation. These R/SFRC beams were also used for inverse analysis to derive residual
+    stress-strain relations.
+
+2. The results of above R/SFRC beams indicate that the DIC technique is equally reliable for determining moment-curvature re
+    lationships as the LVDT technique.
+
+3. Model Code 2020 [29] underestimates curvatures by 25 % and 18 % of the test beams reinforced with 10 mm and 12 mm diameter
+    bars, respectively. RILEM TC 162-TDF [30] predictions are even more conservative giving 41.2 % and 32 % error for the respective
+    R/SFRC beams. Notably, the accuracy of prediction enhances as the reinforcement ratio increases for both the codal provisions.
+
+4. The inverse technique along with a four-point bending test of R/SFRC beams, resulting in multiple cracking in the pure bending
+    zone, yields representative averaged residual stress.
+
+5. While the standard technique considers residual stress as a material property of SFRC, the inverse approach also accounts for the
+    contribution of tension stiffening. As such, the latter method is more applicable to situations where stress-strain relationships are
+    utilized for the analysis of R/SFRC members.
+
+6. As compared to the predictions of the inverse technique, both techniques under consideration significantly overestimated the
+    residual strength. While the overestimation by Model Code 2020 [29] ranged between 1.2 and 1.8 times, for RILEM 162 TDF [30] it
+    reached 2­3 times.
+
+                                                                                                             17
+A. Kumar et al.                           Case Studies in Construction Materials 23 (2025) e05092
+
+7. The tensile residual stress-strain behavior of SFRC, obtained through inverse technique from experimental moment-curvature
+   diagrams, can be approximated by a trilinear model: an ascending linear segment, a sudden stress drop, and a linear descending
+   segment.
+
+8. The inverse technique offers a promising, robust alternative to traditional code-based methods for defining residual stress-strain
+   behavior in R/SFRC beams. Further research is needed to refine this approach and expand its applicability in structural design.
+
+CRediT authorship contribution statement
+
+    Alinda Dey: Writing ­ original draft, Validation, Methodology, Investigation, Conceptualization. Karolis Sakalauskas: Writing ­
+review & editing, Visualization, Software, Resources, Investigation, Data curation, Conceptualization. Darius Bacinskas: Writing ­
+review & editing, Validation, Supervision, Methodology, Conceptualization. Juozas Valivonis: Writing ­ review & editing, Valida
+tion, Supervision, Investigation, Conceptualization. Gintaris Kaklauskas: Writing ­ original draft, Supervision, Project administra
+tion, Methodology, Investigation, Funding acquisition, Formal analysis, Conceptualization. Amarjeet Kumar: Writing ­ original draft,
+Visualization, Software, Investigation, Formal analysis, Data curation, Conceptualization. Aleksandr Sokolov: Writing ­ review &
+editing, Visualization, Validation, Software, Resources, Formal analysis, Data curation, Conceptualization.
+
+Declaration of Competing Interest
+
+    The authors declare that they have no known competing financial interests or personal relationships that could have appeared to
+influence the work reported in this paper.
+
+Acknowledgment
+
+    The authors acknowledge the support provided by the Research Council of Lithuania (LMTLT) through the project No. P-MIP-
+23­386. The authors want to express their gratitude for the financial support provided by the center of excellence project ,,Civil
+Engineering Research Centre" (Grant No. S-A-UEI-23­5). The authors would like to sincerely thank Mr. Nicklas Stenqvist from Bekaert
+Svenska AB for providing Dramix steel fibers at no cost.
+
+Data availability
+
+    Data will be made available on request.
+
+References
+
+ [1] A. Meda, F. Minelli, G.A. Plizzari, Flexural behaviour of RC beams in fibre reinforced concrete, Compos B Eng. 43 (8) (2012) 2930­2937, https://doi.org/
+       10.1016/j.compositesb.2012.06.003.
+
+ [2] G. Campione, M. Letizia Mangiavillano, Fibrous reinforced concrete beams in flexure: experimental investigation, analytical modelling and design
+       considerations, Eng. Struct. 30 (2008) 2970­2980, https://doi.org/10.1016/J.ENGSTRUCT.2008.04.019.
+
+ [3] S.A. Ashour, F.F. Wafa, M.I. Kamal, Effect of the concrete compressive strength and tensile reinforcement ratio on the flexural behavior of fibrous concrete
+       beams, Eng. Struct. 22 (2000) 1145­1158, https://doi.org/10.1016/S0141-0296(99)00052-8.
+
+ [4] D.Y. Gao, Z.Q. Gu, C. Wu, Bending behavior and deflection prediction of high-strength SFRC beams under fatigue loading, J. Mater. Res Technol. 9 (2020)
+       6143­6159, https://doi.org/10.1016/J.JMRT.2020.04.017.
+
+ [5] P.N. Balaguru, S.P. Shah, Fiber-reinforced Cement Composites, McGraw-Hill, New York, 1992, p. 530. https://search.worldcat.org/title/25630790 (accessed
+       April 13, 2025).
+
+ [6] A.N. Dancygier, E. Berkover, Cracking localization and reduced ductility in fiber-reinforced concrete beams with low reinforcement ratios, Eng. Struct. 111
+       (2016) 411­424, https://doi.org/10.1016/J.ENGSTRUCT.2015.11.046.
+
+ [7] X. Wang, F. Fan, J. Lai, Y. Xie, Steel fiber reinforced concrete: a review of its material properties and usage in tunnel lining, Struct 34 (2021) 1080­1098,
+       https://doi.org/10.1016/J.ISTRUC.2021.07.086.
+
+ [8] J. Tejchman, J. Kozicki, Experimental and Theoretical Investigations of Steel-fibrous Concrete, Springer Berlin, 2010, p. 280, https://doi.org/10.1007/978-3-
+       642-14603-9.
+
+ [9] R.S. Olivito, F.A. Zuccarello, An experimental study on the tensile strength of steel fiber reinforced concrete, Compos B Eng. 41 (2010) 246­255, https://doi.
+       org/10.1016/J.COMPOSITESB.2009.12.003.
+
+[10] A. Bentur, S. Mindess, Fibre Reinforced Cementitious Composites, CRC Press, London, 2006, p. 624, https://doi.org/10.1201/9781482267747.
+[11] B. Mobasher, Y. Yao, C. Soranakom, Analytical solutions for flexural design of hybrid steel fiber reinforced concrete beams, Eng. Struct. 100 (2015) 164­177,
+
+       https://doi.org/10.1016/J.ENGSTRUCT.2015.06.006.
+[12] V.M.C.F. Cunha, J.A.O. Barros, J.M. Sena-Cruz, Pullout behavior of steel fibers in self-compacting concrete, J. Mater. Civ. Eng. 22 (2009) 1­9, https://doi.org/
+
+       10.1061/(ASCE)MT.1943-5533.0000001.
+[13] M.S. Alam, A. Hussein, Unified shear design equation for concrete members reinforced with fiber-reinforced polymer without stirrups, J. Compos Constr. 17 (5)
+
+       (2012) 575­583.
+[14] S. Zhao, C. Li, M. Zhao, X. Zhang, Experimental study on autogenous and drying shrinkage of steel fiber reinforced lightweight-aggregate concrete, Adv. Mater.
+
+       Sci. Eng. (2016), https://doi.org/10.1155/2016/2589383.
+[15] ACI Committee, Design Considerations for Steel Fiber Reinforced Concrete, 544.1R-96., American Concrete Institute, USA, 1996.
+[16] A.M.F. Jehad, M.H. Al-Sherrawi, Performance of RC beams reinforced with steel fibers under pure torsion, Eng. Eng. Technol. Appl. Sci. Res. 14 (2024)
+
+       16142­16147, https://doi.org/10.48084/etasr.7687.
+[17] A. Aydin, M. Kiliç, M. Maali, B. Bayrak, E. Tunç, The torsional and shear behavior of steel fiber reinforced RC members, Archit. Civ. Eng. Environ. Sciendo 14 (2)
+
+       (2021) 47­65, https://doi.org/10.21307/acee-2021-015.
+[18] A. Conforti, F. Minelli, G.A. Plizzari, Wide-shallow beams with and without steel fibres: a peculiar behaviour in shear and flexure, Compos B Eng. 51 (2013)
+
+       282­290, https://doi.org/10.1016/j.compositesb.2013.03.033.
+
+                                                                                                             18
+A. Kumar et al.      Case Studies in Construction Materials 23 (2025) e05092
+
+[19] A. Dey, A. Sokolov, G. Kakluskas, Reinforcement strain and bond stress in RC tensile members using strain gauges, sustainable design and eco technologies for
+       infrastructure. CECAR 2022, Lect. Notes Civ. Eng. 441 (2024) 539­546, https://doi.org/10.1007/978-981-99-8465-7_39.
+
+[20] C.G. Karayannis, Analysis and experimental study for steel fibre pullout from cementitious matrices, Compos. Adv. Mater. 9 (2000), https://doi.org/10.1177/
+       096369350000900401.
+
+[21] A. Khabaz, Monitoring of impact of hooked ends on mechanical behavior of steel fiber in concrete, Constr. Build. Mater. 113 (2016) 857­863, https://doi.org/
+       10.1016/j.conbuildmat.2016.03.142.
+
+[22] M. Qiu, X. Shao, Y. Zhu, H.H. Hussein, F. Li, X. Li, Effect of aspect ratios of hooked end and straight steel fibers on the tensile strength of UHPFRC, J. Mater. Civ.
+       Eng. 34 (7) (2022), https://doi.org/10.1061/(ASCE)MT.1943-5533.0004283.
+
+[23] A. Meskenas, R. Ramanauskas, A. Sokolov, D. Bacinskas, G. Kaklauskas, Residual stress ­ strain relations inversely derived from experimental moment ­
+       curvature response of RC beams with fibres compared to the recommendations of design codes, Structures 34 (2021) 3363­3375, https://doi.org/10.1016/J.
+       ISTRUC.2021.09.070.
+
+[24] B. Singh, K. Jain, An appraisal of steel fibres as minimum shear reinforcement in concrete beams, Struct. J. 111 (2014) 1191­1202, https://doi.org/10.14359/
+       51686969.
+
+[25] G. Fischer, Current US guidelines on fiber reinforced concrete and implementation in structural design, Proc. North Am. /Eur. Workshop Adv. Fiber Reinf.
+       Concr. (2004) 13­22.
+
+[26] M. Teutsch, German guidelines on steel fiber concrete, Proc. North Am. /Eur. Workshop Adv. Fiber Reinf. Concr. (2004) 23­28.
+[27] B. Barr, M.K. Lee, FRC Guidelines in the UK, with Emphasis on SFRC in Floor Slabs, Proc. North Am. /Eur. Workshop Adv. Fiber Reinf. Concr. (2004) 29­38.
+[28] M. Di Prisco, G. Plizzari, L. Vandewalle, Fibre reinforced concrete: new design perspectives, Mater. Struct. 42 (2009) 1261­1281, https://doi.org/10.1617/
+
+       S11527-009-9529-4/FIGURES/15.
+[29] CEB (Comit´e Euro-International du Beton), CEB-FIP Model Code 2020: model code for concrete structures, Ernst & Sohn, Wiley, Berlin, Germany, 2024, p. 780.
+
+       https://www.fib-international.org/publications/model-codes.html.
+[30] RILEM TC 162-TDF, Test and design methods for steel fibre reinforced concrete: recommendations, Mater. Struct. 33 (2000) 3­5, https://doi.org/10.1007/
+
+       BF02481689.
+[31] Japan Concrete Institute, JCI Stand. Test. Methods Fiber Reinf. Concr. Method Test. Flexural Strength Flexural Toughness Fiber Reinf. Concr. (Stand. SF4)
+
+       (1983) 45­51.
+[32] R. De Montaignac, B. Massicotte, J.P. Charron, A. Nour, Design of SFRC structural elements: post-cracking tensile strength measurement, Mater. Struct. 45
+
+       (2012) 609­622, https://doi.org/10.1617/S11527-011-9784-Z/TABLES/3.
+[33] L. Torres, C. Barris, G. Kaklauskas, V. Gribniak, Modelling of tension-stiffening in bending RC elements based on equivalent stiffness of the rebar, Struct. Eng.
+
+       Mech. 53 (2015) 997­1016, https://doi.org/10.12989/SEM.2015.53.5.997.
+[34] G. Kaklauskas, V. Gribniak, Eliminating shrinkage effect from moment curvature and tension stiffening relationships of reinforced concrete members, J. Struct.
+
+       Eng. 137 (2011) 1460­1469, https://doi.org/10.1061/(ASCE)ST.1943-541X.0000395/ASSET/6EBA0E6A-B8CC-47E2-89A2-2B84C26A3D5D/ASSETS/
+       IMAGES/LARGE/8.JPG.
+[35] G. Kaklauskas, A. Sokolov, J.A.O. de Barros, A design methodology for fibre reinforced concrete elements in serviceability conditions integrating tension
+       softening and stiffening effects, Eng. Struct. 311 (2024) 118199, https://doi.org/10.1016/J.ENGSTRUCT.2024.118199.
+[36] L. Torres, C. Barris, G. Kaklauskas, V. Gribniak, Modelling of tension-stiffening in bending RC elements based on equivalent stiffness of the rebar, Struct. Eng.
+       Mech. 53 (2015) 997­1016, https://doi.org/10.12989/sem.2015.53.5.997.
+[37] P.L. Ng, J.Y.K. Lam, A.K.H. Kwan, Tension stiffening in concrete beams. Part 1: FE analysis 163 (2015) 19­28, https://doi.org/10.1680/STBU.2009.163.1.19.
+[38] G. Kaklauskas, J. Ghaboussi, Stress-strain relations for cracked tensile concrete from RC beam tests, J. Struct. Eng. 127 (2001) 64­73, https://doi.org/10.1061/
+       (ASCE)0733-9445(2001)127:1(64).
+[39] A. Abrishambaf, J.A.O. Barros, V.M.C.F. Cunha, Tensile stress­crack width law for steel fibre reinforced self-compacting concrete obtained from indirect
+       (splitting) tensile tests, Cem. Concr. Compos. 57 (2015) 153­165, https://doi.org/10.1016/J.CEMCONCOMP.2014.12.010.
+[40] Z. Shi, Crack Analysis in Structural Concrete, Theory and Applications, Elsevier Ltd, 2009, p. 327, https://doi.org/10.1016/B978-0-7506-8446-0.X0001-0.
+[41] J.A.O. Barros, J.A. Figueiras, Flexural behavior of SFRC: Testing and modeling, J. Mater. Civ. Eng. 11 (1999) 331­339, https://doi.org/10.1061/(ASCE)0899-
+       1561(1999)11:4(331).
+[42] H.Q. Wu, R.I. Gilbert, Modeling short-term tension stiffening in reinforced concrete prisms using a continuum-based finite element model, Eng. Struct. 31 (2009)
+       2380­2391, https://doi.org/10.1016/J.ENGSTRUCT.2009.05.012.
+[43] R. Lackner, H.A. Mang, Scale transition in steel-concrete interaction. I: model, J. Eng. Mech. 129 (2003) 393­402, https://doi.org/10.1061/(ASCE)0733-9399
+       (2003)129:4(393).
+[44] Recommendations of RILEM TC 162-TDF, Test and design methods for steel fibre reinforced concrete: bending test' (final recommendation), Mater. Struct. 35
+       (2002) 579­582.
+[45] G. Kaklauskas, Flexural layered deformational model of reinforced concrete members, Mag. Concr. Res. 56 (2004) 575­584, https://doi.org/10.1680/
+       MACR.2004.56.10.575.
+
+                 19
+

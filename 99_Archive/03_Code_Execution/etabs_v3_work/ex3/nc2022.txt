@@ -1,0 +1,925 @@
+                                                           Structures 38 (2022) 64-75
+                                               Contents lists available at ScienceDirect
+
+                                                  Structures
+
+                                   journal homepage: www.elsevier.com/locate/structures
+
+Economic and environmental design optimisation of reinforced concrete
+frame buildings: A comparative study
+
+Iva´n A. Negrin *, Ernesto L. Chagoy´en
+
+Department of Civil Engineering, Marta Abreu Central University, Santa Clara, Cuba
+
+ARTICLE INFO                       ABSTRACT
+
+Keywords:            optimisation  This paper presents the economic and environmental design optimisation of three-dimensional reinforced con­
+Optimisation                       crete frame buildings using Biogeography-Based Optimisation, a relatively new methodology that is well suited
+Reinforced concrete                to allow for discrete optimisation problems. In addition to monetary cost, embodied energy (EE) and CO2
+Frame structures                   emissions were used as objectives. The results showed that the literature on related studies is very extensive, with
+Embodied energy                    many different case studies and objectives under analysis, making it very difficult to unify criteria and to obtain
+CO2 emissions                      specific design recommendations. However, it is clear that these three objectives are not contradictory, i.e.,
+Biogeography-based                 optimisation using each of them as an objective leads to good results as measured by the others. These results
+                                   depend mainly on the cost ratio R between steel and concrete. We were able to identify some recommendations
+                                   based mainly on the variations of R.
+
+1. Introduction                                                             where the spatial work of the structure plays an essential role to redis­
+                                                                            tribute the interior actions caused by non-uniformly distributed loads in
+    The optimisation of reinforced concrete (RC) structures is a topic      some direction (technological load in industrial buildings, earthquake
+widely discussed on the context of structural design. Many methodolo­       loads), it is highlighted this insufficiency. Thus, results are affected by
+gies have been proposed to solve this problems, varying the complexity      this limitation.
+of the selected case studies, the formulation (design variables, design
+parameters, objective functions), or the methods used for their solution.       As mentioned, tri-dimensional RC buildings are barely studied
+                                                                            [17,18]. In addition, significant modelling aspects, such as soil-structure
+    In the literature review of RC buildings optimisation, one of the most  interaction, are also often omitted. In [7], a methodology to solve all
+important detected shortcoming is the selection of used case studies.       those disadvantages is proposed.
+They can be divided into three main groups: optimisation of isolated
+elements, plane structures and to a much lesser extent, tri-dimensional         On the other hand, there is another problem, which restrings the
+structures.                                                                 criteria unification when studying the literature: the objective or ob­
+                                                                            jectives used. The most used goal is the economic. However, in recent
+    The simplest approach is the isolated element optimisation. Simple      years, others have raised as targets of optimisation problems. Environ­
+beams [1-5] and columns [2,6] are the most studied ones. This meth­         mental issues have been widely accepted and implemented by many
+odology is relatively simple and allows the inclusion of specific aspects   authors. It is well known that the building and construction sector ac­
+that are usually ignored in the case of complex structures. However,        counts for the largest share in the use of natural resources by land use
+concepts such as the redistribution of forces in statically indeterminate   and materials extraction [3]. The impact of RC structures on the envi­
+structural assemblies are omitted, where changes in each element also       ronment is significant and has increased year after year [6]. The world
+affect the elements connected to it, and objective functions reflect this   production of cement, major component of concrete, reached 1.6 billion
+interaction [7].                                                            tons/year in 2001, which corresponds to approximately 7% of the global
+                                                                            load of carbon dioxide (CO2) released into the atmosphere [6,19,20]. In
+    Other very common approach is to use plane structures as case           2010, according to the International Cement Review, the world pro­
+studies [8-16]. This is more complex, and the concept of structural as­     duction of cement was around 3.3 billion tons/year, which means an
+sembly is applied here. Nevertheless, an essential aspect such as the tri-  increase over 100% in almost 10 years and it has further increased its
+dimensional nature of real structures is not taken into account. In cases
+
+  * Corresponding author.
+     E-mail addresses: indiaz@uclv.cu (I.A. Negrin), chagoyen@uclv.edu.cu (E.L. Chagoy´en).
+
+https://doi.org/10.1016/j.istruc.2022.01.090
+Received 26 May 2021; Received in revised form 8 December 2021; Accepted 31 January 2022
+Available online 7 February 2022
+2352-0124/© 2022 Institution of Structural Engineers. Published by Elsevier Ltd. All rights reserved.
+I.A. Negrin and E.L. Chagoy´en                                                                                 Structures 38 (2022) 64-75
+
+                                                                                   Table 1                     Value
+                                                                                   Actions considered.         4.80 kN/m2
+                                                                                                               5.43 kN/m2
+                                                                                     Description               4.00 kN/m2
+                                                                                                               0.80 kN/m2
+                                                                                     Dead load on first floor  0.92 kN/m2 0-5 m
+                                                                                     Dead load on roof         1.01 kN/m2 at 7 m
+                                                                                     Live load on first floor
+                                                                                     Live load on roof
+                                                                                     Wind load
+
+                                                                                   Fig. 2. Longitudinal reinforcement bars cut-off and distribution in RC build­
+                                                                                   ing frames.
+
+Fig. 1. Considered case studies and member grouping, (a) is the tri-               between optimizing under plane and tri-dimensional analysis, (2) to use
+dimensional structure, (b) is the central frame for plane analysis.                the optimisation method to determine feasible designs (and their dif­
+                                                                                   ferences) that minimize monetary cost, EE and CO2 emissions and (3) to
+impact on the environment [21]. On the other hand, worldwide build­                attempt to formulate some generalizations and design recommendations
+ings are responsible for between 25% and 40% of total energy use [22].             using results from this study and the literature review.
+Currently, most efforts to reduce CO2 emissions during a given build­
+ing's service life are focused on reducing the energy required to operate              The structure of the paper is as follows. Section 2 is used to explain
+and maintain it (i.e., the operating energy) [3]. For these reasons, items         the proposed methodology, including a brief description of the case
+such as CO2 emissions [6,10,11,14] or the total embodied energy (EE)               studies, the mathematical formulation of the optimisation problem and
+[3,6] of RC structures have been used as objective in design optimisation          the introduction of the BBO method. In section 3, we discuss the ob­
+problems.                                                                          tained results.
+
+    For such structures, CO2 emissions or EE reduction can be achieved             2. Methodology
+not only by the use of novel building materials, such as low-carbon ce­
+ments and clinker substitutes [23-25], and recycling [26], but also                2.1. Problem description
+through the more efficient use of building materials resulting from their
+design optimisation [3]. However, there are regions (mainly developing                 In this paper, we consider a tri-dimensional skeletal RC structure (see
+ones) where it is difficult to obtain reliable data on these input values. In      Fig. 1a), conformed by elements with rectangular cross-sections, and its
+addition, some studies have found that embodied energy's share of total            central plane frame (see Fig. 1b) as case studies. A resume of the loads
+life-cycle energy can be as low as 5% and as high as 40% [27], with the            imposed are shown in Table 1. Expressions (1) (2) (3) and (4) show the
+significant variation in large part due to the fact that EE varies from            most important load combinations used for ultimate limit states design.
+country to country [3]. It happens for others goals such as CO2 emissions          Here D, L and W are the dead load, the live load and the extreme wind
+as well. Additionally, in these developing regions, design optimisation            load respectively. Expressions (2) (3) and (4) take into consideration
+techniques are hardly implemented. The "know-how" of these proced­                 extreme wind loads in both "x" and "y" axis directions, thus there are six
+ures is usually unknown, and the use of design recommendations is the              combinations involving these actions. Other group of unfactored load
+only approach available to achieve more sustainable designs. Never­                combinations are used for serviceability limit state checking.
+theless, if there are no available databases, it is very difficult to study
+some cases and to get such recommendations. Therefore, it is imperative            1.2D + 1.6L                 (1)
+to start developing studies to update data banks and solutions to achieve
+reliable and sustainable indexes in the construction sector.                       1.2D + 0.8W                 (2)
+
+    This paper applies Biogeography-Based Optimisation (BBO) to opti­              1.2D + 1.4W + 0.5L          (3)
+mize the design of a tri-dimensional RC frame structure, under different
+objectives. The main goals of this study are (1) to analyse differences            0.9D + 1.4W                 (4)
+
+                                                                                       To obtain results that are relevant from a practical structural engi­
+                                                                                   neering point of view, some aspects are taken into account: variables are
+                                                                                   discrete (constructive dimensioning of the elements), solutions of rein­
+                                                                                   forcement (longitudinal and transversal) are adapted to commercially
+                                                                                   available bar diameters and longitudinal bars cut-off (detailing) and its
+                                                                                   real placement in elements are also included (see Fig. 2). Other aspects
+                                                                                   generally ignored by designers such as reduction of elements' stiffness
+                                                                                   by cracking and second order analysis of structures, are included as well.
+
+                                                                               65
+I.A. Negrin and E.L. Chagoy´en                                                                                                               Structures 38 (2022) 64-75
+
+Table 2                                                                            Table 3
+Reinforcement concrete and formwork inputs for basic case study.                   Design variables and corresponding ranges.
+
+Materials           Beam        Units  Monet. ($)  EE (kW/h)      CO2 (kg)           Variable                                                Range
+                    Column      m2
+Formwork                               6.29        8.70           2.53               Height of beams of first design group (B1 and B2)       300 mm  x1  600 mm
+                    Beam        Kg     3.03                                          Width of beams of first design group (B1 and B2)        200 mm  x2  400 mm
+Steel (G-60)*       Column      m3     0.42         10.39         3.01               Height of beams of second design group (B3 and B4)      250 mm  x3  500 mm
+Concrete 25 MPa                 m3     49.05       371.28         244.94             Width of beams of second design group (B3 and B4)       200 mm  x4  400 mm
+Concrete 30 MPa                 m3     52.27       418.16         279.21             Dimension in x-axis of interior columns (C1)            250 mm  x5  500 mm
+Concrete 35 MPa                 m3     55.04       442.42         305.96             Dimension in y-axis of interior columns (C1)            250 mm  x6  500 mm
+Concrete 40 MPa                 m3     68.99       448.13         307.06             Dimension in x-axis of interior columns (C2)            250 mm  x7  500 mm
+Activities                      m3                                                   Dimension in y-axis of interior columns (C2)            250 mm  x8  500 mm
+Concrete placement                     9.40        36.92          34.72              Dimension in x-axis of interior columns (C3)            250 mm  x9  500 mm
+                                       9.40        39.56          37.20              Dimension in y-axis of interior columns (C3)            250 mm  x10  500 mm
+                                                                                     fc'in beams                                             25 MPa  x11  40 MPa
+* fy = 420 MPa, E = 220 GPa                                                          fc'in columns
+                                                                                                                                             25 MPa  x12  40 MPa
+
+The use of the CSi-SAP2000 platform as calculation engine, via the                 influences optimal solutions. R is defined as the ratio between the costs
+Applied Program Interface (API) SAP2000-MATLAB, makes easier to                    of 100 kg of steel to 1 m3 of concrete. Thus, RC, RE and RCO2 are related
+consider complex case studies and to allow for those factors explained             to monetary, EE and CO2 emissions costs, respectively.
+above. The design of the frame structure for strength and serviceability
+limit states is based on the ACI 318-14 [28] Code and Cuban Standards              2.2.2. Design variables
+[29-31] requirements.
+
+                                                                                       As mentioned, all design variables are discrete, and they can only
+
+2.2. Formulation of the optimisation problem                                       take values that occur in practice. In the case of frame elements, the
+
+                                                                                   variables are the dimensions of the cross section, so each design group
+
+    The formulation of the optimisation problem is essential for                   will have two variables. Dimensions are limited to multiples of 5 cm. The
+obtaining reliable results. Here the objective function(s), design vari­
+ables/parameters and constraints are set. The essential aspects are                other variables are related to the quality of the used concrete, divided
+explained below.
+                                                                                   into beams and columns. The property taken as variable is the specified
+
+                                                                                   compressive strength (fc'). Other properties are also variables (modulus
+
+                                                                                   of  elasticity,  for  example),  but  they  depend    on  fc'.  Values  of  f'  vary  in
+
+                                                                                                                                                                c
+
+2.2.1. Objective functions                                                         steps of 5 MPa. Table 3 shows all the used variables and its corre­
+    In this study, we are trying to unify criteria about the use of some of
+                                                                                   sponding ranges. In general, the problem has 12 discrete variables with
+the most common used objectives, and to find differences of using each
+of them over the others in terms of design recommendations obtained as             784 million of possible solutions approximately.
+their results.
+                                                                                   2.2.3. Design parameters
+    The three considered objective functions are related to monetary                   Design parameters remain constant in the optimisation problem.
+costs, EE and CO2 emissions. They are given in Eqs. (5) (6) and (7)
+respectively. The monetary costs of beams (CB) and columns (CC) are                They include the geometry of the case study (see Fig. 1), loads imposed
+elaborated taking into consideration the formwork, the steel (including            (see Table 1), parameters related to the state equations (see next section)
+elaboration, assembly and placement) and the concrete (including                   and others. The ACI 318-14 Code and Cuban Standards determine pa­
+elaboration and placement) direct costs. Embodied energy (EEB and                  rameters related to the fulfilment of the state equations.
+EEC) and CO2 emission (CO2B and CO2C) costs involve the same activ­
+ities as monetary costs inputs. EE values are obtained including sources           2.2.4. Constraints
+(raw material acquisition), transport, process (manufacturing), and                    Constraints are all conditions that must be satisfied by the design
+distribution life-cycle stages. The EE of individual building materials is
+used to quantify this upstream energy capital. In addition to the up­              variables to ensure that a design is feasible. They are defined mathe­
+stream energy usage, the EE also accounts for energy used during on-site           matically as specific lower, upper or equality limitations imposed on the
+construction and energy used in the replacement of materials and                   design variables or on the assigned parameters.
+components during the building's useful life [3]. It also accounts for
+energy used for demolition [32]. On the other hand, CO2 emission values                Two types of constraints are defined in this study. First, we have
+encompass the use of materials which involve emissions at the different            design (explicit) constraints. They are imposed on the design variables
+stages of production and placement. The higher this value is, the lower            directly and appear for various reasons: buildability, functionality,
+its sustainability will be [9]. Table 2 shows a breakdown of the most              transportation or aesthetic, etc. Ranges established in Table 3 are design
+important inputs for the considered objectives. Basic monetary costs               constraints. Finally, we have the behavioural (implicit) constraints.
+were obtained from [33]. EE and CO2 emission costs were obtained from              They are sometimes called state equations and are indirect. These con­
+the 2016 database of the Institute of Construction Technology of Cata­             straints deal with the fulfilment of the design limit states, i.e., they
+lonia [34].                                                                        define the values that the variable parameters must meet to satisfy the
+                                                                                   behavioural requirements.
+C = CB + CC                                                       (5)
+                                                                                       In structural optimisation, the behavioural constraints are usually set
+EE = EEB + EEC                                                    (6)              by design standards. Ultimately, these state equations govern the design
+                                                                                   itself and are more complex than the other constraints [7].
+CO2 = CO2B + CO2C                                                 (7)
+                                                                                       Related to the serviceability limit states, some constraints are de­
+    To get design recommendations beyond the used objective, it is                 flections in beams or limit displacement at the top of the building. The
+important to take into account how each component of the objective                 way of implementing the verification of these behavioural constraints is,
+function affects it. In this study, we establish ratios (R) between the costs      when any of them is not fulfilled, the value of the objective function (or
+of steel and concrete to try to draw some conclusions about how each               fitness value) is penalized for the current solution, so that it is discarded
+                                                                                   by the algorithm as a possible solution.
+
+                                                                               66
+I.A. Negrin and E.L. Chagoy´en                                                                                                      Structures 38 (2022) 64-75
+
+Table 4
+Structural results using monetary cost objective.
+
+Elements  Section Dimensions (cm)                    Longitudinal reinforcement                                                     Shear reinforcement
+
+                                                     Bottom                            Top                                          3810
+                                                                                                                                    3810
+Beams     Width                         Depth        Base                       Extra  Base  Extra                                  3810
+                                                                                                                                    3610
+B1        20                            35           219                        119    222   222                                    3610
+B1 (2D)   20                            35           219                        119    222   222                                    Ties
+B2        20                            35           213                        213    313   313                                    1510
+B3        20                            30           216                        116    216   216                                    1910
+B4        20                            30           216                        -      213   213                                    1910
+          X direction                   Y direction                                                                                 1910
+C1        25                            35           422                                                                            1710
+C1 (2D)   25                            25           416
+C2        30                            25           1016
+C2 (2D)   30                            25           422
+C3        30                            25           419
+
+2.3. Biogeography-Based optimisation                                            habitats have little chance of entering this process, while this chance
+                                                                                increases when considering habitats with a higher .
+    BBO is a relatively new method. It is an evolutionary strategy (EA)
+and was proposed by Simon [35]. It represents mathematical models of                Once a species enters the migration process, another species from
+how species migrate from one island to another, how new species arise,          other habitat is selected using roulette wheel selection (to select the
+and how species become extinct. Geographical areas that are well suited         habitat) based on  to immigrate to the habitat being worked on.
+as residences for biological species are said to have a high habitat suit­
+ability index (HSI). The correspondence between the BBO terminology                 Once the species are selected, immigration starts, which is not the
+and the classical EA terminology is the following: set of habitats, habi­       substitution of one by the other, but a combination of both, performed
+tats, species and HSI correspond to respectively population, individuals        as:
+(solutions), gens and fitness value. Hence, the number of species in each
+habitat is equal to the number of variables in the optimisation problem.        NewSpeciesik = Speciesik + (Speciesjk - Speciesik)  (8)
+The number of habitats is equal to the population size.
+                                                                                    where Speciesik, i.e. the k-th species of habitat i, is the species being
+    Due to how new this method is, its use is not so widespread. How­           analyzed and Specieskj , i.e. the k-th species of habitat j, is the species
+ever, it has been proved its effectiveness to afford discrete problems. In      selected to immigrate, and  is the acceleration coefficient.
+[18], BBO outperformed other 10 metaheuristic techniques in the
+discrete design optimisation of RC frame structures, including discrete             In addition, species can mutate with a certain probability according
+Genetic Algorithms (GA) and discrete Particle Swarm Optimisation
+(PSO). In addition, in [7], by means of an extensive parameter tuning           to:
+process, BBO demonstrated to be a very good method to afford this type
+of discrete optimisation problems. The algorithm consists in the                NewSpeciesik = NewSpeciesik + N(0, 1)               (9)
+following steps:
+                                                                                where  is the mutation step size and N(0, 1) is a random number with
+    The procedure starts with a random initial set of habitats with a           mean 0 and standard deviation 1. After every iteration,  decreases,
+uniform HIS distribution. In every iteration, the emigration and immi­          modified by mutation step size damping.
+gration coefficients, denoted by respectively  and , are assigned to
+each habitat. Solutions or habitats with a high HSI receive high values of          Once the entire population is analysed, the new one is formed by
+ and low values of , and vice versa.                                            selecting the best habitats of the previous population (before being
+                                                                                transformed) and the best of the new population. KeepRate denotes the
+    The algorithm processes the habitats in order of decreasing HSI,            fraction of the previous population that survives. This is similar to
+using the parameters ,  and mutation probability as follows:                    elitism used in GA. This iterative process ends when a stop criterion is
+                                                                                satisfied.
+    Within each habitat, for each species the possibility to carry out the
+migration process is analysed: each species is checked based on the                 It is important to highlight the main difference of BBO with classical
+habitat's immigration coefficient . Therefore, the species of the best          EAs (GA, for example). It is related to the recombination operator.
+                                                                                Classical EAs combine entire solutions, i.e. two solutions are selected as
+                                                                                parents (in case of GA), and they are "combined" to obtain the new
+                                                                                solution, or child. This means that the analysis is done from solution to
+
+Table 5
+Structural results using EE objective.
+
+Elements  Section Dimensions (cm)                    Longitudinal reinforcement                                                     Shear reinforcement
+
+                                                     Bottom                            Top                                          2410
+                                                                                                                                    2410
+Beams     Width                         Depth        Base                       Extra  Base  Extra                                  2410
+                                                                                                                                    2810
+B1        20                            50           216                        116    219   219                                    2810
+B1 (2D)   20                            55           216                        116    316   216                                    Ties
+B2        20                            50           216                        -      316   116                                    1710
+B3        20                            35           213                               316   216                                    1910
+B4        20                            35           216                        213    213   213                                    1910
+Columns   X direction                   Y direction                             -                                                   1910
+C1        25                            45                                                                                          1910
+C1 (2D)   30                            25           419
+C2        30                            25           416
+C2 (2D)   30                            25           416
+C3        25                            25           419
+                                                     416
+
+                                                                            67
+I.A. Negrin and E.L. Chagoy´en                                                                                                                         Structures 38 (2022) 64-75
+
+Table 6
+Structural results using CO2 emissions objective.
+
+Elements               Dimensions (cm)                                           Longitudinal reinforcement                                            Shear reinforcement
+
+                                                                                 Bottom                                     Top                        2810
+                                                                                                                                                       2410
+Beams                  Width                            Depth                    Base        Extra                          Base        Extra          2810
+                                                                                                                                                       2810
+B1                     20                               45                       313         213                            316         316            2810
+B1 (2D)                20                               50                       313         213                            219         219            Ties
+B2                     20                               45                       216         -                              313         213            1910
+B3                     20                               35                       213                                        413         313            1910
+B4                     20                               35                       216         213                            213         213            1710
+Columns                X direction                      Y direction                          -                                                         1710
+C1                     25                               30                                                                                             1910
+C1 (2D)                30                               25                       416
+C2                     30                               25                       416
+C2 (2D)                30                               25                       419
+C3                     25                               25                       419
+                                                                                 416
+
+Table 7                                                                                      the entire solutions. BBO performs this analysis from variable to vari­
+Summary of results showed in tables 4, 5 and 6.                                              able, and when GA combine two solutions to create a new one, BBO can
+                                                                                             obtain solutions from more than two previous solutions. In addition, the
+Analysis Beams                                  Columns                                      combination (Eq. (8)) and the mutation (Eq. (9)) operators, in the same
+                                                                                             process of getting new solutions, can affect the variable (or species in the
+           L/h  (%)                             Inter (C1)           Exter (C2)              BBO terminology) involved. This could be the explanation of why BBO
+                                                                     Rectan                  seems to be a better strategy to afford discrete optimisation problems.
+                       Bott          Top        Rectan       (%)                  (%)
+                                                                                             3. Results and discussions
+Monetary cost                                               1.27
+                                                            1.77                                 This section is divided in three parts. The first one is related to
+Plane      17          1.22 2.21 1.00                                1.20        2.06        general results obtained in the base case study under the three objectives
+                                                            1.06                             being analysed. Differences when optimizing using plane and tri-
+Tri-dim    17          1.22 2.21 0.70                       1.01     1.20        2.65        dimensional analysis are also evaluated. The second part develops dif­
+                                                                                             ferences when optimizing using each of the analysed goals. In the final
+Embodied energy                                             1.06                             part, a summary of the literature review on optimisation results for RC
+                                                            1.06                             buildings and corresponding comparisons are made. Criteria unification
+Plane      11          0.54 0.90 1.20                                1.20        1.51        on the design optimisation of RC frame buildings is made through
+                                                                                             analysis by elements.
+Tri-dim    12          0.60 1.14 0.55                                1.20        1.06
+                                                                                             3.1. Optimized designs
+CO2 emissions
+                                                                                                 Tables 4-6 reflect structural results obtained when optimizing using
+Plane      12          0.65 1.14 1.20                                1.20        1.51        monetary cost, EE and CO2 emissions as objective respectively.
+
+Tri-dim    13          0.72 1.33 0.85                                1.20        1.51            Table 7 involves length/height ratios (L/h) in beams, rectangularity
+                                                                                             (ratio of the sizes along the "x" and the "y" axis respectively) in columns
+Table 8                                                                                      and reinforcement ratio () in both beams and columns.
+Summary of the best solutions obtained with each of the objectives and influence
+on the others.                                                                                   It is obvious that plane and tri-dimensional analysis lead to different
+                                                                                             results. Only beams under monetary cost objective hold the same out­
+Objective used         Values obtained                                                       comes. There are some differences when using EE and CO2 emissions as
+
+                       M. Cost ($)              EE (kW-h)            CO2 emissions (kg)
+
+Monetary cost          2631.70                  27081.70             10126.50
+EE                     2816.80                  25077.70              9959.50
+CO2 emissions          2801.10                  25221.6               9920.60
+
+solution. In the case of BBO, it can be appreciated how this process of
+combining solutions is done from variable to variable (and not from
+solution to solution). Concluding, solutions are conformed by a number
+of variables, and classical EAs, such as GA, perform the analysis using
+
+Table 9
+Summary of base case study results. In addition to the costs of the basic objectives, the use of recycled steel and other RC ratios for monetary cost are included.
+
+Objective       Ratio           Beams                                                                        Columns
+                R
+                                B1*                         B3*                          fc' (MPa)
+
+                                L/h        (%)              L/h       (%)                                    Interior (C1)        Exterior (C2)  Corner (C3)  fc' (MPa)
+
+                                          Bott  Top                  Bott        Top                         Rect      (%)        Rect   (%)     Rect   (%)
+
+CO2 em**        0.13            17        1.29  2.21        17       1.08        1.89    25                  0.83     3.09        1.00  4.95     1.00  2.73   25
+
+EE**            0.60            17        1.22  2.21        17       1.00        1.89    25                  0.83     1.06        1.20  2.06     1.00  1.82   40
+
+Mo. cost        0.72            17        1.22  2.21        17       1.00        1.89    25                  0.70     1.30        1.20  2.06     1.20  1.51   30
+Mo. cost+
+                1.00            17        1.22  2.21        17       1.00        1.89    30                  0.83     1.77        1.20  2.65     1.00  1.82   35
+
+CO2 em          1.08            13        0.72  1.33        13       0.74        1.29    25                  0.83     1.06        1.20  1.51     1.00  1.27   40
+Mo. cost+
+Mo. cost+       1.25            15        0.97  1.74        17       1.00        1.89    25                  0.63     1.14        1.00  2.48     1.00  1.82   35
+
+Mo. cost+       1.50            13        0.72  1.29        14       0.74        1.22    25                  0.83     1.06        1.00  1.26     1.00  1.27   35
+
+                1.75            12        0.65  1.14        13       0.74        1.29    30                  0.63     1.14        0.83  1.06     1.00  1.27   35
+
+EE              2.55            12        0.60  1.14        13       0.74        1.29    25                  0.55     1.01        1.20  1.06     1.00  1.27   30
+
+*Interior and exterior beams of each group get the same cross section. However, both designs are different. Only interior beams' design is shown.
+**Use of recycled steel.
++ Included RC ratios.
+
+                                                                                         68
+I.A. Negrin and E.L. Chagoy´en                                                                                                         Structures 38 (2022) 64-75
+
+Table 10
+Summary of the literature reviewed on the results of the optimisation of isolated elements and plane RC buildings using the economic objective.
+
+Source Beams                                            Columns                                        Comments
+
+       RC     Design                 L/h    bottom RC            Design              Rect      
+
+              Parameters                            top Parameters
+
+Isolated elements optimisation under monetary cost
+
+[2]    1.90   f'  =  20.7            6 ~ 8 0.95 ~ 1.23  1.90     f'  =  25  MPa      2.08      1.05    Simple supported beam of 7.3 m. Factored load of 140 kN/m.
+                                                                                     ~ 3.47    ~ 1.60  Short-tied columns loaded with combinations of factored axial
+               c                           1.20         -         c                                    force and bending moment of 2460 kN-443 kN-m, 1780 kN-362
+                                                        -                                              kN-m and 2000 kN-562 kN-m.
+              MPa                                       -        30 MPa
+                                                        -
+              27.6 MPa                                  1.02     fy = 414 MPa
+
+              fy = 414
+
+              MPa
+
+[3]    0.80   f'c = 34 MPa 12              -                     -                   -         -       Continuous RC beam of 7 m, loaded with a factored moment
+
+              fy = 420                                                                                 Mu = 400 kN-m and a shear force Vu = 220 kN. Self-weight is
+
+              MPa                                                                                      also considered. Formwork cost is not taken into account.
+
+[4]    1.35   f'  =  20         MPa  12 ~  0.85 ~ 1.00           -                   -         -       Simple supported beams of 9 and 10 m long. Factored load of 30
+
+               c                     13                                                                kN/m and 40 kN/m respectively.
+
+              fy = 415                     -
+
+              MPa
+
+              500 MPa
+
+[5]    1.15   f'  =  28         MPa  -     0.94                  -                   -         -       Cross section optimisation subject to Mu = 1000 kN/m.
+                                           -
+               c
+
+              fy = 420
+
+              MPa
+
+[1]    1.12   f'  =  30         MPa  12    1.60                  -                   -         -       Simple supported beam of 10 m length. Factored load of 55 kN/
+
+               c                                                                                       m.
+
+              fy = 300                     -
+
+              MPa
+
+[5]    -      -                      -     -                     f'  =  25  MPa      3.60      0.40    Cross section optimisation subject to an axial force N = 2142.86
+                                                                                               ~ 0.45  kN and a bending moment M = 375 kN-m.
+                                                                  c                  Interior
+                                                                                     Exterior  0.69    Two bays (5 m each) and four stories (3 m each) plane frame.
+                                                                 fy = 500 MPa        1.00      ~ 1.27  Factored vertical load of 35 kN/m. Wind load of 4.5 kN/m
+                                                                                     ~ 1.40    0.59
+Plane structures optimisation under monetary cost                                    1.00      ~ 0.83  Two bays (6 and 4 m) six stories (4 m each) plane frame.
+                                                                                     ~ 1.20    1.00    Factored vertical load of 30 kN/m and lateral loads of 10 kN in
+[8]    1.16   f'c = 45 MPa 10 ~ 0.50 ~ 0.65             1.16     f'c = 45 MPa        2.75      1.43    each story.
+                                                                 fy = 500 MPa        1.15      ~ 3.14
+              fy = 500               13                 0.96                         ~ 1.70
+
+              MPa                          0.65 ~ 1.25  -
+                                                        -
+[2]    0.96   f'  =  20.7            8~13  0.20 ~ 0.50  0.86     f'  =  21  MPa
+[11]   1.70                          13    0.41 ~ 1.10
+[15]   3.01    c                     7~11               1.23      c
+[12]   0.86                          14    -            1.57
+              MPa                                       1.24     fy = 414 MPa
+                                           -            1.67
+              fy = 414
+                                           0.5 ~ 0.74   0.68
+              MPa                          0.9
+
+              f'  =  25         MPa                              -                   -         -       Multi-bays plane frame with varying spans. Vertical load of 16
+
+               c
+
+              fy = 500                                                                                 kN/m.
+
+              MPa
+
+              f'  =  25         MPa                              -                   -         -       Multi-bays plane frame with varying spans. Vertical load of 23
+
+               c
+
+              fy = 500                                                                                 kN/m and 7 kN/m for dead and live cases respectively.
+
+              MPa
+
+              f'c = 25 MPa                                       f'c = 25 MPa        1.17      1.10    Three bays (7.5 m each) four stories (3.3 m each) plane frame.
+              fy = 415                                           fy = 415 MPa        1.53      1.23    Service vertical load of 22.3 kN/m and 10.7 kN/m for dead and
+                                                                                                       live cases respectively. Increasing lateral loads of 3.1, 6.2, 9.3
+              MPa                                                                    1.00      0.67    and 12.4 kN in each story.
+                                                                                     ~ 1.20    ~ 1.24  Two bays (5 m each) and four stories (4 m the first story, 3 m the
+[7]    1.57   f'  =  30         MPa  8~10  0.36 ~ 0.43           f'  =  30  MPa      1.00      0.52    others) plane frame. Dead load of 20 and 30 kN/m on floor and
+                                                                                     ~ 1.60    ~ 0.83  roof respectively. Live load of 15 and 5 kN/m on floor and roof
+               c                                                  c                  1.00      0.45    respectively.
+                                                                                     ~ 1.20    ~ 2.55  Same study case as Paya et al 2008. Same vertical factored load.
+              fy = 500                                           40 MPa              1.20      0.86    Wind load equal to 8.83, 9.86, 10.74 and 5.81 kN in each floor,
+                                                                                     ~ 2.20    ~ 2.27  in an increasing order.
+              MPa                          0.52 ~ 1.06           fy = 500 MPa
+
+[13]   1.23   f'  =  25         MPa  9~12  0.44 ~ 1.01           f'  =  25  MPa
+                                     17    0.70 ~ 1.32
+       1.66    c                                                  c
+                                           1.22
+              30 MPa                       2.21                  30 MPa
+
+              40 MPa                                             40 MPa
+
+              fy = 500                                           fy = 500 MPa
+
+              MPa
+
+This   0.72   f'  =  25         MPa                              f'  =  30  MPafy    1.00      1.27    Plane basic case study.
+
+paper          c                                                  c                  1.20      2.06
+
+              f'  =  420                                         = 420 MPa
+
+               c
+
+              MPa
+
+goals. This happens, even for beams under the same loading conditions,               even when interior columns do not receive flexion due to gravitational
+due to how beams' stiffness affect design forces in columns, i.e. beams              loads (in this structure with a symmetric floor plan), they adopt the
+with larger heights increase axial loads in columns, but decrease flexural           required shape to increase the lateral stiffness in the critical direction (to
+moment, and columns design results are very sensible to bending.                     wind load in this case).
+
+    In columns, the situation is completely different. Differences are                   However, reinforcement ratios do not have remarkable changes in
+quite significant, especially for interior columns (C1). Rectangularity              both analysis. This have more to do with the objective used, or R ratios.
+change even in direction. It obeys to the simple fact that in plane anal­
+ysis, design forces in the omitted direction do not affect elements. Note            3.2. Objective functions comparison
+that in tri-dimensional analysis, cross sections of interior columns get
+their rational configuration with the longest side in y-axis. It is due to the           As mentioned, we are trying to get differences when using different
+wind load in this direction, omitted in the plane analysis performed, i.e.           objectives in the optimisation process. Results will depend on the
+
+                                                                                 69
+I.A. Negrin and E.L. Chagoy´en                                                                                                Structures 38 (2022) 64-75
+
+Table 11
+Summary of the literature reviewed on the optimization of RC structures (isolated elements, planar and three-dimensional structures) using the three analysed
+objectives.
+
+Author Beams                                           Columns                                          Comments
+
+         R     Des              L/h        bottom R             Des Par         Rect Int     
+
+               Par top                                                              Ext
+
+                                                                                    Corn
+
+Tri-dimensional structures under monetary cost
+
+         RC                                            RC
+                                                       0.65
+[6]      0.68  f'  =            15 ~ 0.57 ~ 1.03                f'  =  35  MPa  0.86         -          3D structure with an asymmetric floor plan. Static soil-structure
+                                                       0.68                     1.67
+                c               17                               c              0.67                    interaction included. Dead, live and wind loads similar to this
+                                                       RE
+               30                                      -        fy = 420        0.70
+                                                       0.28                     1.20
+               MPa                        1.03 ~ 2.02  2.27     MPa             1.20                    study.
+
+               fy =                                    2.27                     -
+                                                       0.51                     4.05*
+               420                                     RCO2
+                                                       1.14                     1.20
+               MPa                                     2.09                     1.20
+                                                       2.27                     -
+This     0.72  f'  =            16 ~      1.00 ~ 1.22           f'  =  30                    1.30       3D basic case study.
+  paper                         17        1.89 ~ 2.21  0.87                     0.56
+                c                                      0.87      c              1.20         2.06
+                                                                                1.00
+               25                                      0.13     MPafy =         0.83
+                                                                                1.20
+               MPa                                              420 MPa         1.00         1.51
+
+               fy =                                                             4.26*
+
+               420                                                              1.00 ~ 1.80
+                                                                                1.60
+               MPa                                                              -
+
+Structures under EE objective                                                   1.20
+                                                                                1.20
+         RE                                                                     -
+                                                                                0.83
+[3]      0.28                   15        -                     -               1.20         -          Comments are shown in Table 10. Use of recycled steel as
+                                                                                1.00         0.74*      reinforcement with low EE value.
+[5]      -     -                -         -                     f'  =  35  MPa                          Comments are shown in Table 10. Use of recycled steel as
+                                                                                0.83         1.06       reinforcement with low EE value.
+                                                                 c              1.00         1.51
+                                                                                1.00         -          Plane basic case study under EE objective.
+                                                                fy = 420
+
+                                                                MPa
+
+This     2.55  f'  =            11        0.54                  f'  =  25  MPa
+  paper  2.55
+                c                                                c
+This
+  paper        25                         0.90                  fy = 420
+
+               MPa                                              MPa
+
+               fy =
+
+               420
+
+               MPa
+
+                                12 ~      0.40 ~ 0.74                                        1.01       3D basic case study under EE objective.
+                                14        0.80 ~ 1.42                                        1.06       3D basic case study under EE objective. Use of recycled steel.
+                                                                                             1.27
+This     0.60                   16 ~      1.00 ~ 1.22                                        1.06       Comments are shown in Table 10.
+                                17        1.89 ~ 2.21                                        2.06
+paper                                                                                        1.82
+
+Structures under CO2 emissions objective                                                     0.52*
+
+         RCO2
+
+[5]      -     -                -         -                     f'  =  35  MPa
+
+                                                                 c
+
+                                                                fy = 500
+
+                                                                Mpa
+
+[10]     2.09                   8~10      0.34 ~ 0.37           f'  =  25  MPa               0.30~1.14  Two bays (5 m each) and four stories (3 m each) plane frame.
+                                          0.45 ~ 0.76                                        0.30~1.14  Dead load of 4 and 6 kN/m2 on floor and roof respectively. Live
+         2.27                                                    c                           -          load of 3 and 1 kN/m2 on floor and roof respectively. Wind load
+                                                                                                        equal to 8.83, 9.86, 10.74 and 5.81 kN in each floor, in an
+                                                                30 MPa                       1.06       increasing order.
+                                                                                             1.51       Plane basic case study under CO2 emissions objective.
+                                                                50 MPa                       -
+                                                                                             1.06       3D basic case study under CO2 emissions objective.
+                                                                fy = 500                     1.51
+                                                                                             1.27
+                                                                MPa
+
+This     1.08                   12        0.65
+                                          1.20
+paper                                     0.72
+                                          1.33
+This     1.08  f'  =            13 ~                            f'  =  40  MPa
+  paper                         14        1.08 ~ 1.29
+                c                         1.89 ~ 2.21            c
+
+               25                                               fy = 420
+
+               MPa                                              MPa
+
+               fy =
+
+               420
+
+               MPa
+
+This     0.13  f'  =            16 ~                            f'  =  25  MPa               3.09       3D basic case study under CO2 emissions objective. Use of
+  paper                         17
+                c                                                c                           4.95       recycled steel.
+
+               25                                               fy = 420
+
+               MPa                                              MPa                          2.73
+
+               fy =
+
+               420
+
+               MPa
+
+* Optimisation of isolated element
+
+objective selected. They deal, basically, with the ratios on cost between           shown in Table 2. Therefore, for this case RC, REE and RCO2 are 0.70, 2.55
+the most important aspects involved, e.g. in RC structures, results should          and 1.10 respectively. Such values mean that, economically speaking,
+depend mainly on the difference in costs of steel and concrete. Each                steel is very cheap for this case. In the literature review, a common value
+objective leads to different ratios, and the correspondent optimal result.          of RC is around 1.00 (see Tables 10 and 11). Hence, for EE values steel is
+                                                                                    very expensive and in CO2 emissions, it is regular.
+    The first test involves the tri-dimensional case study assuming inputs
+
+                                                                                70
+I.A. Negrin and E.L. Chagoy´en                                                       Structures 38 (2022) 64-75
+
+Fig. 3. Effect of using one objective on the others, (a) is related to monetary      monetary cost. However, optimizing CO2 emission seems to be the best
+cost, (b) to EE and (c) to CO2 emissions.                                            option. It is the expected result since it is the middle value of the three
+                                                                                     ones.
+ Fig. 4. 3D representation of three best solution obtained for each objective.
+    Fig. 3 shows average performance curves (average fitness in function                 Fig. 4 shows the three best solutions obtained using each objective. It
+                                                                                     supports the conclusion about optimizing using monetary cost, because
+of the iteration number) of five optimisation processes using the pro­               their solutions are the worst. Furthermore, optimizing EE turn out to be
+posed objectives. It can be seen how optimizing monetary cost is the                 a very good choice, since the best solution obtained by this, is the second
+worth option for the other objectives. Optimizing the EE is not good for             best result using CO2 emissions as objective. In addition, this solution
+                                                                                     offers a relatively good result regarding monetary cost. In Table 8, a
+                                                                                     resume of the best solutions obtained per each objective, and their
+                                                                                     correspondent values on the other objectives are shown. Summarizing,
+                                                                                     while optimizing monetary cost, the EE increases 7.99 % and CO2
+                                                                                     emissions 2.08 %. Optimizing the EE, monetary cost increases 7.03 %
+                                                                                     and CO2 emissions 0.39 %. Finally, optimizing CO2 emissions the
+                                                                                     monetary cost increases 6.44 % and the EE 0.57 %. It can be concluded
+                                                                                     that the best results are obtained optimizing CO2 emissions, since the EE
+                                                                                     is very close to its optimal value, and the monetary cost is better than
+                                                                                     using EE as goal. However, these objectives are not contradictory, i.e.,
+                                                                                     the decrease of one of them is usually accompanied by the decrease of
+                                                                                     the others.
+
+                                                                                         In Fig. 5, a breakdown of the influence of each component in all the
+                                                                                     costs is shown. Fig. 5 (a) prove why monetary cost is so far of the other
+                                                                                     objectives. It is due to formwork and concrete in beams. The use of EE
+                                                                                     and CO2 emissions as a target leads to higher beam heights than the use
+                                                                                     of monetary cost. This increases the formwork and concrete costs, and,
+                                                                                     even when reinforcement costs in beams and columns is reduced, the
+                                                                                     total monetary cost is higher (monetary cost of concrete is more
+                                                                                     expensive than steel). However, despite of R ratios (or objectives used),
+                                                                                     costs of concrete in columns remain almost the same for each variant.
+                                                                                     This means that beams play a fundamental role as stiffness regulator on
+                                                                                     columns, i.e. the most rigid the beams are, the less bending acts on
+                                                                                     columns. Most changes in concrete-steel ratios are produced in beams.
+                                                                                     Beams with great heights increase the cost of concrete in these elements,
+                                                                                     but decrease the amount of reinforcing steel. This is reflected in col­
+                                                                                     umns, not in concrete, but in reinforcement. This also can be proven by
+                                                                                     analysing how the steel in columns does not change when optimizing EE
+                                                                                     or CO2 emissions (second and third pie chart in Fig. 5 (a), (b) and (c)).
+                                                                                     Nevertheless, optimizing monetary cost increases the amount of steel in
+                                                                                     columns. Fig. 6 shows the importance of formwork in monetary cost and
+                                                                                     steel in EE. As mentioned, in terms of EE steel is very expensive, and it is
+                                                                                     not possible to reduce its amount due to fact that in many solutions,
+                                                                                     design is close to the lower allowable-by-standards limits of steel ratio.
+
+                                                                                     3.2.1. Effect of ratio RC and use of recycled steel
+                                                                                         In this section, we evaluate the effect of using recycled steel, a
+
+                                                                                     strategy proposed for several authors. EE and CO2 emission costs are
+                                                                                     substantially reduced with this practice. According to [3,5], recycled
+                                                                                     steel EE and CO2 emissions values are 2.47 kW/h and 0.35 kg of CO2 per
+                                                                                     kg of steel respectively.
+
+                                                                                         Table 9 shows results of use several variations of the three objectives.
+                                                                                     The use of recycled steel is measured taking EE and CO2 emissions as
+                                                                                     goals. Four new RC ratios between 1.00 and 1.75 are introduced to
+                                                                                     simulate changes in monetary prices of steel and concrete. These values
+                                                                                     were assumed taking into account common prices found in the literature
+                                                                                     review (see Tables 10 and 11).
+
+                                                                                         Fig. 7 reflects a summary of the behaviour of L/h and reinforcement
+                                                                                     ratios in beams in function of R ratio variations. Trends are clear.
+                                                                                     However, there is the case of the use of CO2 emissions (with ordinary
+                                                                                     steel) as goal, where both parameters obtain values below the expected
+                                                                                     ones. This is due to formwork monetary cost, i.e. near R ratios are related
+                                                                                     to monetary costs, and a lower L/h ratio means higher beam depth,
+                                                                                     considerably increasing formwork monetary costs. Although from R =
+                                                                                     1.25 onwards, steel becomes too expensive and despite formwork costs,
+                                                                                     L/h ratio decreases.
+
+                                                                                         Fig. 8 shows rectangularity (a) and reinforcement ratios behaviour
+                                                                                     (b) in columns. The interior columns, as mentioned above, adopt their
+
+                                                                                 71
+I.A. Negrin and E.L. Chagoy´en                                                   Structures 38 (2022) 64-75
+
+Fig. 5. Breakdown of how each component in beams (B) and (C) columns (formwork-FW, steel-St and concrete-Conc) influences total costs, (a) is related to monetary
+cost, (b) is related to EE and (c) is related to CO2 emissions. Three pie charts in each variant (a, b and c) are optimizing monetary cost, EE and CO2 emissions from left
+to right.
+
+                                                                                 Fig. 7. L/h and reinforcement ratios in beams in function of ratio R.
+
+Fig. 6. Influence of each component of the elements in total costs of opti­
+mized designs.
+
+                                                                             72
+I.A. Negrin and E.L. Chagoy´en                                                                                             Structures 38 (2022) 64-75
+
+                                Fig. 8. Rectangularity (a) and reinforcement ratio (b) in columns in function of ratio R.
+
+Fig. 9. Summary of Tables 10 and 11 for beams related to (a) L/h ratio, (b) bottom reinforcement ratio and (c) top reinforcement ratio.
+
+most efficient shape to provide the structure with greater lateral stiffness      elements and plane frames, as expected. It obeys to the fact that isolated
+in the y-axis direction (critical wind load direction). Corner and exterior       elements under analysis in this literature review, are subjected to
+columns are mostly square and rectangular (with longer sides toward x-            extremely high loads or internal forces (check comments in Table 10)
+axis) respectively. Reinforcement ratios have regular behaviour. It can           and plane frames are unable to distribute acting loads as 3D structures,
+be concluded that beams are the main elements affected by R variations.           which involve a greater number of elements to support them. There are
+Columns are indirectly affected, due to beam configurations.                      clear tendencies, especially using economic cost as a goal. We were able
+                                                                                  to fit two curves for plane frames under monetary cost objective and for
+3.3. Literature review and comparison                                             our experiment based on RC variations. Note that L/h = 17 is the upper
+                                                                                  bound for reasons of buildability, i.e. lower heights lead to unfeasible
+    Tables 10 and 11 resume the most relevant aspects of some                     solutions regarding the quantity of steel needed, exceeding the
+outstanding papers related to RC frame elements/structures optimisa­              maximum allowed. This correlation between the optimal results and the
+tion, including isolated elements, 2D and 3D buildings. As mentioned,             ratio R (fitted curves) shows logical results, i.e. as the value of R in­
+3D-RC frame buildings are barely studied.                                         creases, steel becomes more expensive, so the optimal solutions tend to
+                                                                                  include greater beam depths (thus requiring less reinforcement),
+    Fig. 9 highlights the most important results on beams. In Fig. 9 (a) it       decreasing the L/h ratio. It can be seen how the curves for plane (black
+can be seen how the largest beam depths are obtained for isolated
+
+                                                                              73
+I.A. Negrin and E.L. Chagoy´en                                                                                                               Structures 38 (2022) 64-75
+
+                                Fig. 10. Summary of Tables 10 and 11 for columns related to (a) Rectangularity and (b) reinforcement ratio.
+
+one) and three-dimensional (red one) analysis are similar. The red one             impact: embodied energy and CO2 emissions. We have demonstrated
+has a tendency to smaller depths, although the slope is steeper. With              that these three objectives are not contradictory, i.e. the reduction of
+these curves, it is possible to have a pre-dimensioning criterion based on         each of them is accompanied by the decrease of the others. The main
+costs (economic or environmental). In Fig. 9 (b) and (c) it is clear that          difference lays on formwork cost in economic optimisation. Steel is very
+reinforcement ratios are difficult to fit to any dependency. They depend           expensive regarding EE consumption. We have proved that indepen­
+firstly on the case study (type of element or elements, acting loads), but         dently of the used goal, the main aspect is the value of the cost ratio R of
+also on properties of materials. It can be seen how the higher ratios are          steel reinforcement to concrete. However, for this study, the recom­
+those related to isolated elements, as explained above. It was possible to         mended strategy is the use of CO2 emissions as goal, because of its input
+fit only one data set related to the RC experiment. Here it can be seen that       values and the correspondent ratio R. Some design recommendations for
+the curves have very similar slope behaviours. With these curves (Fig. 9)          RC frame buildings have been obtained based on the variation of R.
+a structure can be pre-dimensioned for subsequent design by traditional
+methods (not including optimization procedures). They can also be                  Declaration of Competing Interest
+useful as a starting point for optimization strategies applied to the design
+of similar structures.                                                                 The authors declare that they have no known competing financial
+                                                                                   interests or personal relationships that could have appeared to influence
+    Fig. 10 is related to columns. Fig. 10 (a) shows how isolated elements         the work reported in this paper.
+adopt their optimal shape with extremely high rectangularity. Those
+studies usually consist in columns sections subjected to high interior             Acknowledgements
+forces, especially bending moment. Exterior columns show how plane
+analysis usually lead to higher rectangularity. In 3D analysis, rectan­                We acknowledge the financial support of VLIR-UOS via the projects
+gularity in exterior columns is often ruled by the critical direction due to       "Computational Techniques for Engineering Applications"
+gravitational loads, for assumed ratios of span lengths to column heights          (ZEIN2012Z106) and "Vibration Assessment of Civil Engineering
+in this study. Corner columns are related to tri-dimensional analysis. The         Structures" (ZEIN2016PR419).
+usual optimal configuration consists in square cross section. Fig. 10 (b)
+confirms that for reinforcement ratio, no clear tendencies are disclosed.          References
+This is related with the fact, as explained before, that variations in R
+ratios are mainly affecting beams behaviour. Columns are affected by                [1] Coello Coello CA, Christiansen AD, Hernandez FS. A simple genetic algorithm for
+beams' configurations. Note that exterior columns are the most rein­                      the design of reinforced concrete beams. Engineering with Computers 1997;13(4):
+forced ones. It means that bending is determinant in columns' design, i.                  185-96.
+e. even when interior columns hold much more axial force than exterior
+ones, the combination of axial with bending moment is more critical                 [2] Camp Ch., Pezeshk S. Flexural Design of Reinforced Concrete Frames Using a
+than larger axial force with lower bending moments.                                       Genetic Algorithm. Journal of Structural Engineering, Vol. 129, No. 1, January 1,
+                                                                                          2003, pp. 105-115. https://doi.org/10.1061/(ASCE)0733-9445(2003)129:1(105).
+4. Conclusions
+                                                                                    [3] Yeo D, Gabbai R. Sustainable design of reinforced concrete structures through
+    This paper presents a study to minimize monetary and environ­                         embodied energy optimisation. Energy Build 2011;43:2028-33. https://doi.org/
+mental costs of tri-dimensional reinforced concrete frame structures,                     10.1016/j.enbuild.2011.04.014.
+using Biogeography-Based Optimisation.
+                                                                                    [4] Bhalchandra SA, Adsul PK. Cost Optimisation Of Doubly Reinforced Rectangular
+    The optimisation problem is formulated to properly reflect an actual                  Beam Section. International Journal of Modern Engineering Research (IJMER),
+design of RC frame buildings. All the variables are discrete, and they are                Vol. 2, Issue. 5, Sep.-Oct. 2012 pp. 3939-3942, ISSN: 2249-6645.
+related to frame cross section dimensions and properties of concrete.
+Limit states (serviceability and strength criteria) are checked using the           [5] Lu´evanos A, Lo´pez S, Medina M. Optimizacio´n de vigas de concreto reforzado para
+ACI 318-14 Code and Cuban Standards, which are now similar.                               secciones rectangulares con experimentos num´ericos (in Spanish). Computacio´n y
+                                                                                          Sistemas 2018;22(2):599-606. https://doi.org/10.13053/CyS-22-2-2542.
+    Results showed that there are significant differences when opti­
+mizing isolated elements, plane frames and tri-dimensional structures.              [6] De Medeiros G, Kripka M. Optimisation of reinforced concrete columns according
+The literature on this subject is vast, and finding design recommenda­                    to different environmental impact assessment parameters. Eng Struct 2014;59:
+tions is very difficult. In addition to the case studies, selected objectives             185-94. https://doi.org/10.1016/j.engstruct.2013.10.045.
+and input values vary from study to study. We have incorporated, be­
+sides monetary cost, two other objectives to measure environmental                  [7] Negrin DI, Roose D, Chagoy´en E, Lombaert G. Biogeography-Based Optimisation of
+                                                                                          RC structures including static soil-structure interaction, Structural Engineering and
+                                                                                          Mechanics, 80 (3), pp. 285-300. https://doi.org/10.12989/sem.2021.80.3.285.
+
+                                                                                    [8] Pay´a I, Y´epes V, Clemente JJ, Gonz´ales F. Optimizacio´n heurística de po´rticos de
+                                                                                          edificacio´n de hormigo´n armado (in Spanish). Rev Int M´et Num Ca´lc Dis Ing 2006;
+                                                                                          22(3):241-59.
+
+                                                                                    [9] Pay´a I, Y´epes V, Gonza´lez-Vidosa F, Hospitaler A. Multiobjective Optimisation of
+                                                                                          Concrete Frames by Simulated Annealing. Comput-Aided Civ Infrastruct Eng 2008;
+                                                                                          23:596-610. https://doi.org/10.1111/j.1467-8667.2008.00561.x.
+
+                                                                               74
+I.A. Negrin and E.L. Chagoy´en                                                                                                                                                    Structures 38 (2022) 64-75
+
+[10] Paya I, Yepes V, Hospitaler A, Gonza´lez-Vidosa F. CO2-optimisation of reinforced         [22] IEA. Key World Energy Statistics. International Energy Agency, Paris, France,
+       concrete frames by simulated annealing. Eng Struct 2009;31:1501_1508. https://                 2005.
+       doi.org/10.1016/j.engstruct.2009.02.034.
+                                                                                               [23] Davidovits J. Geopolymer cements to minimize carbon-dioxide greenhouse
+[11] Camp Ch, Huq F. CO2 and cost optimisation of reinforced concrete frames using a                  warming. Ceram Trans 1993;37:165-82.
+       big bang-big crunch algorithm. Eng Struct 2013;48:363-72. https://doi.org/
+       10.1016/j.engstruct.2012.09.004.                                                        [24] Gartner E. Industrially interesting approaches to "low-CO2 cements". Cem Concr
+                                                                                                      Res 2004;34(9):1489-98. https://doi.org/10.1016/j.cemconres.2004.01.021.
+[12] Kripka M, Boito D, Triches J, De Medeiros G. Optimisation of Reinforced Concrete
+       Frames by Harmony Search Method. Conference: 11th World Congress on                     [25] WBCSD-IEA. Cement Technology Roadmap 2009 Carbon Emissions Reductions up
+       Structural and Multidisciplinary Optimisation - WCSMO 2015.                                    to 2050. Geneva, Switzerland: World Business Council for Sustainable
+                                                                                                      Development--International Energy Agency; 2009.
+[13] Chutani, S., Singh, J. Optimal Design of RC Frames using a Modified Hybrid
+       PSOGSA Algorithm. Archives of Civil Engineering 63(4), 2017. https://doi.org/           [26] Thormark C. A low energy building in a life cycle--its embodied energy, energy
+       10.1515/ace-2017-0044.                                                                         need for operation, and recycling potential. Build Environ 2002;37(4):429-35.
+                                                                                                      https://doi.org/10.1016/S0360-1323(01)00033-6.
+[14] Kaveh A. Cost and CO2 Emission Optimisation of Reinforced Concrete Frames
+       Using Enhanced Colliding Bodies Optimisation Algorithm. In book: Applications of        [27] Sartori I, Hestnes AG. Energy use in the life cycle of conventional and low energy
+       Metaheuristic Optimisation Algorithms in Civil Engineering. https://doi.org/                   buildings: a review article. Energy Build 2007;39(3):249-57. https://doi.org/
+       10.1007/978-3-319-48012-1_17.                                                                  10.1016/j.enbuild.2006.07.001.
+
+[15] Negrin DI, Chagoy´en E, Negrin MA. Optimisation of reinforced concrete plane              [28] ACI, Building Code Requirements for Structural Concrete (ACI 318-14) and
+       frames using a hybridization of Genetic Algorithms and the Nelder-Mead algorithm               Commentary, American Concrete Institute, Farmington Hills, MI, 2014.
+       (in Spanish). Revista Obras y Proyectos, Vol. 36, 2019. https://doi.org/10.4067/
+       S0718-28132019000200074.                                                                [29] ONN (NC) General requirements for the design and construction of concrete
+                                                                                                      structures  Part 1: Conceptual basis and principles of application  Chapters from
+[16] Boito D, Kripka M. Parametric study of reinforced concrete plane frames structures               1 to 12. Oficina Nacional de Normalizacio´n (NC), 2019, La Habana, Cuba.
+       through optimisation. Revista CIATEC - UPF 2020;12(1):51-60. https://doi.org/
+       10.5335/ciatec.v12i1.10646.                                                             [30] ONN (NC) General requirements for the design and construction of concrete
+                                                                                                      structures  Part 2: Design basis - Chapters from 13 to 20. Oficina Nacional de
+[17] Negrin DI, Negrin MA, Chagoy´en E. Meta-heuristic optimisation of structural sets                Normalizacio´n (NC), 2019, La Habana, Cuba.
+       of reinforced concrete. Revista Ingeniería de Construccio´n, Vol. 35 No2, 2019.
+       https://doi.org/10.4067/S0718-50732019000200181.                                        [31] ONN (NC) General requirements for the design and construction of concrete
+                                                                                                      structures - Part 3: Structural elements - Chapters from 21 to 28. Oficina Nacional
+[18] Negrin DI, Chagoy´en E, Negrin MA. Parameter tuning in the process of                            de Normalizacio´n (NC), 2019, La Habana, Cuba.
+       optimisation of reinforced concrete structures. DYNA, 88(216), pp. 87-95. https://
+       doi.org/10.15446/dyna.v88n216.87169.                                                    [32] Yohanis YG, Norton B. Life cycle operational and embodied energy for a generic
+                                                                                                      single-story office building in the UK. Energy 2002;27(1):77-92. https://doi.org/
+[19] Mehta PK. Reducing the environmental: concrete can be durable and                                10.1016/S0360-5442(01)00061-5.
+       environmentally friendly. Concr Int 2001:61-6.
+                                                                                               [33] PRECONS Precios para la construccio´n. PRECONS II. Editorial Obras, 2008, La
+[20] Bremner TW. Environmental aspects of concrete: problems and solutions.                           Habana, Cuba.
+       Proceedings of first all-Russian conference on concrete and reinforced concrete.
+       2001.                                                                                   [34] Catalonia Institute of Construction Technology. BEDEC PR/PCT ITEC material
+                                                                                                      database; 2016.
+[21] Intercement. Annual Report 2010: how the cement market works. < https://
+       s3-us-west-2.amazonaws.com/ungc-production/attachments/11045/original/Int               [35] Simon, D. (2008), "Biogeography-Based Optimisation", IEEE TRANSACTIONS ON
+       ercement_RA2010_INGbx.pdf?1309553908 > [accessed 02.18.21].                                    EVOLUTIONARY COMPUTATION, VOL. 12(NO. 6.), pp. 702-713. https://doi.org/
+                                                                                                      10.1109.
+
+                                                                                           75
+
