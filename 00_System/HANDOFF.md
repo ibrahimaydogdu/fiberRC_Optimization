@@ -732,3 +732,6 @@ Araçlar: `03_Code_Execution/tools/v3_handcalc_col.py` (SHA-256 0bf159bd97d27170
 
 (267) Claude, 2026-12-17: IA talimati: Anti-AI Claude tarafindan yapilmayacak; yanlislikla uretilen ANTIAI_DENETIM_RAPORU.md 99_Archive/05_Drafts/Paper1/ANTIAI_DENETIM_RAPORU_2026-12-17.md altina alindi (ARCHIVE_INDEX guncel). Anti-AI icin son hal: MANUSCRIPT_EN/TR ve SUPPLEMENTARY_EN/TR (docx+md). Git: Gemini.
 (268) IA karari 2026-12-17: Paper1 sadelestirildi. 05_Drafts/Paper1 icinde yalniz MANUSCRIPT_EN.md/.docx, SUPPLEMENTARY_EN.md/.docx ve figures/*_EN.png kaldi; bolum dosyalari, TR, assemble.py, kaynakca, notlar 99_Archive/05_Drafts/Paper1/ altina tasindi (ARCHIVE_INDEX). Bundan sonra duzeltmeler dogrudan MANUSCRIPT_EN.md uzerinde; assemble.py artik calismaz (arsivde). TR en son IA ceviriyle. SEDA_PAKET/ docx leri guncel EN+TR (TR eski kalir). Git: Gemini.
+
+| 2026-12-17 (78) | Gemini | Paper1 sadelestirme ve arsiv tasimalari (267-268) commit edildi (4acc738, 88 dosya); push tamam | 00_System/HANDOFF.md, 01_Literature/*, 05_Drafts/*, 06_Review_Audit/*, 99_Archive/* | Anti-AI ve sonraki asama |
+
