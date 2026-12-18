@@ -1,0 +1,128 @@
+[
+ {
+  "old": "in which the fibre type and dose are design variables; the fibre scenario contains the plain design as the zero dose.",
+  "new": "in which the fibre type and dose are design variables. The fibre scenario contains the plain design as the zero dose.",
+  "reason": "Özet: 43 kelimelik cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": " In Kaveh and Sabzi (2011) the design variables are discrete member sizes and the constraints follow the design code.",
+  "new": "",
+  "reason": "Aynı paragrafın ilk cümlesi (ayrık eleman boyutları, ACI 318-08) zaten aynı bilgiyi veriyor",
+  "rule": "K5"
+ },
+ {
+  "old": "that is, ETABS runs inside their optimisation loop; Güldal et al. (2026) apply the Jaya and Rao algorithms with a matrix displacement analysis; and Phan and Phan (2026) develop a Python program",
+  "new": "that is, ETABS runs inside their optimisation loop. Güldal et al. (2026) apply the Jaya and Rao algorithms with a matrix displacement analysis. Phan and Phan (2026) develop a Python program",
+  "reason": "Giriş: 53 kelimelik üç öğeli cümle üç cümleye bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "costs 2,700 TL per m³ of concrete, which equals 74% of the unit price of C30/37 concrete (3,649.35 TL/m³).",
+  "new": "costs 2,700 TL per m³ of concrete. This equals 74% of the unit price of C30/37 concrete (3,649.35 TL/m³).",
+  "reason": "Giriş: 44 kelimelik cümle bölündü (30 × 90 = 2.700; 2.700 / 3.649,35 = %74, sayılar değişmedi)",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "The question of this paper is accordingly not whether fibre is economical in general but under which price and design conditions a fibre is selected.",
+  "new": "The question of this paper is accordingly under which price and design conditions a fibre is selected.",
+  "reason": "Olumsuz-paralel kalıp ('not X but Y') kaldırıldı; 'genel olarak ekonomik mi' sınırı Sonuç bölümünde zaten yazılı",
+  "rule": "K-negatif paralellik"
+ },
+ {
+  "old": "Among the records examined (mainly at title level) in this limited search, we did not find a study that includes beams with steel fibre type and dosage among the discrete design variables of multi-storey frames, with design capacities following the fib Model Code 2010, and compares the result with a plain RC design obtained under the same catalogue, constraints and penalty.",
+  "new": "In this limited search, in which the records were examined mainly at title level, we did not find a study that combines three features. The first is steel fibre type and dosage among the discrete design variables of beams in multi-storey frames; the second is design capacities following the fib Model Code 2010; the third is a comparison with a plain RC design obtained under the same catalogue, constraints and penalty.",
+  "reason": "Giriş: 61 kelimelik boşluk cümlesi üç özellik olarak açıldı; kapsam sınırı ve içerik aynı",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "Section capacities follow ACI 318-14, and the fibre contribution in beams follows the fib Model Code 2010 with residual strengths supplied by the fibre manufacturer.",
+  "new": "The capacity of a section is computed with ACI 318-14; in beams with fibre, the fibre contribution follows the fib Model Code 2010 with residual strengths supplied by the fibre manufacturer.",
+  "reason": "Özetteki cümlenin (K5) neredeyse birebir tekrarı; Girişte yeniden ifade edildi",
+  "rule": "K5"
+ },
+ {
+  "old": " In all examples the section capacity is computed with ACI 318-14, and the fibre contribution in fibre beams with fib Model Code 2010.",
+  "new": "",
+  "reason": "2.2.3 ve 2.2.4'te zaten yazılı; kapasite-tasarım paragrafında tekrar",
+  "rule": "K5"
+ },
+ {
+  "old": "The models of the examples are created in ETABS and run through its Open Application Programming Interface (OAPI) so that the finite element solver can read them, and selected designs are re-analysed in ETABS after the optimisation",
+  "new": "The models of the examples are created in ETABS and run through its Open Application Programming Interface (OAPI) so that the finite element solver can read them. Selected designs are re-analysed in ETABS after the optimisation",
+  "reason": "2.3.1: 46 kelimelik cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": " In this respect the study differs from Maguiña Molina and Olarte Navarro (2026), who run ETABS inside the loop.",
+  "new": "",
+  "reason": "Aynı karşılaştırma Girişte (Maguiña Molina ve Olarte Navarro) yazılı; Yöntemde tekrar",
+  "rule": "K5"
+ },
+ {
+  "old": "the tree-seed algorithm (TSA); in the project files they carry the Turkish abbreviations YAKO, BTO and ATO. The algorithms",
+  "new": "the tree-seed algorithm (TSA). The algorithms",
+  "reason": "Proje içi Türkçe kısaltma notu (YAKO/BTO/ATO) dergi okuru için gereksiz; depo kalıntısı",
+  "rule": "W10"
+ },
+ {
+  "old": "In TSA each tree produces between 2 and 5 seeds; each dimension of a seed moves towards the best tree with the probability given by the search tendency and otherwise towards a random tree, and the best seed replaces the tree if it is better.",
+  "new": "In TSA each tree produces between 2 and 5 seeds. Each dimension of a seed moves towards the best tree with the probability given by the search tendency and otherwise towards a random tree; the best seed replaces the tree if it is better.",
+  "reason": "2.3.2: 45 kelimelik cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "Four arms are defined for Example 3 with respect to the starting point and the pool (Table 4): the legacy arm R (old layout without variable derivation and pre-design), the derived arm A (column reinforcement ratio and column concrete class derived from the design rules; 24 variables, 32 in the fibre scenario), the PD-start arm C (arm A with the pre-design starting point) and the PD-box arm (arm C with the pre-design box).",
+  "new": "Four arms are defined for Example 3 with respect to the starting point and the pool (Table 4). The legacy arm R uses the old layout without variable derivation and pre-design. In the derived arm A the column reinforcement ratio and the column concrete class are derived from the design rules (24 variables, 32 in the fibre scenario). The PD-start arm C is arm A with the pre-design starting point, and the PD-box arm is arm C with the pre-design box.",
+  "reason": "2.3.4: 73 kelimelik dört öğeli cümle dört kısa cümleye bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "the width is 200-400 mm and the column dimensions are 250-500 mm (all in 50 mm steps); the beam concrete class is {30, 40} MPa in the main series",
+  "new": "the width is 200-400 mm and the column dimensions are 250-500 mm (all in 50 mm steps). The beam concrete class is {30, 40} MPa in the main series",
+  "reason": "2.4.2: 59 kelimelik cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "The searches are independent: the range of the results of the three methods is reported, and the budget of each search was set as an upper limit of 10,000 FE. As a common reference,",
+  "new": "As a common reference,",
+  "reason": "2.3.2'deki 'bağımsız aramalar, sonuç aralığı raporlanır, bütçe 10.000 FE üst sınırı' cümlesinin tekrarı (K5)",
+  "rule": "K5"
+ },
+ {
+  "old": " The question of the paper is under which price and design conditions a fibre is selected.",
+  "new": "",
+  "reason": "Özet, Giriş ve Sonuç'ta zaten yazılı; 3.1'de dördüncü tekrar",
+  "rule": "K5"
+ },
+ {
+  "old": "The box built by the pre-design was tested against the best feasible solutions of the earlier campaign (360 runs, legacy layout): none of the best 10 and none of the best 30 solutions lay inside the box (0 of 10 and 0 of 30), against a threshold of at least 9 of 10 fixed in advance (protocol frozen 2026-11-02; test run 2026-11-03).",
+  "new": "The box built by the pre-design was tested against the best feasible solutions of the earlier campaign (360 runs, legacy layout): none of the best 10 and none of the best 30 solutions lay inside the box (0 of 10 and 0 of 30). The threshold, fixed in advance, was at least 9 of 10 (protocol frozen 2026-11-02; test run 2026-11-03).",
+  "reason": "3.4.1: 62 kelimelik cümle bölündü; sayılar ve tarihler aynı",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "Among the fibre beams the ratio ranges from 0.76 to 1.19, the coefficient of variation of the ratio was 18.2% against a limit of 5%, and the computed moment gain over the plain beam of the same series is smaller than the measured gain in all eight beams; in the series with the highest reinforcement ratio the measured moments of all four beams are 21-32% below the computed flexural capacities.",
+  "new": "Among the fibre beams the ratio ranges from 0.76 to 1.19, and its coefficient of variation was 18.2% against a limit of 5%. In the series with the highest reinforcement ratio the measured moments of all four beams are 21-32% below the computed flexural capacities.",
+  "reason": "4.2: 70 kelimelik cümle bölündü; 'hesaplanan moment artışı sekiz kirişin hepsinde ölçülenden küçük' ifadesi aynı paragrafta bir sonraki cümlede zaten var (K5)",
+  "rule": "uzun cümle, K5"
+ },
+ {
+  "old": "The bands for the moment ratio were the same in both comparisons; the criterion on the moment gain relative to the plain reference was applied to four width-dose groups in the Conforti series and to eight single beams in the Meskenas series, where the computed gain was smaller than the measured gain in all eight beams but fell within the criterion band in four.",
+  "new": "The bands for the moment ratio were the same in both comparisons. The criterion on the moment gain relative to the plain reference was applied to four width-dose groups in the Conforti series and to eight single beams in the Meskenas series; in the latter, the computed gain was smaller than the measured gain in all eight beams but fell within the criterion band in four.",
+  "reason": "4.2: 64 kelimelik cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "This study formulated the cost minimisation of reinforced concrete frames with plain and steel fibre reinforced beams as a discrete optimisation problem with ACI 318-14 and fib Model Code 2010 section models, and searched it with ABC (artificial bee colony), BBO (biogeography-based optimisation) and TSA (tree-seed algorithm) as independent searches in Examples 1 and 3.",
+  "new": "This study formulated the cost minimisation of reinforced concrete frames with plain and steel fibre reinforced beams as a discrete optimisation problem with ACI 318-14 and fib Model Code 2010 section models. The problem was searched with ABC (artificial bee colony), BBO (biogeography-based optimisation) and TSA (tree-seed algorithm) as independent searches in Examples 1 and 3.",
+  "reason": "Sonuç: 55 kelimelik ilk cümle bölündü",
+  "rule": "uzun cümle"
+ },
+ {
+  "old": "# Kaynakça / References",
+  "new": "# References",
+  "reason": "Başlıkta Türkçe-İngilizce karışımı (makale İngilizce)",
+  "rule": "dil tutarlılığı"
+ }
+]
